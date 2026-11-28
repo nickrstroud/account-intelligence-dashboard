@@ -1388,5 +1388,24 @@
         "publishedAt": "2026-11-19T19:19:22.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-11-28T20:47:22.911Z",
+    "source": "daily",
+    "headline": "Costco product recall requires supply-chain alerting; no material expansion signals in recent coverage",
+    "signals": [
+      {
+        "category": "Product recall - whipped cream",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Costco whipped cream product recalled for potential presence of cleaning chemical. While not a major operational disruption, this type of product safety incident requires rapid cross-functional coordination (quality, merchandising, supply chain, compliance) and external communications.",
+        "suggestedAction": "Reach out to their VP of Supply Chain or Quality Assurance to discuss how Workflow Automation alerting and playbooks could accelerate recall response coordination—routing notifications to merchandising for shelf pulls, supply chain for inventory holds, and compliance for regulatory filings. Position as a capability that scales with their recall-management complexity as Kirkland Signature and international private label grow.",
+        "sourceName": "6abc Philadelphia",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi4g1BVV95cUxPRDhLSDQwdGEyLXN0MXVIbEt4Z3FfQUJyZ25GeDZFS1l6QTFOZ19JckFYT1ZWZVluckRhN3QyMERNNXRYel90S2VyalJlZGxPYnVQSUFrRnBHYjFLYnBMZU9qLVFKSmVLM3pqV2pfSE83dWpoa0tYd25Gdk04T2M3MTBILUgxbGtIYklUSG10bVFLSFVvV2Q5UWdhWXZRWXlEMHpUakUyQ0M3OTJ5YU4ySWVuRnFEY3ZQRmN6dVR2QktwcW5zWmdCWW1oTWRReEtNM2s2bGN4VkVCTS1mNnRWRTl6aDVHcEhnajlnWXhoRHZqUzg4cEQ2WUZ4V1dUOENRVnpNbFNtUV9BYzc3dFhETnJxZ3pZUXk1TnRzcGdna3RxenNHUFlaYVB0a2pzeWJvT1BjcEdPQXZrVXJYb1l5YndLWTllbUhJMmtvc2g4UVRyTlFHZjg5WlVwUVhxSjQ3anoyeHlHY1ZFdWh6eFhlcllkQzBySjVVWUVLWlJ0Qk5iSVBob21uZ2ZhWVJERHRpRFhLSGpuQVJuemlWWVpvcXhBMFBXSzNKTkZlNHFRSWhVbnlwWE9NbHg2Wk9HUHR0UXVHRUFaVHlVZ3RYOWlraE5JM1h0blM1U3NidEtlNGlSM3FvR3lobEtpUXhZMzU3aUJ6SnhEZ1ZyQkFtaDV0RlBxYjV2UTEza05pdDRsM20zdmY0VkdEWlloZ0FJTUdGbHRERGpvQ0s1cFRoU0pGWmlESHliaTY1NlpZdVU3ZWxvUm9lRU94WWdqZ0xaUVJxT2N6dFZtY1lRRURtbkVRX1g4Z0Jla1JiNkVEN1NpSV9CUWFTUjl6dVhNeTRjcXVJLWl2clZmX1BRRHR0T25qS0JQRHRsZVFHN1dmcFlMMEppUlEzNTVEX0ZuN01DcXpUR3V0RnlacWF3a05heUotTDhVVmxrU1FXT1NsSXBkWVhJTkhUYmVyQVRFVmliWE4yNmRjV25xRlowamtHRGN2SElfZ0FaMW9yalQwRExBOWJRaXFaMko5OTFvQ1lYaHZEY0JPQ25Gc3lPOXJlQlhvQmFTQTZUMGNzejRSanp4ZDNTVzZDS3J5ZFJaRUpyR1hhbURTSUV0bFNBLVlSNjBpN2t6Zlc4ZUFINkhSdllsbXFCX0l3WU5ZVXN1bUJ3WTZQNm9qSklKa0pEQ0tYZTUyankyQVdZMEViNXAzU29TUlZ2NDk1Y1haMVpFZThZbnNsVjJaOHBURUFTc182YlN0S1RqZnI2QlJwQWY5YXVnTlVZT2w2VVV0MmVkYmwzclAzbS1lY1B2S19EMktGcG1oTnRqOG1nTFFQZGxqckZaNU1XTGU0d3ZzU21ISkRpd2NQeGF5ekQ2SUVRZmJ3U3VHSnlkdFlNbzJ4eW93WF9YTXpsUkV2RkpaX040OUIyMV9CTFZmaVNHMHNsM0dkNV9WV1hVMUJGX0xLQjlXaFNRVGZfcnEwbFJkRENGT1NRNjVlNm9LaV9VVDBaTjBxcmZrQmk2YXBrYVpaZmRMMFpVU09iWnBxUFNvQVo0ZFJuT3cwNkdNZ2RzS3NDZi13QmtyTkV6bU5EUVBqUmJnZ3Ntc0pDcWVJMzN4NVVXUHd0akk1YUN2VmxtcFJaY29FVk1henJmZ2ZCd0VJd3dMWFlUeFN3TjRfcXZjZmJQQWVlRlRmMHdmR1RiVzlCMEFTNlNWS1RVWG5yUm5jTHdqTlRlb1hINHZZTUpPUkNBazBlMmRuandlMDNST0tUcUtHYW5qNjRzUUVBbFpQcHAwZ0ttbnY1bkhYd3VqN1RtN3h1ZVhnSGFkOURoOC0xYVk5UnNlajg5eHJQeVBCS0ZjXzE0VzRhNVh4ZzZSMmlfV1RYU2Vsc0NwZkY0ZWpqMnUxM2wtWXg1ZmhsQi1NTXRFN3lsTWJIWm5DUklYbkpkR2FDVVBmTnAyeXZackU3MVNmQTlKWVRFZm9WVjA1RnRDY1FpZXZtOVZJYmdKSmlhdWdEOTc3cExHV09ITVpJQmdaTXpvbS1IOHA1bUhYZFZ3X3pCc25xVk5Oa3BzVTJfWmxNMGU2Nm9ueVc2eGItaGFYem80MFlXNTRTTEtSX3pwVUF4dVo3TDNJZE1NZXhEZzU4UjJ4X00yLUs5Ql81ZmdobFVqaDdQNFVzOEpNRDhsSnNoNUtjUUxZQ3pTRkZnM2VkaDlXdnR4RnJsdzZmXzlVRnNpUzdKUmExN1cwNXc4dkRXUnd5eDBGZTlPZXFqUi1ZZGtaZnZfRXFUZVRrbHQ0c0lBTmFEbmgwUkRiNHlnUzdjZTAyQzRpUjRTY1lZSndLdWs3QTlQZUh0VlBib2hFbVJ1aEpR?oc=5",
+        "publishedAt": "2026-11-26T02:12:58.000Z"
+      }
+    ]
   }
 ]

@@ -1653,5 +1653,24 @@
         "publishedAt": "2026-11-20T15:42:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-11-28T20:47:20.982Z",
+    "source": "daily",
+    "headline": "KDP raised $2.25B in capital; strong liquidity for growth investments and portfolio optimization",
+    "signals": [
+      {
+        "category": "Capital raise",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Keurig Dr Pepper raised $2.25B in funding, signaling strong financial position and likely capacity to invest in growth initiatives, strategic M&A, or business-unit expansion.",
+        "suggestedAction": "Contact the CFO or VP of Strategy to understand capital allocation priorities for 2027: Are there planned acquisitions, new brand launches, or geographic expansions? Position Analytics Suite as a tool to model category performance and pricing scenarios for any new portfolio additions.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdS1nYnp2cmtmSGw0OXZCVGZWbDNTby1mdE5hQVNLd2Uwd002SlpGMm1neFhmRlJGWWRtdllXcUhGUmN0V0toNVVyUTlibDM0MjY5S2Jfdm8xaTd1NV9ZZkFRczBneE9IVGlkeUNyaXkxeGlORFJScE9RUjZ2SkRjNVFwLTd6LTFqeS1CZHc2Y1VnWXA0OFBQOEdQNWdjVV9reFlrdXV4aXVTbVJBd0JFWndDSUQ2OVNoYnFWQ1dXT3hGZmwwTWhGTTNoVQ?oc=5",
+        "publishedAt": "2026-11-23T11:00:00.000Z"
+      }
+    ]
   }
 ]

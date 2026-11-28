@@ -65328,5 +65328,219 @@
     },
     "doneWhen": "Call completed with [VP Supply Chain Operations], restructuring scope and workflow impact confirmed, and renewal risk (or stability) logged in CRM with follow-up plan through Q1 2027.",
     "generatedAt": "2026-11-27T21:51:13.089Z"
+  },
+  "a_1mrgd5k": {
+    "signalId": "a_1mrgd5k",
+    "account": "Coca-Cola",
+    "signalTitle": "Bottler network restructuring",
+    "play": "protect_renewal",
+    "goal": "Confirm Coca-Cola's platform coverage and data consolidation plans across the African bottler restructuring to protect reporting continuity and identify automation expansion opportunities.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations and Chief Data Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Coca-Cola's current platform footprint: bottler coverage across Africa, seat allocation, and analytics suite usage by region.",
+          "Check renewal date, contract terms on data volume/users, and any open support or integration issues tied to African operations.",
+          "Identify whether divested bottler operations are currently on platform or managed separately."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and CSM team on bottler restructuring and potential consolidation risk.",
+          "Sync with Implementation/Integrations lead on typical migration scenarios for bottler network transitions.",
+          "Confirm CSM/Acct Mgr. leads outreach; escalate to CSM/Acct Mgr. if continuity/churn risk appears material.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Coca-Cola right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Supply Chain Operations] and [Chief Data Officer] with context on the restructuring and offer to map platform coverage and data consolidation during transition.",
+          "Request a brief call to walk through bottler reporting continuity, seat/data optimization, and transition timeline."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Conduct discovery call: confirm which bottler operations remain on platform, consolidation scope (seats, data volumes), and go-live date.",
+          "Document the transition plan (data migration, reporting retention, users to be deprovisioned).",
+          "Propose workflow automation or analytics expansion for supply-chain alerting across the new, consolidated bottler footprint post-transition."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log transition milestones and platform seat/data changes in CRM; align invoicing with any service changes.",
+          "Track expansion opportunity (workflow automation for supply-chain alerting); close loop with Product on bottler data consolidation trends.",
+          "Schedule check-in 30 days post-transition to validate reporting continuity and confirm renewal confidence.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting Your African Bottler Transition—Platform Continuity & Opportunity",
+      "body": "Hi [VP Supply Chain Operations] and [Chief Data Officer],\n\nWe're aware of Coca-Cola's African bottler restructuring and want to ensure seamless reporting continuity during this transition. With 75% of bottler operations moving to your franchise partner, there's a natural opportunity to optimize platform coverage and streamline bottler-network data consolidation.\n\nWe'd like to map your transition timeline and confirm category/performance reporting will stay intact for your remaining African operations. We also see a path to extend workflow automation for supply-chain alerting across the new bottler footprint.\n\nCan we schedule 30 minutes in the next week to walk through the plan?\n\nBest,\n[Your Name]"
+    },
+    "slack": "🚨 Coca-Cola African bottler restructuring: 75% of operations divested to franchise partner. Risk: platform seat/data consolidation during transition. Opportunity: workflow automation for consolidated supply-chain alerting. CSM/Acct Mgr. to contact VP Supply Chain Operations and CDO this week to map transition timeline and confirm platform coverage. Lead CSM; CC Account Executive for expansion option.",
+    "crmTask": {
+      "title": "Coca-Cola African Bottler Restructuring – Platform Transition & Expansion Plan",
+      "due": "In 3 days",
+      "notes": "Signal: Coca-Cola divesting 75% of African bottler operations to larger franchise partner (2026-11-27). Key risk: platform seat/data volume consolidation; unclear if divested operations remain on platform. Key opportunity: workflow automation for supply-chain alerting across new consolidated bottler network. Next step: discovery call with VP Supply Chain Operations and CDO to map transition timeline, confirm platform coverage, and propose automation expansion. Renewal confidence contingent on continuity assurance."
+    },
+    "doneWhen": "Discovery call completed with VP Supply Chain Operations and CDO; transition timeline, platform coverage, and data consolidation plan documented; expansion opportunity (workflow automation) scoped and proposed.",
+    "generatedAt": "2026-11-28T20:47:36.008Z"
+  },
+  "a_mjggty": {
+    "signalId": "a_mjggty",
+    "account": "Costco",
+    "signalTitle": "Product recall - whipped cream",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to [VP Supply Chain] as a faster, coordinated way to manage product safety recalls across merchandising, supply chain, and compliance—seeding expansion of platform coverage.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain or Director of Quality Assurance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm recall scope and impact timeline with [Director of Regulatory/Compliance] or customer support contact",
+          "Review Costco's current recall coordination process (manual escalation, Slack, email, or existing alerts) and identify coordination gaps",
+          "Check current platform usage by supply chain vs. merchandising teams to understand cross-functional visibility"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief Account Executive and CSM on recall details; agree on [VP Supply Chain] as primary contact and Account Executive as co-lead for expansion messaging",
+          "Sync with Product on Workflow Automation use case: speed of routing alerts during time-sensitive recalls and automation of compliance checklists",
+          "Flag to Ops/Support: watch for escalations related to recall and offer rapid onboarding support if automation pilot is approved"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Call [VP Supply Chain]: Lead with empathy on recall pressure, then position Workflow Automation as a tool to coordinate faster cross-team response, not a sales pitch",
+          "Share a 1-page recap of how automation playbooks route recall alerts to merchandising, supply chain holds, and compliance filings in parallel—reducing coordination time from hours to minutes"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–14",
+        "tasks": [
+          "If interested, schedule 30-min workshop with [VP Supply Chain], [VP Merchandising], and [Compliance Lead] to map current recall playbook and identify alert/approval steps Automation could speed up",
+          "Propose pilot: 1–2 recall scenarios modeled in Automation with real playbooks; invite Costco to co-design and validate",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and pilot interest in CRM; track adoption of Workflow Automation module and cross-functional seat expansion",
+          "Win metric: [VP Supply Chain] approves Automation pilot for recall management by end of Q1 2027; measure: recall coordination time reduction in pilot vs. baseline"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Coordinating faster during recalls – idea from your whipped cream incident",
+      "body": "Hi [VP Supply Chain],\n\nWe saw the whipped cream recall and wanted to check in. Recalls are always hectic—coordinating shelf pulls, inventory holds, and compliance filings across teams fast is critical.\n\nWe've been thinking about how our Workflow Automation module could help you here. It routes safety alerts and approvals to merchandising, supply chain, and compliance in parallel, cutting coordination time from hours to minutes. As Kirkland Signature grows, so does recall complexity—automation scales with it.\n\nWould you have 20 minutes next week to walk through how this could work for your team?\n\nAll the best,\n[CSM/Acct Mgr. name]"
+    },
+    "slack": "🚨 Costco whipped cream recall (cleaning chemical) is live. CSM reaching out to [VP Supply Chain] with Workflow Automation as a faster coordination tool for recalls (alerts → merchandising, supply chain, compliance in parallel). AE co-leading expansion messaging. If approved, pilot playbook mapping by mid-December. Ops/Support: stand by for onboarding if this moves. Measure: automation module adoption + recall time reduction.",
+    "crmTask": {
+      "title": "Workflow Automation pilot – Costco recall coordination",
+      "due": "In 7 days",
+      "notes": "Signal: Costco whipped cream product recall (Nov 2026) flagged cross-functional coordination risk. Opportunity: Workflow Automation can accelerate alert routing (merchandising shelf pull, supply chain hold, compliance filing) during time-sensitive recalls. Whitespace: Automation module not yet owned; seats limited to core platform team. Pilot approach: map 1–2 recall scenarios with [VP Supply Chain], [VP Merchandising], [Compliance Lead]. Success = pilot approval + seats expanded to supply chain + 30%+ time reduction on recall coordination in pilot vs. baseline. Next: call [VP Supply Chain] by Nov 28."
+    },
+    "doneWhen": "[VP Supply Chain] approves a Workflow Automation pilot for recall management playbooks; pilot kickoff scheduled for Q1 2027.",
+    "generatedAt": "2026-11-28T20:47:37.657Z"
+  },
+  "a_1q0z0l7": {
+    "signalId": "a_1q0z0l7",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Capital raise",
+    "play": "onboard_expand",
+    "goal": "Understand KDP's capital deployment priorities for 2027 and position Analytics Suite to support acquisition integration and category modeling.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Strategy or Chief Financial Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm core platform adoption scope across current KDP business units and identify any whitespace (new acquisitions or separated brands)",
+          "Review renewal date and ARR to understand account health and ceiling for expansion",
+          "Check whether KDP has planned M&A, brand launches, or international expansion flagged in company news or earnings call transcripts"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive to map which KDP executives own M&A and strategic planning; agree on CFO vs. VP Strategy as primary contact",
+          "Brief Product on Analytics Suite roadmap and any recent integrations work for rapid-deployment scenarios (acquisitions often need fast onboarding)"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Reach out to [VP Strategy/CFO] with warm note: acknowledge capital raise, tie it to portfolio agility, and ask for 20-min conversation on 2027 growth priorities"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "In conversation: listen for acquisition or expansion themes (new brands, geographies, channel), then share brief case study on how Account Intelligence has helped peers model acquisition scenarios (demand, pricing, SKU rationalization)",
+          "If interest: offer to map Analytics Suite to their known capability gaps (e.g., category forecasting, pricing elasticity); position as 'ready to deploy fast when you acquire'",
+          "No proposal yet; goal is to plant flag and earn next meeting post-holidays"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, conversation notes, and any M&A signals in CRM for quarterly review with Account Executive",
+          "If deal materializes in H1 2027, use this relationship to unlock integrations and analytics onboarding on the acquired assets"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "KDP's growth phase: how we can support fast portfolio integration",
+      "body": "Hi [VP Strategy/CFO],\n\nCongratulations on the $2.25B capital raise—clear signal of strong positioning for 2027. As you think through deployment priorities this year, I wanted to check in: are there acquisition, brand launch, or expansion initiatives in flight?\n\nWe've worked with peers in beverages and consumer goods through similar transitions. Where portfolio changes create new data flows (new brands, geographies, or channels), our Analytics Suite becomes critical fast—demand forecasting, pricing elasticity, category mix modeling.\n\nI'd love a brief conversation to understand your 2027 roadmap and see where we might accelerate speed-to-insight for any new assets.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚨 KDP just raised $2.25B. Good signal for M&A or business unit expansion in 2027. We own core platform only today; whitespace is Analytics and Integrations. Reaching out to [VP Strategy/CFO] to map capital allocation priorities and position Analytics Suite as a fast-deployment tool for acquisition scenarios. AE + CSM lead. Want to plant the flag now so we're first call when new assets land. Watch earnings call transcript and company filings for deal signals in H1 2027.",
+    "crmTask": {
+      "title": "KDP $2.25B capital raise: explore 2027 growth and expansion opportunities",
+      "due": "In 3 days",
+      "notes": "Signal: Keurig Dr Pepper announced $2.25B capital raise on 2026-11-23. Analyst recommendation to contact CFO or VP Strategy to understand capital allocation for planned acquisitions, brand launches, or expansion. Whitespace opportunity: Analytics Suite for category modeling and pricing scenarios on new portfolio additions; Data Integrations for new business units. Current account: Core Platform only. Play: position as partner for fast analytics deployment on acquisition integrations. Next step: stakeholder alignment (AE + CSM) on primary contact (CFO vs. VP Strategy) and engagement strategy. Watch for deal announcements in Q4 2026 / Q1 2027."
+    },
+    "doneWhen": "First conversation held with [VP Strategy/CFO] where we understand 2027 M&A or expansion priorities and they acknowledge Analytics Suite as a capability to revisit if new assets land.",
+    "generatedAt": "2026-11-28T20:47:37.781Z"
   }
 }

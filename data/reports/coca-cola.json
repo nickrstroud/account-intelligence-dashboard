@@ -1552,5 +1552,24 @@
         "publishedAt": "2026-11-23T21:43:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-11-28T20:47:21.338Z",
+    "source": "daily",
+    "headline": "Coca-Cola divests majority stake in African bottler to larger franchise partner; material restructuring of bottler network",
+    "signals": [
+      {
+        "category": "Bottler network restructuring",
+        "updateType": "ma",
+        "play": "retention",
+        "score": -1,
+        "summary": "Coca-Cola is handing off 75% of its African bottler operations to a larger franchise partner. This represents a material reduction in direct bottling assets and likely signals consolidation of bottler-network data and reporting infrastructure.",
+        "suggestedAction": "Contact the VP of Supply Chain Operations and Chief Data Officer immediately to understand whether the divested African bottler operations will remain on the Account Intelligence platform during transition, or if data/seat consolidation is expected. Clarify retention of category and bottler performance reporting for remaining African operations, and offer to map the transition timeline.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUlGcTJjcGppcEd2bXVPX3VBaHFxQVc1ZTk2eEt5M0UxajNDYnpWWmNtRG90QkdxTzNlZnUwUGd6QllyMVJMOFRHTDhjaF9fQkVFQUtHQmotSTZWMHlIRTJELWlrVk1NM2QtX2dsendlWlNkRHRyVjFqZU9rLUdjRmFPdTFtS21UVndOY0ZrOA?oc=5",
+        "publishedAt": "2026-11-27T16:10:50.000Z"
+      }
+    ]
   }
 ]

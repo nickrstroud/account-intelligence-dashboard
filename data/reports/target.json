@@ -1127,5 +1127,24 @@
         "publishedAt": "2026-11-26T15:00:08.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-11-29T21:11:23.050Z",
+    "source": "daily",
+    "headline": "Target recognized $301M tariff refunds in Q3, boosting earnings but signaling prior cost pressure",
+    "signals": [
+      {
+        "category": "Tariff refunds & cost recovery",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 0,
+        "summary": "Target recognized $301 million in tariff refunds in Q3 earnings, a material one-time benefit. While positive for near-term results, this reflects prior tariff cost absorption and supply-chain complexity that likely drove pricing and margin pressure through 2024–2025.",
+        "suggestedAction": "Acknowledge the tariff headwind they navigated. Use this as a conversation starter on pricing power and margin recovery: ask their VP of Merchandising or Finance how they're using analytics to model category-level margin recovery post-tariff and whether Analytics Suite demand-forecasting or pricing analysis has been deployed to optimize recovery plans.",
+        "sourceName": "Stock Titan",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZS1Lb3NpNkdsb0cwMWZNOHdDRTN5N2N3V0kteUM0ZVpLLTdIdzRuT0ZvTU9QcW54SWVDRkFmdmNuM3o3VzNjc2FqMW4tNERQVkZwUU1QZTR5UlEyT2FzekI1c0tVN2lCR2NYcm4tU050QjBvOGhZYW1WeFN3R2VPZlRZLWR0UFFsdEQtZHhsYjMzQm9HbHhfenVVNmtYWFJnSnNVRm5B?oc=5",
+        "publishedAt": "2026-11-25T18:53:01.000Z"
+      }
+    ]
   }
 ]

@@ -65542,5 +65542,222 @@
     },
     "doneWhen": "First conversation held with [VP Strategy/CFO] where we understand 2027 M&A or expansion priorities and they acknowledge Analytics Suite as a capability to revisit if new assets land.",
     "generatedAt": "2026-11-28T20:47:37.781Z"
+  },
+  "a_1cjyu9w": {
+    "signalId": "a_1cjyu9w",
+    "account": "Procter & Gamble",
+    "signalTitle": "Competitive Brand Defense / Trademark Enforcement",
+    "play": "advise",
+    "goal": "Position Account Intelligence analytics as a competitive intelligence asset for brand defense and category pricing strategy.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Brand Strategy or Director Legal Affairs",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm P&G's Carpe challenge success through news/analyst sources and internal win tracking",
+          "Review current Analytics Suite usage: which brand teams have demand, pricing, and market-share reports active; which gaps remain",
+          "Check renewal timeline and stakeholder map: Brand Strategy, Legal, Finance, and Category teams"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive: confirm Brand Strategy lead is a renewal contact; alert Product to competitive-defense use case for roadmap",
+          "Brief CSM leadership on the play: a congratulatory check-in that surfaces how our market-share and pricing analytics fueled this win"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Call [VP Brand Strategy or Director Legal Affairs]: lead with congrats on the Carpe challenge win, mention that competitive-pricing and market-share insights—already in their analytics—are exactly what powers these decisions",
+          "Invite them to a brief working session: review which brand categories have full pricing visibility and where gaps exist ahead of next fiscal planning"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct working session with Brand Strategy and Legal: walk through current market-share and pricing dashboards; identify new data sources or alerts that would strengthen competitive defense",
+          "Proposal or scope: add workflow automation (alerts for competitor pricing moves or promotional claims) and new data integrations (third-party competitive monitoring) to the renewal"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and scope discussion in CRM with Brand Strategy lead; confirm next renewal conversation date",
+          "Measure: working-session attendance, scope agreement in writing, and alignment with renewal timeline"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Carpe challenge win + market-share insights",
+      "body": "Hi [VP Brand Strategy],\n\nCongrats on the Carpe challenge win—smart competitive response. It got us thinking: the market-share and pricing analytics that powered that decision already live in Account Intelligence. As you plan next fiscal, we'd like to walk you through where you have full visibility and where new data sources could strengthen competitive defense across your portfolio.\n\nWould you have 20 minutes next week for a working session with [Director Legal Affairs]?\n\nThanks,\n[CSM]"
+    },
+    "slack": "P&G won the Carpe '100-hour' claim challenge—a signal their competitive intelligence and regulatory-defense ops are active. Play: position our market-share and pricing analytics (already owned) as the intelligence backbone for brand defense, and use the working session to surface workflow automation and new integrations for the renewal. CSM/Acct Mgr. leads; loop in AE and Product for competitive-defense roadmap feedback.",
+    "crmTask": {
+      "title": "Brand Strategy: Market-share analytics and competitive-defense scope (renewal planning)",
+      "due": "In 5 days",
+      "notes": "Signal: P&G challenged Carpe's '100-hour' claim successfully. Context: Analytics Suite and Data Integrations owned; Workflow Automation whitespace for retailer and competitive alerts. Play: advise-stage check-in with Brand Strategy or Legal Affairs lead on market-share and pricing analytics as competitive-defense asset. Working session to scope expansion (new data integrations, workflow automation for competitive alerts) ahead of renewal. Renewal timeline TBD—confirm with AE."
+    },
+    "doneWhen": "Working session held with Brand Strategy and Legal; competitive-defense analytics scope documented and prioritized for renewal conversation.",
+    "generatedAt": "2026-11-29T21:11:35.855Z"
+  },
+  "a_1wlc79g": {
+    "signalId": "a_1wlc79g",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI & Supply-Chain Automation Initiative",
+    "play": "onboard_expand",
+    "goal": "Position Workflow Automation as the missing piece in P&G's Supply 3.0 initiative to operationalize AI-driven demand signals and retailer exceptions into automated, coordinated supply-chain actions.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain Operations / Chief Digital Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm P&G's Supply 3.0 scope, timeline, and owned business units (brands/geographies) in Account Intelligence scope.",
+          "Review current Platform and Analytics Suite usage to map demand forecasting and retailer data coverage.",
+          "Identify any internal supply-chain or digital ops stakeholders already engaged with P&G on this initiative."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on Supply 3.0 scope and P&G's likely workflow/alerting pain points (retailer exceptions, demand swings, inventory exceptions).",
+          "Align with Product on Workflow Automation feature fit for demand-driven supply-chain use cases and typical pilot scope/timeline.",
+          "Assign CSM/Acct Mgr. as lead; confirm Account Executive role in expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Send email to [VP Supply Chain Operations] referencing Supply 3.0 announcement and offering a brief conversation on how Account Intelligence's Workflow Automation can operationalize demand insights into real-time retailer and supply-chain alerts.",
+          "Propose a 20-minute intro call to explore alerting and playbook use cases (e.g., retailer order exceptions, demand forecast exceptions) that activate their Analytics Suite data."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–14",
+        "tasks": [
+          "Conduct discovery call: map current supply-chain decision workflows, retailer integration points, and alert/exception handling process to identify 2–3 high-impact automation opportunities.",
+          "Develop a 60-day Workflow Automation pilot proposal: scope (1–2 retailer exceptions or demand-driven alerts), user group (supply-chain operations team), success metrics (time to exception resolution, volume of automated alerts).",
+          "Schedule pilot kickoff with [VP Supply Chain Operations] and pilot user group."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot start date, success metrics, and monthly business review cadence in CRM; flag for Account Executive at contract renewal for expansion terms.",
+          "Track pilot adoption and time-to-value metrics weekly; prepare 30-day pilot retrospective for [VP Supply Chain Operations] team.",
+          "Gather product feedback on Workflow Automation use cases and retailer-exception alerting patterns for Account Intelligence product roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Operationalizing Your Supply 3.0 Insights: Workflow Automation for Retailer & Demand Alerts",
+      "body": "Hi [VP Supply Chain Operations],\n\nCongratulations on P&G's Supply 3.0 initiative—a natural next step for your enterprise. We've noticed you're using Account Intelligence to surface demand and retailer trends through our Analytics Suite, and we wanted to share a quick thought.\n\nThe challenge we often see: insights are powerful, but only if they reach the right team fast enough to act. Our Workflow Automation product is built exactly for supply-chain workflows—real-time alerting on retailer exceptions and demand shifts, with playbooks that route actions to your operations and merchandising teams.\n\nWe'd love a brief conversation about how this might fit into your Supply 3.0 roadmap. Would [VP Supply Chain Operations] have 20 minutes in the next week to explore?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "P&G has announced a formal Supply 3.0 program with strategic focus on workflow automation and supply-chain optimization—a capability gap in their current stack (they own Platform, Analytics, and Integrations but not Workflow Automation). We're proposing a workflow automation pilot focused on AI-powered alerting and playbooks for retailer-specific order exceptions and demand-driven supply-chain alerts. CSM/Acct Mgr. leads with Account Executive supporting expansion conversation. Opportunity: pilot closure and expansion within 90 days if aligned with P&G's Supply 3.0 timeline.",
+    "crmTask": {
+      "title": "P&G Supply 3.0 — Workflow Automation Pilot (Retailer Exceptions & Demand Alerts)",
+      "due": "In 3 days",
+      "notes": "Signal: P&G announced formal Supply 3.0 program for AI and workflow automation at enterprise scale. Account currently owns Platform, Analytics Suite, and Data Integrations but not Workflow Automation. Whitespace: alerting and playbooks for supply-chain disruptions and retailer exceptions. Recommended contact: VP Supply Chain Operations or Chief Digital Officer. Suggested approach: pilot of AI-powered alerting and playbooks focused on retailer-specific order exceptions and demand-driven supply-chain actions (complement to existing Analytics Suite for demand forecasting)."
+    },
+    "doneWhen": "Workflow Automation pilot proposal approved by [VP Supply Chain Operations] with committed start date and success metrics (adoption rate, time to exception resolution, volume of automated alerts).",
+    "generatedAt": "2026-11-29T21:11:38.112Z"
+  },
+  "a_z1y5yg": {
+    "signalId": "a_z1y5yg",
+    "account": "PepsiCo",
+    "signalTitle": "Efficiency Reset / Restructuring",
+    "play": "protect_renewal",
+    "goal": "Demonstrate how our platform reduces operational costs and aligns with PepsiCo's efficiency reset, protecting 2027 renewal and positioning Workflow Automation ROI before budget cuts.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance / CFO's office",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm scope of efficiency reset: which cost centers are under review, and when are 2027 budget decisions finalized.",
+          "Review PepsiCo's current platform usage and Workflow Automation deployment footprint; quantify headcount / manual hours saved by automation to date.",
+          "Check renewal status and terms; flag any cost-sensitive clauses or executive sign-off gates."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on cost narrative and renewal risk; align on whether expansion (Analytics Suite) is off the table for 2027.",
+          "Sync with Ops/Support on any service delivery or SLA improvements that demonstrate efficiency gains (faster issue resolution, reduced downtime).",
+          "Align with Product on any recent Workflow Automation updates that cut manual work or improve compliance / risk.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach [VP Finance / CFO's office] with a brief check-in: frame as 'helping PepsiCo maximize efficiency in your data operations,' not a renewal pitch.",
+          "Request a 20-min conversation to review current automation ROI and explore where workflow automation can reduce headcount or operational overhead in supply chain and demand planning.",
+          "Offer to bring a one-pager on cost avoidance / FTE savings from platform and automation use cases."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Conduct joint CSM + Account Executive check-in with [VP Finance] and primary contact; present cost-justification summary (FTE reduction, faster cycle times, avoided errors).",
+          "Identify 1–2 high-impact Workflow Automation quick wins (e.g., demand-alert automation, supply-chain exception routing) to show near-term operational savings.",
+          "If budget is frozen, secure executive commitment to revisit 2028 roadmap and Analytics expansion once efficiency initiative is stabilized.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log renewal status and budget decision timeline in CRM; flag for renewal review board 60 days before contract date.",
+          "Document cost-justification talking points and any agreed automation quick wins; track delivery against promised FTE or cycle-time improvements.",
+          "Schedule 60-day check-in to validate savings and reinforce value ahead of renewal.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Maximizing Efficiency in Your Data Operations – Quick Check-In",
+      "body": "Hi [VP Finance / CFO's office],\n\nWe've noted PepsiCo's efficiency reset and wanted to reach out proactively. Our platform and Workflow Automation are built to reduce operational overhead—automating demand and supply alerts, routing exceptions to the right team, and cutting manual data wrangling.\n\nWe'd welcome a brief conversation to understand how your efficiency initiative might affect your data and analytics priorities, and to show you where our automation has already delivered headcount or cycle-time savings.\n\nWould you have 20 minutes in the next week? We can bring a summary of your current ROI and explore quick wins that align with your cost-discipline goals.\n\nBest regards,\n[Your name]"
+    },
+    "slack": "🚨 PepsiCo efficiency reset signals potential budget headwinds and renewal risk. CSM/Acct Mgr. leading a protect_renewal play: cost-justification check-in with CFO's office to quantify current platform/automation ROI and secure 2027 renewal commitment before discretionary spend is cut. AE to support; bring cost-avoidance narrative and automation quick wins. Flag for renewal review 60 days pre-contract.",
+    "crmTask": {
+      "title": "PepsiCo Efficiency Reset – Renewal Protection & Cost-Justification Check-In",
+      "due": "In 5 days",
+      "notes": "Context: PepsiCo announced efficiency reset; growth narrative muted, budget tightening likely. Current products: Core Platform + Workflow Automation. Whitespace: Analytics Suite. Risk: 2027 budget cuts may freeze expansion and renewal. Play: Proactive CFO/Finance outreach to quantify platform ROI, emphasize operational cost reduction, and secure renewal before budget season closes. Renewal date: <UNKNOWN> (confirm in validate stage)."
+    },
+    "doneWhen": "Executive commitment secured to maintain 2027 renewal; at least one Workflow Automation quick-win identified and in-flight.",
+    "generatedAt": "2026-11-29T21:11:38.707Z"
   }
 }

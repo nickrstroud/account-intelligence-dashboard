@@ -1571,5 +1571,24 @@
         "publishedAt": "2026-11-27T16:10:50.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-11-29T21:11:19.504Z",
+    "source": "daily",
+    "headline": "Coca-Cola facing class-action litigation over product labeling; legal risk but no immediate operational or platform impact",
+    "signals": [
+      {
+        "category": "Product labeling litigation",
+        "updateType": "legal",
+        "play": "none",
+        "score": 0,
+        "summary": "Class-action lawsuit filed against Coca-Cola over Sprite and Fanta label claims. Legal dispute does not directly impact their use of the Account Intelligence platform, analytics suite, or data operations.",
+        "suggestedAction": "Monitor for any regulatory outcome or recall requirements that might trigger supply-chain or quality-alerting needs; no immediate outreach required.",
+        "sourceName": "Law Commentary",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2kza091RzhWN1AtaEM4TkZWNEstY0NYNmljM29fT3FaWGFVNzNVM1gtR1c4QTNJUVgzVVlhZkdoZ1pRejVUS2FmNTlfRlBMcG1NVHlyWVJsU0t0RFlXR0JPaEsyeDNMRkxNWmlpajRQNFNGWHhmaHlFOWl2Q19oX1llc2QzcTNkR1dUb2g4djlyNW5F?oc=5",
+        "publishedAt": "2026-11-25T01:14:00.000Z"
+      }
+    ]
   }
 ]

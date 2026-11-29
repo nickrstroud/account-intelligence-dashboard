@@ -1548,5 +1548,35 @@
         "publishedAt": "2026-11-25T11:46:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-11-29T21:11:22.322Z",
+    "source": "daily",
+    "headline": "P&G scaling AI and supply-chain automation; competitive trademark victory signals category leadership",
+    "signals": [
+      {
+        "category": "AI & Supply-Chain Automation Initiative",
+        "updateType": "technology",
+        "play": "automation",
+        "score": 2,
+        "summary": "P&G announced a formal program to scale AI and 'Supply 3.0' across the enterprise for CPG growth. This signals strategic investment in workflow automation and supply-chain optimization—a core capability gap in their current Account Intelligence stack (they own Platform, Analytics, Integrations but not Workflow Automation).",
+        "suggestedAction": "Contact the VP of Supply Chain Operations or Chief Digital Officer this week to understand the scope and timeline of the Supply 3.0 program. Propose a workflow automation pilot focused on AI-powered alerting and playbooks for supply-chain disruptions and retailer-specific order exceptions—a natural complement to their existing Analytics Suite for demand forecasting.",
+        "sourceName": "Supply Chain Digital Magazine",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemlWbE5BMzJKUHZ1QXJNWVFsVnVXdDI0YjlrSHNPWV9YZkpoeTBvYUhFbUxOeWpFYzhlcDd3MDlZZVF3ZmlXMmhmM3czX1p2ZTRrS1hsUUplUkJMTFZtY3VhdFVpZUlxWGxoVDVSbjl2TXVScE9vM0lYa2VoaER6R3V4dTRVMmxKMXpHZFc2T0VvRXMtcGJB?oc=5",
+        "publishedAt": "2026-11-25T12:31:58.000Z"
+      },
+      {
+        "category": "Competitive Brand Defense / Trademark Enforcement",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G successfully challenged Carpe's '100-hour deodorant' claim, demonstrating active competitive intelligence and brand-protection activity. Signals P&G's focus on category market share and regulatory compliance—areas where Analytics Suite (demand, pricing, market-share analysis) adds value.",
+        "suggestedAction": "Mention this win in a check-in with their Brand Strategy or Legal Affairs lead as a segue to discuss how market-share analytics and competitive pricing insights are powered by Account Intelligence—useful context ahead of contract review.",
+        "sourceName": "PPC Land",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXRMYVljZF9ZcnhxLTI4SS0taFI3eHRKVS03NjVOOVRsZk9CLVVkdEdlcjdQN0tTR0owdkpxcERjRF9hSnJMaVg4MnJ4bkdndVRlMGF1ZmQ4U3hfbDJobDAtT2c2ZlNHaXM4VEZUZTFlM01CNFVRMVQxNkVVa2YzMHF3?oc=5",
+        "publishedAt": "2026-11-29T19:41:30.000Z"
+      }
+    ]
   }
 ]

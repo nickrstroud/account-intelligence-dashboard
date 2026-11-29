@@ -1,5 +1,37 @@
 [
   {
+    "id": "zU2tKQmVrcEpNekIxP29jPTU",
+    "title": "Missouri prepares for new SNAP purchase restrictions - Herald-Whig",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUVvWjRSMXo2VlBNWVFISzlkdUhwT3M4WGlKSGkzNjRaX0daaDJLaXZINTIyb0dnR0ZGeW51a0ZpNE1YWjlTTC1Uc19tTUROd1JnV0FlaTlVV3o3emFWeFJuZXU1Nlg4VDluVEJwVGx6aXdBbHBEUXJIdkZKSmJsSkJBekpJMzB1?oc=5",
+    "sourceName": "Herald-Whig",
+    "publishedAt": "2026-11-29T19:35:14.000Z",
+    "analyzedAt": "2026-11-29T21:11:53.812Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Missouri implements new SNAP purchase restrictions, joining other states tightening benefit-eligible categories.",
+    "angle": "SNAP policy changes affect consumer purchasing power and product eligibility across categories, with ripple effects on demand planning and promotional strategy for grocers and CPG brands.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "emw1ZEVGaU1uTlBjdz9vYz01",
+    "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods - ABC News",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
+    "sourceName": "ABC News - Breaking News, Latest News and Videos",
+    "publishedAt": "2026-11-29T14:11:29.000Z",
+    "analyzedAt": "2026-11-29T21:11:53.812Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Iran war and potential Strait of Hormuz closure threaten to drive up prices for fertilizer, helium, and other goods critical to CPG production and packaging.",
+    "angle": "Commodity and input-cost volatility directly impacts margin forecasting and pricing strategy for CPG manufacturers and retailers. Analytics and scenario modeling become essential to quantify impact.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "kd1UzVlFVM2cyZVdzP29jPTU",
     "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion By Reuters",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcklOeGxXZVRyNWZIOUEwaDlzLUp2ZnJtLTR3REdxRGk4VmtQbWpPTHVfa1N2R1pZQTNXOW1NaW1EMmlyR2R1WmdoQXc3eUhMZDZ5NnRpVUlyRXNqNHpWWGR0WWxBZkllQmVGZ0JYVW53ZENrUmo3Z21seW5YbXdxeF9tODRrMG5rUUVQLXRIOXljajB5QWNhcE11a3F6MFE0VG03eEY3ek9zQ0xMM2xfZTZWUlhLVUVKRjdYM1pMMzJwSlZoYTNhVnZibnZQSDhWQXdwU3VQU3g2eWs?oc=5",
@@ -123,6 +155,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "dVJEZFVXazVFZVdrND9vYz01",
+    "title": "EXCLUSIVE: Global brands shift hundreds of millions in orders from Bangladesh to India amid unrest",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVhoVXVubGp1bk52dUFmd2p1NVdJQzNwaXRBTm5TWXdEZXNHTmNlUmIwLXMyWlBMdVByV3RKRFFkV19UVzNCV3UydGgwUjhXMlBES1lFbkxvQndUSkpRXy1RU3k5TmxJOHhHSjZYOWcyNFM0cW95N0twYjJyVU9BZlY2cTVEU2dsNkx0MTFXRXNya0t3alBPN2FnUDgyTUxkUzlUTTN1c21BR19HeDNzZWhOTEFWS2JYNEl1OVdad1dna21acnI4TDhuRDdUWk5EeWk4?oc=5",
+    "sourceName": "Reuters",
+    "publishedAt": "2026-11-27T10:22:04.000Z",
+    "analyzedAt": "2026-11-29T21:11:53.812Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Global brands are shifting hundreds of millions in orders from Bangladesh to India amid ongoing unrest, reshaping supply chains across CPG and retail manufacturing.",
+    "angle": "Major supply-chain reallocation creates urgency for customers to track sourcing shifts, cost impacts, and inventory management. This signals need for updated data integrations and automation to monitor supplier transitions.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "WbzBPRGRPTUhCSGN3P29jPTU",
     "title": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaVUNOZUJVOTNOMG5SUlZub2JGWVVhX3ZORnRZT2dYZzgxSUxjMXN0eDA3OHhHWG5lVWxpeWJESUt3czd3RzloMmVfOGtJMzA3bnZ4SUp5OTBCSnJXZnU0NklQcnRUQ1dGaTJIUFdkcEpWMEt6c3FRZVo0ODdOMHBHcw?oc=5",
@@ -195,6 +245,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "pUkRWMk1FTnFNREpKP29jPTU",
+    "title": "Grocery stores roll out digital price tags as fears of surveillance pricing grow",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0V3ZjVMQmJ0R2xURGNDVy0tN183QnZSZERVZG02ZzVvYnA0ZERVSVRXcFZpVWJ0NThhX1h1Q1NyTlkwbmQtcnRTSXRvR3V0Ri0ybTZiZGZKQXhBZEtNNnVZY2lHUm10aGRrN3ZxRWFGVVpLR1psd1VTZ2d6RFgzTjRHMDRKZWFWRmI5U21yR3ZFdUdxcFBabS1iRDV2MENqMDJJ?oc=5",
+    "sourceName": "Washington Times",
+    "publishedAt": "2026-11-26T14:31:24.000Z",
+    "analyzedAt": "2026-11-29T21:11:48.743Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Grocery stores are deploying digital price tags amid growing consumer and regulatory concerns about dynamic and surveillance-based pricing. The shift reflects broader adoption of pricing technology and data-driven retail operations.",
+    "angle": "Retailers implementing dynamic pricing need robust analytics and automation to manage price optimization, compliance, and customer perception—a core use case for demand, pricing, and market-share analysis tools.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "Gd1pUQktZazFOZVVFP29jPTU",
     "title": "What Is Walmart (WMT) Gaining From This New AI Shopping Partnership?",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3pFdFZyQmN6UzlaSEJfWlBEXzRUTGFtQ0xWa043ZFNMQkd6U0I1RlMxZEdJVm1LT0FwRnpIY0pWdlNWRDNUaDdIWHlCbDg1Zm1hUlBoWFZlOWt1QUhXMGVOOU9reWg0QzdyRnpQaUJNZzNDMFBYOFd3d0FFa1ZIUEZMdVNnWEZaY0Y0ZVJBeDZfb0ZUdHI2NFI4VTNBNmlKX2xmV3ZxaGZzcnpRdzlqdlZkNVFnUFZGcHBHNUtDYy1RVS1UX25ITzVRemctRXl50gHWAUFVX3lxTE9UZ2w5MFFWUkVLdkJzb2EtMm5RY3hHU3BLekJCMWstRlhWWXNPTndGOEdXaTdEX2xoOUNTVndzbUxBMFBhZEVYSS1IYmlmRS05WHN4b0lQLUMxb0JPTjliN3hpMGFTXzF5SUFHdlFERjJ3ZE0yZ3M2XzhPVF9RR2ZuajNBWTY4Z3E3MUV2Tl9wcXhjSnRGeFFodGF4OEtqSlpPMWkxazYtS3BES01oQXMtMUcwS0NHYVlmaGY1Y2xyMlRYRGxMNUcycGVSZmFwZTBKYk1NeUE?oc=5",
@@ -248,6 +316,25 @@
       "automation"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "ZwVkZkTU9ERm5OMUU_b2M9NQ",
+    "title": "Walmart, Lidl Slash Thanksgiving Basket Prices as Wholesale Turkey Hits Record $2 a Pound",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jb1dHSDdRWk9wUW0wakNiX3VkLVhhTkttemRCVTZELU0tMlZ4ZUlrRTJYMnJEVGM1Y1JReGRKU3VDckZJUVB6bjZXVXJBUGI0cC1oZmZNRVFDUmc5RTJoX1lmTGEtUFNETFV1UkVpVFdMODFnN1E?oc=5",
+    "sourceName": "BigGo Finance",
+    "publishedAt": "2026-11-26T09:56:00.000Z",
+    "analyzedAt": "2026-11-29T21:11:48.743Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Walmart and other retailers are slashing Thanksgiving basket prices despite wholesale turkey hitting record $2 per pound, signaling aggressive promotional pricing to retain customer traffic during peak shopping season.",
+    "angle": "Price wars and promotional intensity at scale require real-time pricing intelligence and scenario modeling—customers need visibility into margin impact and category dynamics across locations and competitors.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
   },
   {
     "id": "wVjRVbFZCT1Y5VFp3P29jPTU",
@@ -1112,6 +1199,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "qUWt0VU5FaFBWSGgzP29jPTU",
+    "title": "How Will DoorDash's acquisition of Instacart remap the e-commerce landscape?",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQams5QmpXUmpwX0FwOHpwWW9VT3JVVlZNQlRhY3l3UUxkNFJjUHhKSGJpX3F6N0NmeTFMRzNHOUhMQ2YteGFjNE52ZHBSclpXVHVMdTVkZGgyNXhpLTZLX0p0cnhXWGJtTENYbDgybWZ4d0puNVhOenBTZWN4TlU5eHF2a2YtMEdqYXl1MzIwTi1jQktUNEhPVHh3?oc=5",
+    "sourceName": "Canadian Grocer",
+    "publishedAt": "2026-11-23T15:50:46.000Z",
+    "analyzedAt": "2026-11-29T21:11:48.743Z",
+    "updateType": "ma",
+    "relevance": 3,
+    "summary": "DoorDash's acquisition of Instacart represents a major reshaping of the e-commerce and delivery landscape for grocery and CPG products, combining logistics, retail media, and customer data at scale.",
+    "angle": "This consolidation transforms how CPG manufacturers and retailers access e-commerce customer data, demand signals, and fulfillment networks—a critical shift for accounts managing multi-channel integration and retail media strategies.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
     ],
     "mentionedAccounts": []
   },

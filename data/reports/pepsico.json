@@ -1956,5 +1956,24 @@
         "publishedAt": "2026-11-24T16:32:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-11-29T21:11:20.756Z",
+    "source": "daily",
+    "headline": "PepsiCo efficiency reset underway; valuation improved but growth story weak—monitor for cost-discipline impact on expansion budget",
+    "signals": [
+      {
+        "category": "Efficiency Reset / Restructuring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "PepsiCo announced an efficiency reset, signaling cost discipline and operational tightening across the enterprise. While valuation metrics have improved, growth narrative remains muted, suggesting budget constraints and potential pullback on discretionary spending including software expansion.",
+        "suggestedAction": "Schedule a check-in with the CFO's office and your primary contact to understand the scope and timeline of the efficiency initiative. Specifically ask: (1) Will cost-discipline efforts affect 2027 budget allocations for data and analytics capabilities? (2) Are there Workflow Automation opportunities to reduce operational overhead that we should prioritize? Frame as a retention and cost-justification conversation.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTBUZlBabHhSZ1ZLaElqTklLY1kzSFowOTFQSm5iUVJERUJwYU9QY2htbXE2YzhtSWVCTTlqS0twUmxIWVViMGJHb3JET2l1WHRhZUV2X0xhY2tjTC10aHVVZWFvdnZvNkg2NUFJTGNPdFY5SnNQTERVNVlXcVppTk5aOU5vMXVzNG4wVEJBQ25yeUlkYWRmeA?oc=5",
+        "publishedAt": "2026-11-24T22:15:30.000Z"
+      }
+    ]
   }
 ]

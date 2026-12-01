@@ -65759,5 +65759,370 @@
     },
     "doneWhen": "Executive commitment secured to maintain 2027 renewal; at least one Workflow Automation quick-win identified and in-flight.",
     "generatedAt": "2026-11-29T21:11:38.707Z"
+  },
+  "a_cjd34r": {
+    "signalId": "a_cjd34r",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Class Action Lawsuit (Squirt Soda)",
+    "play": "protect_renewal",
+    "goal": "Establish trusted advisor relationship with Legal/Compliance by proactively offering workflow automation to manage regulatory alerts and approval routing if the lawsuit escalates.",
+    "owner": "CSM/Acct Mgr. + Legal/Compliance liaisons",
+    "contactRole": "VP Legal and Compliance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check KDP renewal date and current platform usage (teams, business units, volume)",
+          "Scan internal notes for prior Legal/Compliance engagement or workflow challenges",
+          "Confirm lawsuit scope and timeline via public sources; flag if recall or remediation phase is likely"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and CSM Director on lawsuit context and renewal risk",
+          "Agree on CSM lead for Legal outreach; confirm Ops will support if escalation triggers",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Keurig Dr Pepper right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Legal and Compliance] with empathetic note on lawsuit and brief intro to workflow automation use case",
+          "Position as proactive support, not sales: 'If this moves to recall or remediation, we can help route alerts and approvals at speed'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If Legal confirms escalation risk, schedule brief workflow automation discovery with [VP Legal and Compliance] and supply chain lead",
+          "Document workflow needs (alert routing, approval chains, stakeholder notification) for Product feedback"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach and response in CRM; set 30-day check-in if lawsuit settles or escalates",
+          "Capture workflow automation feedback for Product; track if Legal engagement strengthens renewal confidence",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "KDP Legal & Compliance: Workflow automation for regulatory alert routing",
+      "body": "Hi [VP Legal and Compliance],\n\nWe're following the Squirt soda matter and want to make sure KDP has the support you need. If this escalates to recall or remediation workflow, managing alerts and approvals across Legal, Supply Chain, and Merchandising can move fast—and Account Intelligence can help route those insights and decisions in real time.\n\nNo pitch, just a resource: if the timeline tightens, let's talk through workflow automation for your team. Happy to listen first.\n\n[CSM Name]"
+    },
+    "slack": "KDP facing class action lawsuit (Squirt soda 'naturally flavored' label claim). Low immediate risk to renewal, but high potential for escalation to recall/remediation. CSM to reach [VP Legal and Compliance] with empathetic support note + brief intro to workflow automation for alert/approval routing. If Legal confirms escalation phase, we position for discovery and capture workflow needs for Product. Lead: CSM/Acct Mgr.; escalate to Ops if recall initiated.",
+    "crmTask": {
+      "title": "KDP Legal Risk: Squirt Class Action—Workflow Automation for Regulatory Alert Routing",
+      "due": "In 5 days",
+      "notes": "Class action lawsuit alleging misleading 'naturally flavored' label on Squirt soda. Legal/Compliance not yet engaged on Account Intelligence platform. Play: Protect renewal by positioning workflow automation as proactive support for alert routing and approval chains if lawsuit escalates to recall or remediation phase. CSM to lead outreach; escalate to Ops if remediation workflow confirmed. Monitor public sources for lawsuit settlement or escalation milestones. Success measure: Initial conversation with Legal/Compliance and documented workflow automation use case for Product."
+    },
+    "doneWhen": "Legal/Compliance confirms engagement or dismissal of lawsuit and CSM documents workflow automation feedback for Product.",
+    "generatedAt": "2026-12-01T03:38:17.942Z"
+  },
+  "a_kd3ggc": {
+    "signalId": "a_kd3ggc",
+    "account": "Coca-Cola",
+    "signalTitle": "Africa refranchising deal",
+    "play": "onboard_expand",
+    "goal": "Understand the Africa refranchising scope and secure a discussion with supply chain and strategy leadership to explore workflow automation and indirect channel analytics as the franchisee network expands.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review the Africa refranchising deal scope: is this a new franchise partner or expansion within the existing network?",
+          "Check current platform coverage—which business units and geographies are on core platform; confirm analytics suite deployment by strategy/finance team.",
+          "Confirm renewal status and any open support or feature requests tied to multi-partner visibility or supply-chain workflows."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on potential workflow automation and analytics expansion opportunity tied to franchisee network oversight.",
+          "Align with Product on indirect channel analytics and supply-chain alerting roadmap priorities.",
+          "Confirm CSM/Acct Mgr. leads the engagement; identify whether Supply Chain or Strategy owns the discovery."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Supply Chain Strategy] with a brief note on the Africa deal and an ask to discuss how Account Intelligence can help Coca-Cola track franchisee performance and supply-chain health across the new network.",
+          "Propose a 20-minute call with [VP Supply Chain Strategy] and [VP Strategy/Finance] to map current reporting and identify gaps in franchisee visibility and alerting."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "During the call, clarify the franchisee reporting scope—which KPIs (market share, sell-out, inventory, pricing) Coca-Cola wants to track from the new partner.",
+          "Demo workflow automation for supply-chain alerting (e.g., exception triggers for stockouts, pricing variance, demand shifts) and discuss analytics suite expansion for indirect channel visibility.",
+          "If positive, scope a pilot: add franchisee data connectors and alerting playbooks for the Africa region in the first 60 days post-launch."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the discovery outcomes (franchisee scope, reporting needs, feature gaps) and share with Product for roadmap input.",
+          "Schedule a 30-day check-in post-deal close to validate data onboarding and confirm workflow automation requirements."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Tracking franchisee performance in Africa—new visibility opportunity",
+      "body": "Hi [VP Supply Chain Strategy],\n\nCongratulations on the Africa refranchising deal. We're excited to support your team as the new franchisee network comes online.\n\nAs you transition bottling and distribution to franchise partners, maintaining visibility into market share, sell-out, and supply-chain health becomes even more critical. We'd love to discuss how Account Intelligence can help you track franchisee KPIs on the platform and set up automated alerts for key variances—so your team stays ahead of performance issues across the indirect channel.\n\nWould you and [VP Strategy/Finance] have 20 minutes next week to map your reporting roadmap?\n\nBest,\n[Your name]"
+    },
+    "slack": "🔔 Coca-Cola Africa refranchising deal signals potential workflow automation and analytics expansion. New franchise partner(s) will require indirect channel visibility and supply-chain alerting. CSM/Acct Mgr. to engage [VP Supply Chain Strategy] and [VP Strategy/Finance] on Day 3–5 to scope franchisee reporting needs and pilot workflow automation + analytics suite expansion for the Africa region. Sales: be ready for expansion conversation pending discovery outcome.",
+    "crmTask": {
+      "title": "Coca-Cola Africa Refranchising — Assess Franchisee Reporting & Workflow Automation Expansion",
+      "due": "In 5 days",
+      "notes": "Africa refranchising deal presents opportunity to expand workflow automation and analytics suite to franchisee network. Discovery call needed to clarify partner scope, reporting KPIs, and alerting requirements. Current platform coverage: core platform for category reporting (global teams). Analytics suite deployed by strategy/finance team. Potential pilot: franchisee data connectors + supply-chain alerting playbooks for Africa region (60-day post-launch timeline). Share Product feedback on indirect channel analytics roadmap."
+    },
+    "doneWhen": "Call with [VP Supply Chain Strategy] and [VP Strategy/Finance] completed; franchisee reporting scope and workflow automation/analytics needs documented; pilot scope agreed (if positive) or decision logged (if pass).",
+    "generatedAt": "2026-12-01T03:38:19.741Z"
+  },
+  "a_1yex76y": {
+    "signalId": "a_1yex76y",
+    "account": "Coca-Cola",
+    "signalTitle": "HBC acquisition completion",
+    "play": "onboard_expand",
+    "goal": "Onboard HBC's sales, inventory, and supply-chain data into Coca-Cola's core platform via Data Integrations to unify bottler reporting across the combined entity.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Integration Lead (HBC Acquisition) + VP Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check Coca-Cola's current platform footprint: which business units, geographies, and data sources are live today",
+          "Research HBC's existing ERP and reporting infrastructure (prior to acquisition close)",
+          "Flag any integration blockers: data quality, system accessibility, or competing projects from integration team"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on the Data Integrations expansion opportunity and confirm AE ownership",
+          "Loop in Solutions Architect to scope HBC data connector build and timeline",
+          "Sync with Ops/Support: flag potential support needs during post-M&A system rationalization"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [Integration Lead] with a focused pitch: unified reporting for HBC's sales and inventory within 60 days",
+          "Request a brief call to map HBC's current systems and understand integration team's 100-day plan",
+          "Offer a phased onboarding roadmap tied to their post-acquisition milestones (Day 30, 60, 90)"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-develop a data integration plan with [Integration Lead] and Solutions Architect: scope ERP connectors, data mappings, and go-live sequencing",
+          "Propose pilot: onboard HBC's top 3-5 bottler markets first to validate data quality and reporting",
+          "Align with [VP Supply Chain] on supply-chain alerting use case post-integration to position Workflow Automation for future expansion"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the engagement in CRM with integration milestone dates and success metrics (data sources live, reporting accuracy)",
+          "Monthly sync with [Integration Lead] through 90-day post-close period to ensure on-time delivery",
+          "Document HBC data model and connector reusability for future Coca-Cola M&A activity"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Unifying HBC's supply-chain data in Coca-Cola's platform—phased 60-day plan",
+      "body": "Hi [Integration Lead],\n\nCongratulations on closing the HBC acquisition. We understand the next 90 days are critical for systems consolidation and reporting unification across your bottler network.\n\nWe'd like to help fast-track HBC's sales, inventory, and supply-chain data into Coca-Cola's platform. With our Data Integrations, your teams can access unified reporting within 60 days, starting with your largest bottler markets. This keeps your integration timeline on track and gives your strategy and supply-chain teams a single view across the combined entity from day one.\n\nWould you have 30 minutes this week to map HBC's current systems and talk through a phased rollout?\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 **Signal: Coca-Cola HBC acquisition ($2.6bn) closed.** Play: onboard_expand. HBC's sales, inventory, and supply-chain systems need integration into Coca-Cola's core platform over the next 90 days. CSM/Acct Mgr. to lead engagement with [Integration Lead]; Sales AE to scope Data Integrations opportunity. First milestone: kick off by Day 5, phased pilot by Day 21. Success: unified HBC reporting live within 60 days.",
+    "crmTask": {
+      "title": "HBC Acquisition Integration: Data Integrations Onboarding",
+      "due": "In 5 days",
+      "notes": "Post-acquisition M&A signal (+2). Material expansion: Coca-Cola acquiring HBC bottler/distribution operations; requires new ERP connectors and sales/inventory data sources into core platform. Phased onboarding tied to 90-day integration plan. Early engagement critical to position Account Intelligence as integration partner. Future upsell: Workflow Automation for supply-chain alerting across HBC bottler network."
+    },
+    "doneWhen": "Data Integrations engagement plan signed with HBC onboarding milestones (Day 30, 60, 90 post-close) and pilot go-live date confirmed.",
+    "generatedAt": "2026-12-01T03:38:19.814Z"
+  },
+  "a_zx4xn1": {
+    "signalId": "a_zx4xn1",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Business Separation / Restructuring",
+    "play": "protect_renewal",
+    "goal": "Understand the 2027 business separation structure, confirm platform continuity across both post-split entities, and identify integration and analytics expansion opportunities tied to separation infrastructure needs.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "CFO / Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review KDP's public separation announcement and filing summaries to map brand/unit allocation between future entities.",
+          "Audit current platform deployment: which business units, data domains, and reporting structures are covered today; flag any renewal terms or multi-year commitments expiring near separation date.",
+          "Check whether KDP has IT/systems leadership tasked with separation infrastructure (ERP, finance systems, standalone data stacks) and identify key stakeholders beyond CFO (CIO, finance ops)."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales and Account Executive on expansion play: integrations for new data consolidation workflows post-separation, plus analytics for standalone cost centers and category performance reporting in each entity.",
+          "Align with CSM/Acct Mgr. on renewal risk assessment: confirm contract terms, renewal date, and any clauses tied to corporate structure or data governance.",
+          "Prep Account Executive for strategic positioning: position Account Intelligence as infrastructure partner for separation data governance and standalone reporting capability.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Keurig Dr Pepper right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Outreach to [CFO / Chief Strategy Officer]: warm call or email expressing support for separation complexity, ask for 30-min intro call to map platform coverage and data continuity needs across both future companies.",
+          "Reference separation press release and new board structure to show we've done homework and understand magnitude of their transition.",
+          "Avoid pitch; focus on: 'What does standalone reporting look like for each entity? Where do current data flows stay centralized vs. separate?'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-20",
+        "tasks": [
+          "Conduct separation strategy call with [CFO / Chief Strategy Officer] and IT/Finance Ops leads; document which business units, brands, and data domains map to each post-split entity and current platform coverage gaps.",
+          "Develop platform coverage map for both future companies and identify whitespace: integrations needed for new ERP instances, e-commerce channels, or separate POS systems; analytics suite for standalone category and financial reporting.",
+          "Create expansion proposal tying integrations and analytics to separation data infrastructure timeline; position as 2026-2027 roadmap aligned with separation close date."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal risk and expansion opportunities in CRM with separation timeline and stakeholder contacts.",
+          "Schedule quarterly check-ins through separation close to track platform requirements changes and lock in expansion commitment before or at separation date.",
+          "Report back to Product: separation-driven data governance and standalone reporting requirements emerging from large public CPG disintegration.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting KDP's 2027 Separation: Platform & Data Strategy",
+      "body": "Hi [CFO / Chief Strategy Officer],\n\nCongratulations on the announced separation—a major milestone for KDP. We know transitions like this create urgent questions around data continuity, standalone reporting, and system architecture for each future entity.\n\nWe'd like to schedule a brief call to understand how your platform coverage and data flows will evolve across the split. Specifically: which brands/units land where, which systems stay centralized, and where you'll need new integrations or analytics capability for independent operations.\n\nWe've supported large CPG companies through similar transformations and want to make sure Account Intelligence is positioned to help—not add friction.\n\nWould [CFO / Chief Strategy Officer] have 30 minutes in the coming week?\n\nBest,  \n[Your name]  \nCustomer Success Manager"
+    },
+    "slack": "🚨 KDP announced 2027 business separation. Massive renewal and expansion opportunity: they will need new integrations (ERP, POS, data consolidation workflows for two independent entities) and analytics for standalone reporting. CSM/AE to lead urgency outreach to CFO/Chief Strategy Officer this week to map separation structure and lock in platform expansion roadmap before separation close. Ask: who owns separation IT/finance infrastructure? What systems split vs. stay central?",
+    "crmTask": {
+      "title": "KDP Business Separation—Platform & Integration Strategy",
+      "due": "In 3 days",
+      "notes": "Signal: KDP announced 2027 separation into two independent public companies; appointed new independent directors. Action: Urgent call with CFO/CSO to map platform coverage post-split, identify integration and analytics expansion tied to separation data infrastructure. Whitespace: integrations for new ERP/POS/e-commerce instances; analytics suite for standalone cost center and category reporting. Renewal risk: confirm contract terms and ensure continuity clauses align with new corporate structure."
+    },
+    "doneWhen": "First call completed with CFO or Chief Strategy Officer; separation data/platform coverage map documented and shared with Account Executive for expansion proposal development.</when>\n</invoke>",
+    "generatedAt": "2026-12-01T03:38:22.144Z"
+  },
+  "a_15otv2a": {
+    "signalId": "a_15otv2a",
+    "account": "Procter & Gamble",
+    "signalTitle": "Cost Restructuring",
+    "play": "protect_renewal",
+    "goal": "Position Account Intelligence as a cost-efficiency enabler during P&G's restructuring, protect current commitments, and unlock workflow automation to capture efficiency gains.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance + VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review P&G's restructuring announcement for scope, timeline, and affected business units; check renewal date and current contract terms.",
+          "Pull usage analytics on Core Platform and Analytics Suite to quantify ROI and cost-per-insight across brand teams.",
+          "Confirm with [SVP/Chief Commercial Officer] or key stakeholder if budget reviews are underway and renewal conversations at risk."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Sales and CSM leadership: position this as retention risk + expansion opportunity; discuss strategy for finance/strategy outreach.",
+          "Brief Product on P&G's cost-optimization priorities—identify quick wins in Analytics Suite (portfolio margin analysis, SKU rationalization) and automation (approval routing efficiency).",
+          "Confirm CSM owns the dialogue; Sales supports if expansion of Workflow Automation emerges.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Procter & Gamble right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance] and [VP Strategy] with tailored insight: cost savings P&G peers have realized via our Analytics Suite (e.g., margin recovery, promotional ROI) and Workflow Automation (approval-cycle time reduction).",
+          "Propose a structured 30-min call to map restructuring priorities and identify where Account Intelligence reduces cost and cycle time, not adds burden.",
+          "Offer a lightweight workshop or case study deck to show analytics and automation wins in similar large retailers/manufacturers."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Conduct discovery call: understand restructuring milestones, budget freeze timeline, and finance/strategy priorities (e.g., SKU rationalization, overhead reduction, approval delays).",
+          "Co-author a 1-pager: 'Cost Efficiency Roadmap' mapping current Platform + Analytics usage to restructuring goals, with ROI summary and Workflow Automation expansion business case.",
+          "Secure renewal commitment and win-back any at-risk budget; align on Workflow Automation pilot scope and timeline post-discovery."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal risk and protection steps in CRM; track restructuring milestones and budget-decision timeline.",
+          "Schedule 30-day check-in to review pilot progress on Workflow Automation and cost-impact metrics.",
+          "Measure: renewal confirmed, Workflow Automation pilot in scope, and finance team actively using cost-analysis workflows.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Cost Efficiency in Your Restructuring: What We're Seeing",
+      "body": "Hi [VP Finance] and [VP Strategy],\n\nWe've been following P&G's restructuring announcement and wanted to reach out not to discuss your spend on us, but to highlight how peers in CPG are using Account Intelligence to accelerate cost recovery during transformation.\n\nOur Analytics Suite is helping teams like yours identify margin recovery and SKU rationalization opportunities across portfolios—insights that are turning restructuring plans into real cost wins. And Workflow Automation is cutting approval cycles and routing decisions faster, reducing overhead in the process.\n\nWould you be open to a 30-minute conversation about where these tools could support your restructuring goals? We've put together a few examples and would love to tailor them to your priorities.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G announced cost restructuring—renewal at risk. CSM to reach [VP Finance] + [VP Strategy] with ROI evidence (Analytics cost savings, Workflow Automation efficiency gains) rather than defensive budget talk. Sales on standby for Workflow Automation expansion if opening arises. Goal: confirm renewal, pilot automation, position as restructuring enabler. CSM drives; check renewal date ASAP.",
+    "crmTask": {
+      "title": "P&G Restructuring—Protect Renewal & Expand Workflow Automation",
+      "due": "In 5 days",
+      "notes": "Cost restructuring announced 2026-11-25. High risk of budget freeze and vendor review. Play: reposition AI as cost-efficiency enabler via Analytics Suite (cost-savings, margin recovery) and Workflow Automation (approval efficiency). Engage [VP Finance] + [VP Strategy] with peer insights, not pitch. Secure renewal commitment + pilot scope within 21 days. Product to brief on cost-optimization use cases and automation wins."
+    },
+    "doneWhen": "P&G renews current agreement and commits to Workflow Automation pilot within 60 days.",
+    "generatedAt": "2026-12-01T03:38:32.934Z"
   }
 }

@@ -1590,5 +1590,35 @@
         "publishedAt": "2026-11-25T01:14:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-01T03:38:05.458Z",
+    "source": "daily",
+    "headline": "Coca-Cola HBC acquisition and Africa refranchising signal M&A activity; brand/ad strategy shift is market noise.",
+    "signals": [
+      {
+        "category": "HBC acquisition completion",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "Coca-Cola HBC completed a $2.6bn acquisition, integrating a new bottling/distribution entity into the company portfolio. This material M&A event requires onboarding new business unit data, systems, and teams to the platform.",
+        "suggestedAction": "Contact the integration lead for the HBC acquisition to understand the new bottler's current reporting and ERP systems. Propose a Data Integrations engagement to unify HBC's sales, inventory, and supply-chain data into Coca-Cola's core platform, and offer a phased onboarding plan aligned to their integration timeline.",
+        "sourceName": "FoodNavigator.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjZ6THdQNGRpRmVTUl9Dd1M0YU9Lclk2RGo5aUgySWxGS0dmY0RxUVN5dmt1T2RqMzk4VVctVldoWWJwWTA2bzR0N0d1Tjl3eGRaY3hvTHplUnRxWU9JbGpRQm1oa3VjTXFWRFgwSng2VjUtYVFxV053azZFOGdtVFFkLVdvTXVxUllyR0lfcGpEV0Rj?oc=5",
+        "publishedAt": "2026-11-30T08:47:50.000Z"
+      },
+      {
+        "category": "Africa refranchising deal",
+        "updateType": "ma",
+        "play": "platform",
+        "score": 1,
+        "summary": "Coca-Cola continues its refranchising strategy with a new deal in Africa. Refranchising transfers bottling and distribution operations from company-owned to franchise partners, potentially reducing direct reporting scope but expanding indirect network visibility and analytics needs.",
+        "suggestedAction": "Clarify with the account whether the Africa refranchising deal involves a new franchise partner or existing network. If new, assess whether Coca-Cola plans to track the franchisee's performance on the core platform for category and market-share reporting, and discuss any analytics suite expansion for indirect channel visibility.",
+        "sourceName": "Seeking Alpha",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0pmNzMxRUJaU2xIdWU2RjJhbUJlLUw0ak9sRHdicnNJak8yUFlwNWM1Sk9nTWhhVnBFX1dCUTRXd3VJR08wcHRTQ0xOOEpmcU1ubFFVdlc5Y0RLbnF0eS1mdmlmdHhWTjZoT3hiclRQdG9nZlZZWHc3V0ZkRXd3aVNlNC1mYVdGSDdZT3huU1lWM0xQcG5GTzFZVU85cDFIQXJXMmlQUQ?oc=5",
+        "publishedAt": "2026-11-27T12:53:44.000Z"
+      }
+    ]
   }
 ]

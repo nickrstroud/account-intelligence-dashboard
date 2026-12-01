@@ -1578,5 +1578,24 @@
         "publishedAt": "2026-11-29T19:41:30.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-01T03:38:02.846Z",
+    "source": "daily",
+    "headline": "P&G restructuring underway; cost-base sharpening may constrain near-term expansion budget but signals operational rigor",
+    "signals": [
+      {
+        "category": "Cost Restructuring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "P&G announced a restructuring plan focused on sharpening its cost base. While operational efficiency moves can be positive long-term, they typically trigger vendor reviews and budget freezes in the near term.",
+        "suggestedAction": "Schedule a call with the finance and strategy leads to understand the scope and timeline of the restructuring. Position Account Intelligence as a tool to identify cost-savings opportunities across their brand portfolio (via Analytics Suite) and streamline approval workflows (Workflow Automation) rather than a discretionary expense.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGRiUHhJV3hHclNGbW9HX21Ra3lsWGs5WUVKVGFYeWVNZVRBNDlaZVM3YUY5T0NkaVVDZTFEQTFXUGZRRVJ4Q20zeHFpWXNIclhqczIzSGdfMzdiNW9MWElyTXpJVGtXaUk4LWRSazFSZXBneTRiSjhNcXltTks4dUpkX2k5Qk9UWFFrOExNcndIMDlQUWFzYW9TeTVfaDc4eTU0NkhlWHRvMTg?oc=5",
+        "publishedAt": "2026-11-25T11:57:00.000Z"
+      }
+    ]
   }
 ]

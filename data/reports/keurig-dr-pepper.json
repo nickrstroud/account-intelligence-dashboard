@@ -1672,5 +1672,35 @@
         "publishedAt": "2026-11-23T11:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-01T03:38:04.622Z",
+    "source": "daily",
+    "headline": "KDP plans 2027 business separation; board expansion signals material organizational restructuring with platform and integration expansion needs",
+    "signals": [
+      {
+        "category": "Business Separation / Restructuring",
+        "updateType": "restructuring",
+        "play": "integrations",
+        "score": 2,
+        "summary": "Keurig Dr Pepper announced a planned 2027 business separation (split into two independent companies) and appointed four new independent directors to oversee the transition. This is a material organizational event for a large public beverage company.",
+        "suggestedAction": "Urgently schedule a call with the CFO/Chief Strategy Officer to understand the separation structure: which brands/units split to which entity, which systems/data stay centralized vs. separate. Map platform coverage for each post-split company and identify integration needs for data consolidation, system handoff, and standalone reporting stacks.",
+        "sourceName": "citybiz",
+        "sourceLink": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMFg1eUhDS3h4RVRpUEJRV3I1bm0xbW9KMXhXd1N6a0paOG44SjY1RmR0d09nUlZlcXRraUt6REY1N2tlcUgzTVhjalhxV2c5OHlqLWtGQXpRUWppRXIxbmNQQXlEQTBodXVLclBQQXNmTnQ3TUp1clljZXZhc2dNZ283RDFXUWVCRk4yb3gtYm5aUGEwUFVSaHlQaTJGTXFKdWZpZF9feHNmanJMTWZpSGFWOFg1Z3RYeWVveXUya255MUVvYUZr?oc=5",
+        "publishedAt": "2026-11-30T14:37:05.000Z"
+      },
+      {
+        "category": "Class Action Lawsuit (Squirt Soda)",
+        "updateType": "legal",
+        "play": "none",
+        "score": -1,
+        "summary": "A class action lawsuit alleges that Squirt soda's 'naturally flavored' label is misleading to consumers. This is a legal/regulatory risk to a branded product portfolio.",
+        "suggestedAction": "Monitor for broader regulatory or compliance implications. If this escalates to recall or remediation workflow, circle back with Legal/Compliance teams to position workflow automation for alert and approval routing.",
+        "sourceName": "Claim Depot",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2JrN2pvYjQwUmMzMzNOT3A4emo5VVplcm11dmttLUVfWExpSjhrajlBTGR3NmtLTklMekVtSTJLWVNic2tZNHV2bFJEa0tLSWxMbk14LTJ3eGc2SmRrNkR6UVdyZExaRXJtVmJqcGJfczVkMWZPaHRnT0Rrb2daT3diLVN0emVZbzN1TGJTcE4xcEdFMWQ0ZWVMOFN3X0JwajZvTEZySEZaV0kzOG9QdXpVZjFqdDB3NXc?oc=5",
+        "publishedAt": "2026-11-30T20:00:02.000Z"
+      }
+    ]
   }
 ]

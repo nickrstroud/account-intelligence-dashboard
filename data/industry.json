@@ -1,5 +1,180 @@
 [
   {
+    "id": "QmEwOXplVGd0Y0VoQj9vYz01",
+    "title": "A popular variety of KIND granola sold across the US being recalled. Here's what to know",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzVDZmtPX1pTN0JILW1mOUtUdGxrNjhscWxHREI2RUNYSmdzV3VqZ0hkUm51Wi1BM0VnU0d5cm5CLUdZaElSNXJ6WmJJUVZrdFlPNWhlYVhONFdVNDNLSEkzN0sxakxwYV9PS2VaRWlabWtDQ2NxeFNBa09zeTgtcEhB?oc=5",
+    "sourceName": "WDSU",
+    "publishedAt": "2026-12-01T02:23:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:57.795Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "A popular variety of KIND granola is being recalled nationwide, raising food safety concerns across retail distribution channels.",
+    "angle": "Product recalls affect procurement, merchandising, and supply-chain teams. Customers need to track recalls, manage store-level compliance, and analyze category-level impact—a core use case for automation and analytics.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tGVFRHTk1iV3hyZHc_b2M9NQ",
+    "title": "Record Black Friday, fewer store visits: Where investors should look as AI changes how America shops",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWlQ4XzBjN1ZXdVI0ZGpGU0Jlb05DRllzNkdzdFVnMlhpYVpERjlwNUdWQjhuVGJzRlY0T3EteVI1QnZSLTlaZEl3SGR1Sjk3WmZQUEE1aGJlTTdnRzJoSFBIcGExNVVQODNrQzlRQ01mWERFNDRTOU8zM2tpS1dmeS1SYW1waW15UFJ6LU83MTRhZDFLR0pPUXR2a3RpbTlaWENvNWgwRFJpRFNTRURsOHBxN3A4VV95LUZFZTNIY003VEpQNENyN0F1dWxaUmcyMVhLQVozTllIRnhrcWhuM0FZaUdvZmtMc1NVWGgzWWJxeHhxc0pSRFBkNU1TR0paQTJVYXBjQkFTTGNMbWxrdw?oc=5",
+    "sourceName": "The Globe and Mail",
+    "publishedAt": "2026-12-01T01:08:49.000Z",
+    "analyzedAt": "2026-12-01T03:39:03.306Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Record Black Friday sales combined with fewer in-store visits signals shift in consumer channel behavior and AI-driven retail innovation. Affects store traffic, assortment, and omnichannel strategy.",
+    "angle": "Retailers are racing to adopt AI for demand forecasting, pricing, and channel attribution; analytics and platform customers need to model omnichannel demand and inventory allocation under AI-driven consumer behavior.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "t0NE1VTk9kVEJLZHc_b2M9NQ",
+    "title": "Canadians concerned about complexity of grocery pricing practices, watchdog says",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlrR01PS0ZQdVRSUFAwc1J0cWNuMExpeEI3Z3NLZnR2Si1kWG1hRllWVG1YcmVodmFET0JFYnl6ZXNWS1dnNGQ2NDV4bXJHdlB2MERtdUJVR3l5QVlhQlpHbjJ2NWtMaEhBUU15UWxpa1JaNGFickduWWJMRkVsYWxPWjMwaHdMdTFHSWhhMjc2RVNmc1I3ZjdadGlSdFJCQzAyVENCOTFxNW1xUkt4MUNOdTBKdw?oc=5",
+    "sourceName": "The Globe and Mail",
+    "publishedAt": "2026-11-30T19:06:19.000Z",
+    "analyzedAt": "2026-12-01T03:38:48.485Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Canadian regulators are flagging consumer concern over the complexity and opacity of grocery pricing practices, signaling potential regulatory scrutiny ahead.",
+    "angle": "Grocery retailers and CPG manufacturers should prepare for potential pricing transparency regulations; better analytics and automation around pricing logic and justification will be critical.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tc2t1LXJlc2V0Lzg3NTg4Ni8",
+    "title": "BJ’s launches first wave of SKU reset",
+    "link": "https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-11-30T17:18:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:44.569Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "BJ's Wholesale is launching a SKU reset to remove redundancy and reallocate space for innovation, as stated by CEO Bob Eddy.",
+    "angle": "Major retailers restructuring assortment and SKU count creates both risk and opportunity for CPG suppliers—customers need to monitor shelf allocation changes and adjust product mix and promotion strategy in real time.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tYW5hbHl0aWNzLzg3NTg1OS8",
+    "title": "Meat sales decline in October amid continued inflation",
+    "link": "https://www.grocerydive.com/news/meat-sales-fall-october-circana-210-analytics/875859/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-11-30T16:31:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:44.569Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Meat sales declined nearly 2% year-over-year in October to $10.5 billion amid persistent inflation, signaling continued consumer pullback in a key CPG category.",
+    "angle": "Inflation and category weakness are driving demand volatility in CPG—a key reason customers need advanced analytics and demand forecasting to adjust pricing, promotions, and inventory strategies by channel and region.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1idWxsLWJhY2svODc1ODU0Lw",
+    "title": "Kroger brings Red Bull back",
+    "link": "https://www.grocerydive.com/news/kroger-red-bull-back/875854/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-11-30T16:22:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:44.569Z",
+    "updateType": "competitive",
+    "relevance": 1,
+    "summary": "Kroger has resumed selling Red Bull energy drinks after removing them from shelves since summer, signaling a resolution to prior supplier or category conflict.",
+    "angle": "Shelf-space and assortment changes at a major grocer indicate shifting category priorities and negotiated supplier terms—useful context for CPG manufacturers managing shelf presence and promotions at Kroger.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "eGQySTJaV0Y2VUUxQj9vYz01",
+    "title": "Nebraska Gets Official Start Date for SNAP Ban on Sugary Drinks, Candy",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVo3TTZ4bTI2ZzV2aDNaTmRDV3BxbmprN2szcHlBMFZGMW85aUp5LW1RNUpyRTRIT3lGNGN1SGtudm13cW9ZSVFDMTdCWmVWR1RqR0RPRml2Qm9vbmlZTEpEd25vd0U4MzVZR3VlNzRXeTh1M3IycTNtOWhUalBZbUtCTnNPb3VvWmVMTEZaM05LZXJwVHFxU1ppTEIxd2I2ZWF6UE1B?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-11-30T14:31:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:57.795Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Nebraska has set an official start date for its SNAP ban on sugary drinks and candy, following regulatory changes affecting what eligible items can be purchased with federal food benefits.",
+    "angle": "SNAP regulation changes directly reshape demand for certain product categories and affect pricing and promotional strategy. CPG and retail customers need to model demand shifts, adjust category plans, and analyze margin impact by region.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NlLWluLTIwMjcvODc1NTc1Lw",
+    "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
+    "link": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:44.569Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Supply chain costs could rise up to 6.7% by Q2 2027; resilience is identified as a key lever to drive growth amid ongoing uncertainty.",
+    "angle": "Cost inflation in supply chain operations is forcing CPG and retail customers to rethink procurement, inventory, and logistics strategy—this is a critical moment to demonstrate automation and analytics value in managing cost volatility and building resilience.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "YXJlbnQtZm9sbC84NzM4MzEv",
+    "title": "There’s a playbook to win on the agentic shelf. Most CPG brands aren’t following it.",
+    "link": "https://www.fooddive.com/spons/theres-a-playbook-to-win-on-the-agentic-shelf-most-cpg-brands-arent-foll/873831/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:48.485Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "CPG brands are losing shelf visibility as shoppers increasingly use AI assistants for product discovery and purchasing decisions. Most brands lack a strategy to compete on the 'agentic shelf.'",
+    "angle": "Retailers and CPG manufacturers need better data and analytics to understand how AI-driven shopping is reshaping category performance and consumer choice—and to optimize their product discovery strategy for this new channel.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZSbE9Fc3pNazAxUVE_b2M9NQ",
+    "title": "Opinion: Rising Prices and More Recalls Are Exposing Gaps in Food Supply Chain Data",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaXVnR1RlYWVLZE9PellVOGxuenlYTVBITS1UVzZwUEpPOEZ1WDRiTWpndzVfSC1ZOFRyT05DYmdNWWwxQjNLbFo1OUhHejkzTnl3U3FtX3NweTlucFdFbjVucEV2cUNVUVVKYnFpRXNqeWRZbFpzVFlRRlVYR2VYTUNrVkY4NFFOdlQwQ0RiSVNaY0lFQXB0Rk50WjV6MC1QWGxtNGJsSDNQV0d1U1FyeGVNUkFTaHUxakVWczVYMEJDWklTUk5ELUg0dnZaaUM1LVRlOEszMk01QQ?oc=5",
+    "sourceName": "Food & Beverage Outlook",
+    "publishedAt": "2026-11-30T09:55:12.000Z",
+    "analyzedAt": "2026-12-01T03:38:52.432Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Opinion piece argues that rising prices and food recalls are exposing gaps in food supply chain data and visibility, highlighting the need for better end-to-end supply chain insight.",
+    "angle": "Food safety recalls and pricing volatility underscore the value of integrated supply chain data and real-time visibility; directly relevant to CPG manufacturers and grocers using Account Intelligence to track recalls, pricing, and inventory across networks.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "zU2tKQmVrcEpNekIxP29jPTU",
     "title": "Missouri prepares for new SNAP purchase restrictions - Herald-Whig",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUVvWjRSMXo2VlBNWVFISzlkdUhwT3M4WGlKSGkzNjRaX0daaDJLaXZINTIyb0dnR0ZGeW51a0ZpNE1YWjlTTC1Uc19tTUROd1JnV0FlaTlVV3o3emFWeFJuZXU1Nlg4VDluVEJwVGx6aXdBbHBEUXJIdkZKSmJsSkJBekpJMzB1?oc=5",
@@ -12,6 +187,24 @@
     "angle": "SNAP policy changes affect consumer purchasing power and product eligibility across categories, with ripple effects on demand planning and promotional strategy for grocers and CPG brands.",
     "play": "none",
     "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "lGVjFwQ2MySmtiVTA_b2M9NQ",
+    "title": "USDA Extends Grocer Deadline to February 2026",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWEzNlF2amdKSHdYanNYXzI4UnM5QTc0SUFOMnJqWXZvaU1CNUFzUWdmTF9mR3VXaVVWTDBidW5BLUY2T0JZTk9SbFp3VVRUdlhBelZaSFAxY3RHNksxcVRnZi1TcGh2Wnh4SFNhYmVsc1lUckFDSkRuTG8xOG9FV1pCc2JkbU0?oc=5",
+    "sourceName": "Wisevoter",
+    "publishedAt": "2026-11-29T18:14:17.000Z",
+    "analyzedAt": "2026-12-01T03:39:03.306Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA extends grocer compliance deadline to February 2026, likely related to labeling, nutrition, or food-safety rules. Affects supply and merchandising processes.",
+    "angle": "Grocer and CPG customers need visibility into compliance timelines and impact on SKU setup, labeling workflows, and supply-chain coordination; automation and integrations support rapid rollout.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
     "mentionedAccounts": []
   },
   {
@@ -63,6 +256,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MlZXdEdlR0Z3U21Wdj9vYz01",
+    "title": "Weekend Wrap-Up: FDA Named Taylor Farms and Taco Bell in Its Closing Report on the Largest Cyclospora Outbreak on Record and Blacked Out Sixteen Firms in Three Others. It Closed the Chicken Wrap E. coli File With No Report at All. Four Senators Filed",
+    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbXp3WENPY2FGVFpMY2NFV0FndHRxQU1WakltMGl3XzBRQkZOSlV4ODZlUFZiWjBCeWljb2lqWTR5RF9STWJHYmlSa2ZFMUlCaXZmakhacWlHZVZqbnlLc05rOFB4aVRFbm5fWko1Ml9hYjVLVVRlM0JLeXRqVGMxSWNGZjZJSW1iWThEUUdqUFF2cERPVmF2cjVKMkEzeHRzeHh1Zm1ldVdvVmVJdlJJemxtYlFqV09iVlEwZDFlenJqTnktU0xoemNfQ1pLOXhoUUZNRGtYX2tUMHNjY25pVEpPYVV2bzJUN3FzQUxDLUxYYno0ZzNTaWQybC1LNFhuYTlOLXYxamFyNENBM2gwaUdrRW5KbWpzY1BlM3ItdlFicVVVZVZXTmZlc1VQMklIOERDRW5oZG9qdnJlMGI2VWtGeGFwSmVv?oc=5",
+    "sourceName": "Marler Blog",
+    "publishedAt": "2026-11-28T15:41:23.000Z",
+    "analyzedAt": "2026-12-01T03:38:57.795Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA closed its report on the largest Cyclospora outbreak on record, naming Taylor Farms and Taco Bell. Four senators have filed complaints regarding the FDA's handling and redactions in other outbreak investigations.",
+    "angle": "Food safety incidents and supply-chain traceability matter to CPG and retail customers managing product safety and recall workflows. This outbreak highlights the need for better supply-chain visibility and automation around food-safety incidents.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },
@@ -193,6 +403,26 @@
     ]
   },
   {
+    "id": "TmxibFZNZEMxR2J6Zz9vYz01",
+    "title": "Shoppers helped pay Trump’s tariffs. Now Target, Best Buy, and Kohl’s are booking $387 million in refunds",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODgyblJEaVRaZXRMbDlEMVNpX1FmUkw0UUR6dlB0dUNHUzR1ajVDOW9Vdl93a0xEa19GLTlITG5URFpNZXM1dHY5bXVnYnhHenQ2WTBONEhGVU5GRkhNVG5EYk04OEdQOEkzY2RNcm16Q3RIbS0wVDFtTVYxaG1uYXBXT21aS1pIQnB4cjZQNmxoOFNDR1NlblVMdC1Gbzg?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-11-27T08:31:00.000Z",
+    "analyzedAt": "2026-12-01T03:38:52.432Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Target, Best Buy, and Kohl's are booking $387 million in refunds as tariffs imposed under Trump administration policies are being reversed or refunded to consumers and retailers.",
+    "angle": "Tariff reversals and refund accounting create urgency for retailers to reconcile cost-of-goods data, pricing strategies, and margin forecasts; a moment to review pricing analytics and automation workflows to respond to margin recovery.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Target"
+    ]
+  },
+  {
     "id": "wTjNKblQyVXhSbVZGP29jPTU",
     "title": "Salmonella Found in 36% of Ground Turkey Samples at Butterball's Largest Plant, but USDA Rules Require No Recall",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONkJOSHhwb3NGSmpra3J2a1ZZdFVoU1pmQ1RVWlpYTndLQTRYVWJNeGxPYlgzNzJjUVJuU1ViaTd3dlRwazJqMmY4aXlYVVRwNldvRW82Wk9QQVpDeURqQk96aGlneVlzdUI0c3QzTjhUXzlKT3hPZlJySGFjQ0tpN3JnT2UxRmVF?oc=5",
@@ -224,6 +454,23 @@
     "play": "automation",
     "products": [
       "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "TUzNKUVgySnhWa1JWP29jPTU",
+    "title": "Chicago mom says her $1,354 in SNAP benefits vanishes in minutes",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWZscTZMSlYxUks4WWpLU1B3Ykd5UWt3QXBleEhUQmZEbDBsd3UyUHBwUnpHVHVZT0VwaW42Q1NoTi1XdVk1MFJ0YzFsaGUyS21Kc2RHZHNnTnVZZi1nX0NLTXlrUm5yTDd2VjZPcmpSSHVZUUpfeXNOeVkwajFzTkduSnQ3ZnlnaDFZVnEtS1NIX3VYOG14YWhIbjNIV1c0N3FkQ295bVM4WFpFYnplUjVySVA0WlZhdHRaMVRSS3JQX2JxVkRV?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-11-26T22:32:25.000Z",
+    "analyzedAt": "2026-12-01T03:39:03.306Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "SNAP benefits depletion stories highlight consumer spending constraints in key demographic. Affects purchasing power and category demand at mass-market retailers.",
+    "angle": "CPG and retail customers need to monitor SNAP enrollment and benefit cycles to forecast consumer demand and category mix in lower-income segments; analytics on benefit-driven demand patterns become critical.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

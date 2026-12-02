@@ -1,5 +1,266 @@
 [
   {
+    "id": "OWVFUSnhWbXhEZDBFP29jPTU",
+    "title": "HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckhkaDRvR3JEZFhPTjNUVWRlRW1jRkdZZURVWVFBM0lpZmVhZWtXem56WHlXeC12VmhkZVdOWWtSdFk1V3JXVUFoNjh5NjJkRUUxaXlVN1Y0d0VPc0I3aEtNOUVxODhZcl9oWHNzQkxTamZueFdSUkFOYy1IMnhQcWE5OXFNZUk4WDNtRlRHd2tuODBWbm9iMHVZY094aDNPNy1mX0NVS196REZhc0M4ZDlFWFpDNnNYQTJxVmxDd0E?oc=5",
+    "sourceName": "CDO Magazine",
+    "publishedAt": "2026-12-02T01:48:00.000Z",
+    "analyzedAt": "2026-12-02T11:39:10.433Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "HTEC Research finds that retailers are struggling to measure the business value and ROI of their growing AI investments, despite increased spending on AI infrastructure and tools.",
+    "angle": "Retailers investing heavily in AI but lack frameworks to measure impact—a conversation starter about how Account Intelligence's analytics and automation products help quantify ROI on data and AI initiatives.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wb2QzVjFOa1ZNTFhjP29jPTU",
+    "title": "DoorDash–Instacart: Data and Advertising May Matter as Much as Delivery",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOElYZ19uUjBDNFFkcDBpRVM0WFlBbU52WG1yWnVvREM0bkVBeExhczFqcXpNclZqY1FlVEUweUVmdjVxSU05QmZFXzFYdkJVcEpncWd2cnhlSXBRdkRsQVd6T2FlczlqLWVlNUFHXzR1NlB2bVNIcHhveFdXT2xXYXpod3V1NkVMLXc?oc=5",
+    "sourceName": "JD Supra",
+    "publishedAt": "2026-12-01T21:41:11.000Z",
+    "analyzedAt": "2026-12-02T11:38:55.542Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "DoorDash–Instacart partnership is expanding to emphasize data and advertising capabilities alongside delivery services.",
+    "angle": "Retail media and first-party data platforms are becoming critical competitive levers; large retailers and CPG suppliers need advanced analytics and integration capabilities to compete in this landscape.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wcFhaRTEwWlc1VmR3P29jPTU",
+    "title": "Coffee prices remain high as shoppers turn to store brands",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzRoVlJFeE5DaGRBc2h1QzBxcmZ2M1MzX1lOMnliWGZ6N1dxRTBCQ2M0QWU0dm9EbzB4b0NzUDlUblM2dHl5X3BLbnRkbEJ0OGdpT0doWllMVVBkbWlRd08yR0RibFgxUWVMVmt6SDg2VGVLZENZaWVSc0o1SVBrZ1R4Q0RFTjVhbnZXck5UcHA1eGpCU0pXZE10ZW5Vdw?oc=5",
+    "sourceName": "Scripps News",
+    "publishedAt": "2026-12-01T21:21:33.000Z",
+    "analyzedAt": "2026-12-02T11:38:55.542Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Coffee prices remain elevated, driving consumer shift toward private-label and store-brand alternatives.",
+    "angle": "Price-sensitive category dynamics and private-label encroachment are critical inputs for pricing and market-share analytics; affects both CPG suppliers and retailers managing category margins.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dFIwMUdhMGxYTlU1Mz9vYz01",
+    "title": "MiQ can now aim ads at 20 million households using Circana purchase data",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE1yUmMyZmRRYzVZWG9pZGZSRHFyQXNNTjBPaXNvMm9wM3VVUktaMjBhNExXTnJnRDU0N0duZ3FrUzl2M000TExmclIySFlfMFZkVzFHUmdoWHBYYmYwVWFFZ0FHSTZ0WGRtWUE0a3JEZXNzdFZ1d0dUQnZIZXJJU2kxeEhwbnVod08tR01Ga0lXNU53?oc=5",
+    "sourceName": "PPC Land",
+    "publishedAt": "2026-12-01T19:45:47.000Z",
+    "analyzedAt": "2026-12-02T11:39:04.254Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "MiQ partners with Circana to enable ad targeting of 20 million households using purchase data.",
+    "angle": "Data partnerships between media platforms and retail analytics providers are expanding advertising precision; relevant context for Account Intelligence customers investing in retail media.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MUZQYUhwT1drVkRhdz9vYz01",
+    "title": "AI-referred shoppers converted 68% better on Black Friday",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeThraGxaWlpJaGV0ZnVSa3gtX2V4V1FIaWY3cng0QWE1VG45LW83eXZTVHBRVEFqV2pQR1FrLXFTcmcycHlZNFYxSGJrNDExVUJacVpkQzNCUnZjZTVXMExjWmFRajFQalNkdENpYmZVSHg1bVM3LXhSYjd6eE1PZ2UwbkU0X1pOYVVVNlV6TlFubS15dkZyWTRGSG0tb2JlWm5rYU15WmVtc1kwdm9zeXNkVWhVSzZlZmkwaFlLQWxZdlliYlAyN092c1F2N1FPaHpOWkVDaw?oc=5",
+    "sourceName": "MarketScale",
+    "publishedAt": "2026-12-01T19:41:00.000Z",
+    "analyzedAt": "2026-12-02T11:39:08.104Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "AI-powered product recommendations drove 68% higher conversion rates for Black Friday shoppers, highlighting e-commerce and personalization maturity in retail.",
+    "angle": "Retail customers are investing in AI and analytics to drive conversion. This is a backdrop for conversations about how Account Intelligence's analytics and automation can power similar insights and speed to action.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "zUVdWeWIxbGllbVpSP29jPTU",
+    "title": "A major health snack brand is recalling a popular granola product over peanut allergy fears",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVFJaDZESFcyalZMVG1CenVLbHF3ZEtud1IyaFdPcEVpZUludG81ZzMzRjk5Q2VfeU1fSmpzdjJ2RUlnSTZ6em44TThpOURIZGFId1NMdFd4b050a25uNkRvdTFhSGlmbXdDZjZDRGpxQUlwTlhITUxCTjNzM0pVTVBxUGVRSUh5bEt2RklrMFVZRjU2RG9Kb1hEZ21tOE16V0JkWFJEWDItSmRHdTBCc3FLTmNUN095VUJHM3dsQWVyb1liemZR?oc=5",
+    "sourceName": "Fast Company",
+    "publishedAt": "2026-12-01T17:45:59.000Z",
+    "analyzedAt": "2026-12-02T11:39:04.254Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "KIND brand granola recalled nationwide over undeclared peanuts after customer reported allergic reaction, triggering FDA action.",
+    "angle": "Food safety recalls require rapid communication and coordination across supply chain, distribution, and merchandising teams—a use case for workflow automation and cross-functional alerts.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZlLWluLTIwMjcvODc1ODc0Lw",
+    "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
+    "link": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T16:26:44.000Z",
+    "analyzedAt": "2026-12-02T11:38:50.158Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart is launching its first SymMicro fulfillment site in January 2027 to automate e-commerce order fulfillment in-store, marking a significant operational upgrade to its logistics network.",
+    "angle": "Walmart's in-store automation expansion will generate new fulfillment data and logistics workflows that require real-time visibility and automated decision-making—a key cross-sell opportunity for workflow automation and analytics to monitor fulfillment performance and demand patterns.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "cG9ydC1jb3N0cy84NzU2Mjkv",
+    "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+    "link": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T15:41:59.000Z",
+    "analyzedAt": "2026-12-02T11:38:50.158Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Williams-Sonoma reports ongoing port and rail congestion in the US, forcing higher expedited shipping costs and increased fuel expenses.",
+    "angle": "Port and transportation disruptions remain a cost pressure for retailers; monitoring supply chain exceptions and automating re-routing decisions is critical for CPG and retail customers managing inbound and outbound logistics.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "yYWdlLWNhcGV4Lzg3NTk3My8",
+    "title": "Coca-Cola hires pharma vet for CFO",
+    "link": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-01T15:01:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:55.542Z",
+    "updateType": "leadership",
+    "relevance": 1,
+    "summary": "Coca-Cola has hired a pharma veteran as CFO, breaking from its practice of promoting insiders to the role.",
+    "angle": "Leadership change signals potential strategic shifts in finance operations or cost/supply-chain management priorities at a key Account Intelligence customer.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": [
+      "Coca-Cola"
+    ]
+  },
+  {
+    "id": "wcGx5LWNoYWluLzg3NTkzMi8",
+    "title": "Dole Packaged Foods to close plants to streamline supply chain",
+    "link": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T14:59:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:50.158Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Dole Packaged Foods, owned by Itochu, is closing two California facilities in March 2027 and laying off over 400 employees as part of supply chain streamlining.",
+    "angle": "Supply chain consolidation drives a need to re-map production capacity, re-route distribution networks, and update demand planning—alerting CPG customers to shifts that may affect their procurement and visibility into supplier operations.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RWRsUkRlVEpGTVZWej9vYz01",
+    "title": "Collective resilience: Is your supply chain ready for the next systemic disruption?",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW9RQWJ5Zm9EY1pRLU5kWUFqSlItN3d5YmJSSjJtSFRpb1dEWVpfNWtfeGI5S1J6SEhXcWVZdU80NDdVcENGX2MxcGlKLVRuY0lUVTBGMHNZaXFfeWpyWnlXQ1lDMnoydm5fekdSQjRjTXlOMlN5M0loTFJZOVllTXlEdlRDeTJFMVVz?oc=5",
+    "sourceName": "Supply Chain Management Review",
+    "publishedAt": "2026-12-01T14:42:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:58.854Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Industry discussion on supply chain resilience and preparing for future systemic disruptions.",
+    "angle": "Signals growing focus on supply chain risk management and visibility—relevant for customers using workflow automation to monitor and respond to disruptions.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "d3MtcHJvbWlzZS84NzU5MDIv",
+    "title": "Tyson takes steps to boost beef supply as production reset shows promise",
+    "link": "https://www.supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T12:06:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:50.158Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Tyson Foods is consolidating beef production to fewer plants and projecting reduced operating losses after a production reset, signaling improving supply stability.",
+    "angle": "Meat supply stabilization is a positive signal for CPG customers sourcing protein; analytics and automation can help monitor commodity cost trends and supplier reliability as markets recover.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "sZG9RbU54Ym5kT01BP29jPTU",
+    "title": "How Amazon, Kohl’s, and Walmart approach agentic commerce",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEhjSTA1ZXZiVldRc3dSSjZrQmh4TXIwUXZ0a25LSnVVUURiZkN6M01oQlZhWW54bTB6ZW5Nb3dPTzFLRk5SR2Y5NWtoRnFLeHhLRU1PY25ocGtZME53ejhhQlhydmxpZVQtYjJKUnZvRnlrYnlXM0tlQldoQmNxbndOMA?oc=5",
+    "sourceName": "Marketing Tech News",
+    "publishedAt": "2026-12-01T10:06:41.000Z",
+    "analyzedAt": "2026-12-02T11:39:04.254Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Amazon, Kohl's, and Walmart are implementing agentic commerce (AI-driven commerce automation).",
+    "angle": "Major retailers are adopting AI agents to automate customer-facing commerce; signals broader industry shift toward autonomous decision-making that may require new platform capabilities.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "WVdHUlhTUzFIYjJ0Sj9vYz01",
+    "title": "Retail media networks need a unified system to turn store audiences and inventory into advertising revenue",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRGtrQ1cxVlJlc2c3amw0RGtlbkh4REJZM0lKOVdxSlQzbm5WU20tT2VHQU9uTWstMEFRVC1KRkJwcHRzVm56R3lES2szSW5lNDRtVEpoT1A0VkVYQkFpMzBhRThkdHAxTTU0NXRlZjM5VU1Nc2tZLWZUWU93bWtUWjVNWU5ucDRDem1VY05jTkg0MHJsSnhsVDE5VVppajl6X09VWm9mV1FtTzdLWHhPZ1hURjg3N0tXRl92akNwczN2Q21MbUZVVGhYWGRXSS1Hb2tJ?oc=5",
+    "sourceName": "StartUp Beat",
+    "publishedAt": "2026-12-01T09:08:03.000Z",
+    "analyzedAt": "2026-12-02T11:39:04.254Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Retail media networks are adopting unified systems to monetize store audiences and inventory through advertising.",
+    "angle": "Major retailers are building new data-driven revenue streams via retail media; analytics and integrations help CPG brands and retailers measure and optimize media ROI.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xV0RWUFZXUTRXVUprP29jPTU",
+    "title": "Can Kroger (NYSE:KR) Prove Its Turnaround Plan Is Working This Week?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUNhQ1VpdTZrT0ZoVnIzVUJtR1B0cEY2dmNRVWtoZHNsdTVGNjhPWmYzRl84N3pScUJOWGVwa2VwVURfV0pjbzNzSWpYWlRZOGlsckZWNEpmd0tUTkVHLTlFQVRPUjdnUGNjR2NjYWZhYmg5RkR2QXBiLUVOamUxVHhyZ3ZHSkRTR2ZzcXdKQ3N3UkE4SGV0c1VkLTRQS202LUN1WDVPVWQ4WUJk?oc=5",
+    "sourceName": "Kalkine Media",
+    "publishedAt": "2026-12-01T02:58:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:55.542Z",
+    "updateType": "earnings",
+    "relevance": 1,
+    "summary": "Kroger is set to report earnings and demonstrate progress on its turnaround plan.",
+    "angle": "Kroger's operational and financial performance is relevant to monitor for shifts in merchandising strategy, automation adoption, or category investment that could affect supplier relationships and analytics requirements.",
+    "play": "retention",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
     "id": "QmEwOXplVGd0Y0VoQj9vYz01",
     "title": "A popular variety of KIND granola sold across the US being recalled. Here's what to know",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzVDZmtPX1pTN0JILW1mOUtUdGxrNjhscWxHREI2RUNYSmdzV3VqZ0hkUm51Wi1BM0VnU0d5cm5CLUdZaElSNXJ6WmJJUVZrdFlPNWhlYVhONFdVNDNLSEkzN0sxakxwYV9PS2VaRWlabWtDQ2NxeFNBa09zeTgtcEhB?oc=5",
@@ -32,6 +293,40 @@
     "products": [
       "analytics",
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1VkRKM1dubGpWRFpCP29jPTU",
+    "title": "New York stores that take EBT have until December 1 to make their card readers chip-ready",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDFyX29kVEhQd2VnM3dJdnpPejJiWk55cGJ3elhQdWdNaDN2TmlzMlVvZFV3Tm1DRWc0c3ZPMFh3TEd2ZThzYkZ6UnBEVDNCS0V0cEMyN21QNTVPeUJVQlIzZGVPakIxWkRIckhMc1l1QXl2dmpmNjZaa0Z3ZkNSV1g5LVFQYVZYcGIxOEZEWElzZzc1OFBxbW9PX0M0U1E1UUU4RmJQd1dLVUhadHNuUmtBS095VDJ3WnljVDZB?oc=5",
+    "sourceName": "Bushwick Daily",
+    "publishedAt": "2026-11-30T23:19:29.000Z",
+    "analyzedAt": "2026-12-02T11:39:08.104Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New York EBT card readers must be chip-ready by December 1, 2026, requiring retailers to upgrade POS infrastructure for SNAP/EBT payment processing.",
+    "angle": "Retailers and CPG brands selling through convenience and grocery channels need to track SNAP-eligible volume and shopper behavior post-deadline. This creates demand for real-time visibility into payment-method mix and customer-segment analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "BLUzNSTU1TMWlXbmM_b2M9NQ",
+    "title": "Rising shipping costs could mean higher prices for consumers through 2027",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUs0NmFUQ2VBSF9VNzZBY0RJSDNTbC0yZ1Y4MjJBdFJqRFg2QkVCclREZ29hWFpDNzJCc0xTRGUwcmM5RjM5b0NIdVhJNk9fT0tTSjlHTEhaZzJ5VkpJOGcwV18yNC0zQ0Q0TkJfQ0k3Mk5Ccnc3a0ZFbGQ0RUEtdWNNZlFsQ193elVRTWxIY1VXTGY0VkZsNlpKS3RMMS1iWnc?oc=5",
+    "sourceName": "Spectrum News",
+    "publishedAt": "2026-11-30T19:49:00.000Z",
+    "analyzedAt": "2026-12-02T11:38:58.854Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Rising shipping costs are expected to persist through 2027, creating margin pressure for retailers and CPG manufacturers who must decide whether to absorb costs or pass them to consumers.",
+    "angle": "CPG and retail customers need visibility into cost drivers and demand elasticity to model pricing strategies and protect margins—a core analytics and automation use case.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

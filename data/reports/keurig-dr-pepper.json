@@ -1702,5 +1702,24 @@
         "publishedAt": "2026-11-30T20:00:02.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-02T11:38:11.210Z",
+    "source": "daily",
+    "headline": "Keurig Dr Pepper planning major business breakup—significant portfolio restructuring ahead with M&A and integration risk.",
+    "signals": [
+      {
+        "category": "Business Breakup / Portfolio Restructuring",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "Keurig Dr Pepper is making a major move toward a business breakup, signaling significant portfolio changes. This likely involves separating or divesting major business units, which creates both separation and integration complexity for data and reporting.",
+        "suggestedAction": "Contact the CFO or VP of Strategy immediately to understand the breakup timeline and structure. Confirm whether separated units will remain on the platform, require new integrations for the spun-off entities, or need data migration planning. Offer a discovery session on how to manage platform coverage and data flows across multiple independent organizations post-separation.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSDR0TTJOdndZQUdfSWRzc2dCcE1rRkJ0ZlN3RnRySFN2eU9fM0E4aEtFU21WbUliOTRnVHdWOC1HQWdMWkpRUEQwNVNXTFNLWXRTM2FpeVFGQWtDT3YtRUR4d0JVZWF1UHU3TTVmaXNKeVdfZF9ZeGZycVhmMkxVRjBYd2M2czZ6NmxCRG52elcwVGl6dTFKRXRtOW5kdjZ3d1RvWVNQR3hIV2pCSnUya1dZQktrQVFD?oc=5",
+        "publishedAt": "2026-12-01T11:27:26.000Z"
+      }
+    ]
   }
 ]

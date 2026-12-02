@@ -1146,5 +1146,24 @@
         "publishedAt": "2026-11-25T18:53:01.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-02T11:38:14.561Z",
+    "source": "daily",
+    "headline": "Target signals cost discipline amid retail pressure; no material expansion or renewal risk this period",
+    "signals": [
+      {
+        "category": "Cost containment and spending cuts",
+        "updateType": "restructuring",
+        "play": "none",
+        "score": -1,
+        "summary": "Target flagged spending cuts, signaling cost discipline in response to retail headwinds. This may constrain discretionary budget for platform expansion or new product adoption.",
+        "suggestedAction": "Schedule a check-in with the VP of Finance and Chief Strategy to understand the scope and timeline of spending cuts. Clarify whether this affects analytics and platform projects planned for 2027, and position Account Intelligence as a tool for cost optimization (e.g., pricing and demand analytics to protect margins).",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHVtNDdoS3FQd1p1SmNhMlZXclN4LVlvMm9MZGMzVnlnRGhkMGt0QVAzVXlxTzBBaXdpWG1fMmVrQTFDdHJiSGlSZXB5NnN0NENkZHR0RVBJcDkyV1ViLVpwWUxuTVRYN0hFMEZiWXVNWnczNlo5Z2hWa2lGYjhYcXhUb3dYbm9TUnhDOGV4TWxjQ0ppTEtJZUdvcDlhUmNkM0cwcHVBN3FWN1dMZUp1OTZpVFo4ek1kVUhLWjRmUzMzUXpwZ2NLSEZhOA?oc=5",
+        "publishedAt": "2026-11-28T08:00:00.000Z"
+      }
+    ]
   }
 ]

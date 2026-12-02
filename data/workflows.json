@@ -66124,5 +66124,360 @@
     },
     "doneWhen": "P&G renews current agreement and commits to Workflow Automation pilot within 60 days.",
     "generatedAt": "2026-12-01T03:38:32.934Z"
+  },
+  "a_1lfbnia": {
+    "signalId": "a_1lfbnia",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Business Breakup / Portfolio Restructuring",
+    "play": "onboard_expand",
+    "goal": "Understand KDP's post-breakup organizational structure and secure platform, analytics, and integration commitments across all resulting entities.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "CFO or VP of Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check renewal date, contract terms, and whether separating units trigger change-of-control provisions.",
+          "Review current platform footprint across KDP business units and data integrations in place.",
+          "Flag any active support issues, especially around data governance or multi-BU reporting."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Sales and Account Executive on breakup timeline and opportunity to license analytics and integrations for new independent entities.",
+          "Alert Ops/Support on potential data migration and licensing complexity post-separation.",
+          "Align with Product on reporting requirements for multi-org scenarios and data portability."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [CFO or VP of Strategy] with two asks: (1) a 30-min discovery call to map post-breakup structure and platform needs, (2) intro to finance and IT leads who will own reporting for each entity."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Run discovery session to document which entities stay on platform, which need new instances or integrations, and data migration/cutover timing.",
+          "Develop a coverage and licensing roadmap for each post-breakup organization and present options for analytics and workflow automation.",
+          "Agree on SLA for contract amendment and transition plan."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log discovery findings and expansion opportunities in CRM with clear mapping to each entity.",
+          "Monthly check-in on breakup progress and de-risk renewal and expansion by confirming platform choices for each new org.",
+          "Measure success: signed commitment from all resulting entities to use platform, analytics, or integrations post-separation."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "KDP Portfolio Changes – Platform & Reporting Roadmap",
+      "body": "Hi [CFO or VP of Strategy],\n\nWe've been following KDP's portfolio evolution and want to make sure your data and reporting infrastructure is set up for success across all resulting organizations post-breakup.\n\nWhether separated units stay on a shared platform, migrate to new instances, or need new integrations, we can help you plan the transition. We've supported similar breakups and know the complexity—data cutover, BU-level reporting, and seamless handoffs matter.\n\nCan we schedule a 30-min discovery call next week to map your post-breakup structure and confirm platform, analytics, and integration needs for each entity? We'd also love an intro to your finance and IT partners leading the transition.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 KDP business breakup signal (portfolio restructuring). Current state: core platform only. Major expansion risk and renewal risk—separated entities may need new integrations, analytics licensing, and data migration planning. CSM to run discovery with [CFO/VP Strategy] on breakup timeline and org structure. Sales + Ops + Product to align on multi-org licensing and transition complexity. Owner: CSM. Ask: Confirm discovery scheduled within 5 days.",
+    "crmTask": {
+      "title": "KDP Business Breakup – Platform & Expansion Roadmap",
+      "due": "In 5 days",
+      "notes": "Signal: Business breakup / portfolio restructuring (2026-12-01). Current: core platform only. Whitespace: integrations (acquisitions/divestitures) and analytics (category performance). Key risks: (1) separated units may not renew core platform; (2) data migration complexity; (3) loss of visibility if units depart platform. Key opportunities: (1) new analytics licenses for finance/strategy teams at each entity; (2) workflow automation for supply chain/merchandising post-separation; (3) integrations for new sourcing or retail partnerships. Next: validate renewal terms and change-of-control clauses; discover post-breakup structure with CFO; map coverage and licensing roadmap for each resulting org."
+    },
+    "doneWhen": "Discovery call completed and coverage/licensing roadmap developed for all post-breakup entities with signed commitment from at least one resulting organization to maintain or expand platform usage.",
+    "generatedAt": "2026-12-02T11:38:27.803Z"
+  },
+  "a_slf5as": {
+    "signalId": "a_slf5as",
+    "account": "Coca-Cola",
+    "signalTitle": "Refranchising of African bottler",
+    "play": "protect_renewal",
+    "goal": "Confirm the refranchising impact on Coca-Cola's direct platform footprint in Africa and secure a plan to maintain visibility and coverage through the new bottler relationship.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Africa/International Operations Lead, VP Finance/Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Pull platform usage data for the African bottler: current seats, transaction volume, data sources, and renewal status.",
+          "Check whether the divested operation runs core platform, analytics, or both; identify primary users (category, finance, supply chain).",
+          "Flag any renewal risk: confirm if the bottler's subscription(s) renew before or after the divestiture closes."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive and Sales team on whitespace opportunity (workflow automation for supply-chain alerting across bottler networks).",
+          "Brief Ops/Support: clarify whether new franchisee will be invited to the same workspace or if data flow changes.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Coca-Cola right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Email [Africa/International Operations Lead] with specific insight: acknowledge the refranchising, ask about continuity of data coverage, and propose a brief sync to plan for the transition.",
+          "Schedule a call to discuss how Coca-Cola will maintain visibility into bottler performance and supply-chain alerts under the new structure."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-21",
+        "tasks": [
+          "Co-develop a transition plan with [VP Finance/Strategy] and [Africa/International Operations Lead]: seats, data sources, and reporting continuity for the new franchisee.",
+          "Propose workflow automation as a bridge: alerting and playbooks that route supply-chain insights to Coca-Cola's supply-chain and merchandising teams regardless of bottler ownership."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the transition plan in CRM and track seats/revenue at risk; confirm the new franchisee's willingness to remain on the platform.",
+          "Measure success: seats and data volume retained or grown post-divestiture; workflow automation adoption pilot launched.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Coca-Cola's Africa transition: keeping visibility and control",
+      "body": "Hi [Africa/International Operations Lead],\n\nWe're tracking Coca-Cola's refranchising of the African bottler and want to help you stay connected. With the shift to a franchisee model, we're thinking about how you'll maintain real-time visibility into bottler performance, supply-chain alerts, and category trends—especially as the network grows.\n\nLet's sync briefly to map the transition: seats, data flow, and whether workflow automation (alerts and playbooks routed to your supply-chain team) could be a bridge to keep insights flowing seamlessly.\n\nCan we find 20 minutes next week?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Coca-Cola is refranchising its largest African bottler, shedding direct operational control. Risk: loss of platform seats and transaction volume in the region if the divested bottler exits or the new franchisee doesn't stay on. Play: validate data footprint impact, align Sales on workflow automation as an expansion opportunity to keep Coca-Cola connected to bottler insights, and develop a transition plan. CSM/Acct Mgr. leads; loop in Ops/Support for data continuity and Sales for automation upsell. Measure: seats/revenue retained + automation pilot launched.",
+    "crmTask": {
+      "title": "Coca-Cola Africa refranchising: validate platform coverage, secure transition plan",
+      "due": "In 5 days",
+      "notes": "Refranchising closes 2026-11-30. Confirm current platform footprint (seats, volume, products) for divested bottler. Assess renewal timing. If bottler exits platform, risk revenue loss; if new franchisee joins or Coca-Cola maintains visibility through automation, opportunity for expansion. Workflow automation for supply-chain alerting is strategic whitespace."
+    },
+    "doneWhen": "Transition plan agreed with [VP Finance/Strategy]: seats/data sources post-divestiture confirmed; workflow automation pilot proposal delivered.",
+    "generatedAt": "2026-12-02T11:38:27.963Z"
+  },
+  "a_iszbdt": {
+    "signalId": "a_iszbdt",
+    "account": "Walmart",
+    "signalTitle": "Store Relocation & Expansion",
+    "play": "onboard_expand",
+    "goal": "Confirm whether the Waterbury supercenter expansion drives new POS data volume, and position platform scaling and analytics suite for broader store-modernization conversations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check coverage map: confirm current POS integration footprint (store count, regions) and whether Waterbury is currently sending data.",
+          "Review renewal timeline and expansion budget; flag if store-modernization RFP is in flight.",
+          "Pull platform usage trends (data volume, team adoption) over past 6 months to establish baseline for scaling conversation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales/Expansion and Integrations team: position as platform-scaling opportunity if Waterbury drives new POS volume and signals broader store-estate modernization.",
+          "Agree on CSM lead + Sales support for breadth conversation; Integrations to scope any new connector requirements for supercenter operations (e.g., real-time inventory, labor scheduling)."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach [Director of Store Operations] with brief note: congratulate on Waterbury supercenter, ask about POS data flow and any new workflows (e.g., store-level demand, labor efficiency) the expansion may require on platform."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Co-host technical discovery: map new POS volume, store-operations team structure, and use cases (pricing, demand, automation) that would benefit from analytics suite or automation workflows.",
+          "Develop platform-scaling proposal (seats, data volume, new integrations) tied to Waterbury supercenter go-live date; include ROI tie to store productivity or inventory optimization."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log discovery findings and proposal in CRM; establish monthly check-in to track supercenter data volume and confirm expansion signals broader modernization program.",
+          "Measure: proposal accepted or technical roadmap committed by [supercenter go-live date + 30 days]."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Waterbury Supercenter Expansion – Platform & Data Opportunity",
+      "body": "Hi [Director of Store Operations],\n\nCongratulations on the Waterbury supercenter expansion. A 180,000-sq.-ft. format is a significant growth step, and we wanted to check in: will the new location add POS data volume to your platform instance, and are there new workflows—demand planning, pricing, or store-operations dashboards—the team will need on day one?\n\nWe're seeing leading retailers use moments like this to scale platform coverage and add analytics and automation to drive better store-level decisions. Happy to explore whether a similar roadmap makes sense for Waterbury.\n\nLooking forward to connecting soon.\n\nBest,  \n[Your name]"
+    },
+    "slack": "Walmart signal: Waterbury supercenter expansion (180K sq ft) may drive new POS data volume and store-modernization opportunities. CSM to validate current coverage, then co-lead technical discovery to scope platform scaling, analytics suite, and automation for store operations. Sales to support expansion breadth. Lead: CSM/Acct Mgr.; target: proposal in 7–14 days.",
+    "crmTask": {
+      "title": "Waterbury Supercenter Expansion – Platform Scaling & Analytics Opportunity",
+      "due": "In 14 days",
+      "notes": "Signal: Walmart relocating and expanding Waterbury store to 180K-sq.-ft. supercenter. Key questions: (1) Will new location add POS data volume to platform? (2) Do store operations, merchandising, or pricing teams have new use cases for analytics suite or automation workflows? Discovery to confirm whether this signals broader store-estate modernization program. Whitespace: analytics suite (pricing/demand), automation (merchant workflows). Action: Validate coverage, engage [Director of Store Operations] on POS data flow and new workflows, develop platform-scaling + analytics proposal tied to supercenter go-live."
+    },
+    "doneWhen": "Platform-scaling proposal (seats, data volume, integrations) accepted or technical roadmap committed by supercenter go-live date + 30 days.",
+    "generatedAt": "2026-12-02T11:38:28.377Z"
+  },
+  "a_18x7u73": {
+    "signalId": "a_18x7u73",
+    "account": "PepsiCo",
+    "signalTitle": "Input Cost Pressure",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite to pricing and strategy teams to help model margin impact of rising input costs across snacks and beverage portfolios.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy or Pricing Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm current platform usage: which business units (Frito-Lay, Quaker, Pepsi beverages) are on Core Platform + Workflow Automation today; audit demand alert coverage.",
+          "Check renewal date and expansion budget headroom in account; flag if pricing/strategy team has budget authority separate from procurement.",
+          "Research recent investor calls or earnings notes on input cost guidance and margin outlook—identify specific categories under pressure."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on whitespace: Analytics Suite for pricing elasticity and scenario modeling; confirm pricing lead or strategy CFO is the right entry point.",
+          "Align with Product on use case: how Analytics handles multi-category margin modeling under cost scenarios; flag any gaps for pricing automation roadmap.",
+          "Coordinate with CSM to identify an existing power user (demand planner or supply chain lead) who can advocate for analytics to strategy/pricing team."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send warm email to [VP Strategy] or [Pricing Lead] anchored on their input cost challenge and specific portfolio impact (Frito-Lay margin pressure).",
+          "Propose a brief 20-minute exploratory call with an analytics specialist to walk through a pricing elasticity model for one category (snacks or beverages) under two cost scenarios.",
+          "Include a one-page case example of how peer CPG companies modeled pricing and mix strategies during cost inflation cycles."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-facilitate discovery workshop with [Pricing Lead], [Finance], and [Demand Planner] to map current pricing process and analytics gaps (forecast bias, elasticity blind spots, scenario speed).",
+          "Scope an Analytics Suite pilot: 1-2 high-margin categories (e.g., premium snacks or beverages) with 60-day onboarding; include elasticity modeling and what-if pricing scenarios.",
+          "Draft Statement of Work with pricing team to define success: faster scenario turnaround, margin recovery target, tie to renewal expansion.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expanded scope and pilot SoW in CRM; set monthly check-ins with pricing lead to track adoption and elasticity model accuracy.",
+          "Measure: pricing scenarios modeled per month, average scenario response time, margin improvement on pilot categories at contract renewal.",
+          "Bring learnings back to Product: pricing automation gaps, elasticity data requirements, multi-category consolidation roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling pricing strategy under rising input costs—Analytics for Frito-Lay and beverages",
+      "body": "Hi [VP Strategy / Pricing Lead],\n\nWe follow input cost trends across CPG closely. With commodity and logistics pressures on snacks and beverage margins, we thought it might be timely to explore how dynamic pricing modeling could help you stress-test elasticity and margin outcomes by category.\n\nYou already use our platform for demand signals; we've built Analytics Suite to bring forecasting and pricing elasticity into the same workspace. A few peers have used it to model two or three scenarios (e.g., 5-10% cost pass-through by category) and stress margins in real time.\n\nWould a brief 20-minute call with our analytics team be useful? We can walk through how this works for a category you're focused on right now.\n\nBest,\n[Your Name]"
+    },
+    "slack": "PepsiCo facing input cost headwind that threatens snacks/beverage margins. We own platform + automation but have clear whitespace in pricing analytics and scenario modeling—a need that maps to their strategy/pricing cycle. CSM + AE to co-lead expansion play: validate unit coverage, engage [Pricing Lead], scope a 60-day pilot on 1-2 high-margin categories with elasticity modeling. If successful, positions Analytics for broader rollout and renewal lift.",
+    "crmTask": {
+      "title": "Expand Analytics Suite to pricing team for input cost and margin scenario modeling",
+      "due": "In 5 days",
+      "notes": "Signal: PepsiCo input cost pressure (2026-11-30). Whitespace: Analytics Suite for pricing elasticity and what-if scenarios across Frito-Lay and beverage portfolios. Current products: Core Platform, Workflow Automation. Pilot scope: 1-2 high-margin categories, 60-day onboarding, elasticity modeling, margin impact analysis. Success measure: pricing scenario response time, margin recovery, pipeline expansion at renewal."
+    },
+    "doneWhen": "Analytics Suite pilot scoped and SOW signed with pricing/strategy team; first elasticity model for one category delivered within 60 days.",
+    "generatedAt": "2026-12-02T11:38:30.628Z"
+  },
+  "a_svl1dm": {
+    "signalId": "a_svl1dm",
+    "account": "Target",
+    "signalTitle": "Cost containment and spending cuts",
+    "play": "protect_renewal",
+    "goal": "Confirm that platform and analytics contracts remain secure, and position Account Intelligence as a margin-protection tool that can help Target weather cost pressures.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP of Finance / Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm contract renewal dates and payment terms for platform and analytics; flag any renegotiation risks.",
+          "Review Target's 2027 roadmap: check status of planned analytics expansions (pricing, demand forecasting) and their budget lock-in.",
+          "Internal alignment call: brief Account Executive and Finance stakeholder on spending-cut signals and risk posture."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Align with Account Executive on message: position Account Intelligence as a cost-mitigation tool (e.g., pricing analytics to protect margin, demand forecasting to reduce waste).",
+          "Confirm who leads the customer outreach (CSM/Acct Mgr.) and what escalation support is needed if renewal risk surfaces.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Target right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach out to [VP of Finance] with a brief check-in: acknowledge retail headwinds, ask about planning priorities for 2027, and offer a conversation about how our analytics drive margin improvement."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5–14",
+        "tasks": [
+          "Schedule call with [VP of Finance] and [Chief Strategy Officer]: present ROI case study on pricing and demand analytics (margin recovery, SKU optimization, waste reduction).",
+          "Confirm renewal timeline, budget envelope, and any reprioritization of platform/analytics initiatives for 2027.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal risk assessment and customer sentiment in CRM; schedule quarterly check-ins through 2027 contract renewal.",
+          "Track any changes to Target's analytics roadmap or budget allocation; escalate early if renewal risk increases.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in: how Account Intelligence supports cost discipline in 2027",
+      "body": "Hi [VP of Finance],\n\nWe've been thinking about the cost environment you're navigating. We know retail is tight right now, and discipline matters.\n\nOur analytics—especially pricing and demand forecasting—help customers like you protect margin and reduce waste without cutting into operations. Many of our retail customers use these insights to identify SKU and promotion optimization opportunities worth 1–2% incremental margin.\n\nWould it be helpful to grab 15 minutes in the next week to talk about how we're supporting your 2027 planning? No strings attached—just want to make sure we're aligned on priorities.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 Target has signaled cost containment and spending cuts (retail headwinds). Platform and analytics are core to their merchandising strategy, but expansion risk and renewal risk are both elevated. CSM/Acct Mgr. leading outreach to [VP of Finance] and [Chief Strategy Officer] to validate renewal security and reposition analytics as margin-protection tool. Need Account Executive support on ROI narrative; check renewal dates immediately.",
+    "crmTask": {
+      "title": "Target: Cost containment check-in – validate renewal & 2027 analytics roadmap",
+      "due": "In 3 days",
+      "notes": "Signal: Target flagged spending cuts and cost discipline (Nov 28). Current products: platform, analytics. Whitespace: automation, integrations. Risk: discretionary budget for expansion may be constrained. Play: reach out to Finance and Strategy with margin-protection narrative (pricing, demand analytics, waste reduction). Goal: confirm renewal security, understand 2027 budget envelope, and position analytics as ROI-driven cost lever. Escalate to CSM/Acct Mgr. if renewal risk surfaces."
+    },
+    "doneWhen": "Call scheduled with [VP of Finance] and [Chief Strategy Officer]; renewal contract dates and 2027 analytics budget status confirmed in CRM.",
+    "generatedAt": "2026-12-02T11:38:40.721Z"
   }
 }

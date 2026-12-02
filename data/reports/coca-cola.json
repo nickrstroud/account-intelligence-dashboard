@@ -1620,5 +1620,24 @@
         "publishedAt": "2026-11-27T12:53:44.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-02T11:38:11.581Z",
+    "source": "daily",
+    "headline": "Strong stock performance and dividend yields offset strategic refranchising of African bottler; mixed signals on expansion vs. portfolio consolidation",
+    "signals": [
+      {
+        "category": "Refranchising of African bottler",
+        "updateType": "ma",
+        "play": "retention",
+        "score": -1,
+        "summary": "Coca-Cola is shedding its majority stake in its largest African bottler as part of an ongoing refranchising push. This represents a loss of direct operational control and data coverage over a material African operation, potentially reducing platform seats and data volume in that region.",
+        "suggestedAction": "Confirm with the Africa/International team lead whether this refranchising will affect Coca-Cola's direct data footprint on the platform (seats, transaction volume, bottler-network coverage). If the divested bottler was running core platform or analytics, discuss whether they'll maintain visibility through the new franchisee or whether this represents a net loss of coverage.",
+        "sourceName": "The Business Journals",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEFWZ3lfRm5YMDJaVGpEbnFDWk1ITFVaRmRDY1hzbDdSdG1KcUZ5SHRGdFJLRldXNG1hdF90QWxUc1pNaEZoQkpNSmNVMHZQa0drcHE1WHlsaUhRXzAzNzg2Z2pFMVNyUWRoenM2RkpTbVF5MU5wV2hISXFReC1YUlBOaFIwR0dlQ2lUUE9KZlctdG1FM0dPcENIcnFCekNvQlBxOHF3?oc=5",
+        "publishedAt": "2026-11-30T19:04:00.000Z"
+      }
+    ]
   }
 ]

@@ -1335,5 +1335,24 @@
         "publishedAt": "2026-11-24T05:06:22.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-02T11:38:12.223Z",
+    "source": "daily",
+    "headline": "Walmart expanding physical footprint with Waterbury supercenter relocation; promotional activity in seasonal peak",
+    "signals": [
+      {
+        "category": "Store Relocation & Expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart is relocating and expanding a Waterbury store to a new 180,000-sq.-ft. supercenter, indicating growth in physical footprint and potential increase in POS data volume and store-level operations on the platform.",
+        "suggestedAction": "Confirm whether the relocated supercenter will drive incremental POS coverage or data volume on the platform, and assess if this expansion signals a broader modernization program across their store estate that could warrant platform scaling conversations.",
+        "sourceName": "Hartford Business Journal",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTItOGJNMFlyUjFDdXJYdFBWMnVlOHVsSG15dlJHOFVsSnpxVGoxLTM2dE9pczl6Q01weXk4bUtzb0tnQ2Z3QlRudFNaSXg4ZTAyb3VyWmsyTkhxV1BSckVQT0FwZDQ5VUhYaEgySzFEV0RIUXFrbFpwRlM3TTJHVW1iWXZwN09BNTVCMXN6THk3YmxqUmVQQUF1a2ZYUU0xSE0ycFNIdXhnd2lU?oc=5",
+        "publishedAt": "2026-11-30T17:00:47.000Z"
+      }
+    ]
   }
 ]

@@ -1975,5 +1975,24 @@
         "publishedAt": "2026-11-24T22:15:30.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-02T11:38:10.853Z",
+    "source": "daily",
+    "headline": "PepsiCo facing input-cost headwinds and stakeholder pressure; pricing and margin analytics present expansion opportunity",
+    "signals": [
+      {
+        "category": "Input Cost Pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo facing rising input costs that could pressure margins across snacks and beverage portfolios. Timing aligns with need for dynamic pricing and demand elasticity analysis.",
+        "suggestedAction": "Reach out to VP of Strategy or pricing lead to discuss how Analytics Suite can help model pricing scenarios and category margin impact under rising input costs—especially valuable for Frito-Lay and beverage lines.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcW9JeXBQaUN2V1NKRFRJbTA3WHdMZjZzMFg1NUxmZjJUY0pmVUgyS24xdi04S0VoeTJBS01kLWxJX0hnLW9JQjJBREJLeG9rQ0gtcEFGcWVURzFVdktKTUFSbEhTLU11R3NKRk5tb21wNFQtZGtlQ0R5MEN5TWN6NlJub2QtZHlrY2ppaHBaZTJybFlHMmFUeVphWmUzQQ?oc=5",
+        "publishedAt": "2026-11-30T13:42:21.000Z"
+      }
+    ]
   }
 ]

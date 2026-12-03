@@ -1,5 +1,235 @@
 [
   {
+    "id": "QtZGVsaXZlcnkvODc2MDU1Lw",
+    "title": "How Walmart is taking a bigger bite out of consumers’ meal spending",
+    "link": "https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-03T15:01:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:15.007Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart is expanding its share of consumer meal spending through restaurant delivery and other services, capturing 3-4 meals per week per shopper with plans to grow that wallet share.",
+    "angle": "Walmart's expansion into meal and restaurant services creates new data and fulfillment complexity. This growth in business unit coverage and meal-occasion data is a core platform and analytics expansion opportunity.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "waERURzVrTkUxWmN3P29jPTU",
+    "title": "Obvi files for bankruptcy, blaming GLP-1 drugs and retail expansion for decreased sales",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmRndHVFY3dnMDVFNTc4Q3BZUXhpbEJoOVhqaHJqNGkxc0FBQUpxUEE4akF1LW9tTFk1Tk94V1VqZTVEM0VJRXlnRmdNVE5jSTlhTjhSTVc4SmZRTDZPNURFbm5yNTc3ZVZTSHBxc1FETk1CSi1qQXg4OW1tR093UlprN0hDTG5kNE1Zcw?oc=5",
+    "sourceName": "Nutraceutical Business Review",
+    "publishedAt": "2026-12-03T14:23:21.000Z",
+    "analyzedAt": "2026-12-03T15:43:21.796Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Obvi files for bankruptcy, citing GLP-1 drug competition and retail expansion challenges as key headwinds to sales.",
+    "angle": "GLP-1 impact on nutritional product category and consumer demand shift; signals category disruption that customers need to monitor and adapt to—relevant for analytics and market-share tracking.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VXBhUmpGblpIQkxTUT9vYz01",
+    "title": "Retailers turn to TikTok Shop for customer acquisition and sales",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX08xNjg5T0hrTFZrQk1xSGhjeVRmZ2l5UGszZmdxbms4d3cwTzVUVDhHYTlPSUdjaFc2Q0xhSzh0dUNkV3V3enVuRUNaODZmNUwweWxnLTdrVEFrT0luQmx1ZUtEN28xYlI0V3l0SDN0a0VjdWI4Z0pDcTBsWWMtVjdPdGtSNUpaRjFnZHBLSQ?oc=5",
+    "sourceName": "Marketing Tech News",
+    "publishedAt": "2026-12-03T10:14:03.000Z",
+    "analyzedAt": "2026-12-03T15:43:21.796Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Retailers are turning to TikTok Shop for customer acquisition and sales growth.",
+    "angle": "Retail media and e-commerce channel expansion signals need to integrate new sales data sources; opportunity to discuss data integration capabilities for emerging retail channels.",
+    "play": "integrations",
+    "products": [
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "YmVsaW5nLXJlZ3VsYXRpb25z",
+    "title": "Uniform Compliance Date for Food Labeling Regulations",
+    "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+    "sourceName": "Federal Register (Rule)",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:36.899Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FDA establishes January 1, 2030, as the uniform compliance date for new food labeling regulations published between January 1, 2027, and December 31, 2028. This standardized deadline aims to minimize economic disruption from labeling changes across the industry.",
+    "angle": "CPG manufacturers and retailers need to track, coordinate, and execute labeling changes across product portfolios and supply chains. This is a conversation starter about workflow automation and analytics to manage compliance timelines and impact assessment.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RV2xjMFNtUktkWEpxP29jPTU",
+    "title": "The Average Monthly SNAP Benefit Has Decreased Since H.R. 1",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZldDZjlELXI1Vm9qaTZ3TlVKbU56UTZ3MVdTb0dBMUdqQ2VxQUhSeXBiOUlUVW91MDEyX1U5dmhmT2ppM2p3ODRJQVdITVFmLUZxc3NoVXFnVVlHdmJCTjB6VFFKbUYyZDZKZ01henZfM1NzNFNNazZGckVkclFQWlc0SmRKdXJq?oc=5",
+    "sourceName": "Food Research & Action Center (FRAC)",
+    "publishedAt": "2026-12-02T16:21:40.000Z",
+    "analyzedAt": "2026-12-03T15:43:34.370Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Average monthly SNAP benefits have decreased following H.R. 1. SNAP represents a significant portion of sales for grocers and CPG manufacturers serving lower-income shoppers.",
+    "angle": "Declining SNAP benefits will reduce purchasing power for a key consumer segment, affecting demand forecasting, pricing strategy, and category mix. Analytics and demand-planning tools become critical to model revenue impact and adjust promotions and inventory.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "N5LW9waW9pZHMvODc1OTMzLw",
+    "title": "Number Sense: Opioid liabilities inflict financial pain on grocers",
+    "link": "https://www.grocerydive.com/news/number-sense-supermarkets-grocery-pharmacy-opioids/875933/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-02T16:11:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:15.007Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "Major U.S. grocers including Kroger are facing billions in opioid litigation costs related to their role in dispensing prescription medications.",
+    "angle": "Opioid liabilities are a material financial headwind for Kroger and other grocers, creating urgency around cost control and margin optimization—a core analytics and automation use case.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "Sk1SMjVIVGtSWGNIYz9vYz01",
+    "title": "SNAP's new purchase limits change checkout for shoppers and stores in 18 states",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenNnTnhUYkhBcWxvMDNWRTQwTDgwaTRBZDlrQ2FXR194ZjlzY05hNFpjWHl0dWg3cGI4R2RCR1I5Tk5Cd285ZV91ajZINm4wRVhRWDR3MFFid2xfMzVfY3VGRXQxaXZvYmtCT2REcnN0YUNkOUxGQWFVbldCb2ZtQndCRmRjVmR0VHJLeTJMR25HTkRXcHc?oc=5",
+    "sourceName": "qz.com",
+    "publishedAt": "2026-12-02T16:07:51.000Z",
+    "analyzedAt": "2026-12-03T15:43:34.370Z",
+    "updateType": "regulatory",
+    "relevance": 3,
+    "summary": "SNAP purchase restrictions limiting candy and sugary drinks are now in effect in 18 states, with ongoing legal challenges. These restrictions reshape which products shoppers can purchase using benefits.",
+    "angle": "SNAP purchase restrictions directly reduce addressable market for certain categories (beverages, confectionery) and shift demand to restricted items. Retailers and CPG manufacturers need to model category-level impact, replan merchandising, and forecast revenue loss—a live, multi-state event requiring urgent analytics and cross-team coordination.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pb24tbW90aW9uLzg3NjA1Mi8",
+    "title": "USDA facing injunction over SNAP restriction waivers",
+    "link": "https://www.grocerydive.com/news/usda-state-waivers-snap-restrictions-injunction-motion/876052/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-02T16:07:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:15.007Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Legal challenges are mounting to prevent USDA from allowing states to restrict certain foods from SNAP eligibility, creating uncertainty around benefit program scope.",
+    "angle": "SNAP eligibility changes directly affect basket composition and volume at CPG and retail customers. This regulatory uncertainty requires close monitoring of consumer demand and category mix shifts.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "mdWVsLWNvc3RzLzg3NTg3OC8",
+    "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+    "link": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-02T15:48:04.000Z",
+    "analyzedAt": "2026-12-03T15:43:15.007Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Dollar Tree is struggling with higher trucking and fuel costs amid driver shortages and volatile contract rates, impacting transport expense management.",
+    "angle": "Tight trucking markets and volatile fuel costs are squeezing logistics margins across retail. Supply-chain automation and cost-tracking analytics help retailers identify and act on these pressures in real time.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "scy1jZWxzaXVzLzg3NjA4My8",
+    "title": "Conagra overhauls business structure to boost growth",
+    "link": "https://www.fooddive.com/news/Conagra-restructuring-snacking-frozen-growth-general-mills-celsius/876083/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-02T15:00:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:21.796Z",
+    "updateType": "restructuring",
+    "relevance": 2,
+    "summary": "Conagra is restructuring its business into three segments after CEO John Brase promised bold decisions to improve company performance.",
+    "angle": "Restructuring signals potential changes to data needs, business unit coverage, and analytics priorities; proactive outreach to understand new segment strategy and platform expansion opportunity.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "XNWxiVFZVWTBaaFRBP29jPTU",
+    "title": "Reloop reports 88% average DRS return rate in Europe",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlctekZ3NUtpTktqWU0zQlB6TGt1bktackFFblItVExOWVkwMVZCODM4WXV6QlItU1RzYVNCNTFDbDhaWHdRNDRSanRRcWYyc05PTHpqcUo4Rm1ubm5JV1FLNk9FQkRIdHdPM1g2bTZnTnZFQ09aM2tQaFV0eFJtSXlpaW5lbTVUY0ZhTA?oc=5",
+    "sourceName": "Packaging Europe",
+    "publishedAt": "2026-12-02T14:54:05.000Z",
+    "analyzedAt": "2026-12-03T15:43:26.841Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Reloop reports 88% average deposit-return-scheme (DRS) return rate across European markets, signaling strong consumer engagement with circular-economy packaging initiatives.",
+    "angle": "DRS and sustainability regulations in Europe are reshaping packaging and logistics; CPG suppliers need data on compliance, consumer behavior, and regional variation to inform product and supply strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ItdHJ1Y2stbWkvODc2MTMzLw",
+    "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
+    "link": "https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-02T14:48:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:15.007Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "U.S. trucking congestion cost the industry $128B in 2024 despite fewer truck miles, representing 1.24 billion lost productivity hours.",
+    "angle": "Systemic trucking inefficiencies create ongoing cost pressures for CPG and retail supply chains. This macro headwind underscores the need for better supply-chain visibility and automation to optimize routes and schedules.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MDVwYTFCV2JITnlVUT9vYz01",
+    "title": "Walmart's Advertising Business Booms: Can It Sustain the Momentum?",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNnZZTGNsRXZYd1J2aGFxV1hqcDJUazR3UXYxQVlQVFZ4T1VKejBXSzR6ekUtMUlnc2N3MmxyUVhXMUF4eDJiNFBsOGxMRW1vRHVwYUhuMUVNTEpCTDhhVlE2NWRIYm1oSnRWeWNsbFBzb2RRdkN6bDhvY0lRcXFlUUV2cXp0bS1QWFh1YWpHNXEtaF9pcFFKTklHcXNrOGRhYy1faXFIWGhWalhNUUtTeGZoX05pa1BWbHNyUQ?oc=5",
+    "sourceName": "TradingView",
+    "publishedAt": "2026-12-02T13:25:00.000Z",
+    "analyzedAt": "2026-12-03T15:43:34.370Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Walmart's advertising business is growing rapidly, raising questions about sustainability. Retail media is now a material growth driver for large retailers.",
+    "angle": "Walmart and other retailers are investing heavily in retail media and AI-driven ad networks. CPG manufacturers need better analytics and insights into media performance, attribution, and ROI to compete effectively for shelf space and shopper engagement.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "OWVFUSnhWbXhEZDBFP29jPTU",
     "title": "HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckhkaDRvR3JEZFhPTjNUVWRlRW1jRkdZZURVWVFBM0lpZmVhZWtXem56WHlXeC12VmhkZVdOWWtSdFk1V3JXVUFoNjh5NjJkRUUxaXlVN1Y0d0VPc0I3aEtNOUVxODhZcl9oWHNzQkxTamZueFdSUkFOYy1IMnhQcWE5OXFNZUk4WDNtRlRHd2tuODBWbm9iMHVZY094aDNPNy1mX0NVS196REZhc0M4ZDlFWFpDNnNYQTJxVmxDd0E?oc=5",
@@ -80,6 +310,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "poc1Ixa3dVblpCVVE_b2M9NQ",
+    "title": "Popular Granola Recalled After Customer Suffers Allergic Reaction",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcklpakt1TE9TUURtMVZ1aURpbW01TlpsNGRSdDBTUU8tZzUtNUZ6eW8tYTFNLWU3c0NYR3d6dDEtWVpvUnlKZDBRcERZTmVPbkR0RkNCdHh5akZVMzQ3TnltalFZLThVNXJKT3hXREJmQXhrS2pScjhROHlFbnVoMC1tV2MtLThoejhsR1kwUnZBUQ?oc=5",
+    "sourceName": "DailyVoice.com",
+    "publishedAt": "2026-12-01T18:49:50.000Z",
+    "analyzedAt": "2026-12-03T15:43:34.370Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "A granola product was recalled following a customer allergic reaction. Food recalls are routine operational events for CPG manufacturers and retailers.",
+    "angle": "Recalls require rapid cross-functional coordination—supply chain, quality, and customer communication teams need aligned visibility. Account Intelligence's automation and platform can help orchestrate recall workflows and track impact across distribution networks.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
     ],
     "mentionedAccounts": []
   },
@@ -189,6 +437,40 @@
     "mentionedAccounts": []
   },
   {
+    "id": "Tk1uTjVVMGxyZFVGST9vYz01",
+    "title": "Coffee prices remain high as shoppers turn to store brands",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUxOcld3SVg0UzZvVnNHYjhLeHAyaERMNnpFMmpoZ2c4Mkt2LW1DQjFRbVNRd1owamVYbHlpdW5GUjFpTUpGVFBoT21pQjR5QVBQLVdaRFpyWGRXMWcxQ1VtYTBGQk9MNWpSUVlIbXdJRFVCSEgtZUt3NWQwWVp4WklIa2hQZURuQm9NMnN5U0lrdUFI?oc=5",
+    "sourceName": "KTVQ",
+    "publishedAt": "2026-12-01T14:27:17.000Z",
+    "analyzedAt": "2026-12-03T15:43:21.796Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Coffee prices remain elevated as shoppers increasingly shift to store brands.",
+    "angle": "Price sensitivity and private-label share shift in coffee category; relevant for customers tracking pricing dynamics and retailer margin compression.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0aXZlLW1vbnRoLzg3NjAzMS8",
+    "title": "PMI expands in November for 11th consecutive month",
+    "link": "https://www.supplychaindive.com/news/pmi-expands-in-november-for-11th-consecutive-month/876031/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T13:56:18.000Z",
+    "analyzedAt": "2026-12-03T15:43:21.796Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Manufacturing PMI expanded for 11th consecutive month; inflation rate of price increases has slowed from September.",
+    "angle": "Useful context on inflation trends for CPG and retail cost discussions; may ease near-term pricing pressure but signals continued margin sensitivity.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "d3MtcHJvbWlzZS84NzU5MDIv",
     "title": "Tyson takes steps to boost beef supply as production reset shows promise",
     "link": "https://www.supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
@@ -237,6 +519,24 @@
     "products": [
       "analytics",
       "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VdHhja1J2YzNWa09RP29jPTU",
+    "title": "‘Can retailers afford to risk relying on supply chains so exposed to geopolitical shock?’",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc09nQVo4cHhPQy1QMXQyNll0TEh0ZWwzakM0d2d5WUhOa3h4bFVBQ0g2MW15d2ljUDlQY1pyQ2J3S2N0bTJyQndIQTkzRXc4Y05DbVNTb0ZxdGZHc2RwcmZNbWVHTlVENlNsUFBXN2FaQUxJQUlLT2FIay1YVUg4eE9ONEJDOE9VSFVjSFlhb0JxeDJVa1c0QlBOY0NheDFDQkpvdmQtMWJfWi1GbGYwckpIM2gzamt5SHhDWVBvU084Z0xTN0Z5blBicUtxckRvc3VkOQ?oc=5",
+    "sourceName": "Retail Week",
+    "publishedAt": "2026-12-01T07:54:24.000Z",
+    "analyzedAt": "2026-12-03T15:43:26.841Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Retail Week coverage highlights geopolitical shocks as a persistent supply-chain risk for retailers. The article questions whether retailers can afford exposure to such disruptions.",
+    "angle": "Retailers and CPG companies need visibility and alerting on supply-chain resilience; this is a key driver for workflow automation and cross-functional collaboration on contingency planning.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
     ],
     "mentionedAccounts": []
   },
@@ -412,6 +712,24 @@
     "angle": "SNAP regulation changes directly reshape demand for certain product categories and affect pricing and promotional strategy. CPG and retail customers need to model demand shifts, adjust category plans, and analyze margin impact by region.",
     "play": "analytics",
     "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "UmFlVk5FZFdNeFNtbz9vYz01",
+    "title": "Democrats Have a Chance to End Trump’s Tariffs",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtbl9xRC1OTGVuVHBEdTdYaERpZDFIcVI2dlZRMDBYeHJXN3RmTnZuQ3kwVXg2OWNhRlFGb0doQ29kNElSSjczVlZodm5WMTA5QjMxQVRPU0NYYVV2elFnMnBEMjdvOHZLbGN0QlBCZzR1SWRaeVNEdWMxSmo?oc=5",
+    "sourceName": "Cato Institute",
+    "publishedAt": "2026-11-30T13:58:57.000Z",
+    "analyzedAt": "2026-12-03T15:43:26.841Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Democrats are positioning to challenge Trump's tariff policies. This signals potential policy shifts that could affect tariff exposure for CPG and retail supply chains.",
+    "angle": "Tariff uncertainty creates urgency for customers to model cost scenarios and automate tariff-impact tracking across supply chains and pricing strategies.",
+    "play": "automation",
+    "products": [
+      "automation",
       "analytics"
     ],
     "mentionedAccounts": []

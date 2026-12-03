@@ -1721,5 +1721,24 @@
         "publishedAt": "2026-12-01T11:27:26.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-03T15:42:14.403Z",
+    "source": "daily",
+    "headline": "Board appointments at KDP signal potential strategic shifts; monitor for portfolio or M&A activity that could drive platform expansion",
+    "signals": [
+      {
+        "category": "Board Composition Change",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "New board appointments at Keurig Dr Pepper suggest potential strategic direction changes. Board-level changes often precede portfolio decisions, divestitures, or acquisitions in beverage companies.",
+        "suggestedAction": "Schedule a brief check-in with the KDP platform sponsor to understand context around board changes and any anticipated strategic announcements. Use this as a re-introduction opportunity if there's a new board member with data/analytics or operations oversight; stay ahead of portfolio announcements.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSVBqSVJwSFpxUldUcHZXX3NDbTFReFBXRHNKZWxSYndsV2VRT3RyWFhmelVlYlNuQ1B3aktxRWlONk0wWWNUZG1nQVFPa01kbUM1WGE4bEhUMXlLUjBRLURjdUZjVzlFai1PVHlRcVJINjkzMHRmY1lpOEdsQ1czR21oajFYbXpsakN4QTlnYmJRaXBjVlBydWdhaHg4dTQ?oc=5",
+        "publishedAt": "2026-12-02T02:14:00.000Z"
+      }
+    ]
   }
 ]

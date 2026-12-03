@@ -1994,5 +1994,35 @@
         "publishedAt": "2026-11-30T13:42:21.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-03T15:42:16.306Z",
+    "source": "daily",
+    "headline": "PepsiCo faces competitive share loss to Coca-Cola in key channels; leadership departure to Microsoft signals potential strategic review",
+    "signals": [
+      {
+        "category": "Competitive loss - Regal Theaters deal",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Coca-Cola won Regal Theaters partnership, displacing PepsiCo from a major cinema channel. Signals broader competitive pressure in on-premise/channel distribution.",
+        "suggestedAction": "Contact PepsiCo's VP of Commercial Strategy or Channel Marketing to discuss how Analytics Suite pricing and market-share tools can help them defend and win back share in cinema, food service, and other on-premise channels. Frame around competitive intelligence on Coca-Cola's positioning.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlVJTm16LS0zMFVNaWFPQW1wU3phazJCM1AtSmloa24xVjlRUDhmd0pPLTVnN3FEZWU2SkM5QVJjcmlWSTA4bzRzWG9QY3RPNXgyMDFfWVRudUtHQVN1bG4ybHo1dGdqMDZTa3BVYURrdEczUXNmS2w3YUNvU3I1SFI4cVJTUzhDQU8tVENRY01ENVBVdlUtR05mV3AwNElIQU1GbEt5M2tkYklaTHNZUmZOVGhvXzUyLWc?oc=5",
+        "publishedAt": "2026-12-02T18:01:31.000Z"
+      },
+      {
+        "category": "Leadership departure - Chris Manzini to Microsoft",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": -1,
+        "summary": "Chris Manzini, a PepsiCo executive, has been named Chief Communications Officer at Microsoft. Loss of a senior leader may indicate management transitions and warrant stakeholder check-in.",
+        "suggestedAction": "Reach out to your primary PepsiCo contact to understand any organizational changes resulting from Manzini's departure, and confirm continuity of platform usage and automation workflows across affected teams.",
+        "sourceName": "GeekWire",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3FSTGNOdjRfajBmUjBIa1NJYTBmY3ZyNkhrUXkzVm80RnNDVEZ3X2JfTl9BcmFKVEdIUVRIbnRNVjhWUFVldDRFS1N5bFc2RjNBRGRFVjhnVHhZdFZVRFpSU1VpTU9RUkdWTnBqbWtRZjhkendWRWhjSy1qaTZZZlNYNll6bmFNcFQwdTBlVjFnZEZxWlhiQWZoMUNHQVdhU1daRWxneF8?oc=5",
+        "publishedAt": "2026-12-02T18:39:04.000Z"
+      }
+    ]
   }
 ]

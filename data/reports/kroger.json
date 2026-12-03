@@ -1901,5 +1901,46 @@
         "publishedAt": "2026-11-26T15:51:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-03T15:42:23.582Z",
+    "source": "daily",
+    "headline": "Kroger faces margin pressure and cost reductions amid weak comp sales; selective store closures and office consolidation signal restructuring",
+    "signals": [
+      {
+        "category": "Comparable sales miss and cost pressures",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger's comparable sales disappointed as cash-strapped shoppers trade down, with the company trimming sales expectations. This pricing and demand pressure in their core category creates urgency around margin defense and promotional optimization.",
+        "suggestedAction": "Reach out to the VP of Pricing or Chief Merchant to discuss how Analytics Suite can help model trade-down elasticity and optimize private-label penetration in response to consumer behavior shifts. Frame as support for their margin-protection strategy during this period.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFVabFcwVHcyRkdnMWRaVUo0SVJJUU1LX1VOT0JZSjBWZXpnVHZFSmJuS2I3WExOZzBaOElNNWZZSlphXzloUDBFamstUGJQZF96c1MwN1N0bno4b1l3REt1b1BoUTdxaUZnaXlzSkQzUzhjMUNOSWVrLXFlMllKTkpKTVdpcVR2aW83VHBGZ29DY1VCMlI5aGpUTFNDM3FYYzY0R2tsRTlaSkdZcl9wTVdqT2dqLVRJa19ibmdPa3VZZw?oc=5",
+        "publishedAt": "2026-12-03T12:49:26.000Z"
+      },
+      {
+        "category": "Store closures and office consolidation",
+        "updateType": "restructuring",
+        "play": "platform",
+        "score": -1,
+        "summary": "Kroger is closing stores (West Memphis location confirmed) and consolidating regional offices (Fred Meyer Portland facilities), indicating headcount and footprint reduction tied to cost management.",
+        "suggestedAction": "Confirm with the Platform lead whether these closures will be reflected in deactivated locations and reduced user seats, and ensure any retired banners or regions are properly offboarded to maintain data integrity. Assess impact on annual contract value.",
+        "sourceName": "Willamette Week",
+        "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1d5bFhscnRCczVKb2ZkX016MTZFeEdGVVRDWkhNZDlSSERmTGxJVTNUSC1nakpkdEhSRDJKMWNYWWo1VHBScUFpanFpSERTMm5BRUdoeThnSnhKa3piUnZwclpoN3RmRGIzUmQ1Tkp2LUJ5SVB2Wm5CR25PSHZ6TmFpOFhyNzlRU21DZ29XaUlGRkpDbHUwS29EZ2xtQQ?oc=5",
+        "publishedAt": "2026-12-02T13:30:00.000Z"
+      },
+      {
+        "category": "Kroger Marketplace expansion",
+        "updateType": "expansion",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Kroger Marketplace launching in Fort Worth (Dec. 11) signals continued growth in their retail-media and third-party fulfillment business, a new data channel with distinct vendor and customer feeds.",
+        "suggestedAction": "Ask the Marketplace or Digital Strategy lead whether the Fort Worth launch (and broader rollout) will require new data connectors to manage vendor inventory, pricing, and fulfillment data. Propose a Data Integrations engagement to unify Marketplace metrics into the core platform.",
+        "sourceName": "The Shelby Report",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVZZTktESkJpem84WE50NXotdnZjNnVsa1JQdGhYWU16NVl4YzM5UTFfcS1nU0tKSzhZLUY3eEtlN2tXdzAxd3hCSXpIRU5GWXByODU4NEhnb2JhYzNDOUtYcE00dV8zOVV5cTRsWmFOZVBGazRLTGNkUk1TSnY4OTZhUUtWak95T2VsMElzTVhEa3ZWT2I2UERoeXk1S1RIOFY4eWdB?oc=5",
+        "publishedAt": "2026-11-30T20:20:10.000Z"
+      }
+    ]
   }
 ]

@@ -1354,5 +1354,24 @@
         "publishedAt": "2026-11-30T17:00:47.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-03T15:42:17.299Z",
+    "source": "daily",
+    "headline": "Flipkart leadership transition; routine store incidents not material to vendor relationship",
+    "signals": [
+      {
+        "category": "Flipkart CEO appointment",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "Walmart's Flipkart subsidiary appointed a former BlackRock executive as new CEO. Leadership change at subsidiary level; no direct impact on Walmart's US operations or Account Intelligence contract.",
+        "suggestedAction": "Monitor whether new Flipkart CEO signals data/analytics strategy changes for the Indian e-commerce unit; flag if Flipkart becomes a growth vector for platform/integrations expansion in that region.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
+        "publishedAt": "2026-12-03T04:53:00.000Z"
+      }
+    ]
   }
 ]

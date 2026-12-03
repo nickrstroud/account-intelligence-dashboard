@@ -66479,5 +66479,713 @@
     },
     "doneWhen": "Call scheduled with [VP of Finance] and [Chief Strategy Officer]; renewal contract dates and 2027 analytics budget status confirmed in CRM.",
     "generatedAt": "2026-12-02T11:38:40.721Z"
+  },
+  "a_1bs1yb3": {
+    "signalId": "a_1bs1yb3",
+    "account": "PepsiCo",
+    "signalTitle": "Leadership departure - Chris Manzini to Microsoft",
+    "play": "protect_renewal",
+    "goal": "Confirm platform and automation continuity after leadership transition and identify new stakeholders in demand and supply planning.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Demand & Supply Planning",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check CRM and renewal timeline for PepsiCo; map Chris Manzini's title and known connections to our platform and automation workflows.",
+          "Scan for any recent tickets, escalations, or changes in usage patterns on our platform in the past 60 days.",
+          "List all active users and teams (demand, supply chain, finance) dependent on our automation alerts and playbooks."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and CSM manager on leadership change; align on whether Manzini was a champion or blocker for Account Intelligence adoption.",
+          "Flag renewal date and budget-cycle risk if Chris Manzini held budget authority for our platform and automation contracts.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Reach out to [VP Demand & Supply Planning] with a warm check-in: acknowledge the leadership news, confirm platform/automation stability, and offer a brief sync to map any new stakeholders."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Conduct stakeholder sync to introduce ourselves to any new decision-makers or operations leads now responsible for our platform and automation.",
+          "Demo or reintroduce our workflow automation ROI (demand and supply alerts, decision routing) to new stakeholders unfamiliar with the tool.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log stakeholder names, titles, and engagement level in CRM; set a 90-day check-in to ensure adoption and smooth renewal.",
+          "Track usage metrics for platform and automation workflows; flag any drop-off as early warning signal.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in on PepsiCo's demand and supply workflows",
+      "body": "Hi [VP Demand & Supply Planning],\n\nWe were pleased to see PepsiCo's leadership evolution. As you manage through transitions in your organization, we wanted to check in and make sure our platform and automation workflows are running smoothly for your demand and supply teams.\n\nAre you and your team getting the value you need from the alerts and playbooks today? We're here to support any shifts in process or new stakeholders who should be looped in.\n\nHappy to hop on a quick call or send over any documentation. Let us know what works best.\n\nBest,  \n[CSM Name]"
+    },
+    "slack": "Chris Manzini (PepsiCo exec) moving to Microsoft as CCO. Potential leadership reshuffle at PepsiCo warrants stakeholder check-in to confirm platform and automation continuity. CSM to reach out to [VP Demand & Supply Planning] within 48h and map new stakeholders. Flag if Manzini held budget authority for our contract—renewal risk. AE should monitor for any churn signals.",
+    "crmTask": {
+      "title": "Leadership transition: Confirm platform and automation continuity post-Manzini",
+      "due": "In 3 days",
+      "notes": "Chris Manzini, PepsiCo executive, appointed Chief Communications Officer at Microsoft (2026-12-02). Conduct stakeholder check-in to: (1) confirm platform and automation workflows are stable, (2) identify any organizational changes in demand/supply planning teams, (3) map new decision-makers or budget holders. Update stakeholder map in CRM. Monitor usage metrics for workflow automation in next 90 days."
+    },
+    "doneWhen": "Stakeholder call completed; new decision-makers and process owners identified and logged in CRM; platform and automation adoption status confirmed as stable or action plan created.",
+    "generatedAt": "2026-12-03T15:42:35.666Z"
+  },
+  "a_xrsz66": {
+    "signalId": "a_xrsz66",
+    "account": "Coca-Cola",
+    "signalTitle": "New distribution channel (Regal Cinemas)",
+    "play": "onboard_expand",
+    "goal": "Establish Coca-Cola's cinema channel (Regal) on the core platform to track category performance and competitive positioning in a new retail tier.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Category Management",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Regal locations are in scope for Coca-Cola's platform coverage and check current reporting cadence (daily/weekly sell-through data feed available).",
+          "Review Coca-Cola's current analytics workflows and competitive tracking; identify analytics team owner for cinema channel.",
+          "Check if Regal POS and inventory integrations are pre-built or require custom connector work."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on cinema channel expansion and confirm whether automation/workflow module is a future discussion or in-scope for this phase.",
+          "Sync with [VP Strategy/Finance] to understand cinema channel KPIs (sell-through, share-of-throat, pricing performance vs. PepsiCo) and reporting frequency needs.",
+          "Engage Product on Regal POS/inventory integration status and estimated onboarding timeline."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Category Management] with congratulations on Regal win and offer to design a 2-3 week onboarding plan for cinema sell-through and competitive tracking.",
+          "Propose a brief discovery call to map Regal data feeds, reporting tiers (national/regional/location), and cadence."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct discovery call; document Regal theater count, data integration requirements, and analytics priorities (sell-through, pricing, PepsiCo win-rate).",
+          "Create technical onboarding plan (POS connector, data refresh schedule) and analytics module design (cinema-specific dashboards and KPI thresholds).",
+          "Schedule kickoff with [VP Category Management], data/IT lead, and Account Intelligence onboarding team."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log onboarding milestone dates (kickoff, data live, dashboard UAT, go-live) in CRM; track against planned launch.",
+          "Monthly check-in with [VP Category Management] on cinema channel reporting adoption and expansion to additional business units (marketing, supply chain)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Regal Cinemas win: Let's design your cinema sell-through dashboard",
+      "body": "Hi [VP Category Management],\n\nCongratulations on the Regal Cinemas displacement—a major strategic win and a new reporting opportunity. We'd like to help you establish cinema channel visibility on the core platform from day one.\n\nWe can design a 2-3 week onboarding plan to bring Regal POS and inventory data live, build cinema-specific dashboards, and start tracking sell-through and competitive performance vs. PepsiCo by location and national. \n\nLet's talk through your Regal data feeds and reporting priorities. Are you available for a brief call this week?\n\nBest,\n[Your name]"
+    },
+    "slack": "Coca-Cola won Regal Cinemas distribution (displacing PepsiCo)—material new retail tier requiring platform onboarding. We're proposing a 2-3 week engagement to bring Regal POS/inventory data live and build cinema-specific sell-through and competitive dashboards. CSM to lead discovery and technical onboarding plan. Confirm POS connector pre-built status with Product.",
+    "crmTask": {
+      "title": "Coca-Cola: Regal Cinemas channel expansion – core platform onboarding",
+      "due": "In 3 days",
+      "notes": "Signal: Coca-Cola displaces PepsiCo as beverage provider for Regal Cinemas (new distribution channel). Requires platform coverage for retail-tier reporting and demand tracking across theater locations. Play: Onboard cinema channel to core platform with POS integration, sell-through dashboards, and competitive win-rate tracking. Contact: [VP Category Management]. Next step: Discovery call to map data feeds and analytics priorities."
+    },
+    "doneWhen": "Regal cinema channel data live on core platform with working sell-through and competitive dashboards by [target go-live date, e.g., 30 days from kickoff].",
+    "generatedAt": "2026-12-03T15:42:36.769Z"
+  },
+  "a_1wxc4s": {
+    "signalId": "a_1wxc4s",
+    "account": "Coca-Cola",
+    "signalTitle": "Revenue contraction & strategic pivot",
+    "play": "advise",
+    "goal": "Help [CFO] and strategy team model the 2027 revenue transition with real-time analytics on demand, pricing, and bottler performance to guide portfolio decisions and partner communications.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "CFO, VP Strategy, Chief Analyst (Finance/Strategy)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm scope: which business units, geographies, or product lines are driving the 8% contraction in 2027.",
+          "Review current Analytics Suite usage: pricing, demand, and mix models in use by strategy/finance today.",
+          "Check for open risks or renewal dates; flag if bottler/retailer performance tracking is a pain point."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics PM) on the strategic pivot and modeling urgency.",
+          "Align internally on who owns the expansion conversation (likely CSM + AE) and confirm strategy team is the right buyer."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Send brief email to [CFO/VP Strategy] referencing the announced strategic shift and offering a focused conversation on analytics and scenario modeling to support the transition."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Discovery call: understand which scenarios (geography mix, product mix, pricing elasticity) matter most and where current analytics fall short.",
+          "Propose Analytics Suite roadmap: pricing-elasticity modeling, bottler-network performance dashboards, and demand-sensing for portfolio transition; scope a proof of concept if needed."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and opportunity stage in CRM; track adoption of new analytics models as proof of business impact.",
+          "Close loop with Product on strategic use case for future roadmap (e.g., multi-scenario modeling, partner performance analytics)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting your 2027 strategic shift with real-time analytics",
+      "body": "Hi [CFO/VP Strategy],\n\nI saw the news on Coca-Cola's 2027 strategic pivot and wanted to reach out. A transition of this scale—especially across geographies and portfolio mix—requires fast, clear insight into demand, pricing, and bottler performance to guide decisions and partner communications.\n\nYou're already running strong analytics with us, and I'd like to explore how we can deepen that capability: scenario modeling for different portfolio mixes, pricing-elasticity analysis, and real-time bottler-network dashboards to track the transition in motion.\n\nWould you have 30 minutes next week to talk through what matters most for 2027?\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 Coca-Cola signal: 8% revenue contraction in 2027 signals major strategic shift (geography, pricing, or portfolio mix). Strategy/finance team will need real-time scenario modeling, pricing elasticity, and bottler performance analytics to execute and communicate the transition. Opportunity to expand Analytics Suite with new use cases (multi-scenario modeling, partner dashboards). CSM/AE leading discovery this week; asking Product (Analytics PM) to advise on roadmap. Measure: discovery call + opportunity stage logged.",
+    "crmTask": {
+      "title": "Coca-Cola: 2027 Strategic Pivot – Analytics Expansion (Scenario Modeling, Pricing Elasticity, Bottler Dashboards)",
+      "due": "In 5 days",
+      "notes": "Coca-Cola announced 8% revenue contraction in 2027 as part of deliberate strategic shift. Signal suggests portfolio mix, pricing, or geography changes. Current Analytics Suite use: pricing, demand, mix models owned by strategy/finance team. Whitespace: scenario modeling, pricing-elasticity analysis, bottler-network performance dashboards to support the transition and guide partner communications. Discovery call planned for Week 1; Product (Analytics PM) to advise on use cases and roadmap fit."
+    },
+    "doneWhen": "Discovery call held with [CFO/VP Strategy]; opportunity stage logged in CRM with expansion scope (new analytics models and use cases for 2027 transition).",
+    "generatedAt": "2026-12-03T15:42:36.783Z"
+  },
+  "a_1ych5ll": {
+    "signalId": "a_1ych5ll",
+    "account": "PepsiCo",
+    "signalTitle": "Competitive loss - Regal Theaters deal",
+    "play": "advise",
+    "goal": "Equip PepsiCo's commercial leadership with competitive pricing and share analytics to defend and recapture on-premise channel distribution against Coca-Cola.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Commercial Strategy / VP Channel Marketing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Regal Theaters displacement and scope: which PepsiCo SKUs/brands lost placement, revenue impact estimate, timeline of Coca-Cola contract",
+          "Map current PepsiCo on-premise/channel coverage: food service, cinema, quick service restaurants—which channels use our platform/automation today and which are blind spots",
+          "Review renewal timeline and account health: last exec business review, any open support issues or feature gaps that may signal further risk"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive and Sales on expansion scope: Analytics Suite + potential integrations for POS and competitive data feeds to support pricing and share defense",
+          "Brief Product on competitive threat: Coca-Cola's on-premise momentum, feature/data gaps that leave PepsiCo exposed to channel loss in pricing/mix decisions",
+          "Confirm CSM/Acct Mgr. leads, Account Executive supports expand conversation, Sales Engineering involved for Analytics + data integration scoping"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach out to [VP Commercial Strategy] with brief, fact-based message: acknowledge Regal loss, position Analytics Suite as toolkit for competitive pricing and channel-by-channel share tracking",
+          "Propose 30-min focused conversation: 'How are you tracking Coca-Cola's pricing and promotion strategy across cinema and food service? We've built analytics that can help.'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Conduct discovery: map PepsiCo's current process for channel-level pricing and competitive response; identify which teams (commercial, marketing, finance) need visibility into real-time share and pricing data",
+          "Scope Analytics Suite + integrations pilot: on-premise channels, focus on cinema and food service; define success metric (e.g., 'pricing decision cycle time reduced by 2 weeks' or 'competitive share visibility within 48 hours')",
+          "Align on expansion proposal, timeline, and executive sponsor (CFO or Chief Commercial Officer)",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity: discovery notes, competitive threats identified, Analytics Suite interest level and pilot scope",
+          "Schedule 2-week follow-up to confirm pilot kickoff and secure executive stakeholder commitment",
+          "Identify and track secondary use cases: pricing intelligence for beverage portfolio, promotional effectiveness across channels"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Regal Theaters & Channel Share Defense: Pricing Analytics for On-Premise Channels",
+      "body": "Hi [VP Commercial Strategy],\n\nWe heard about Coca-Cola's win at Regal—a tough loss in a channel where pricing and promotional agility matter most. \n\nThe on-premise segment is shifting fast. We built our Analytics Suite specifically to help teams like yours track competitive pricing, mix by channel, and share in real-time—so you can respond to competitive moves within days, not weeks.\n\nWould you be open to a brief 30-minute conversation this week? We'd walk through how your peers in food service and cinema are using this, and talk about what visibility gaps you're seeing that might have contributed to the Regal outcome.\n\nLet me know what works.\n\nBest,\n[CSM/Acct Mgr. Name]"
+    },
+    "slack": "🚨 Competitive loss: Coca-Cola won Regal Theaters, displacing PepsiCo from major cinema channel. Signal suggests broader on-premise/distribution pressure. Play: \"advise\"—position Analytics Suite as competitive pricing and share intelligence tool to help PepsiCo defend and recapture on-premise channels. CSM/Acct Mgr. leads, Account Executive to support expansion scope. First touch: [VP Commercial Strategy], focus on pricing agility and channel-level visibility. Measure: pilot scoped by Day 21.",
+    "crmTask": {
+      "title": "PepsiCo: Analytics Suite Expansion - On-Premise Channel Defense (Regal/Competitive Response)",
+      "due": "In 5 days",
+      "notes": "Regal Theaters partnership lost to Coca-Cola (2026-12-02). PepsiCo owns Core Platform + Workflow Automation; whitespace is Analytics Suite for pricing and share analytics. Competitive threat: on-premise/channel distribution. Play focuses on positioning Analytics as competitive intelligence and pricing agility tool. Priority: engagement with [VP Commercial Strategy], pilot scoping by Day 21. Key questions: Regal displacement scope and revenue impact, current channel-level pricing/share tracking process, executive sponsor for Analytics expansion."
+    },
+    "doneWhen": "Analytics Suite pilot scoped, defined, and executive sponsor secured (target: Day 21).",
+    "generatedAt": "2026-12-03T15:42:39.952Z"
+  },
+  "a_193qqcq": {
+    "signalId": "a_193qqcq",
+    "account": "Procter & Gamble",
+    "signalTitle": "Share gains and competitive pressure",
+    "play": "advise",
+    "goal": "Help P&G's finance and strategy teams use advanced analytics to model pricing elasticity and demand scenarios in response to private-label pressure and margin headwinds.",
+    "owner": "CSM/Acct Mgr. + Category Strategy Lead",
+    "contactRole": "VP Category Strategy or Finance Director",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review P&G's current Analytics Suite usage: which categories, SKUs, and geographies are covered today?",
+          "Check if pricing elasticity or demand-scenario modeling is already in use; identify gap vs. need",
+          "Confirm renewal timeline and any open support issues with current deployments"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics team) on P&G's private-label pressure and opportunity to deepen pricing/demand analytics",
+          "Confirm CSM leads outreach; align on positioning (share dynamics insight, not new product push)"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send warm email to [VP Category Strategy] referencing share and margin pressure, with specific example of how demand-scenario modeling could stress-test pricing moves across SKUs and regions"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call with [VP Category Strategy] and [Finance Director] to map current analytics workflows and blockers",
+          "Co-design a lightweight demand-scenario use case (e.g., private-label cannibalization modeling for one high-pressure category or geography)"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log outcome and next step in CRM; schedule follow-up to review use case results and identify expansion scope (additional categories, teams, or analytics depth)"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "P&G's competitive posture: private-label insights and pricing scenarios",
+      "body": "Hi [VP Category Strategy],\n\nWe've been following P&G's strong share momentum and the private-label headwinds you're navigating. Given the margin and pricing pressure, we thought it worth exploring how demand-scenario modeling could help stress-test pricing moves across SKUs and geographies—and isolate where private-label cannibalization is sharpest.\n\nYou're already running share and category analytics with us. The next layer: elasticity modeling and scenario planning to inform real-time pricing decisions. We'd love to understand your biggest pressure points and explore a quick proof-of-concept.\n\nAre you available for a 30-minute call next week?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is facing private-label competition and CFO-signaled margin pressure on U.S. sales growth. They own our Analytics Suite and Platform across brands; gap is pricing elasticity and demand-scenario modeling to inform competitive pricing strategy. CSM to lead outreach to VP Category Strategy / Finance on lightweight use case. Goal: position Account Intelligence as strategic advisor on margin defense and pricing optimization, pave path to deeper analytics adoption.",
+    "crmTask": {
+      "title": "P&G: Private-label pressure – explore demand-scenario analytics for pricing strategy",
+      "due": "In 5 days",
+      "notes": "Signal: P&G share gains + private-label competition + CFO margin guidance. Opportunity: deploy demand-scenario modeling and pricing elasticity analytics to stress-test pricing moves and isolate cannibalization risk. Current products: Platform, Analytics, Integrations. Whitespace: Workflow Automation for retail-specific alerts (secondary). Next: discovery call to map current analytics workflows and design lightweight POC."
+    },
+    "doneWhen": "Discovery call held with VP Category Strategy and Finance Director; use case scope defined and scheduled.",
+    "generatedAt": "2026-12-03T15:42:46.992Z"
+  },
+  "a_iiuzfe": {
+    "signalId": "a_iiuzfe",
+    "account": "Target",
+    "signalTitle": "Tariff Refund / Working Capital",
+    "play": "onboard_expand",
+    "goal": "Understand Target's tariff-refund allocation and position Account Intelligence to support supply-chain optimization and margin protection in 2027.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance or Director of Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Target received tariff refund and check renewal timing, contract value, and current platform/analytics coverage (business units, teams).",
+          "Review prior customer conversations for supply-chain or cost-optimization priorities; flag any open support or expansion blockers.",
+          "Identify [VP Finance or Director of Strategy] and secondary contact (supply-chain or procurement leader) via LinkedIn or account team."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (Integrations and Automation leads) on tariff-refund signal; align on supply-chain expansion narrative and product fit.",
+          "Confirm CSM leads outreach; AE supports expansion conversation if [VP Finance] signals openness to capex spend."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Finance or Director of Strategy] to congratulate on refund and ask how Target is thinking about supply-chain resilience and margin protection in 2027."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Schedule exploratory call with [VP Finance or Director of Strategy] and [supply-chain or procurement leader] to understand capex priorities, tariff-impact modeling needs, and demand-forecasting gaps.",
+          "If supply-chain optimization is a priority, position Analytics Suite + Workflow Automation for tariff-impact modeling, SKU-level margin analysis, and automated alerts to merchandising/procurement teams.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, call outcomes, and budget allocation decision in CRM; identify expansion opportunity (Automation + Integrations) for 2027.",
+          "Share tariff-refund signal and supply-chain optimization context with Product as early-stage market feedback."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Target's tariff refund: opportunity for supply-chain resilience",
+      "body": "Hi [VP Finance or Director of Strategy],\n\nCongratulations on Target's tariff refund—a meaningful cash-flow boost. We know supply-chain resilience and margin protection are top of mind for retailers in 2027.\n\nWe'd like to explore how Account Intelligence can support your planning: tariff-impact modeling, demand forecasting, and automated alerts to your merchandising and procurement teams. Our analytics and automation tools are built for exactly this kind of scenario planning.\n\nWould you have 20 minutes in the next week to discuss your 2027 priorities?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Target received ~$130M in tariff refunds (part of $387M collective retail settlement). This is a liquidity event that may enable capex spend on supply-chain tech. Play: exploratory call with [VP Finance/Strategy] + [supply-chain leader] to understand tariff-impact modeling and margin-protection priorities; position Analytics Suite + Automation for supply-chain expansion. CSM leads, AE supports. Measure: budget-allocation decision + expansion opportunity identified by end of Q1 2027.",
+    "crmTask": {
+      "title": "Target tariff refund—supply-chain optimization opportunity",
+      "due": "In 7 days",
+      "notes": "Signal: Target received tariff refund improving working capital. Opportunity: position Account Intelligence (Analytics Suite + Workflow Automation) for supply-chain resilience, tariff-impact modeling, and margin protection in 2027. Next step: exploratory call with [VP Finance or Director of Strategy] and supply-chain/procurement leader to identify capex priorities and expansion use cases."
+    },
+    "doneWhen": "Exploratory call held with [VP Finance or Director of Strategy] and supply-chain leader; budget allocation decision documented and expansion opportunity (Automation + Integrations) sized for 2027.",
+    "generatedAt": "2026-12-03T15:42:49.122Z"
+  },
+  "a_1offbx4": {
+    "signalId": "a_1offbx4",
+    "account": "Procter & Gamble",
+    "signalTitle": "Innovation initiatives for category defense",
+    "play": "onboard_expand",
+    "goal": "Help P&G's innovation and strategy teams use deeper demand and market-share analytics segmented by private-label threat to sharpen pricing and product roadmaps.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Product Innovation or Strategy Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review current Analytics Suite usage: which teams, which categories, which metrics are they tracking today?",
+          "Map private-label competitive threat by category and geography—identify the 2–3 most vulnerable brands.",
+          "Check whether current demand/pricing analytics cover private-label segment or threat-level breakouts."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief the Account Executive on P&G's private-label defense strategy; confirm win/loss messaging around Analytics Suite depth.",
+          "Loop in Product to understand roadmap for private-label threat segmentation and demand models—flag this as strategic input.",
+          "Agree that CSM/Acct Mgr. leads the customer conversation; AE joins to scope expansion."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Product Innovation] with a brief note on private-label trends, link to their innovation strategy, and suggest a 20-min call.",
+          "If interest: frame the call around 'using market-share analytics to identify where innovation and pricing can win against private label.'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Discovery call with [VP Product Innovation] and [Strategy Lead]: map the 3–4 categories at greatest private-label risk, current analytics gaps, and business outcomes they're trying to achieve.",
+          "Proposal: custom Analytics Suite views—demand by threat level, pricing elasticity, and competitive benchmarking—plus 2–3 integration points to their innovation roadmap.",
+          "Confirm scope, timeline, and stakeholders for pilot."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log deal in CRM as Analytics Suite expansion; link to renewal and strategic account plan.",
+          "Set milestone: pilot launch date and first insight delivery (target: 30 days).",
+          "Close loop with Product: share customer feedback on private-label analytics requirements."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Private-label defense: how advanced analytics can sharpen your innovation strategy",
+      "body": "Hi [VP Product Innovation],\n\nWe've been watching the private-label surge across CPG and know it's reshaping innovation priorities at the biggest brands. We work with many of them on demand and market-share analytics, and the ones winning are using segmented data—not just category trends, but specifically where private-label threat is highest—to sharpen both pricing and product roadmaps.\n\nWould you be open to a brief conversation about how we could build that lens into your Analytics Suite? Happy to focus on the 2–3 categories where the pressure is greatest.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "P&G is doubling down on innovation to fight private-label erosion. We see a gap: they're not using Analytics Suite to segment demand and competitive threat by private-label level. This is a natural expansion play—deeper analytics for Strategy and Innovation teams. CSM/Acct Mgr. + AE to lead discovery call and pilot proposal. Need Product feedback on private-label threat segmentation roadmap.",
+    "crmTask": {
+      "title": "P&G: Analytics Suite expansion – private-label threat segmentation for innovation and pricing strategy",
+      "due": "In 7 days",
+      "notes": "Signal: P&G innovation strategy focused on private-label defense. Opportunity: custom Analytics Suite views segmented by private-label threat level. Owners: CSM/Acct Mgr. + AE. Whitespace: demand forecasting, pricing elasticity, and competitive benchmarking by threat. Potential expansion: 2–3 new use cases on existing platform; possible bundling with Workflow Automation (retailer alerts). Pilot target: 30-day insight delivery. Renewal context: account up for renewal in [INSERT DATE]; expansion strengthens retention and expansion revenue."
+    },
+    "doneWhen": "P&G commits to a 30-day Analytics Suite pilot focused on private-label threat segmentation for at least one priority category.",
+    "generatedAt": "2026-12-03T15:42:50.590Z"
+  },
+  "a_11ecx4k": {
+    "signalId": "a_11ecx4k",
+    "account": "Kroger",
+    "signalTitle": "Comparable sales miss and cost pressures",
+    "play": "onboard_expand",
+    "goal": "Introduce Analytics Suite to Kroger's pricing and merchandising teams as a tool to defend margins and optimize private-label mix during consumer trade-down pressure.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing and Chief Merchant",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's recent earnings call transcript and guidance for specific comp-sales headwinds and margin pressures.",
+          "Confirm current platform and automation coverage (store alerts, supply chain) and identify which merchandising/pricing teams are outside current deployment.",
+          "Check renewal date and health score; flag any open support or adoption issues that could complicate expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: Analytics Suite for demand/pricing elasticity modeling tied to margin recovery.",
+          "Align with Product on trade-down elasticity use case and private-label optimization roadmap fit.",
+          "Confirm CSM/Acct Mgr. leads outreach; Sales supports ROI framing and product demo planning."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP Pricing] and [Chief Merchant] with specific insight: how Analytics Suite helps model consumer elasticity and optimize private-label penetration in a trade-down environment.",
+          "Propose a 20-min call to walk through a small use case (e.g., demand simulation for private-label vs. national brand in a key category).",
+          "Acknowledge margin pressure directly and position as supportive partner."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Conduct discovery call with [VP Pricing] and [Chief Merchant]: map their current pricing-decision workflow, data gaps, and urgency for elasticity modeling.",
+          "Prepare a 1-2 page pilot proposal: scope (1-2 categories, trade-down elasticity + private-label mix optimization), timeline (4-6 weeks), and resource needs.",
+          "Schedule product demo or POC kickoff meeting."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all outreach, discovery findings, and next steps in CRM; mark expansion opportunity and pilot scope.",
+          "Track pilot adoption, ROI realization (margin % improvement in test categories), and expansion to full portfolio.",
+          "Close loop with Product on trade-down elasticity modeling feedback for roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling Trade-Down Elasticity to Protect Margins",
+      "body": "Hi [VP Pricing] and [Chief Merchant],\n\nWe've been following Kroger's recent earnings—the comp-sales pressure and consumer trade-down trend is real. We work with retailers facing exactly this dynamic, and wanted to share an idea that might help you fast-track margin recovery.\n\nOur Analytics Suite is built to model demand elasticity and optimize category mix (private-label vs. national brand) in real time. Many of your peers are using it right now to simulate trade-down scenarios and stress-test promotional strategies before they roll out.\n\nWould it be worth a brief call to walk through how this could apply to your highest-priority categories? We're here to support your margin-defense plan.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚨 Kroger signal: comp-sales miss + trade-down pressure. Analytics Suite whitespace opportunity: [VP Pricing] and [Chief Merchant] need elasticity modeling and private-label optimization to defend margins. CSM/Acct Mgr. + AE leading outreach; discovery call Day 7-10. High urgency + good fit with existing platform/automation footprint. Product: flag trade-down elasticity modeling for roadmap feedback.",
+    "crmTask": {
+      "title": "Expand: Analytics Suite for Trade-Down Elasticity & Private-Label Optimization",
+      "due": "In 7 days",
+      "notes": "Signal: Kroger comp-sales miss and cost pressures drive urgency for margin defense. Contact: [VP Pricing] and [Chief Merchant]. Whitespace: Analytics Suite for demand elasticity modeling, private-label mix optimization in response to consumer trade-down. Pilot scope: 1-2 categories, 4-6 week timeline. Tie to margin-recovery strategy and competitive positioning. Renewal: Confirm date and health. Cross-sell: Position analytics as complement to existing platform and automation deployment."
+    },
+    "doneWhen": "Analytics Suite pilot proposal approved by [VP Pricing] and [Chief Merchant], with kickoff date scheduled within 30 days.",
+    "generatedAt": "2026-12-03T15:42:53.898Z"
+  },
+  "a_1if3lro": {
+    "signalId": "a_1if3lro",
+    "account": "Kroger",
+    "signalTitle": "Store closures and office consolidation",
+    "play": "protect_renewal",
+    "goal": "Confirm Kroger's platform footprint post-restructuring, protect ACV, and preserve data integrity across store closures and office consolidation.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Platform Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Kroger's current seat count, store coverage, and regional breakdown in Account Intelligence platform; flag any banners or geographies tied to West Memphis and Fred Meyer Portland consolidation.",
+          "Pull renewal contract terms and current ACV; note seat/location thresholds and true-up provisions that may apply.",
+          "Check support tickets, onboarding records, and recent user activity to identify any early data or access issues tied to the closures."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief Support/Ops on expected impact (deactivated locations, reduced seats) and confirm offboarding process for retired banners or regional instances.",
+          "Alert Sales: flag renewal risk if ACV reduction is material; align on expansion opportunity (analytics or integrations for retained banners) as offset.",
+          "Sync with Product: document any data integrity or migration risks tied to store closures, especially if Kroger's automation workflows are tied to closed locations.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Call [VP Platform Operations] with support framing: acknowledge restructuring is active, offer a brief platform health-check aligned to new footprint, and confirm closures + consolidation scope.",
+          "Propose a lightweight offboarding plan for retired stores/regions to maintain reporting integrity and automation continuity for retained assets."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Co-lead platform audit with [VP Platform Operations]: inventory current seats, locations, workflows; map closure impacts and confirm deactivation schedule.",
+          "Draft a revised footprint summary and validate ACV impact; if material reduction, coordinate with Sales on a renewal adjustment or expansion play (e.g., analytics for retained banners to offset)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log offboarding milestones and final seat/location count in CRM; confirm renewal amendment or expansion offer submitted.",
+          "Schedule 30-day post-closeout check to confirm data integrity and automation workflows remain stable under new footprint.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Kroger platform footprint: quick health-check around recent restructuring",
+      "body": "Hi [VP Platform Operations],\n\nWe've seen news around Kroger's recent store closures and office consolidation. We want to make sure your Account Intelligence platform setup reflects your new footprint seamlessly—both for data integrity and to keep your automation workflows running smoothly across your retained stores and regions.\n\nWould you have time for a brief call this week? We can walk through your current seat and location coverage, confirm what changes on your end, and work with you on any offboarding for retired banners or regions.\n\nCheers,\n[Your name]"
+    },
+    "slack": "Kroger is consolidating regional offices and closing stores (West Memphis, Fred Meyer Portland in focus). Early risk signal: unclear if deactivated locations and reduced seats have been reflected in platform, and whether retired banners will be properly offboarded to protect data integrity. CSM to lead platform audit and validate ACV impact. Alert Sales if renewal delta is material—may need expansion offset (analytics, integrations). Support to ready offboarding process.",
+    "crmTask": {
+      "title": "Kroger Platform Footprint Audit – Store Closures & Office Consolidation",
+      "due": "In 3 days",
+      "notes": "Signal: Store closures (West Memphis) and regional office consolidation (Fred Meyer Portland). Action: Confirm platform footprint changes (seats, locations, banners); validate ACV impact and renewal terms. Offboard retired regions to maintain data integrity. Explore expansion offset (analytics, integrations for retained footprint). Renewal at risk if ACV reduction is material and no offset identified."
+    },
+    "doneWhen": "Platform footprint audit completed, offboarding plan confirmed with [VP Platform Operations], and ACV impact (renewal adjustment or expansion offset) documented and submitted to Sales by Day 7.",
+    "generatedAt": "2026-12-03T15:43:00.620Z"
+  },
+  "a_1ff72cd": {
+    "signalId": "a_1ff72cd",
+    "account": "Kroger",
+    "signalTitle": "Kroger Marketplace expansion",
+    "play": "onboard_expand",
+    "goal": "Establish data integrations for Kroger Marketplace to unify vendor inventory, pricing, and fulfillment data into the core platform.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Marketplace or Digital Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Fort Worth Marketplace launch scope and timeline; identify rollout velocity for additional regions.",
+          "Review current platform usage (store/supply alerts) and existing data connectors to map gaps for Marketplace data.",
+          "Check renewal date and expansion budget headroom in current contract."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: new data channel (vendor, fulfillment, pricing feeds) and revenue potential.",
+          "Align with Product on Marketplace data-integration requirements and feasibility; flag any custom connector needs.",
+          "Confirm CSM + AE will lead; escalate to CSM/Acct Mgr. if contract amendment or technical review required."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach out to [VP Marketplace or Digital Strategy] with specific mention of Fort Worth launch and congratulations on the expansion.",
+          "Propose a brief discovery call to understand Marketplace data sources (vendor inventory, pricing, fulfillment) and how they want to operationalize insights."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct discovery: map Marketplace data feeds, identify which insights drive decisions (vendor performance, pricing optimization, inventory allocation).",
+          "Develop and present a Data Integrations scoping document: connectors needed, phasing by region, and business impact (time-to-insight, SKU coverage).",
+          "If approved, start technical onboarding with [VP Marketplace or Digital Strategy] and Kroger's data/IT team."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and discovery output in CRM; track scoping approval and connector build timeline.",
+          "Monitor Fort Worth launch metrics and rollout velocity to other regions; use as expansion trigger for additional connectors.",
+          "Close-out: confirm connector delivery, Marketplace metrics flowing to core platform, and customer confidence in next-region rollout."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Kroger Marketplace expansion: data integration opportunity",
+      "body": "Hi [VP Marketplace or Digital Strategy],\n\nCongratulations on the Fort Worth Marketplace launch—exciting news on Kroger's retail-media and fulfillment momentum. With new vendor inventory, pricing, and fulfillment data flowing, we'd love to explore how we can unify those feeds into your core platform alongside your existing store and supply alerts.\n\nA quick discovery call would help us understand your data priorities: which Marketplace metrics matter most to your operations and strategy teams? We may be able to streamline connectors and get insights into the right hands faster.\n\nWould you be open to a 20-minute conversation next week?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚀 Kroger Marketplace launch (Fort Worth, Dec. 11) signals expansion of retail-media and fulfillment—a new data channel outside today's platform coverage. Opportunity: Data Integrations engagement for vendor inventory, pricing, and fulfillment connectors. CSM + AE will lead discovery to scope connectors and unify Marketplace metrics into core platform. Ask: Does [VP Marketplace or Digital Strategy] confirm Marketplace data as a priority for integration planning?",
+    "crmTask": {
+      "title": "Kroger Marketplace Data Integration Expansion",
+      "due": "In 5 days",
+      "notes": "Signal: Kroger Marketplace launching Fort Worth (Dec. 11) with continued regional rollout. Opportunity to expand Data Integrations product to unify vendor inventory, pricing, fulfillment feeds into core platform. Current coverage: Core Platform + Workflow Automation (store/supply alerts). Whitespace: Analytics (pricing/demand) and Integrations (Marketplace data, acquired banners). Next step: Discovery call with [VP Marketplace or Digital Strategy] to validate data priorities and scope connector roadmap."
+    },
+    "doneWhen": "Data Integrations scoping document approved and technical onboarding kickoff scheduled with Kroger's data and IT teams.",
+    "generatedAt": "2026-12-03T15:43:02.477Z"
   }
 }

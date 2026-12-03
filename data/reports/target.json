@@ -1165,5 +1165,35 @@
         "publishedAt": "2026-11-28T08:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-03T15:42:20.999Z",
+    "source": "daily",
+    "headline": "Target receives $387M tariff refund; analyst downgrade amid holiday sales push and capex planning",
+    "signals": [
+      {
+        "category": "Tariff Refund / Working Capital",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target, Best Buy, and Kohl's collectively received $387M in tariff refunds, improving working capital and cash flow. This liquidity boost may enable budget flexibility for technology investments and supply-chain optimization initiatives.",
+        "suggestedAction": "Contact Target's VP of Finance or Strategy to understand how the tariff refund will be deployed—whether it flows to capex, working capital, or strategic initiatives. If supply-chain or cost optimization is a priority, position Analytics Suite for tariff impact modeling and demand forecasting to protect margins.",
+        "sourceName": "Benzinga",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVGxjc0tVOGNzRnFnaTNNTUhSaHhud0haazQxV2wyT1BkUDN1b1hndmNPMXFJaXN3dWJmWHUzSmFlYno3LUt3U2dCaW1RanVZV0JMSVYzQ3A1dEQxWFk4cVZlN2Q3MDNoMlQ0OWhDNHpDaHZmTzVabkVvMUM1dFJ5SlJTMTh4alNGNHNvWklTN0ctRHFsMUxXY3ZHekQ5eHRpQi0tX2dlajY2TzJrMXlEWDJHUDBMOWxXMUszdUlVNW9hbXgwU1kzTDVrR210RHJYZ1lkWGVyN2JQVGtUbXVVTl82cUdCMkJBczRMM1k3VUtDSFpiMjVjRnhjOTA3UFk?oc=5",
+        "publishedAt": "2026-12-01T15:30:08.000Z"
+      },
+      {
+        "category": "Analyst Downgrade",
+        "updateType": "market",
+        "play": "none",
+        "score": 0,
+        "summary": "Roth Capital downgraded Target with a revised price target, signaling analyst concern about near-term fundamentals or growth outlook.",
+        "suggestedAction": "Monitor for any public guidance updates or earnings resets; this may precede internal cost-discipline efforts that could affect tech spending. No immediate action needed, but flag for renewal context.",
+        "sourceName": "Quantisnow",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQS1MVjJteWNQZFpjV0xobEtMZlFYQ1pJaE54SU5mTms5RFZpT1lGSktmbDFmdVdPNjNySENaZG56R3U0eHd2NzFxWmJqM0FJRC00eFYybFg3OFl5V0RtSVFRZG5uUG42NUIwLWZDU2EyeGtKZkx2MWZ3dS1xYTNWSHliNWpKdHR4bzcwaXNYSEZXMXd3T19PMk04ZXRURXZySXc?oc=5",
+        "publishedAt": "2026-12-02T12:41:45.000Z"
+      }
+    ]
   }
 ]

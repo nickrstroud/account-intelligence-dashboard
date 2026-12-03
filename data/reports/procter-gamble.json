@@ -1597,5 +1597,35 @@
         "publishedAt": "2026-11-25T11:57:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-03T15:42:16.069Z",
+    "source": "daily",
+    "headline": "P&G reports share gains amid private-label pressure; CFO cautions on U.S. sales momentum—tactical analytics opportunity in competitive category dynamics",
+    "signals": [
+      {
+        "category": "Share gains and competitive pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G is gaining share but facing private-label competition, with CFO tempering expectations on U.S. sales growth. This signals continued margin and pricing pressure in key categories.",
+        "suggestedAction": "Contact the VP of Category Strategy or Finance to discuss how P&G is using the Analytics Suite to track share dynamics and private-label cannibalization by SKU and geography—and whether pricing elasticity modeling or demand-scenario planning could strengthen their competitive posture.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNblFaazlkcVQxVWFPZ0lCM1dKVWpleUNnY3VnV1lJTEQ2M2k3a2ZDUjhqZDVGX3BNcjJ1LWtmYzRxd0s5dkhfRFN6bHRGMDN6Zlo5bktwNmxoaWVHQnBwZmtobHcwRS1nQVBBdmhZckN1cHVlMnYxTDBXdnpwRkJSd041cFVCYWhsWUNhSXhqMVQyNTM5Wm1GRHdTSDl5OU15NVZRdUVwbExRYThtZkdUNmtoQ2cyRm5iekd6aWRTdEFYWWJKdTcwSGd6d1N5TjBMaEhoR2FHZDd2RmlXbFo0?oc=5",
+        "publishedAt": "2026-12-02T17:13:30.000Z"
+      },
+      {
+        "category": "Innovation initiatives for category defense",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G is leaning on innovation to defend against private labels. Advanced analytics on product performance, pricing, and demand forecasting are core to winning this fight.",
+        "suggestedAction": "Reach out to the Product Innovation or Strategy team to explore whether deeper demand and market-share analytics—segmented by private-label threat levels—could inform innovation roadmaps and pricing strategies.",
+        "sourceName": "The Globe and Mail",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMUh5cmFqNm5aR3BmUVlRRTJyUzJFNmV2MnFzbHJ4andrLTktRUlTZ3NtdWJTbUhkdWg0RW1ma3VySV9XdW41MFUzN2pha3hJWnYxMi1pb3ZxUHFibDB0bzhPcE5ITDVlTmFyUDZ2R1hZamlDYzhMNzVha0dYbTNibzlTOVZPd2dYS3A5azV5cV93cGc0NXJ3Y1h3TWFlXzg1aDJmUlBxcTNIYmN2VkFQb2JOQ1MxVENPZlpXaHdBQ1VNSVBZUWJLVktIQ3VEWTJieFJ4N2c3Vng0aDdaTG5Z?oc=5",
+        "publishedAt": "2026-12-01T05:56:47.000Z"
+      }
+    ]
   }
 ]

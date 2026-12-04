@@ -1,5 +1,308 @@
 [
   {
+    "id": "ZUTUZKMmRGZE9VbWM_b2M9NQ",
+    "title": "Estimated 46K West Virginia residents would lose food assistance under Trump proposal",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeS1VQ3BvUERqRGZBX3NHQlIwSjEzY0p5X1FyckFPdmJJQ3VPS25aXzNZUGJTU2pCUUtvN2tPbEhaSktFT2ZTRHFZcloxRHNEeTk4QTBqdE1xQ3pwMHhkeGRuSjIzd1lkMTdXQUdkYUNxbjd1UFZrTnJ1YW1waUFqV01ubnBRbVpGbmg5VEJnbnhuOTkzeWJrRnQyM0lSVVlyQW9DaXl6ZGVUTG9veVNsYklOMDRndjYwTENYYlVTMFJ2dFdOUmc?oc=5",
+    "sourceName": "West Virginia Watch",
+    "publishedAt": "2026-12-04T17:10:28.000Z",
+    "analyzedAt": "2026-12-04T21:25:18.497Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Trump administration proposal would eliminate food assistance (SNAP/TANF) for approximately 46,000 West Virginia residents, with potential nationwide ripple effects.",
+    "angle": "SNAP/benefit changes directly impact consumer demand and traffic patterns at grocers and mass retailers. Major accounts need demand forecasting and pricing analytics to model scenarios across regions and income segments.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hcmlmZi13b2VzLzg3NjM3NS8",
+    "title": "Rhone names first president and apparel faces new tariff woes",
+    "link": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-04T16:54:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:39.868Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Trump administration tariffs are creating new cost pressures for apparel retailers, with industry signaling potential margin compression ahead of the 2027 selling season.",
+    "angle": "While this affects apparel more directly, tariff exposure is a material cost driver for all consumer-goods companies; CPG manufacturers and large retailers need visibility into tariff-driven COGS changes and margin impact—analytics and scenario modeling become critical.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NWFESTJNbFJrUXpOdz9vYz01",
+    "title": "Dollar General's store radio ads play only where the product is in stock",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWdqd2xOTGVER2ZCWVZTY19aVEtFWjJ0cGlTWHBGZ2pOTi03RUl1Sk4zQkVQSVJNU0h2cHgxUHFzeDZWOGpHYzlmeVdtRk9KN1l2UFEwRTExdWZPNFV5UlZKazdRZ2c1Sm1iSUxEcDZ5aUJkQUx1Nm9BZFFuTEtpcDZ3N3U2M2FCQjhNWlZncldiQVBQSk9HZThFc0d4TERmSjRQZ0MyUGdvamZPbmQ5aDI2MlRkQzNw?oc=5",
+    "sourceName": "MarketScale",
+    "publishedAt": "2026-12-04T16:24:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:14.530Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Dollar General using inventory-triggered radio ads, demonstrating tighter integration between inventory data and marketing execution.",
+    "angle": "Retailers are linking inventory visibility to marketing tactics in real time. This signals demand for integrated data platforms that connect supply, pricing, and promotion—core Account Intelligence value for omnichannel retail.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wZXJtYXJrZXRzLzg3NjM0Ny8",
+    "title": "The Friday Checkout: Did focusing on price take air out of grocers’ Thanksgiving sales?",
+    "link": "https://www.grocerydive.com/news/the-friday-checkout-thanksgiving-foot-traffic-grocery-supermarkets/876347/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-04T15:47:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:39.868Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Grocery store visits dropped year-over-year in the days leading up to Thanksgiving across nearly all formats, suggesting price-focused positioning may be cannibalizing foot traffic rather than driving incremental sales.",
+    "angle": "Major grocers are navigating a tension between price competition and traffic: understanding demand elasticity and basket composition becomes critical for pricing and promotion strategy. Analytics and demand forecasting can help quantify the trade-off.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VhcmNoLWZpbmQvODc2NDIxLw",
+    "title": "GLP-1s shift entire household spending toward fresh products, research finds",
+    "link": "https://www.fooddive.com/news/glp-1s-shift-entire-household-spending-toward-fresh-products-research-find/876421/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-04T15:45:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "market",
+    "relevance": 3,
+    "summary": "Research from Dunnhumby finds that nearly one-third of U.S. households with GLP-1 users have shifted spending toward fresh products, reshaping category demand. This represents a significant consumer behavior shift with direct implications for CPG and retail assortment and promotion strategy.",
+    "angle": "GLP-1 adoption is driving measurable, household-level shifts in category mix and fresh-product demand. CPG and retail customers need demand forecasting and category analytics to model these emerging consumption patterns and adjust pricing, assortment, and promotional strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "vWkMxU2NVczNiRVJ2P29jPTU",
+    "title": "Kroger raises earnings forecast as store sales growth slows",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWNYWUI0cXcyM3RTWlFKYkU0czRicmxRbWQ4RkV3TWxKZnJFODFkOHJiLVNWUzJGTERzSzFtS01pQ242MmhFenZSVE5Yc3dlNXYwMFhwSWgyZHFMeFM3NEN1b040dDNYNmd4eWY5R2hrajZhVVNsLWNTa1J4SGprOGkxc1RoVExWcjlqS3VydFpvVFgyM3pwbEdoZC1ScUs3bERv?oc=5",
+    "sourceName": "FoodNavigator.com",
+    "publishedAt": "2026-12-04T14:31:59.000Z",
+    "analyzedAt": "2026-12-04T21:24:55.936Z",
+    "updateType": "earnings",
+    "relevance": 2,
+    "summary": "Kroger raised its earnings forecast despite slowing store sales growth, suggesting margin improvement through pricing or cost management.",
+    "angle": "Understanding Kroger's pricing strategy and mix shift can inform how other retailers are navigating volume declines; relevant for benchmarking customer performance.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "ETkhUa1pLZDBSU1VRP29jPTU",
+    "title": "Hershey to Buy Built Brands in $2.8B Cash Deal",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DNG5hRkk5VkRkcWJ5N1JDc2hSZzlzYU8xWVV0Qjc3SFo4N0lNakR3Yk5GWUF3aW1CSEM2amNnSkFwMHNRLXEzdk1QbFl0ak9HSjVFVm45djRWdEJFdWVqSlROVzY0ZVBhUDNHTkZKd0RSUQ?oc=5",
+    "sourceName": "Consumer Goods Technology",
+    "publishedAt": "2026-12-04T13:56:44.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "ma",
+    "relevance": 1,
+    "summary": "Hershey announced a $2.8B cash acquisition of Built Brands, expanding its portfolio in the nutrition and performance-food category.",
+    "angle": "M&A activity in CPG signals portfolio reshaping and potential need for data consolidation across new business units; relevant for integration and platform expansion discussions with Hershey.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZVMmVGQktabTFrUVE_b2M9NQ",
+    "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWYxNWltb0Z1QXYwNmUwVWRMS1ppWGhYaFFKbk1iMHRaQ2RtWWlzYUVBcGc5M3dhZXVtUkRrZml1bTVKV0M2em1SRS1GampxbkhXM1VTTWZOVlJRQjViR2ZMeGU4a0kteGFlNS1vcDRNaVRnWUhKTFU2eFBKZm1kQQ?oc=5",
+    "sourceName": "Fortune",
+    "publishedAt": "2026-12-04T09:35:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Walmart and other major retailers are receiving tariff refunds from the Trump administration and deploying capital into price cuts, bonuses, and strategic investments.",
+    "angle": "Tariff refunds are reshaping retail pricing and cost strategy; Walmart's decision to cut prices has competitive implications across the sector and requires close margin and promotion analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "VWXdObnBoZGtaUmR3P29jPTU",
+    "title": "Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGUxUEpJMnJwakV2QjRMVWFwSDBXajVTRWU1OEVoYS1RTlRLSElVRGRNT3VsMkU0bkM0Wnh4Q2dvcUJzR01sSUN5TkUtbzZFeHVNTlIweFV5SFNHTF9vM1M3REVfMTdaRHBJc0JLNzZuM2pTRWY4N0N3bDhYMlVLZjdBcnlYbm1CdVctX1NuaERSNTFrNUYwNnphdkZRdw?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-04T07:13:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Target is leading a tariff refund story following policy changes, with potential financial implications from tariff dispute resolution.",
+    "angle": "Tariff refunds and policy shifts create windfall cash flow for retailers; this affects Target's cost structure and pricing strategy—a key talking point for analytics and automation around margin and pricing decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Target"
+    ]
+  },
+  {
+    "id": "QlZUZGpVVzR0UmpWWj9vYz01",
+    "title": "Opinion: Rising Prices and More Recalls Are Exposing Gaps in Food Supply Chain Data",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdTdnLVdpc05EZ3ktLUxNMGpUNWZ0dGFxSjFNbXBpMUZlbGdzWnpBMDV1ZHplXzZ5QmJDTjJuR0tnRkhxOHdNTWRJMEF3MG02dEpfUmNWSFNEU0dqNFBReUhNZTBvczd2UTBzeVQ2OFRiNDRxbHhRQ0FKNEphOUNPMW12RFI4dHNOcnNWY0xjcmZhaXJxR0VqMHN1Rk5NamNXZUVYaEIzLTBlX2FEdE1saXFaUldTd1JqVGc1bl9ZZllJNlNLeFNUbFNBVTdjUW4tRjVZ?oc=5",
+    "sourceName": "Food & Beverage Outlook",
+    "publishedAt": "2026-12-04T03:55:04.000Z",
+    "analyzedAt": "2026-12-04T21:25:14.530Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Opinion piece highlighting gaps in food supply chain data visibility, particularly around recalls and pricing volatility in the food and beverage sector.",
+    "angle": "Data gaps in supply-chain operations create risk during inflationary and recall cycles. This is a business problem Account Intelligence automation and integrations solve—routing alerts and visibility across distributed supply networks.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "LTIwMjUtMjAzMC1kaWV0YXJ5",
+    "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+    "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+    "sourceName": "Federal Register (Proposed Rule)",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:20.591Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA proposes rule to align Child Nutrition Programs with 2025-2030 Dietary Guidelines, emphasizing whole foods, protein, and limiting highly processed foods in school lunch and breakfast programs.",
+    "angle": "CPG manufacturers and retailers need to adapt product portfolios and procurement strategies to meet stricter nutrition requirements in school feeding programs. Analytics and category insights will be critical for forecasting demand shifts and pricing impacts.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MmxFVWtGdWVVbEljQT9vYz01",
+    "title": "Hershey’s $2.8B acquisition of Built highlights CPG race to buy growth",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjFzVVlnX0hfblJ5bkNHcjZFemJxYi13c1RDRWdMTTFBelhVQk5wRGVLYWRHWTExR2RlWWhPV1VrejRzQ2Y2V3A1S1Q4WFFZY2xzTXNOcTNVVTVDNmJGUGduVnB2cFlUNlZCWTdxNXBnRXlWTTczenJvaGN6anpUS0NZWTVKZkM3RDU3MkdHVms0RXYtQ1VYbU9neFgtOFpnczh1bDM5QTV0X1VLZm1ob3VJR2lEUkFueUlIcA?oc=5",
+    "sourceName": "FoodNavigator.com",
+    "publishedAt": "2026-12-03T22:47:34.000Z",
+    "analyzedAt": "2026-12-04T21:24:55.936Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "Hershey acquired Built Brands, a protein bar maker, for $2.8B, reflecting CPG consolidation and category expansion into better-for-you segments.",
+    "angle": "M&A drives platform consolidation, new data integrations, and cross-business-unit analytics needs; signals where Account Intelligence customers may face product integration demands.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VuZDJsSWRYbG5ZM2M_b2M9NQ",
+    "title": "Article - Big Box Big Brother: How Retail Media Networks Watch What You Eat",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb0dnMlphQkpwR1Q4bzlHdzVtWWpJQ1YxTFk3T3RJZDB3bFBRVjB0N2sxUWltaEU2LVhsSzZ0ZDhXMjN0LU5mUVFPaXlJNmdBUDY1bUpTMkx1N0hlODhOdUtGN0V3SVBtcVgzME81ajhtX25tX1pnR0dlOE5sYkdib1dVd1RxdFQzSHVUWVZBRmdqMGZXUk0xVE5nd2lIdXlnY3c?oc=5",
+    "sourceName": "Consumer Federation of America",
+    "publishedAt": "2026-12-03T17:25:15.000Z",
+    "analyzedAt": "2026-12-04T21:25:14.530Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Article examining how retail media networks collect and use consumer data on purchasing behavior.",
+    "angle": "Retail media and first-party data infrastructure are core to modern retail strategy. This signals growing investment in data-driven retail media—a growth lever for Account Intelligence analytics and platform adoption at big-box retailers.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "cGVybWFya2V0cy84NzYyOTEv",
+    "title": "Kroger reports flat comps but says cost-cutting efforts are taking hold",
+    "link": "https://www.grocerydive.com/news/kroger-earnings-third-quarter-2026-grocery-supermarkets/876291/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:39.868Z",
+    "updateType": "earnings",
+    "relevance": 2,
+    "summary": "Kroger reported flat comparable sales in Q3 but said cost-cutting efforts are showing results, with CEO Greg Foran signaling confidence in the company's trajectory despite ongoing headwinds.",
+    "angle": "Kroger is managing margin pressure through operational efficiency—a retention and expansion opportunity to demonstrate how workflow automation and analytics can accelerate cost-reduction initiatives across supply chain and merchandising.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "ZemFGOWFiM0J6Y0ZFP29jPTU",
+    "title": "New US import rule puts forwarders and supply chains at risk",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZUNnZUczYmVETVdYb1BnTl9FMXRvbFlySF9malFqNXZRa293SlFDalYwSWtNOHRjTklraXAzaVg5cXQ2UzNhUWlhTjZFZExNQ29YM1V1YVhJRDNwdlZCaXZtX1F5ODlqRGUwM21lelRyOUF1cFZfX1FDdWZzU0xScnZFLXFYa3pQRGF1T0hSRDF1WERaQXJPX0xMY2hxQkJhTmM4Q3ZIWWV4bXFmdjYzaF9ab3BzcFE?oc=5",
+    "sourceName": "Air Cargo News",
+    "publishedAt": "2026-12-03T16:57:31.000Z",
+    "analyzedAt": "2026-12-04T21:25:14.530Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "New US import rule affecting forwarders and supply chains, adding complexity and risk to international logistics.",
+    "angle": "New compliance requirements on inbound supply chains will force CPG and retail customers to reshape data flows and alerting. Account Intelligence automation can help route compliance and shipment exceptions to the right teams.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WQldjMDEwU1ZGamF3P29jPTU",
+    "title": "What Kroger (KR) Said on Its Q3 Earnings Call",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVR3Z1RfS1dhd1NqOTU5VkR4OWFqM0x5d2ZxU2V0RnF2QmJIMllYOXg0WGlCaXdDbTNjU1d3RTA4T1lYRlg1eFJUd1N3UVlaRnIxVXhYaDl1clhLb3A4cWQ2OGVFbEswaDVyR0d5R2xTd0tVMFdiU0w0bEpCRU9JRmFkbjdJMGxMZHlYR0lVNXJUbzg3ZFlMOUVpZ08yRVBWc010SVFjaw?oc=5",
+    "sourceName": "TradingView",
+    "publishedAt": "2026-12-03T16:16:42.000Z",
+    "analyzedAt": "2026-12-04T21:24:55.936Z",
+    "updateType": "earnings",
+    "relevance": 2,
+    "summary": "Kroger Q3 earnings call contains strategic guidance on competitive positioning and merchandising priorities.",
+    "angle": "Kroger earnings readthrough is a signal for how large grocers are adapting to competitive pressure; relevant context for customer strategy conversations.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "9wb3NhbC1yZmsvODc2Mjg4Lw",
+    "title": "Trump admin releases first federal definition of ultraprocessed foods",
+    "link": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-03T16:08:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "The Trump administration released the first federal definition of ultraprocessed foods focused on ingredient lists, with potential implications for federal policy and labeling requirements going forward.",
+    "angle": "A new federal ultraprocessed-foods definition could trigger labeling, reformulation, or marketing compliance work across CPG portfolios. Customers need to track regulatory impacts on product definitions, inventory, and promotional claims.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "QtZGVsaXZlcnkvODc2MDU1Lw",
     "title": "How Walmart is taking a bigger bite out of consumers’ meal spending",
     "link": "https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/",
@@ -20,6 +323,23 @@
     ]
   },
   {
+    "id": "RkJ2U0VKSlZXTkhRUT9vYz01",
+    "title": "More than 1 in 4 grocery cost-cutters would switch stores before brands",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHZTNE5id2k4aUpIS3M4X2RwdFdrNGQxcG5zMHJmckM4dVdmUlZFaFU1ZTJPMURJLUdUYXQ3MDY3V1d5dTJRMDN4MFAxTVRMb1dSQzZDNlRna2pjLUJxcTAtekR1VlE3WTdLVXY1Mm5oZXJUT1oxQ3FQLXRiZUNQVW1KdWttMC1ucTdsb2cwX1FQNE5zMXZLZ0RNRFY5SExKUFBvSEJJVWNHQQ?oc=5",
+    "sourceName": "Retail Brew",
+    "publishedAt": "2026-12-03T14:31:38.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Consumer research finds that more than 1 in 4 grocery shoppers cutting costs would switch stores before switching brands, indicating price-sensitive store-loyalty erosion and competitive pressure among grocers.",
+    "angle": "Rising price sensitivity is driving store-switching behavior, forcing grocers and CPG brands to compete harder on pricing and promotions. Customers need advanced pricing analytics and demand forecasting to respond to shifting competitive dynamics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "waERURzVrTkUxWmN3P29jPTU",
     "title": "Obvi files for bankruptcy, blaming GLP-1 drugs and retail expansion for decreased sales",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmRndHVFY3dnMDVFNTc4Q3BZUXhpbEJoOVhqaHJqNGkxc0FBQUpxUEE4akF1LW9tTFk1Tk94V1VqZTVEM0VJRXlnRmdNVE5jSTlhTjhSTVc4SmZRTDZPNURFbm5yNTc3ZVZTSHBxc1FETk1CSi1qQXg4OW1tR093UlprN0hDTG5kNE1Zcw?oc=5",
@@ -35,6 +355,43 @@
       "analytics"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "Itc2hpcHBpbmcvODc2MjAyLw",
+    "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+    "link": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-03T12:34:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "J&J Snack Foods is reconfiguring logistics to manage rising freight costs through pallet optimization, rail shifts, and reduced haul distances. This reflects broader cost-management pressures across CPG supply chains.",
+    "angle": "CPG manufacturers are actively restructuring supply-chain operations to control freight inflation. Account Intelligence customers managing supply-chain workflows and cost analytics need visibility into these network changes to stay ahead of customer pressures.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bG1lbnQtc2l0ZS84NzYxNzAv",
+    "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
+    "link": "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-03T12:29:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart opened a new e-commerce fulfillment center in Massachusetts, expanding its regional fulfillment capacity and delivery model using third-party Spark Drivers.",
+    "angle": "Walmart's fulfillment network expansion signals ongoing e-commerce investment and changing distribution architecture. Customers need to track Walmart's evolving fulfillment footprint and third-party logistics partners for category insights and promotional planning.",
+    "play": "integrations",
+    "products": [
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
   },
   {
     "id": "VXBhUmpGblpIQkxTUT9vYz01",
@@ -70,6 +427,26 @@
       "analytics"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "VkJlVWhVTmt0MFR6QT9vYz01",
+    "title": "Trump's IEEPA tariffs became refunds for Walmart, Target and other companies",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zYVFJU1k2X0JmRllJRTRqWVB4aVIxY3lYUDE3WUdsZUxaR2xCeEdydHVKZEUxSF9GTzNpZGcwWlNhekZOT0k2ejkycEU2TmJkSnBFYnNUNG0xbzJXQ0dCWHhIMUNrNUFVblVBeUhUNkt0TzA?oc=5",
+    "sourceName": "qz.com",
+    "publishedAt": "2026-12-02T21:45:41.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Walmart and Target are among companies receiving tariff refunds under IEEPA policy, providing immediate cash relief and potential for strategic reallocation.",
+    "angle": "Tariff refund windfalls are creating cost and pricing flexibility for major retailers; understanding the impact on margins and competitive positioning is critical for CPG and retail customers.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Target"
+    ]
   },
   {
     "id": "RV2xjMFNtUktkWEpxP29jPTU",
@@ -160,6 +537,25 @@
     "mentionedAccounts": []
   },
   {
+    "id": "1idWxsLWJhY2svODc2MTI1Lw",
+    "title": "Kroger brings Red Bull back",
+    "link": "https://www.fooddive.com/news/kroger-red-bull-back/876125/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-02T15:10:00.000Z",
+    "analyzedAt": "2026-12-04T21:24:49.964Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Kroger resumed selling Red Bull after a months-long delisting, signaling resolution of a category or margin dispute with the energy-drink supplier.",
+    "angle": "Kroger's reinstatement of Red Bull reflects category negotiations and shelf-space dynamics that affect CPG suppliers' market access. Customers need visibility into retail shelf decisions and category mix changes at key accounts.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
     "id": "scy1jZWxzaXVzLzg3NjA4My8",
     "title": "Conagra overhauls business structure to boost growth",
     "link": "https://www.fooddive.com/news/Conagra-restructuring-snacking-frozen-growth-general-mills-celsius/876083/",
@@ -242,6 +638,24 @@
     "angle": "Retailers investing heavily in AI but lack frameworks to measure impact—a conversation starter about how Account Intelligence's analytics and automation products help quantify ROI on data and AI initiatives.",
     "play": "analytics",
     "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "KNGVIQlJhbTF6YTA4P29jPTU",
+    "title": "Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08?oc=5",
+    "sourceName": "Adobe Newsroom",
+    "publishedAt": "2026-12-02T01:00:40.000Z",
+    "analyzedAt": "2026-12-04T21:25:18.497Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "U.S. Cyber Monday hit record $15.6 billion in online sales, with AI traffic to retail sites up 91% year-over-year, signaling a structural shift in shopper behavior.",
+    "angle": "AI-driven shopping and traffic concentration favor retailers investing in data-driven inventory, pricing, and personalization. This is a retention and expansion conversation about platform adoption across digital and store channels.",
+    "play": "platform",
+    "products": [
+      "platform",
       "analytics"
     ],
     "mentionedAccounts": []
@@ -369,6 +783,23 @@
     ]
   },
   {
+    "id": "amRqbHBVR1pwUmtGaT9vYz01",
+    "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2Q4bTJTNDhDMzJlQXNBbEtrOVRXaTFzZno1QklTVHRST3RhMWwyUV9aVXNpZFM3M2V3eHJkSXUwMFRhMUMwam51bFlFekNRSFZNZGRfR0s3cVM0WENTcXFHd3F6cF8xdlV2cFdFVjdlOUt2U0l1VV9Hc1dVR2g0akVWbVBQSVZMdm5mYWlFX2szSUhQcDhkNkoxUkY5SU1wV1NUWFpLRnpJWXFac2hjdjlpUGZpRkFi?oc=5",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-01T15:58:53.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Williams-Sonoma reports ongoing port congestion and elevated transport costs in the US.",
+    "angle": "Port congestion and rising transport costs are creating supply-chain headwinds; relevant for discussions around cost tracking and automation of supply-chain alerts and responses.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "cG9ydC1jb3N0cy84NzU2Mjkv",
     "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
     "link": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
@@ -464,6 +895,23 @@
     "relevance": 1,
     "summary": "Manufacturing PMI expanded for 11th consecutive month; inflation rate of price increases has slowed from September.",
     "angle": "Useful context on inflation trends for CPG and retail cost discussions; may ease near-term pricing pressure but signals continued margin sensitivity.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MEpGU3paVFZsSm1kdz9vYz01",
+    "title": "How warmer weather pushes shoppers to pick cheaper private-label brands",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUp2THZlQVVDVVlLUElyQWNCT2hES1l4d09oWTVjWFNCeUotcmYxVW5ITUhJQUkzSFhTSHd4anRidk5QTVNXUlpONWZOa2hTT0xURmx6TkJjbENYLU9OamdXUG1JejlsZngtbXN3SEFkUWRsYXRkLTI4OG9va3ZDdGVoOS1qdDhmRkZhVmlTLVFjZ2UxTWpXZkdqTUk0M29KQ0JFSzZTVlJmdw?oc=5",
+    "sourceName": "The Conversation",
+    "publishedAt": "2026-12-01T13:38:29.000Z",
+    "analyzedAt": "2026-12-04T21:24:55.936Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Warmer weather is driving consumer shift toward cheaper private-label brands, signaling pricing pressure and changing consumer behavior patterns.",
+    "angle": "CPG and retail customers need to track private-label penetration and category-level price elasticity to protect market share; analytics on basket composition and brand switching are critical for strategy teams.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -579,6 +1027,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "UmNrbHRMVmh6YmtaUj9vYz01",
+    "title": "A popular variety of KIND granola sold across the US being recalled. Here's what to know",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVVYbFM4TUduX2RoNEVGODJ0dVNCWEtORGNGLUJXYkhXeHZ6aXhBdTVDeUZRc21NUG11NkxtUWJubnZISU9zNFBxWHhXdXowVC1iTmw1N0g4UTZOc21RV3ROVTY4TXZmTFRYOE5YdG9pXzFRWWxZVjJRckltLVhzbkZR?oc=5",
+    "sourceName": "KCRA",
+    "publishedAt": "2026-12-01T02:23:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:14.530Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "KIND brand granola recalled nationwide due to undeclared peanuts, affecting major retailers.",
+    "angle": "Recalls like this require rapid cross-functional visibility across supply, quality, and retail partners. Account Intelligence automation and platform help coordinate recall response and downstream inventory impact across trading partners.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "tGVFRHTk1iV3hyZHc_b2M9NQ",
     "title": "Record Black Friday, fewer store visits: Where investors should look as AI changes how America shops",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWlQ4XzBjN1ZXdVI0ZGpGU0Jlb05DRllzNkdzdFVnMlhpYVpERjlwNUdWQjhuVGJzRlY0T3EteVI1QnZSLTlaZEl3SGR1Sjk3WmZQUEE1aGJlTTdnRzJoSFBIcGExNVVQODNrQzlRQ01mWERFNDRTOU8zM2tpS1dmeS1SYW1waW15UFJ6LU83MTRhZDFLR0pPUXR2a3RpbTlaWENvNWgwRFJpRFNTRURsOHBxN3A4VV95LUZFZTNIY003VEpQNENyN0F1dWxaUmcyMVhLQVozTllIRnhrcWhuM0FZaUdvZmtMc1NVWGgzWWJxeHhxc0pSRFBkNU1TR0paQTJVYXBjQkFTTGNMbWxrdw?oc=5",
@@ -593,6 +1059,23 @@
     "products": [
       "analytics",
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bTFZUm1SSGFtYzJNQT9vYz01",
+    "title": "Holiday shoppers face potentially record-breaking toy price increases: Here's how much",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFFqZm9QSDBqRTdYX29ELXNwY0dyc2dCR3J1YzduaUhOeHRQb3NnZHNSOVRfVVU0Wl9BdmFxb3F4b1dsQk5rTE1aQzRwVzJIdFphVWN5dEtveEFHdDBGZnVvWTkxZGlQZXNaM2pFSDRFcjY2Z1RfTzBkS3pzeTNSVGpmeDR2Ym1YRmRHamc2MA?oc=5",
+    "sourceName": "FOX 26 Houston",
+    "publishedAt": "2026-11-30T23:57:16.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Holiday toy prices are expected to hit record highs, driven by tariffs and supply-chain pressures.",
+    "angle": "Toy category price inflation signals broader tariff-driven cost pressures across CPG and retail; relevant for pricing and demand forecasting conversations.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -788,6 +1271,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "MVJRVTlNY1c5bGVsRT9vYz01",
+    "title": "Infographic: Supply Chain Disruptions Stay Above 2022 Levels",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0xpRmI1b1hTa2NBMERMWUVXd1Npd3Rrd24yOTJoYmx6VWVCUzUtQmlFQ0tQWHMtN3E3SVhYT0JlSW5mTHNuWDkxZ1RoeHVZemJPLTRMcVAtM3JfelFjNGN6YkJFZGRPb1E0WktGRFVodnFfV2hBVmVVOExQSDMycmZYckVDclNYUE5GU21RQU9McW9lelE?oc=5",
+    "sourceName": "Statista",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Supply chain disruptions remain above 2022 levels globally, indicating persistent operational challenges.",
+    "angle": "Elevated supply-chain risk continues to drive demand for visibility and automation tools; a backdrop for discussions around workflow automation and real-time alerting.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "zU2tKQmVrcEpNekIxP29jPTU",
     "title": "Missouri prepares for new SNAP purchase restrictions - Herald-Whig",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUVvWjRSMXo2VlBNWVFISzlkdUhwT3M4WGlKSGkzNjRaX0daaDJLaXZINTIyb0dnR0ZGeW51a0ZpNE1YWjlTTC1Uc19tTUROd1JnV0FlaTlVV3o3emFWeFJuZXU1Nlg4VDluVEJwVGx6aXdBbHBEUXJIdkZKSmJsSkJBekpJMzB1?oc=5",
@@ -817,6 +1317,24 @@
     "products": [
       "automation",
       "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "JXbGRLUTJRNFREWTU_b2M9NQ",
+    "title": "Beyond Visibility: How Technology Is Transforming Retail Supply Chains From Reactive To Proactive",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlA2T1Y5TV9VOC1kcG1QU1I4M1MxNzRrUlpZdGRZLXFVRGRXV04wZ3hZWFA2OVZqaXRZemFURDVzSktxeWpGNUJKemFzMEFCRl9XVTk0TGZHMmdfa3UyY2hYNHdxbmVkTTBpb3I3dGVTWWtLcTZpVW1uZGJhdnRUaEROWHcyS0xsbkk2NkdxdlI5dnpXbm8tbUpuZ2tpLW9kbXotdWNMdFlIT0J6NFRQaHF0MThNYjhvX3c2WldKQ2Q4TDY5?oc=5",
+    "sourceName": "menafn",
+    "publishedAt": "2026-11-29T16:43:46.000Z",
+    "analyzedAt": "2026-12-04T21:25:06.646Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Technology is enabling retail supply chains to shift from reactive to proactive management through enhanced visibility and decision-making.",
+    "angle": "Technology adoption for supply-chain optimization aligns with Account Intelligence's automation and analytics value; a talking point for digital transformation and supply-chain visibility initiatives.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
     ],
     "mentionedAccounts": []
   },

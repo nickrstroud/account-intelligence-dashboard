@@ -1942,5 +1942,35 @@
         "publishedAt": "2026-11-30T20:20:10.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-04T21:24:04.045Z",
+    "source": "daily",
+    "headline": "Kroger faces margin and traffic headwinds; 60-store closure signals cost discipline but also reduced platform footprint",
+    "signals": [
+      {
+        "category": "Store Closures",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger is closing 60 stores across 15 states by end of 2026. For an operator of ~2,800 stores, this represents ~2% of the estate and signals both cost discipline and reduced geographic/data footprint on the platform.",
+        "suggestedAction": "Confirm with Kroger's VP of Operations which banners and regions are affected, and audit which stores are on the platform today. Proactively map the closed stores to any critical alert or workflow automation rules tied to them, and prepare to migrate those workflows to remaining stores.",
+        "sourceName": "Cleveland.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEw3Vi1hQmNPaTJPa25qUHEwRnJ0VnJOdm43VWxjWUxGSThxMUg4SlZFV2J3aklUWnczS1drZ2xtNXJURFVaeE44Y2M0SlFOckg3RU1Ld3pvdFFIVkFsZmtuajFpLWJKN2N4clhXbWEtdmk3STdyRGpZM2NxSWQ4SHpmejI2UEcwbTZBMDViNENXMFpsT0ZkVGxMLVBBcG5aWVhuVG9OdlR4V1VtY3pCcWRYUTVGSXNV0gHMAUFVX3lxTE5RYWxIa256QUx5UVNXb2lzdHRZT3psVWFCRDVHOEg4bDBaV1JNMHBHU2VxSUJPSlhHcGViN1NzUm9tQ0Yyelk1VVpQSWhMeHg0bjF6VTBuclZCcnNmSHpJMzRldDRIV2tIVWNJUG5meVNvaDZ4a0hvYW5KUFRadFFyVElBd2RpSFdJak14b3JTZU9jTG1RdjA5dmNiR1FweWcyZEVPb2d3cko1ZWNnMGEyc3pxS1psLWxCYTlfTUhQUWVUbEw4bmpVd3Rreg?oc=5",
+        "publishedAt": "2026-12-03T11:00:00.000Z"
+      },
+      {
+        "category": "Flat Earnings & Trading Down",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": -1,
+        "summary": "Kroger reported flat quarterly earnings amid consumer trading down—a sign of margin and pricing pressure in the category. Analytics Suite (pricing, demand, mix analysis) is whitespace and could help optimize price positioning and category margins.",
+        "suggestedAction": "Reach out to Kroger's VP of Pricing or Chief Strategist to discuss how pricing and demand analytics could help them respond to trading-down trends and protect margin. Position this as a cross-sell to their existing platform/automation stack.",
+        "sourceName": "Marketplace.org",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEliRE1peUdZbk1oNUhobTlZUVhxcmFYS0Q3WGFYeFhVVjd2c0JlVXBjUDZNcUtKRGJCdXE3a05uRUJPdFZmRUtrQzVIdTJ4VkotOFl5d2l4dG8zVEdQOWJ1Q1F0NE9pUHY1Q1ZvdkFLaUtjYWhZTzhuWTJUSkk3YjNsZ3pFcmpZOUgydDlrcVdJbXRFRHlLQjI0dEZvRUhuZDF4VTNlMG8?oc=5",
+        "publishedAt": "2026-12-03T21:45:00.000Z"
+      }
+    ]
   }
 ]

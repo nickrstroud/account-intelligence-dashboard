@@ -1195,5 +1195,35 @@
         "publishedAt": "2026-12-02T12:41:45.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-04T21:24:02.625Z",
+    "source": "daily",
+    "headline": "Target raised FY sales guidance to +6% on Q4 momentum and store remodel success; strong budget signal for platform and analytics expansion",
+    "signals": [
+      {
+        "category": "Raised FY sales guidance to +6%",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target raised full-year sales outlook to +6% driven by Q4 momentum, strong Black Friday electronics demand, and successful 'Fun101' store remodel strategy. Stock up 75% YTD. Signals improved financial health and budget availability for technology initiatives.",
+        "suggestedAction": "Contact VP of Merchandising/Strategy to discuss how Analytics Suite can support the scaled Fun101 remodel rollout—specifically demand forecasting and category mix optimization across remodeled vs. legacy stores. Position as a way to measure and accelerate ROI on the remodel investment.",
+        "sourceName": "The Globe and Mail",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakhxVlVobkhIblpJXy11TFQ1R1BXcThQdmRJemwxRzRSRjZBcDZzcTZFcmJmZEpIWHBUYVEtMGhmTFZta1h3eVZ2OFNuLUZ5MnotOW1rNHBYaVFEd1BDQWk2OWhxUTB6bHdqa0ZFaWk0T204TEl0SGVkZldzaHJtSXpNSVlDcFNCSXlHSEZkU1FpSFAxei1pMUdiREsxUWtZRTNSWmVVT25RWmFIU0UyZ1pUZTN6azljR1NxbUUyckJ4ZkFVY2FlRTBmZFBfY243ZzNLU3VFLXh4cEU?oc=5",
+        "publishedAt": "2026-12-01T08:00:00.000Z"
+      },
+      {
+        "category": "Fun101 store remodel strategy gaining traction",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Target's Fun101 store remodel initiative is a material expansion of store footprint operations and format variability. Requires consistent merchandising, pricing, and promotion data across remodeled and legacy stores to execute effectively at scale.",
+        "suggestedAction": "Ask Target's Store Operations and Merchandising leadership how many stores are slated for Fun101 conversion this year, and whether the Core Platform currently tracks remodel-stage and format-variant metrics for category and pricing analysis. Offer to scope a rollout plan if gaps exist.",
+        "sourceName": "Seeking Alpha",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGg5enpGbTd6QmgzSmNIRktzekpGd2hKRkloR3VVem8zdjB2MWdBSzdzWEhSZUotZ19VWWp1STdOajg4VDZoX0g1czlmTC1TUjRKUVZVN2Z6NG1EaGUxWmNtYmZvNWVwY3cxdDU2ZHBNN29EeUZXZUszdGVqREhGdXZncEJYMU5kWFFyZS14anRSSE9pQjZ2eThhQkpYdVdHUVBBTjJZSWdGdEgyNkdlSWlacW5NNEVwVHEw?oc=5",
+        "publishedAt": "2026-12-02T12:05:24.000Z"
+      }
+    ]
   }
 ]

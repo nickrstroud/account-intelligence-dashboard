@@ -1669,5 +1669,35 @@
         "publishedAt": "2026-12-02T13:33:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-04T21:24:00.728Z",
+    "source": "daily",
+    "headline": "Coca-Cola wins Regal Theaters deal from PepsiCo; Fairlife capacity constraints signal growth pressure",
+    "signals": [
+      {
+        "category": "Regal Theaters customer win",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Coca-Cola secured a new global partnership with Regal Cinemas/Regal Global Entertainment, winning the account from PepsiCo. This represents a material venue-based win and signals commercial momentum in an important channel.",
+        "suggestedAction": "Confirm whether Regal is being onboarded as a new customer channel in the platform for channel-level reporting and demand forecasting; assess if this venue chain requires dedicated analytics on beverage mix, pricing, or category performance vs. PepsiCo's prior position.",
+        "sourceName": "WBIR",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZkw4ajg4blEzUEExenpiblpqX1hCUGRsOXZBVUprRTZBTzJUQnZxZTUzbnNJUGVnRHAtMU96NE9rUHVZRnNiRk5xY3JUV3plLXNobXhHXzF4cTFmVVREN01uY1l3VFBMTTM0dmhWQVBYUk9OR09pR2FpSDYybE1aWXN2b0o5Y2V0UVJoS2RhWTZiTW1RTUphc29sSXVtY0duLWYwWjNjMlhmM3ZkbnQtVW8xR0dzcWFzLWoyaG5ONTNlNDBJMzJpWGdERXFOcDFoYVFDQm5fbnZYLXlQRzNVVmkzb21oWlpyUU9OT1lqVmZzVzE5?oc=5",
+        "publishedAt": "2026-12-04T00:22:00.000Z"
+      },
+      {
+        "category": "Fairlife capacity expansion needed",
+        "updateType": "expansion",
+        "play": "automation",
+        "score": 1,
+        "summary": "Coca-Cola's Fairlife dairy-based beverage line is facing capacity constraints, indicating strong demand and need for supply-chain expansion and monitoring.",
+        "suggestedAction": "Reach out to the supply-chain or operations lead for Fairlife to discuss workflow automation for capacity alerts, production scheduling, and bottler coordination across the network—particularly around inventory, fulfillment, and demand-driven replenishment signals.",
+        "sourceName": "Food Business News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUW5YVlVfUjk5VGVQd203b0prMGRaNXBmUzE0THZ6UEJ2SmVpb2ZSb2ZJME5nSllhRG9PUzVRYV9ZcWpya0xjMFpyYnVmU21oal9iQklUUVd0ZzBkdHppcmJHM09jSWEtNFBBQ05HVEpkdTh3ZTN3MVMyTTNrOFUxMEd2NzhCdnpUV1lZZndlSlA5Nk5sUDE1RjduTjd3ZUtMOWEyTFlKQ0tkQQ?oc=5",
+        "publishedAt": "2026-12-04T12:04:00.000Z"
+      }
+    ]
   }
 ]

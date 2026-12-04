@@ -67187,5 +67187,438 @@
     },
     "doneWhen": "Data Integrations scoping document approved and technical onboarding kickoff scheduled with Kroger's data and IT teams.",
     "generatedAt": "2026-12-03T15:43:02.477Z"
+  },
+  "a_1m45a7y": {
+    "signalId": "a_1m45a7y",
+    "account": "Coca-Cola",
+    "signalTitle": "Fairlife capacity expansion needed",
+    "play": "onboard_expand",
+    "goal": "Introduce workflow automation to Fairlife supply-chain operations to manage capacity expansion, bottler coordination, and demand-driven alerts across the network.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Director of Supply Chain, Fairlife Division",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Fairlife capacity expansion timeline and bottler network scope (number of production facilities, SKUs, geographies).",
+          "Check current platform usage: who uses core platform reporting, which analytics modules are active, any existing automation pilots.",
+          "Review renewal terms and current contract value to identify expansion budget and decision pathways."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on Fairlife supply-chain opportunity and expansion play; align on lead and account strategy.",
+          "Loop in Product and Solutions Engineering to scope workflow automation for production scheduling, inventory alerts, and bottler demand signals.",
+          "Confirm escalation path: who sponsors supply-chain tooling (Ops, Supply Chain, Finance)?"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [Director of Supply Chain, Fairlife Division] with Fairlife capacity news and use case: how automation reduces alert response time and improves bottler coordination.",
+          "Offer a focused conversation or working session on bottler network visibility and production-scheduling workflows."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct discovery: map current bottler coordination pain points, alert workflows, and replenishment triggers.",
+          "Build workflow prototype (alerting, inventory thresholds, production triggers) and walk through with [Director of Supply Chain, Fairlife Division] and operations team.",
+          "Proposal: automation module expansion (seats, connectors to ERP/POS) aligned to Fairlife capacity project timeline."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM: expansion opportunity, use case, and next steps; tag Fairlife business unit.",
+          "Weekly sync with [Director of Supply Chain, Fairlife Division] on automation pilot readiness and rollout timeline.",
+          "Close loop: document workflow adoption, bottler network coverage, and cost/efficiency gains once live."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting Fairlife's Capacity Expansion: Bottler Coordination Workflow",
+      "body": "Hi [Director of Supply Chain, Fairlife Division],\n\nCongrats on Fairlife's strong demand and capacity expansion. We've been tracking your growth and wanted to reach out: as you scale production across your bottler network, coordination and alert visibility become critical.\n\nWe've helped peers automate production scheduling, inventory alerts, and demand-driven replenishment signals—so your team and bottlers stay aligned without manual coordination. Given your expansion timeline, this could reduce response time and free your ops team.\n\nWould it make sense to spend an hour exploring how automation could work for your network? No pitch—just a quick look at your workflows and what's possible.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚀 Fairlife capacity expansion = workflow automation opportunity. Strong demand on dairy beverage line; Fairlife ops is likely under pressure on bottler coordination and inventory alerts. CSM/AE leading; will validate scope (bottler count, SKUs), align with Product on automation prototype, and pitch workflow module expansion in next 10 days. First ask: 30-min discovery call with [Director of Supply Chain, Fairlife Division].",
+    "crmTask": {
+      "title": "Fairlife Capacity Expansion: Workflow Automation for Bottler Network Coordination",
+      "due": "In 5 days",
+      "notes": "Signal: Fairlife dairy beverage line at capacity; expansion announced. Whitespace: automation for supply-chain alerting (production scheduling, inventory alerts, demand-driven replenishment) across bottler network. Products: Core Platform, Analytics Suite owned; Automation is new land. Contact: [Director of Supply Chain, Fairlife Division]. Renewal: Confirm timing and budget headroom. Next: Validate scope, align with AE/Product, engage on use case."
+    },
+    "doneWhen": "Workflow automation discovery completed with [Director of Supply Chain, Fairlife Division]; scope document and proposal issued by end of Q1 2027.",
+    "generatedAt": "2026-12-04T21:24:17.940Z"
+  },
+  "a_yvggfz": {
+    "signalId": "a_yvggfz",
+    "account": "Target",
+    "signalTitle": "Raised FY sales guidance to +6%",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite usage to support Target's Fun101 store remodel rollout with demand forecasting and category mix optimization, unlocking new ROI measurement and budget availability post-guidance raise.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP of Merchandising/Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm current Analytics Suite usage scope: which categories and merchandising workflows are covered today vs. excluded.",
+          "Review Fun101 rollout timeline and store cohorts (remodeled vs. legacy) to understand data segmentation needs.",
+          "Check renewal date and expansion budget signals; flag if this ties to larger tech strategy refresh at Target."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: Analytics Suite for remodel ROI measurement could unlock merchandising team budget.",
+          "Align with Product on demand forecasting accuracy for store-format cohorts and category-mix recommendation engines.",
+          "Confirm CSM leads outreach; AE supports expansion conversation and solution design."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP of Merchandising/Strategy] with Fun101 momentum win and specific use case: demand forecasting by store format to measure remodel ROI.",
+          "Suggest brief conversation to explore how Analytics Suite can accelerate insights on category performance and mix optimization across the rollout."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Demo demand forecasting and category-mix analytics workflows tailored to Fun101 store cohorts; show ROI measurement dashboard concept.",
+          "Co-create expansion scope: which new merchandising workflows and store segments to onboard; identify quick-win analytics first.",
+          "Proposal: expanded Analytics Suite contract to cover Fun101 rollout merchandising (3-6 month pilot or phased expansion).",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7+",
+        "tasks": [
+          "Log expansion deal (scope, SKU, pipeline stage) in CRM; set target close date.",
+          "Schedule onboarding kickoff with [VP of Merchandising/Strategy], [Director of Analytics], and Account Intelligence data team.",
+          "Track Fun101 remodel cohort adoption and demand forecast accuracy; plan 30/60-day check-in to measure early adoption and ROI signals."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Fun101 momentum: measuring remodel ROI with demand forecasting",
+      "body": "Hi [VP of Merchandising/Strategy],\n\nCongrats on the strong Q4 momentum and Fun101 success—your remodel strategy is clearly resonating. With the aggressive rollout ahead, we see a natural opportunity to sharpen your analytics on what's driving performance.\n\nWe'd love to explore how our demand forecasting and category-mix optimization can help you measure remodel ROI across store cohorts and accelerate insights on which category mixes are working best in the new format.\n\nMight you have 20 minutes next week to brainstorm?\n\nBest,\n[Your name]"
+    },
+    "slack": "Target raised FY sales guidance +6% on Fun101 remodel momentum and Q4 strength. Analytics Suite expansion opportunity: [VP of Merchandising/Strategy] needs demand forecasting and category-mix analytics by store format to measure remodel ROI at scale. CSM leads; AE supports expansion. We pitch demo and scoped onboarding this week.",
+    "crmTask": {
+      "title": "Target: Analytics Suite expansion for Fun101 remodel ROI measurement",
+      "due": "In 7 days",
+      "notes": "Signal: Target raised FY guidance +6% on Q4 momentum and Fun101 store remodel success. Stock up 75% YTD. Play: Expand Analytics Suite to support merchandising team in measuring remodel ROI via demand forecasting and category-mix optimization by store cohorts (remodeled vs. legacy). Key contact: [VP of Merchandising/Strategy]. Next steps: validate current scope, align with AE and Product, engage with use-case pitch (Day 2-3), demo and proposal (Day 3-7)."
+    },
+    "doneWhen": "Analytics Suite expansion deal closed (target scope: Fun101 remodel merchandising workflows across store cohorts; contract signed within 30 days).",
+    "generatedAt": "2026-12-04T21:24:17.943Z"
+  },
+  "a_zy6h7z": {
+    "signalId": "a_zy6h7z",
+    "account": "Target",
+    "signalTitle": "Fun101 store remodel strategy gaining traction",
+    "play": "onboard_expand",
+    "goal": "Expand platform coverage to track Fun101 store remodel formats and pricing dynamics, unlocking automation and integrations for store operations.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Store Operations + SVP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's FY2026 store conversion roadmap: total Fun101 store count, rollout timeline, and format variants covered.",
+          "Audit current platform configuration: does Core Platform capture remodel-stage and format-variant attributes for category and pricing analysis?",
+          "Check renewal date, budget authority, and any open support/integration requests from Store Ops or Merchandising teams."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Account Executive on whitespace: workflow automation (approval routing for remodel pricing) and integrations (POS, store systems) for format-variant data.",
+          "Align with Product on platform roadmap: store metadata, remodel-stage tagging, and analytics readiness for multi-format pricing models.",
+          "Confirm CSM/Acct Mgr. leads scope and proposal; AE owns expansion revenue discussion."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Schedule call with [VP Store Operations] and [SVP Merchandising]: position as support for Fun101 rollout, not a product pitch.",
+          "Come with 2-3 questions on remodel scope and current data gaps; listen for pain points in tracking pricing and promotion consistency across formats.",
+          "Propose a 1-week discovery to map Fun101 analytics and automation needs."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-facilitate discovery session: Store Ops, Merchandising, and Analytics leads walk through 3-5 Fun101 store examples; identify missing metrics and workflow bottlenecks.",
+          "Build scoped expansion proposal: platform enhancements (format-variant tagging), workflow automation (remodel pricing approval), and integration plan (POS, store systems).",
+          "Present phased rollout: pilot 20-30 stores in Q1 2027, measure, and scale to full Fun101 footprint by Q2.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log discovery outcomes, proposal, and expansion revenue forecast in CRM.",
+          "Schedule monthly check-ins with [VP Store Operations] on pilot progress and learnings.",
+          "Measure success: platform adoption (remodel-format tags applied), automation triggers fired (pricing alerts), and expansion revenue recognized."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Fun101 rollout: let's make sure your data keeps pace",
+      "body": "Hi [VP Store Operations] and [SVP Merchandising],\n\nWe've been following Target's Fun101 store remodel strategy—it's an exciting expansion. With so many formats and locations in play, keeping your merchandising and pricing data consistent at scale is critical.\n\nI'd like to understand your current setup: Are your analytics tools capturing remodel-stage and format-variant metrics? If there are gaps, we can scope a quick discovery to map what's needed—both on the platform analytics side and in automating pricing decisions across the rollout.\n\nWould you have 30 minutes next week to walk through the Fun101 scope and talk through your data needs?\n\nBest,\n[Your name]"
+    },
+    "slack": "Target Fun101 remodel initiative is gaining traction—material expansion of store footprint and format variability. Current signal: unclear if Core Platform tracks remodel-stage and format metrics for category/pricing analysis. CSM/Acct Mgr. to lead discovery with Store Ops and Merchandising on gaps; AE to scope expansion (automation + integrations). First call Day 3-7. Measure: pilot 20-30 stores in Q1 2027, platform adoption, and expansion revenue.",
+    "crmTask": {
+      "title": "Fun101 Store Remodel: Platform & Automation Expansion Discovery",
+      "due": "In 7 days",
+      "notes": "Signal: Target's Fun101 store remodel initiative requires consistent merchandising, pricing, and promotion data across remodeled and legacy stores. Whitespace: workflow automation (approval routing) and integrations (POS, store systems) for format-variant operations. Action: validate current platform coverage of remodel-stage and format metrics; align on discovery and proposal roadmap; engage Store Ops and Merchandising with scoped discovery offer; deliver phased expansion proposal (Q1 pilot, Q2 scale)."
+    },
+    "doneWhen": "Signed expansion proposal for platform enhancements and workflow automation pilot with 20-30 stores scoped for Q1 2027 rollout.",
+    "generatedAt": "2026-12-04T21:24:18.674Z"
+  },
+  "a_tk0h4e": {
+    "signalId": "a_tk0h4e",
+    "account": "Coca-Cola",
+    "signalTitle": "Regal Theaters customer win",
+    "play": "onboard_expand",
+    "goal": "Confirm Regal Cinemas onboarding into the platform as a new channel and identify analytics and automation opportunities tied to this strategic venue win.",
+    "owner": "CSM/Acct Mgr. + Category/Finance Lead",
+    "contactRole": "VP Category Strategy or Director of Channel Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm with [account ops contact] that Regal Cinemas is live or being onboarded; check current channel coverage in the platform and renewal cycle.",
+          "Review current analytics ownership (strategy vs. finance teams) and identify which team owns Regal venue performance reporting.",
+          "Flag Regal as a new data source requiring POS integration, demand forecasting setup, or pricing/mix analysis vs. incumbent competitor baseline."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief [CSM peer on analytics] and category strategy sponsor on the win; confirm whether Regal is a platform expansion (new channel) or analytics-only play.",
+          "Align with integrations/ops team on Regal POS connectivity requirements and timeline for new venue-level data ingestion.",
+          "Agree on whether supply-chain alerting (workflow automation) is in scope for bottler network visibility into Regal demand shifts."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Reach [VP Category Strategy] with a brief note: congratulate on Regal win; flag that platform channel data and analytics can enable real-time venue-level reporting to support volume/pricing decisions.",
+          "Share a 15-minute call agenda: (1) confirm Regal data flow into the platform, (2) identify analytics gaps (beverage mix, pricing, demand forecast) vs. PepsiCo's prior baseline, (3) explore automation triggers for supply-chain partners."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Conduct joint call with [VP Category Strategy] and analytics team to map Regal data requirements (POS feeds, pricing, promotions) and define venue-level KPIs for finance/strategy dashboards.",
+          "Work with integrations team to scope Regal POS connector setup and timeline; prioritize if volume/margin forecasting is critical to defending/expanding the partnership.",
+          "If automation is in-scope, propose a pilot alert playbook: flag demand anomalies or pricing changes at Regal venues to bottler supply-chain teams in real time."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10–30",
+        "tasks": [
+          "Log Regal as a new channel in CRM; tag as expansion of platform coverage and potential analytics/automation growth.",
+          "Confirm POS integration live and venue-level reporting dashboard deployed; measure adoption by finance/strategy team usage.",
+          "Schedule 30-day check-in to review Regal performance insights and assess readiness to roll out workflow automation to bottler network."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Regal Cinemas win: Real-time venue reporting and analytics to drive your competitive edge",
+      "body": "Hi [VP Category Strategy],\n\nCongratulations on securing Regal Cinemas—a major venue-based win. We want to help you maximize this partnership with real-time channel visibility.\n\nRight now, your platform covers category reporting; with Regal's POS data live, you can unlock venue-level demand forecasting and pricing analytics to outmaneuver your prior competitor and spot opportunities faster. We can also wire supply-chain alerts so your bottler partners see Regal demand shifts in real time.\n\nLet's jump on a quick call this week to map Regal's data flow and confirm what analytics and automation unlock the most value for your strategy and finance teams.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎬 **Coca-Cola Regal Cinemas win signal**: Coca-Cola just secured Regal Cinemas from PepsiCo—a material venue-based partnership. The play: confirm Regal onboarding into the platform as a new channel, identify analytics (beverage mix, pricing, demand forecast) and automation (supply-chain alerting) gaps, and scope a data integration plan to support the win defensively and unlock expansion. CSM leads with analytics sponsor support; we need integrations and ops input on POS connectivity and automation triggers. Goal: venue-level reporting + automation pilot within 30 days.",
+    "crmTask": {
+      "title": "Regal Cinemas Onboarding & Expansion Play – Platform Channel + Analytics",
+      "due": "In 3 days",
+      "notes": "Signal: Coca-Cola won Regal Cinemas from PepsiCo (2026-12-04). Action: (1) Validate Regal channel coverage in platform and analytics ownership; (2) Align on expansion scope (platform channel, analytics, automation); (3) Engage [VP Category Strategy] on venue-level reporting and data flow; (4) Scope POS integration and automation pilot; (5) Track adoption and schedule 30-day success review. Whitespace: workflow automation for bottler supply-chain alerting tied to Regal demand signals."
+    },
+    "doneWhen": "Regal Cinemas is live in the platform as a new channel with venue-level reporting dashboard deployed and accessed by finance/strategy; POS integration confirmed; automation pilot (demand alert playbook) scoped with bottler supply-chain team.",
+    "generatedAt": "2026-12-04T21:24:20.621Z"
+  },
+  "a_zg1s13": {
+    "signalId": "a_zg1s13",
+    "account": "Kroger",
+    "signalTitle": "Flat Earnings & Trading Down",
+    "play": "onboard_expand",
+    "goal": "Help Kroger optimize price positioning and protect category margins in a trading-down environment using demand and pricing analytics.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP of Pricing or Chief Strategist",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's Q3 earnings call notes and confirm margin/pricing pressure details",
+          "Check platform and automation usage: which business units, which stores/supply-chain alerts are active",
+          "Confirm Analytics Suite whitespace: verify no current adoption of pricing or demand forecasting"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief the Account Executive on trading-down signal and Analytics Suite expansion opportunity",
+          "Align with Product on use case: Kroger's private-label mix optimization in a price-conscious environment",
+          "Confirm Pricing/Strategy team contact and brief approach",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send email to [VP of Pricing] referencing Kroger's Q3 earnings, consumer trading-down trend, and how Analytics Suite could help optimize price positioning",
+          "Offer a brief exploratory call to understand Kroger's pricing and margin management priorities"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Conduct discovery call: map trading-down impact, current pricing decision workflow, and gaps in demand/mix visibility",
+          "Develop a lightweight Analytics Suite proof-of-concept scoped to one category or banner to show pricing/demand insight value"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all interactions, next steps, and POC scope in CRM with renewal-at-risk context",
+          "Track proof-of-concept adoption and decision timeline; confirm next milestone with [VP of Pricing]",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Pricing analytics for Kroger in a trading-down environment",
+      "body": "Hi [VP of Pricing],\n\nWe saw Kroger's Q3 results and the trading-down pressure on margins. Many of our retailers are facing the same headwind—and finding that smart price positioning and mix analytics help recover margin even as consumers shift behavior.\n\nWe power Kroger's platform and store/supply alerts today. I wanted to explore whether demand and pricing analytics could help your team optimize category margins and private-label positioning during this shift.\n\nHappy to share a brief example or jump on a quick call if this resonates.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger reported flat earnings with consumer trading down—margin pressure on traditional supermarket. Analytics Suite (pricing, demand) is a clear expansion play to help protect category margins. CSM to reach [VP of Pricing] for exploratory call on price positioning and mix optimization. AE should prep internal alignment on use case and POC scope. Largest account; sizing could be meaningful if we can show margin recovery in a pilot.",
+    "crmTask": {
+      "title": "Expand: Analytics Suite for pricing & demand optimization—trading-down response",
+      "due": "In 5 days",
+      "notes": "Signal: Kroger Q3 flat earnings, consumer trading down. Whitespace: Analytics Suite (pricing, demand forecasting). Current footprint: Core Platform + Workflow Automation (store & supply alerts). Play: Cross-sell to help optimize price positioning and protect margins. Contact: [VP of Pricing] or Chief Strategist. Success: Discovery call scheduled and POC scope agreed by Day 21."
+    },
+    "doneWhen": "Discovery call held with [VP of Pricing] and Analytics Suite proof-of-concept scope agreed in writing",
+    "generatedAt": "2026-12-04T21:24:29.502Z"
+  },
+  "a_1j81a4d": {
+    "signalId": "a_1j81a4d",
+    "account": "Kroger",
+    "signalTitle": "Store Closures",
+    "play": "protect_renewal",
+    "goal": "Protect renewal and automation value by proactively remapping store-level workflows and alerts away from closing locations to remaining stores.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm which of Kroger's 15 affected regions and banners are on the platform today and which are highest revenue concentration.",
+          "Pull list of all active workflow automation rules and store-level alerts tied to the 60 closing store locations.",
+          "Check renewal timeline and contract terms for any clauses around geographic/store-count adjustments."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with [VP Operations] on closure timeline and which stores/regions are affected to pinpoint automation impact.",
+          "Briefing: notify Support team of store closure scope; notify Product of workflow-migration patterns for future platform hardening.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach out to [VP Operations] with a brief, factual note: we've mapped their active workflows to the closing stores and have a plan to migrate without disruption."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct joint workflow audit: share the list of affected automation rules, present migration plan (consolidate or redistribute alerts to neighboring stores/regions).",
+          "Develop and execute the migration plan, testing before go-live to ensure no coverage gaps in remaining estate."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all workflow migrations in CRM and confirm zero failed or orphaned alerts post-closure.",
+          "Schedule 60-day post-closure check-in to validate automation performance on remaining store base.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Store Closures – Workflow Migration Support",
+      "body": "Hi [VP Operations],\n\nWe saw the news on the store closures and want to make sure your automation workflows stay intact. We've started mapping the 60 closing locations against your active alerts and automation rules on our platform. Our goal is to migrate any critical workflows to your remaining stores so there's no gap in visibility or operational alerting.\n\nWe'd like to work with you to confirm which regions and banners are affected, then walk through the migration plan together. Quick and clean—your operations team shouldn't feel any disruption.\n\nLet's connect early next week.\n\nBest,\n[Your name]"
+    },
+    "slack": "Kroger announced 60 store closures (2% of estate) by end of 2026. Risk: orphaned workflows and alerts tied to closing locations could disrupt automation value and renewal conversation. Play: Proactive workflow audit and migration plan. CSM leads; notify Support and Product of patterns. Measure: Zero failed alerts post-closure; renewal protected.",
+    "crmTask": {
+      "title": "Protect Renewal: Kroger Store Closures – Workflow Migration",
+      "due": "In 3 days",
+      "notes": "Kroger closing 60 stores across 15 states by end of 2026. Must audit active automation rules and store-level alerts tied to closing locations and migrate to remaining stores. Contact [VP Operations] to confirm affected banners/regions and coordinate migration plan. Watch renewal timing and contract clauses around store-count adjustments."
+    },
+    "doneWhen": "All active workflows tied to closing stores are mapped, migrated, and tested; zero orphaned or failed alerts post-closure; renewal protection confirmed with [VP Operations].",
+    "generatedAt": "2026-12-04T21:24:29.517Z"
   }
 }

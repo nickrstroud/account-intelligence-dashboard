@@ -1972,5 +1972,24 @@
         "publishedAt": "2026-12-03T21:45:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-05T21:10:59.820Z",
+    "source": "daily",
+    "headline": "Kroger store-closure announcements for 2027 signal potential platform contraction; monitor for broader restructuring or integration fallout",
+    "signals": [
+      {
+        "category": "Store closures",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger announced store closures scheduled for 2027. At scale (largest US traditional supermarket operator with thousands of locations), even a material subset of closures represents data and seat attrition on the platform, particularly if closed stores were actively running supply-chain and store alerts via Workflow Automation.",
+        "suggestedAction": "Contact your sponsor to understand which banners and regions are affected by the 2027 closure plan. Cross-reference with current platform adoption to quantify potential data volume and automation workflow impact. If closures span acquired banners (Albertsons integration), flag for potential integrations rationalization.",
+        "sourceName": "Inc.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXRHOEdmeG9ISHZkTWo3Q09Kc1dmaVhPQVRTeUpYdW96WmNZcHNXbk16dzZ3NUNrQ2xwQURFMV9wWk1uX0Zac05UbmdXRGlYa0VQR1RYc0RpWWZiaWFZdk5SMWdBWWM5OEJKR3lMUFBEcjZjbEtGamY3ZU1IZV9RcEV1SW1YWjdFUEY1VFlDVjRxT3hteVRjNFVta3I?oc=5",
+        "publishedAt": "2026-12-05T13:11:54.000Z"
+      }
+    ]
   }
 ]

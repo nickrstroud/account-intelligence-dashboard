@@ -2024,5 +2024,35 @@
         "publishedAt": "2026-12-02T18:39:04.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-05T21:10:55.862Z",
+    "source": "daily",
+    "headline": "PepsiCo efficiency plan underway; competitive pressure from Coca-Cola; pricing/margin dynamics warrant analytics expansion",
+    "signals": [
+      {
+        "category": "Efficiency & Cost Restructuring",
+        "updateType": "restructuring",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo announced an efficiency plan focused on growth and margins. Cost restructuring and margin pressure in the snacks and beverage category create demand for pricing analytics and competitive positioning insights.",
+        "suggestedAction": "Contact the VP of Finance or Strategy to understand which business units (Frito-Lay, Quaker, Pepsi division) are in scope for the efficiency plan. Position Analytics Suite for demand, pricing, and share analysis to inform pricing strategy and margin recovery across portfolios during the restructuring.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmM2UFFlZ1UwT1JDczJXV3BZX0ZENlBSNlFnQ0gzRHRvTFNndEcxUnpqanNRanFyNThTTjNhSV95Tk13cUx5QXplWGIxSWJZenJZRGdZQk9OSU5Db1ZPZEluMWo4eEhoNzFBWUFRalRGRkxhZGtzQ0w0REdNSVhmMmtSYVR0aVhJVHVRdnhhMThjUFZmMkNPZ1JzdjF3UQ?oc=5",
+        "publishedAt": "2026-12-02T17:17:22.000Z"
+      },
+      {
+        "category": "Competitive Share Loss",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo has underperformed Coca-Cola by ~37 points in 2026, indicating share and market-momentum loss. Pricing and demand analytics are critical to compete effectively.",
+        "suggestedAction": "Schedule a call with the Category Analytics or Pricing lead to discuss how Analytics Suite can track pricing elasticity and market-share dynamics vs. Coca-Cola and other competitors across the beverage and snacks segments to inform strategic pricing and promotional moves.",
+        "sourceName": "Nasdaq",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnlORkRBZzRFZjdfeXBxR0ZRM210ODJmTHV0cmFDRjBBOEZQYVZESmtaeXdfUnRWZTNabjBMc0ozTmtSaGdlaEp5bXdQdUdLUzI3RjBVYjFmdDFpVVQ5ZG9VaTJlcmgwanEwTnM0ZDFkSXFGaDJ3MjhldE5yX1E0RWsxcTZaQ1VQUG51ZEtyTXBWM3dtTTM1dkcyQnNzYWRQT3FYYkdQQjF2dFFYTExPVFJlMGI?oc=5",
+        "publishedAt": "2026-12-05T00:01:00.000Z"
+      }
+    ]
   }
 ]

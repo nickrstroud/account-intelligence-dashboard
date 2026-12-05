@@ -1699,5 +1699,35 @@
         "publishedAt": "2026-12-04T12:04:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-05T21:10:56.129Z",
+    "source": "daily",
+    "headline": "Coca-Cola wins major cinema and African bottling expansion; plant-based packaging innovation signals sustainability focus",
+    "signals": [
+      {
+        "category": "Cinema screen wins and geographic expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 2,
+        "summary": "Coca-Cola reclaimed 7,600 cinema screens globally from PepsiCo and secured a $2.6B African bottling deal expanding across 14 countries. This material geographic and channel expansion increases distribution footprint and data complexity.",
+        "suggestedAction": "Contact the VP of Supply Chain / Bottler Operations to understand how the new African bottling partners will be integrated into category reporting on the platform. Offer to map the new bottler network data feeds and discuss platform coverage expansion across the 14-country footprint.",
+        "sourceName": "Business Insider Africa",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMS1nQWwtN2drNnM5QjZvcFd5ZjFQbE5MWi1JNFRGT0RENFlGZ1dZZ1VpR0xUQXRibGRUNzBadGNSZ1ZHcGxpUGZGZUc1WW1VNVZMNm42UWxXSlJWUHkyN0x3Z0pPVm9XZ281YW1KMF9vRkNGbVhVLWhtME5Fbm5QY0xMQjRXQnZJNEhBQ2F1X0tyaVpXUDhCQkdlSUhtbC03dzlNbUItMng5eEFhdVp0Z1R6OG9zRjdLbTJ6ZHBYMU84Q2pwdGFPaUZsc2tRazN3UTBKXw?oc=5",
+        "publishedAt": "2026-12-04T11:34:25.000Z"
+      },
+      {
+        "category": "Plant-based packaging innovation",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Coca-Cola is collaborating with tech partners on 100% plant-based bottle prototypes, signaling a material sustainability and product innovation initiative that will likely drive new SKU tracking, supply chain data, and pricing analysis needs.",
+        "suggestedAction": "Reach out to the Strategy or Finance team to explore whether the plant-based product line will require dedicated demand forecasting and category analytics. Position the Analytics Suite to support pricing strategy and market-share tracking for this new product tier.",
+        "sourceName": "The Consumer Goods Forum",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVJRM3pidkpocHVWQm56WC1ORWs2SUFQdTdXQW9jMzRyTnY1eTNrSHdrQW93bnhRZUNoNm9MbThBR1NjTU9iUzdMa1NBS1hlbU5hdmdueDdvMGM4ODl6SmhQUFQtX20wSjNkYy1BSksxMmpnTWlmQXFWZmhCUll2OWk0QjEwUzNPNlNpak9FUzNSc0ZRSWlMbE9xMjBtcTJDSk5vMV9TTnlZX1dJVnJSN2NhOWJpQnZNMWJsN0FMcThTdEVhMzlKazd6aGhxbUMyVVVfQ3p1eVg?oc=5",
+        "publishedAt": "2026-12-05T06:33:20.000Z"
+      }
+    ]
   }
 ]

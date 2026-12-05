@@ -1740,5 +1740,24 @@
         "publishedAt": "2026-12-02T02:14:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-05T21:10:58.283Z",
+    "source": "daily",
+    "headline": "KDP preparing major portfolio split in 2027; $18B coffee deal signals significant M&A and business unit restructuring with major platform and integrations expansion opportunity",
+    "signals": [
+      {
+        "category": "Major Portfolio Split & M&A",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "Keurig Dr Pepper is preparing a major split and has completed or is executing an $18B coffee deal, signaling significant M&A activity and portfolio restructuring. This will likely create new business units or separate legal entities requiring data connectivity, new integrations, and onboarding to the platform.",
+        "suggestedAction": "Schedule an urgent call with the CFO/Chief Strategy Officer to understand the structure of the split and coffee deal: which units will remain under KDP control, which will be spun off, and what their data/platform needs will be. Offer a phased integration and platform expansion plan for each entity to ensure continuity of analytics and reporting through the transition.",
+        "sourceName": "Barchart.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcHhzYXRTVUZnMXh6Q0l0N2xfUm8tV29NcmZIclplS01CWno2cHpYeWI3ODNFcGk4RmE4X3VxY2NWRnZ3akZ0cnhidU5JY1lON1lhZTlzRl9LSEdRaVRTdmt2TnpxU29Id2tUVnhaNi1hdkFGQzJsLUk0OE5yNWdLaDlFNk0wYW8xMVFHNi1FczRvZEc1NW9wSEhLcXhUV2dWcmNHbWMyLUNXczViOGZTQ0RzRUVqc1lkVjJIeGp6ZEtWWTk3dWxyY1Z5VkhWcFp2T19HRA?oc=5",
+        "publishedAt": "2026-12-05T16:30:02.000Z"
+      }
+    ]
   }
 ]

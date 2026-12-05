@@ -1,5 +1,75 @@
 [
   {
+    "id": "t0YjJwMmFGOTBOMGs_b2M9NQ",
+    "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
+    "sourceName": "The Guardian",
+    "publishedAt": "2026-12-05T12:02:00.000Z",
+    "analyzedAt": "2026-12-05T21:11:37.803Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Trump tariffs are creating cost pressure on small retailers during the holiday season, with retailers reporting significant margin impact from imported goods.",
+    "angle": "Tariff impacts are rippling through retail cost structures and require agile pricing and cost modeling. Large retailers and CPG suppliers need real-time analytics to model tariff scenarios and adjust pricing and promotion strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "YzVFV0Q1duRmpRWE0_b2M9NQ",
+    "title": "Kroger's ad revenue grows 27% while like-for-like sales rise 0.1%",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHZDb3F5M180WHRNUjJSV0JlSTItVndGd2d3aDZuRmdkU3lHb05BTnJkdlBERWtBNmdjUlFBb3V2UUMtcXBzN3VlOFlpWTh3OW1qalpsNnJfMGNJbkd6WlBSVk9hOENtMkx5YXFGMkZYREpyNTlMcEs0YU5RSzV3TUtCWnFjQXM?oc=5",
+    "sourceName": "PPC Land",
+    "publishedAt": "2026-12-04T22:09:47.000Z",
+    "analyzedAt": "2026-12-05T21:11:42.800Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Kroger's ad revenue grew 27% year-over-year while like-for-like sales rose only 0.1%, signaling retail media growth but flat underlying demand.",
+    "angle": "Kroger's retail media acceleration is a key revenue driver; customers need to understand demand and category trends beneath the ad revenue lift to avoid inventory mismatches and margin pressure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "ZhMWRoT1hGQ04xcDM_b2M9NQ",
+    "title": "Supply Chain Market Update: Ocean eases from peak while tight trucking, AI-driven air, and a near-dry Rhine keep costs high",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1NTMU9BanlhRzNtXzJZZTFNZG8xMlBvcmVCelp3azVCeC12SGh0WXI1QS1fM0g4em9fWlZKOEdDOHQ0azRaSlJSTExud0ktdjZpeEtKNHVSM3dpRERTdXFLUmppVDg0WTZ6eVhtOWFyVkYzUlJUN2x6S3AyeXNDNW5XOGhzYmsyNzZHdmdrdktrU2RYdGZacTFqc0Y3dnh4YzI1d01tUno1RERjXzJHSXBGamZfZGlSSW16a1dhOXFCN1p3?oc=5",
+    "sourceName": "AlixPartners",
+    "publishedAt": "2026-12-04T21:58:32.000Z",
+    "analyzedAt": "2026-12-05T21:11:37.803Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Ocean freight costs are easing from peaks, but trucking remains tight and air freight is elevated due to AI-driven demand and Rhine river constraints, keeping overall supply-chain costs elevated.",
+    "angle": "Persistent supply-chain cost volatility requires continuous monitoring and scenario modeling. Analytics and automation capabilities help retailers and CPG companies track and respond to shifting logistics economics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "eFpta3phMWx2VUROVj9vYz01",
+    "title": "FTC Nominee Signals Continued Scrutiny of Deceptive Pricing",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVhaMWxzOTJPOEJTVk90V0dZRnhib3dsSWUzT2EtWFY2b1RxOVhxVDA0OFhLaUpHYy11bk5yVmdfWkNUZTg5MDN3bkc4UjluT3FIdkhlYTJudXVLMVpab0szT2hDXzltS2FCc2tmUklxWVZEUEw5b1FjdlVuZFhTU09NNFNuUmdEMWYzcDFiRE8yazFMM2RXWVYxZG1rMUpQajA2cXFxZmkza1lvUDNV?oc=5",
+    "sourceName": "Retail & Consumer Products Law Observer",
+    "publishedAt": "2026-12-04T19:04:20.000Z",
+    "analyzedAt": "2026-12-05T21:11:37.803Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FTC Nominee signals continued regulatory focus on deceptive pricing practices, indicating heightened scrutiny of promotional tactics and price transparency.",
+    "angle": "Increased FTC scrutiny of pricing requires retailers and CPG brands to audit and standardize price governance. This creates a need for platforms that automate pricing approvals and ensure compliance with evolving regulations.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "ZUTUZKMmRGZE9VbWM_b2M9NQ",
     "title": "Estimated 46K West Virginia residents would lose food assistance under Trump proposal",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeS1VQ3BvUERqRGZBX3NHQlIwSjEzY0p5X1FyckFPdmJJQ3VPS25aXzNZUGJTU2pCUUtvN2tPbEhaSktFT2ZTRHFZcloxRHNEeTk4QTBqdE1xQ3pwMHhkeGRuSjIzd1lkMTdXQUdkYUNxbjd1UFZrTnJ1YW1waUFqV01ubnBRbVpGbmg5VEJnbnhuOTkzeWJrRnQyM0lSVVlyQW9DaXl6ZGVUTG9veVNsYklOMDRndjYwTENYYlVTMFJ2dFdOUmc?oc=5",
@@ -192,6 +262,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "a2QyTlZhbTR0VHpSUj9vYz01",
+    "title": "Taylor Farms recalls lettuce in 27 states amid cyclosporiasis outbreak: What to know",
+    "link": "https://news.google.com/rss/articles/CBMivgdBVV95cUxOQWdrTklDUWFxZkh1Rm5weEtqNzgyeDNIdFk4M2h2aXB0OExVcWE2M193ZVA0dW53c2YxZjI0UDdSUE5zam42dXUwbTNGVk1DbHg0c0VkOEpQbjFOOWZCVmZIVTJiZG5Zc3RqcWxYbTU3N3NYRE5YZmNRQjR1Q1NmT09wYWkxZ1JxQlJEWVhUVlR1V0VMbTQ1TEplaUx3REplbG95bUFaRkJlQjBSZGk2NGhLbFdPeDdmRjBFQlF3OE5Nc1BfVnJFS0R1SnpMbmh3VmZOaGdVRXpqNUFsM09GYVp4SC1yOUN6ZU9MckM4SVA1RVFDVWxTSjZqVHcwVE9iX2lKS3RUTmVpbWd6YXBzMGd4ZURpSWRhTWNGY1paSUJJbWMwdmxCT1dlaVpTWnVqV2xyZlFVSlVySmxCb2JraEVKclJDa0RMLVpGby1oeFpxS0w0SHU2S2poSzlabGV1XzJDbklYMmd3ckJBSzJLbWhLLXBDU0wyNWdGWFhPWGtTcGczcmxhSXdlbVRMV2czUjBXU1JyQ2JGN3M2ZkdmOUN6WElmMVVnN3owaGZ5ZUZpRnlobm9fSU1rekVjbGZRVkRSeUVPTktNN0ZRd3BmTkNsMXREN3lOTVVxcTRmcllfQzBfVU9hY2FldU5ZT0dYNjZuTWNSOU1ndXhxQTlqdlFHNlFsVGxvcnk3XzBMUEpkYkRYc3ZVRFhvS2UxcTdhRzQyX2dfUFo4NF90RnoxQjdRLXR2ZjNvbmlablJBbzRuME9hTmF1SF9iZDFwQkt4blN3WWVZTmFrRnBlb1lBNy1lTTNVa0JnRWtHS1ZPUVI4bUZMRnlUc2tpTHhaNDdMX1hrRXM0MXZDcVZNekgxMzYxdnYwamdxb2ZyRi1fQjJSU3RVbUhxX1BHSm1saVFMNUhrUjZkUjA3UjJ4bnZlaFFScjJiMjNWc2tNQmhfV3NBVVZKQmJjNDlLTlNBbkNlaTdkRWZTcUpWcTJ4bnY2a3J4QlljR25PdTNJZ284VFRqQjVnLXB6bldOY1BXNUhMZFgwenFNZmJwdnZrSEMwWEZDcENtbHhrWFViUDNwQ1FCYXdhN2lncmpxZlE3aXVoUFFrdjhqYV85Q1pHUmFzWmVrTkFkZGNNTGRmX3NGT1Y1cWxGdGIzZzJLUVMtRVgtX1A4T0w0ZGhDajhLM2oxdkZoa3dIUW0xVlIzN1pubzlleEhsNy1xb1lyYUFIdGZRaWpiTjFpaFlsUXV5YkNkbnRQWXdkd2NVam4tTzRR?oc=5",
+    "sourceName": "ABC30 Fresno",
+    "publishedAt": "2026-12-03T23:32:05.000Z",
+    "analyzedAt": "2026-12-05T21:11:42.800Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "Taylor Farms recalled lettuce across 27 states due to cyclosporiasis outbreak, a major food safety incident affecting fresh produce supply chains.",
+    "angle": "Customers managing fresh produce supply chains and food safety compliance need to rapidly mobilize alerts and approvals workflows; this tests automation and data-integration workflows in real time.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
     ],
     "mentionedAccounts": []
   },
@@ -391,6 +479,25 @@
     ],
     "mentionedAccounts": [
       "Walmart"
+    ]
+  },
+  {
+    "id": "WTNiVGhoV0Y5NlNXcz9vYz01",
+    "title": "FutureShop: Good & Gather nears $4 billion as Target pushes private label food",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1NQZXJDbm56S2JaZzFPR1JoZTNVOFRaSlVFQ2pXSHdUVmhvYzJ1NFgyRWNzTmt6bmw0TndqWmdoRVV1VGFRVkU0SXd5WFhSdVFHZUl1WlBZdE1uaHEwX2ZTUHV2NEVuWVVfR0VvekhyMzQ3aWktdnF6YkxSczd6WDZVa2t1dzFFRU9WVUtlN3ZYbkJHQTY3bThhWF96SWs?oc=5",
+    "sourceName": "FoodNavigator.com",
+    "publishedAt": "2026-12-03T11:17:41.000Z",
+    "analyzedAt": "2026-12-05T21:11:37.803Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Target's private-label food brand Good & Gather is approaching $4 billion in revenue as the retailer continues to expand its own-brand food offering.",
+    "angle": "Private-label growth is reshaping retail economics and category mix. Target's scale in private label signals pricing pressure on CPG suppliers and the need for deeper retail analytics to track share shifts and competitive positioning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Target"
     ]
   },
   {
@@ -759,6 +866,23 @@
     "play": "automation",
     "products": [
       "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "BMVdVVk5TbXROUmxrP29jPTU",
+    "title": "SNAP Benefits Update—Map of States Restricting Junk Food as New State Joins",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTJ1eEVpUXdfU1VwYVJhU2EzbzFmTU1tazN4OWxvOWRkRG12dmlQdVIyaXlrT3ZjbmM0cjlQNGw4NklYT1NDLXFUSlJMNktqVEczRU5xbDlob0tVUE1zcGdobm5ROTNyWGx6WS1tbklmTDBfX2ZLM2NnaUloU1dJRkJVV3B6OWhTXzA1WUVNSmtNRlk?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-01T17:23:00.000Z",
+    "analyzedAt": "2026-12-05T21:11:42.800Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New state joins map of SNAP benefit restrictions on junk food, expanding regulatory footprint around food eligibility and state-level controls.",
+    "angle": "CPG and retail customers face state-by-state SNAP restrictions affecting SKU eligibility and basket composition; accurate tracking of regulatory changes by state and category requires integrated data and analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

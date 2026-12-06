@@ -1373,5 +1373,24 @@
         "publishedAt": "2026-12-03T04:53:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-06T21:07:36.442Z",
+    "source": "daily",
+    "headline": "New store openings signal expansion opportunity; employee and operational incidents are routine PR, not material to vendor relationship",
+    "signals": [
+      {
+        "category": "Store expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart is opening new stores, indicating capital deployment and business expansion. For a 10,500+ store global footprint, new openings are routine but represent incremental Core Platform coverage (new store units, additional POS data, regional team expansion).",
+        "suggestedAction": "Confirm whether the new store cohorts will come online to the platform in Q1 2027, and whether merchandising, supply-chain, or pricing teams at those locations need onboarding or SKU expansion; note opportunity to extend Workflow Automation to new store operations teams.",
+        "sourceName": "USA Today",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEhScE10VzNtMHpEYUNYWUgxSXI1VUpya1ZXcXpYc2VVSGdncXJ1X3Bzc2VEWjB4bVVidlBZQnQxdlZkbHljLXBXRFVQdTNuTDdqVzRUT1VJeVB0X0daZlZodDBBOHJRV2tadnNJQjBLWkJmU1VNQkNjMjdOTV9nQXV0TkIxMlZwbDR3cTNyQjJmSFpoSlB4cGRpbUQyaXpx?oc=5",
+        "publishedAt": "2026-12-04T21:44:00.000Z"
+      }
+    ]
   }
 ]

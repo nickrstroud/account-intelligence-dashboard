@@ -68048,5 +68048,292 @@
     },
     "doneWhen": "CSM completes 1:1 with [VP Supply Chain Operations], documents affected stores/workflows/banners, confirms platform/automation continuity plan, and locks Q2 2027 renewal conversation.",
     "generatedAt": "2026-12-05T21:11:25.884Z"
+  },
+  "a_pp3ht1": {
+    "signalId": "a_pp3ht1",
+    "account": "PepsiCo",
+    "signalTitle": "Loss of cinema distribution to Coca-Cola",
+    "play": "advise",
+    "goal": "Help PepsiCo diagnose competitive market share and pricing dynamics in African beverage markets post-Coca-Cola distribution loss to inform regional strategy and renewal value.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Marketing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm scope of cinema distribution loss across PepsiCo beverage portfolio (Pepsi, Tropicana, Gatorade brands affected).",
+          "Review current Analytics Suite coverage: check if beverage pricing and share analytics are enabled or if this is whitespace.",
+          "Alert internal team on competitive risk and renewal context (renewal date, seat expansion plans)."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive: confirm expansion opportunity for Analytics Suite (pricing, demand, share-of-shelf) in beverage segment.",
+          "Brief Product on competitive use case: African beverage market share recovery and pricing elasticity analysis.",
+          "Agree: CSM leads initial outreach; Account Executive joins proposal and POV build."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Marketing] with diagnostic offer: snapshot of beverage category performance (demand, shelf-share, pricing trend) across African markets using existing platform data.",
+          "Propose a brief virtual call to review findings and discuss how deeper analytics can inform competitive response in region."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct diagnostic deep-dive: pull category-level demand, pricing, and share trends from platform for beverages in key African markets; highlight share loss drivers and pricing opportunity.",
+          "Present POV and Analytics Suite proposal: show how pricing and market-share analysis can support regional strategy refresh and competitive recovery.",
+          "Agree on scope: pilot analytics use case, timeline, and expansion roadmap for beverage portfolio across regions.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity: diagnostic delivered, Analytics Suite expansion opportunity captured, next review date set.",
+          "Track POV adoption and analytics enablement progress; flag for renewal ACV growth."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Beverage market share insights for African region strategy",
+      "body": "Hi [VP Marketing],\n\nWe've been tracking competitive dynamics in your African beverage markets, including recent distribution shifts. We'd like to offer a quick diagnostic: using data you already have on the platform, we can pull together a snapshot of category performance—demand, shelf-share, and pricing trends—across your key markets to help inform your competitive response strategy.\n\nA few insights might show pricing and share opportunities you're not seeing in real time. Would a brief call early next week to review findings work?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚨 PepsiCo: Coca-Cola won 7,600 cinema screens + $2.6B bottling expansion in Africa—material beverage distribution and share loss in key region. We see whitespace: beverage portfolio lacks pricing and share-of-shelf analytics. Play: lead diagnostic on African beverage category performance using platform data, propose Analytics Suite expansion to support competitive response and regional strategy refresh. CSM owns outreach + Account Executive joins proposal. This is renewal value and expansion in one move.",
+    "crmTask": {
+      "title": "Beverage Analytics Expansion: African Market Competitive Response",
+      "due": "In 3 days",
+      "notes": "Signal: Coca-Cola won distribution (7,600 cinema screens, 14-country bottling deal). Gap: Analytics Suite not enabled for beverage pricing and share analysis. Hypothesis: diagnostic on African beverage category performance drives Analytics Suite adoption for competitive strategy. Owner: CSM. Next: validate analytics coverage, brief Account Executive, send diagnostic offer. Renewal context: confirm timing. Expansion: beverage portfolio, analytics suite, regional scaling."
+    },
+    "doneWhen": "Analytics Suite proposal delivered and [VP Marketing] agrees to pilot pricing and share-of-shelf analysis for African beverage portfolio.",
+    "generatedAt": "2026-12-06T21:07:49.391Z"
+  },
+  "a_1ne5cyg": {
+    "signalId": "a_1ne5cyg",
+    "account": "PepsiCo",
+    "signalTitle": "Profit guidance cut",
+    "play": "advise",
+    "goal": "Help PepsiCo's finance and category strategy teams identify margin-recovery opportunities using analytics on pricing and demand elasticity across snacks and beverage portfolios.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance and VP Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm current coverage: map which PepsiCo business units (Frito-Lay, Quaker, Pepsi) run on platform today and validate the gap in analytics adoption.",
+          "Review renewal timeline and account health to rule out at-risk signals; check if margin pressure affects commitment or budget.",
+          "Gather 2–3 recent pricing or margin trend examples from the portfolio to personalize the outreach."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales and Ops: confirm Analytics Suite expansion opportunity and check if there are any open support tickets or customer success risks.",
+          "Align internally on pricing/demand analysis use cases most relevant to cost-recovery plays (e.g., elasticity testing, promotional ROI, SKU rationalization).",
+          "Agree whether AE leads expansion conversation or CSM leads as advisory."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–4",
+        "tasks": [
+          "Send brief, warm email to [VP Finance] and [VP Category Strategy] referencing the earnings call and offering a quick conversation on margin recovery levers.",
+          "Lead with their news (margin pressure) and position the ask as insight into how analytics can help stress-test pricing and demand scenarios across portfolios."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 4–10",
+        "tasks": [
+          "Discovery call: understand their top 2–3 margin-recovery priorities (pricing power, mix shift, SKU cuts, promo efficiency) and map to Analytics Suite capabilities.",
+          "Propose a small pilot: 30–60 day sprint on pricing elasticity or promo ROI analysis for one category (Frito-Lay or Pepsi) to show near-term value.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10–30",
+        "tasks": [
+          "Log pilot scope, timeline, and success metric (e.g., pricing recommendation delivered, margin uplift identified) in CRM.",
+          "Weekly check-in with customer; close loop with internal stakeholders on traction and next steps for expansion to other portfolios."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Margin recovery: pricing and demand insights for Frito-Lay and Pepsi",
+      "body": "Hi [VP Finance] and [VP Category Strategy],\n\nWe saw your recent earnings call and the margin headwinds you're navigating. We work with your team on demand and supply alerts today—and wanted to reach out quickly with an idea.\n\nMany large CPG manufacturers in your position are using advanced analytics to stress-test pricing and promotion scenarios before they go live, and to isolate the most elastic SKUs in a category. The result is often 50–150 basis points of margin recovery in 60–90 days.\n\nWould you be open to a quick call next week to explore whether this could apply to Frito-Lay or Pepsi? No pressure—just a conversation about your top margin priorities.\n\nLooking forward,\n[Your team]"
+    },
+    "slack": "PepsiCo trimmed profit guidance on the earnings call—margin pressure across snacks and beverage. We see a clear expansion play: analytics on pricing elasticity and promotion ROI for Frito-Lay and Pepsi portfolios. CSM leads discovery and scopes a 30–60 day pilot on one category to prove margin uplift. AE joins if expansion terms land. Priority: land first call with Finance and Category Strategy by EOW.",
+    "crmTask": {
+      "title": "PepsiCo: Analytics Suite expansion—margin recovery play (Frito-Lay + Pepsi pricing/demand pilot)",
+      "due": "In 7 days",
+      "notes": "Signal: Profit guidance cut on 2026-12-04 earnings call. Margin pressure across business. Opportunity: Analytics Suite adoption for pricing elasticity, demand analysis, and promotion ROI across snacks and beverage portfolios. Current products: Platform + Automation. Whitespace: Analytics. Suggested pilot: 30–60 day engagement on one category (Frito-Lay or Pepsi) to quantify margin uplift. Account health: Confirm renewal and identify any cost-pressure risks. Contacts: [VP Finance], [VP Category Strategy]."
+    },
+    "doneWhen": "First discovery call scheduled with Finance and/or Category Strategy team to map margin-recovery priorities and scope analytics pilot.",
+    "generatedAt": "2026-12-06T21:07:51.213Z"
+  },
+  "a_mtw3ji": {
+    "signalId": "a_mtw3ji",
+    "account": "Walmart",
+    "signalTitle": "Store expansion",
+    "play": "onboard_expand",
+    "goal": "Confirm new store rollout timing and migrate incremental POS/store units to the platform while identifying workflow automation opportunities for store operations and merchandising teams.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Retail Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Walmart store-opening press release and Q4 earnings call for new store count, geographies, and launch timeline (target Q1 2027).",
+          "Audit current platform coverage: confirm number of active stores, POS integrations per region, and which merchandising/supply-chain teams are onboarded.",
+          "Check renewal date and open support tickets to assess account health before outreach."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive and Sales Engineer: scope incremental POS integration effort and pricing/demand analytics upsell for new store cohorts.",
+          "Brief Ops/Support on expected integration volume and onboarding resource needs for Q1 2027 ramp.",
+          "Flag workflow automation opportunity (store operations, inventory alerts, merchandising playbooks) to Product for feedback on new store use cases."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [Director of Retail Operations] with brief note: congrats on expansion, want to confirm how the new stores will connect to the platform and whether store teams need new workflows or analytics.",
+          "Propose brief sync to walk through onboarding plan and explore whether pricing or demand analysis would help new locations ramp faster."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-create Q1 2027 integration roadmap: new POS endpoints, store data schema, and regional team onboarding sequence.",
+          "Demo workflow automation for store operations (alerts, approval chains) and analytics for pricing elasticity or promotional ROI to merchandising leads.",
+          "Propose expansion SOW (new integrations + automation module) and secure commitment for new store go-live."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log SOW and integration milestones in CRM; set monthly check-ins to track POS data flow and team adoption.",
+          "Measure success: new store units live on platform by end of Q1 2027; at least one new team (merchandising or operations) using automation workflows."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Connecting your new stores to the platform—and powering merchandising",
+      "body": "Hi [Director of Retail Operations],\n\nCongrats on the new store openings—exciting to see the expansion. We want to make sure the new locations are live on the platform as smoothly as possible, and that your merchandising and store operations teams have the data and workflows they need from day one.\n\nQuick thought: alongside the POS rollout, we could help new stores hit the ground running with demand insights and automated alerts for inventory and pricing. Might be worth a brief conversation?\n\nHappy to hop on a call next week.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Walmart just announced new store openings; with 10,500+ existing stores, this is incremental POS/platform coverage plus an ops workflow opportunity. We need to confirm Q1 2027 go-live timing for new store data, scope the integration work, and pitch workflow automation to store ops and merchandising teams. CSM leads—action is to validate current coverage, align with Sales and Ops, then engage [Director of Retail Operations] on the onboarding and expansion roadmap by mid-week.",
+    "crmTask": {
+      "title": "Walmart: New Store Expansion – Confirm Q1 2027 Platform Rollout & Automation Opportunity",
+      "due": "In 7 days",
+      "notes": "Signal: Walmart announced new store openings (press release 2026-12-04). Opportunity: confirm new store cohorts will onboard to platform in Q1 2027; scope incremental POS integrations and store data volumes; identify merchandising, supply-chain, and store operations teams for onboarding or SKU/product expansion; explore Workflow Automation (alerts, approvals, playbooks) for new store operations. Whitespace: analytics (pricing, demand), automation (store-level workflows). Current products: Core Platform, Data Integrations (POS, e-commerce). Next step: validate coverage, align internally, engage [Director of Retail Operations] on Q1 2027 roadmap."
+    },
+    "doneWhen": "New store units (and associated POS endpoints) confirmed for Q1 2027 platform go-live; expansion SOW drafted or signed for incremental integrations and at least one new automation workflow piloted with store ops or merchandising team.",
+    "generatedAt": "2026-12-06T21:07:51.618Z"
+  },
+  "a_1y29qra": {
+    "signalId": "a_1y29qra",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Planned Business Split",
+    "play": "onboard_expand",
+    "goal": "Understand the planned business split structure, secure platform continuity and new data infrastructure needs across both post-split entities, and position expansion for integrations and analytics.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance / CFO, VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review KDP board communications, investor updates, and press for split timeline, legal structure, and business unit split (coffee systems vs. beverage portfolio).",
+          "Audit current platform deployment: which business units, data sources, teams, and volume today; map to likely post-split operating structure.",
+          "Check renewal date, contract terms, and any multi-entity or separation clauses that may require renegotiation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive, Sales Engineer, and Product on split signal; align on expansion play for integrations and analytics across two entities.",
+          "Confirm CSM leads initial CFO/Strategy engagement; AE supports expansion roadmap discussion for post-split data infrastructure.",
+          "Flag to Ops/Support: watch for contract, billing, and SSO/admin changes as split progresses."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Email [VP Finance / CFO] with specific insight: acknowledge board activity, offer confidential planning support for data continuity during split.",
+          "Request 30-min call with [VP Finance / CFO] and [VP Strategy] to map platform, integrations, and analytics needs for each post-split entity.",
+          "Share sample data separation and infrastructure roadmap: position as partner in split execution."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-21",
+        "tasks": [
+          "Co-create split-scenario plan with Finance/Strategy: which entity keeps platform; which needs new instance, integrations for ERP/POS/supply chain data, analytics suite for category or pricing.",
+          "Develop SOW for Data Integrations expansion (new ERP/e-commerce connectors) and Analytics Suite pilots aligned to post-split business priorities.",
+          "Present ACV impact analysis and renewal/expansion roadmap to [VP Finance / CFO]; secure sign-off on platform strategy for both entities."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outcomes: split timeline confirmed, platform allocation (which entity), new integrations and analytics scope, ACV target for each post-split entity.",
+          "Schedule 60-day check-in to validate split progress, confirm data separation milestones, and coordinate integration/migration work.",
+          "Report back to Product: insights on data infrastructure needs in portfolio splits and analytics demand in CPG business unit transitions."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting [Company Name]'s Data Strategy Through Your Planned Transition",
+      "body": "Hi [VP Finance / CFO],\n\nWe've noted your board's recent activity and understand KDP is planning a meaningful portfolio shift. As your data platform partner, we want to help you think through continuity and opportunity.\n\nWhether the split means two separate instances, integrations for new data flows, or analytics for category-level decisions, we're here to map it cleanly. We've supported similar transitions before and can coordinate timing with your legal and operations teams.\n\nWould [VP Finance / CFO] and [VP Strategy] have 30 minutes in the next week to walk through scenarios? We'll come prepared with options, not pitches.\n\nBest regards,\n[Your name]"
+    },
+    "slack": "🚨 KDP board activity signals planned business split (coffee systems / beverage). Currently core platform only; at least 2 entities will likely need separate data infrastructure, integrations, and analytics post-split. CSM + AE will reach CFO/Strategy to map split structure, clarify platform continuity, and position Data Integrations + Analytics Suite expansion. High ACV upside; also retention risk if we miss the conversation. CSM leads Day 0-5 discovery and engagement.",
+    "crmTask": {
+      "title": "KDP Planned Business Split: Data Infrastructure Planning + Expansion (Integrations / Analytics)",
+      "due": "In 5 days",
+      "notes": "Signal: Board activity signals planned split of coffee systems from beverage portfolio, likely creating 2+ independent operating units. Validation: Core platform only today; renewal TBD. Next steps: (1) Confirm split timeline and structure with CFO/Strategy; (2) Map current platform deployment to post-split units; (3) Develop SOW for Data Integrations (new ERP/supply chain/e-commerce) and Analytics Suite for each entity. ACV expansion play + retention risk if split details emerge without us in the room."
+    },
+    "doneWhen": "CFO/Strategy confirms split timeline and structure; CSM + AE secure 30-min planning call and document platform continuity + expansion scope (integrations, analytics) for each post-split entity; SOW drafted with ACV target by Day 21.",
+    "generatedAt": "2026-12-06T21:07:52.646Z"
   }
 }

@@ -2054,5 +2054,35 @@
         "publishedAt": "2026-12-05T00:01:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-06T21:07:35.735Z",
+    "source": "daily",
+    "headline": "PepsiCo faces competitive pressure and margin headwinds; Coca-Cola gains cinema distribution in Africa",
+    "signals": [
+      {
+        "category": "Profit guidance cut",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo trimmed profit growth outlook, signaling margin pressure and potential cost pressures across the business.",
+        "suggestedAction": "Reach out to their Finance and Category Strategy teams to discuss how Analytics Suite pricing and demand analysis can help them optimize margins across Frito-Lay and Pepsi portfolios in response to the headwinds.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeG9xdjRqOXdVdTFOU2lvU1FPbjVFcnVycjhLbFdZSVU5UllXTDBoQkdXRGN5OWxITkF2NEdvVGZRVVZKcHdsLVFYMDdMUWlCZzRfM3NGamlOajMwOWtjN2tpejJBM1lNaXVMakRjSGI3UWlERTRZWkxfSTNBVHZnbnBjYmtObTFNZ0E3Sm5oOFlBWUxZN2xtNUJQajNVU1Zx?oc=5",
+        "publishedAt": "2026-12-04T22:10:10.000Z"
+      },
+      {
+        "category": "Loss of cinema distribution to Coca-Cola",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Coca-Cola won back 7,600 cinema screens from PepsiCo in Africa and expanded a $2.6B bottling deal across 14 countries, representing a material loss of distribution and market share in a key region.",
+        "suggestedAction": "Alert their VP of Marketing and Regional Strategy that competitive share losses in African markets may warrant deeper pricing and share-of-shelf analytics; offer a diagnostic on category performance across their beverage portfolio to inform competitive response.",
+        "sourceName": "Business Insider Africa",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMS1nQWwtN2drNnM5QjZvcFd5ZjFQbE5MWi1JNFRGT0RENFlGZ1dZZ1VpR0xUQXRibGRUNzBadGNSZ1ZHcGxpUGZGZUc1WW1VNVZMNm42UWxXSlJWUHkyN0x3Z0pPVm9XZ281YW1KMF9vRkNGbVhVLWhtME5Fbm5QY0xMQjRXQnZJNEhBQ2F1X0tyaVpXUDhCQkdlSUhtbC03dzlNbUItMng5eEFhdVp0Z1R6OG9zRjdLbTJ6ZHBYMU84Q2pwdGFPaUZsc2tRazN3UTBKXw?oc=5",
+        "publishedAt": "2026-12-04T11:34:25.000Z"
+      }
+    ]
   }
 ]

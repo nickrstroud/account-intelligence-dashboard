@@ -1,5 +1,39 @@
 [
   {
+    "id": "wNlVuRnVTeTFGT0djP29jPTU",
+    "title": "FDA locks horns with California Dairies, Inc. over Salmonella in milk powder",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5",
+    "sourceName": "eFoodAlert",
+    "publishedAt": "2026-12-06T18:17:26.000Z",
+    "analyzedAt": "2026-12-06T21:08:04.748Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FDA enforcement action against California Dairies, Inc. for Salmonella contamination in milk powder highlights food-safety compliance risks in the dairy supply chain.",
+    "angle": "Food-safety recalls and regulatory scrutiny create urgency around supply-chain visibility and rapid-response workflows; automation and alerting are critical for CPG and retailer customers.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VHVTJ4NU1sVlhYMDg_b2M9NQ",
+    "title": "U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWU4Wk91LW1LRmR5N3Q5NEMyeUlLa1pzR3hGTkxtUUdxQUlvNl9EOEhfRXZ6QTZBaFFSbWs0M3JSakhmTWs0dmRyQVh0dkEzM0ZMNEw2Uk92Y3VSd0VIRU1xcDFobHQtaWhYUXpVU3I3T1BnUnJkWUgxT1N0RW10UzNZcVdFX1dqWGFudVl0cVZldnNaYWowZkw4X2kzcEVoT1EtaTllVGVPT2ttdzN0aVFLMnd2cjAzNWxhb18yMV9PVE1uWEtla0g3ejVacm5GU2x5MlVXX08?oc=5",
+    "sourceName": "SupplyChainBrain",
+    "publishedAt": "2026-12-05T19:25:00.000Z",
+    "analyzedAt": "2026-12-06T21:08:04.748Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "U.S. farm income dropped nearly 15% despite higher government subsidies, signaling margin pressure across the agricultural and CPG supply base.",
+    "angle": "Underlying commodity and input-cost pressures will intensify CPG pricing and profitability debates; analytics and forecasting become critical for modeling margin scenarios.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "t0YjJwMmFGOTBOMGs_b2M9NQ",
     "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
@@ -302,6 +336,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "UVDNocGRqazNWbWRKP29jPTU",
+    "title": "Hershey to Buy BUILT Brands in $2.8B Cash Deal",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ETjI2WmpTNDk2b2pmVTlkdlM3MU1HQTRidGF2SGxIT3lHWUZ5R0cxblhZajFoVldaU3ZIckQwMldFTlhncUE1SWZjZDZtUnZoSEsxM3hrQjI0TXBYNTNxcGVYd1ZXaS1JaEpia0dTT3hpdjk3VmdJ?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-03T18:07:36.000Z",
+    "analyzedAt": "2026-12-06T21:08:04.748Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "Hershey announced a $2.8 billion acquisition of BUILT Brands, expanding its portfolio in the snacking and nutrition category.",
+    "angle": "Major CPG M&A with new business unit integration; Hershey will need to consolidate data, reporting, and analytics across the combined entity on a shared platform.",
+    "play": "integrations",
+    "products": [
+      "platform",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "VuZDJsSWRYbG5ZM2M_b2M9NQ",
     "title": "Article - Big Box Big Brother: How Retail Media Networks Watch What You Eat",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb0dnMlphQkpwR1Q4bzlHdzVtWWpJQ1YxTFk3T3RJZDB3bFBRVjB0N2sxUWltaEU2LVhsSzZ0ZDhXMjN0LU5mUVFPaXlJNmdBUDY1bUpTMkx1N0hlODhOdUtGN0V3SVBtcVgzME81ajhtX25tX1pnR0dlOE5sYkdib1dVd1RxdFQzSHVUWVZBRmdqMGZXUk0xVE5nd2lIdXlnY3c?oc=5",
@@ -518,6 +570,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "cDJhelJ3UkVab1JUZz9vYz01",
+    "title": "7 Facts About Older Adults and SNAP",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZmFNdDZGVmY0cTFyRWhxR2hyb0IzUjBqV2hmWE1wcS1QQ01yc2lHTUxGS2NkQy02TVBGakkwV3Eyc0syVkFRQlhiLVRTZmozWjFNaHg0M3cyd2VMQkpiaE5ucHFkcnZfV3p2azRwREZoRTg?oc=5",
+    "sourceName": "The National Council on Aging (NCOA)",
+    "publishedAt": "2026-12-03T05:00:00.000Z",
+    "analyzedAt": "2026-12-06T21:08:04.748Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Overview of SNAP program participation and benefits among older adults, relevant to consumer-spending patterns and demographics.",
+    "angle": "SNAP and benefit-recipient demographics directly shape grocery and CPG demand; understanding and segmenting this population is key to pricing and promotion strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "YmVsaW5nLXJlZ3VsYXRpb25z",
     "title": "Uniform Compliance Date for Food Labeling Regulations",
     "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
@@ -712,6 +781,25 @@
       "automation"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "kbk5rWTROVUp6TkZnP29jPTU",
+    "title": "New York fines Target $13.25 million for violating plastic bag ban",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTNkS1g1UVNrRFJYODJTS252dDJFajIyZGdrcFl5NkVDRlVCNWtRb3UzOWRKc2U0Y1ltR0dwTExJWmxwVXlFZU9zdjZCbjhrSTYzUzRBQkpjbUtFbm1qYXc0S2VlS3RLQ0xTanpnellZUGZwRFIzbmxkQjVobkNIUjNNanBRMVRnYkdycVpjZ3J1QXZ4ZlBkZHNhSlEtdXJqd250R2h1SnNqdHE1WG85MzNDTjRvNndnNkY4NUJzNFg?oc=5",
+    "sourceName": "FreshPlaza",
+    "publishedAt": "2026-12-02T13:27:44.000Z",
+    "analyzedAt": "2026-12-06T21:08:04.748Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New York fined Target $13.25 million for violating the state's plastic bag ban, highlighting regulatory compliance costs for large retailers.",
+    "angle": "Target faces significant regulatory fines tied to operational compliance; this signals the need for better cross-functional alignment on policy adherence and cost tracking across store networks.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Target"
+    ]
   },
   {
     "id": "MDVwYTFCV2JITnlVUT9vYz01",

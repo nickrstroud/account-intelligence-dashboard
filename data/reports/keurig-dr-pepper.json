@@ -1759,5 +1759,24 @@
         "publishedAt": "2026-12-05T16:30:02.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-06T21:07:34.694Z",
+    "source": "daily",
+    "headline": "KDP Board Restructuring in Preparation for Planned Business Split",
+    "signals": [
+      {
+        "category": "Planned Business Split",
+        "updateType": "restructuring",
+        "play": "integrations",
+        "score": 2,
+        "summary": "Keurig Dr Pepper's board changes signal preparation for a planned split, likely separating the coffee systems business from the beverage business. This is a material portfolio restructuring that will create at least two independent operating units requiring separate data infrastructure.",
+        "suggestedAction": "Contact the CFO/Strategy office immediately to understand the split timeline and structure. Clarify which business units will retain the current platform and which will need new instances, integrations, or standalone solutions. Prepare integration roadmap for data separation and position Data Integrations and Analytics Suite expansion to both post-split entities.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzRXRGtvbDBQNWV5VjNreDVnUFg2TUI5ekktTUtpWWEtVVNfdnUzT2VHN1VWcDBZa05WcHl2b2lkczNrV3h3aV9QcmdPYjQyTXFON0FKdUF6Z2VBQmpTbU03eHVnbkNZbnJ2VS1xYWNWTHZKZGNibU9LTFNQNEpmV2FpNFdXRzdwN1ZRdm1TRzJzYThPbmc?oc=5",
+        "publishedAt": "2026-12-02T01:11:00.000Z"
+      }
+    ]
   }
 ]

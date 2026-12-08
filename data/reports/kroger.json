@@ -1991,5 +1991,24 @@
         "publishedAt": "2026-12-05T13:11:54.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-08T23:57:02.880Z",
+    "source": "daily",
+    "headline": "Kroger expands retail footprint with acquisition of former Sears property in Michigan",
+    "signals": [
+      {
+        "category": "Store expansion / Real estate acquisition",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Kroger acquired a former Sears building in Battle Creek, Michigan for $1.8M, signaling continued store expansion and real-estate activity. This is routine for a 2,800+ store operator but indicates ongoing capital deployment for new locations.",
+        "suggestedAction": "Confirm whether this Battle Creek location (and any other near-term openings this quarter) will be onboarded to the Core Platform for supply-chain and store alerts. If so, estimate the data-volume and team-headcount impact to scope platform expansion.",
+        "sourceName": "WWMT",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdU4xMDBqWjZsRXZsTm9oeUdKZnFXdmZiNUNFcW9yYlk5aWpCcXlMUEQ1WjZZQkJPaHNEaWlQLTduMS11aU5VNDlVWXVuTlZQVXBtRURaSDBPV3hfUFNlUkduVjVlMU40Q2ZQMDNvMV9iUlBCNmIwMHpUbW9FUGZfSmJxeU9oc0dmVFNoRVhjSzJINVJYOGYzamZNUVY?oc=5",
+        "publishedAt": "2026-12-07T22:17:06.000Z"
+      }
+    ]
   }
 ]

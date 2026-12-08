@@ -68406,5 +68406,361 @@
     },
     "doneWhen": "Discovery call scheduled and completed with [VP Finance or Chief Strategy Officer]; pricing + demand-mix use case mapped to customer workflow and pilot BU identified.",
     "generatedAt": "2026-12-08T02:49:58.751Z"
+  },
+  "a_18u7lhi": {
+    "signalId": "a_18u7lhi",
+    "account": "Target",
+    "signalTitle": "Merchandising strategy shift",
+    "play": "onboard_expand",
+    "goal": "Help Target's merchandising team optimize the new high-velocity assortment strategy with deeper analytics on category velocity, margin mix, and demand forecasting.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Merchandising Analytics Manager",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's current Analytics Suite usage: scope of categories, forecasting models, and pricing analysis active today",
+          "Check recent demand forecast performance on bulky electronics vs. compact merchandise in their platform data",
+          "Confirm open renewal timeline and any usage trends in the past quarter"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive on expansion opportunity: trading cards and toys are high-velocity, high-margin; outline potential for workflow automation in store operations",
+          "Brief Product on the assortment shift and ask if velocity and margin-mix analytics can be surfaced in a single dashboard view for the new categories"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [Merchandising Analytics Manager] with an offer to show category-level velocity trends and margin mix for the new assortment—frame as support for the strategic shift",
+          "Request a 20-min call to walk through how the Analytics Suite can help them monitor and optimize the trading cards and toys assortment in real time"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "During the call, demonstrate velocity and margin-mix analytics on a comparable retailer's compact merchandise strategy (anonymized)",
+          "Propose a custom view in their Analytics Suite dashboard for the new categories, with a brief roadmap for workflow automation in store operations (future expansion into supply chain and merchandising workflows)",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the call and analytics insights shared in CRM; document next steps and expansion interest (workflow automation, integrations for supply chain)",
+          "Schedule 30-day check-in to review performance of the new assortment and identify additional analytics or workflow opportunities"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Category Velocity & Margin Mix Analytics for Your New Assortment Strategy",
+      "body": "Hi [Merchandising Analytics Manager],\n\nWe've been following Target's strategic shift toward higher-velocity compact merchandise—a smart move for inventory turns and store productivity. Your Analytics Suite is already tracking demand across categories; we'd like to surface real-time velocity and margin-mix insights to help you optimize the new trading cards and toys assortment.\n\nI'd like to show you a 20-minute view of how we can monitor category performance and forecast demand for the new mix. Are you free early next week for a quick call?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Target is shifting merchandising strategy from bulky electronics to high-velocity compact merchandise (trading cards, toys). Opportunity to deepen Analytics Suite usage with custom velocity and margin-mix dashboards for the new categories, and position workflow automation for store operations as a future expansion. CSM to lead the outreach and product demo. Goal: lock in expanded analytics adoption and surface supply-chain/store-ops automation opportunities.",
+    "crmTask": {
+      "title": "Expand Analytics Suite: Target Merchandising Assortment Optimization",
+      "due": "In 3 days",
+      "notes": "Signal: Target reallocating shelf space from bulky electronics to trading cards/low-priced toys. Whitespace: workflow automation and integrations for supply-chain and store operations. Play: surface category velocity and margin-mix analytics to support the assortment shift; position for workflow automation expansion."
+    },
+    "doneWhen": "Call completed and merchandising analytics team agrees to review custom velocity/margin-mix dashboard within 2 weeks; expansion interest in workflow automation for store operations documented in CRM.",
+    "generatedAt": "2026-12-08T23:57:15.167Z"
+  },
+  "a_18smhpi": {
+    "signalId": "a_18smhpi",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI and Data Platform Initiative",
+    "play": "onboard_expand",
+    "goal": "Position Account Intelligence's Analytics Suite and advanced forecasting as a critical feed into P&G's unified AI activation, and unlock expansion of analytics coverage across new brand teams and categories.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Chief Analytics Officer or Chief Data Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review current Account Intelligence deployment at P&G (which brands, categories, and data volumes are live on platform and analytics suite today).",
+          "Confirm P&G's AI/data initiative scope: which business units, geographies, and data sources are part of the unified AI activation.",
+          "Check renewal status and any open expansion discussions with [VP of Category Management] or [VP of Supply Chain Analytics]."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive and Product on how Analytics Suite + demand/pricing/market-share forecasting fit P&G's AI engine roadmap.",
+          "Brief Product on P&G's 200TB daily data initiative to gather feedback on integration, scalability, and new analytics capabilities they may need.",
+          "Confirm CSM/Acct Mgr. leads outreach; Sales/AE owns expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send warm intro email to [Chief Analytics Officer] or [Chief Data Officer] anchored on their AI activation news and congratulating the initiative.",
+          "Propose a brief 30-min call to explore how Account Intelligence's forecasting and analytics are being leveraged to feed the unified AI engine and identify coverage gaps."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "In discovery call, map current Account Intelligence coverage against P&G's AI initiative scope; identify new brand teams, categories, or geographies ready for analytics onboarding.",
+          "Develop a prioritized analytics expansion roadmap (e.g., new SKU-level forecasting, pricing optimization, market-share analytics by region) with timeline and resource plan.",
+          "Coordinate with Product to scope any custom integrations or analytics models needed to support P&G's AI activation at scale."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery insights, and expansion opportunities in CRM; track win/loss on new analytics modules by brand team.",
+          "Schedule quarterly sync with [CDO] to review Account Intelligence's impact on AI initiative KPIs (forecast accuracy, decision velocity, ROI).",
+          "Close loop with Product on P&G's AI roadmap to inform analytics suite enhancements."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Congratulations on P&G's AI Activation—Let's Align on Analytics",
+      "body": "Hi [Chief Analytics Officer / Chief Data Officer],\n\nCongratulations on P&G's unified AI activation across your 200TB daily data engine. It's an ambitious initiative, and we wanted to reach out to understand how Account Intelligence's Analytics Suite—demand forecasting, pricing analysis, and market-share modeling—is being woven into your strategy.\n\nWe've seen similar deployments unlock significant value when advanced analytics feed AI engines at scale. Would you have 30 minutes in the next week to explore how we can expand coverage across new brand teams and categories to support your initiative?\n\nLooking forward to connecting.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G just announced a unified AI activation for 200TB of daily data. This is a major signal for analytics expansion. We're reaching out to [CDO] to understand how our Analytics Suite feeds this engine and to identify new brand teams and categories ready for onboarding. CSM/Acct Mgr. leading the discovery; AE will own expansion conversation. Need Product input on scalability and custom analytics requirements.",
+    "crmTask": {
+      "title": "P&G AI Activation—Analytics Expansion Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal: P&G announced unified AI activation (200TB daily data, enterprise-wide). Current products: Core Platform, Analytics Suite, Data Integrations. Whitespace: Workflow Automation for retailer alerts, plus broader analytics coverage across brand teams. Play: onboard_expand. Owner: CSM/Acct Mgr. + AE. Contact: Chief Analytics Officer or CDO. Goal: Position Analytics Suite as critical feed into AI engine; unlock coverage expansion across new brands/categories. Next step: Outreach Day 3-5 to propose discovery call on AI roadmap alignment."
+    },
+    "doneWhen": "At least one new brand team or category onboarded to Analytics Suite within 60 days, or expansion roadmap committed with P&G [CDO].",
+    "generatedAt": "2026-12-08T23:57:17.831Z"
+  },
+  "a_1tfygd5": {
+    "signalId": "a_1tfygd5",
+    "account": "Procter & Gamble",
+    "signalTitle": "Supply Chain Workforce Restructuring and Automation",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to P&G's supply-chain leadership during their restructuring, positioning the product as a force multiplier for reduced teams and strengthening retention.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm P&G supply-chain restructuring scope and timeline via internal stakeholder or public filings; map which teams (merchandising, logistics, procurement) are most affected.",
+          "Review current platform and analytics adoption across supply-chain teams; identify which existing workflows or approvals are manual and ripe for automation.",
+          "Check renewal status and any open support or feature requests from supply-chain contacts that signal pain."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive and Product on Workflow Automation use cases (alerting, approvals, playbooks) for supply-chain consolidation; agree that AE joins engagement.",
+          "Brief Ops/Support on account health during restructuring; flag any risk of reduced engagement or delayed deployment if teams are distracted.",
+          "Agree CSM leads, AE supports expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Supply Chain Operations] with a brief, warm note acknowledging the restructuring and offering a conversation on how Account Intelligence's Workflow Automation can help scaled teams stay operationally resilient.",
+          "If email lands, offer a 20-min call with CSM and AE to explore alerting and approval workflows for supply-chain decision-making during transition."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–14",
+        "tasks": [
+          "Conduct discovery call with [VP Supply Chain Operations] and 1–2 supply-chain leads; map current manual workflows (order approvals, alerts for supply disruptions, logistics routing) and staffing impact.",
+          "Develop a lightweight 60-day Workflow Automation pilot proposal: 2–3 high-impact playbooks (e.g., automated supply alerts, approval routing for procurement decisions) scoped to 1 supply-chain team.",
+          "Align on success metrics: reduction in manual handoffs, faster decision-making, improved SLA adherence during transition."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity, proposal, and pilot dates; track engagement and pilot outcomes.",
+          "Schedule monthly check-in with [VP Supply Chain Operations] to review pilot impact and expansion roadmap to other teams.",
+          "Close loop with Product on supply-chain automation feedback; share any requests or patterns for future roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Workflow Automation for supply-chain resilience during restructuring",
+      "body": "Hi [VP Supply Chain Operations],\n\nWe're following P&G's supply-chain transformation and wanted to reach out with a thought: as your teams scale operations with leaner headcount, automation of approvals, alerts, and routing decisions becomes critical.\n\nAccount Intelligence's Workflow Automation integrates with your existing platform data to route supply-chain insights—demand signals, disruptions, procurement approvals—to the right team in real time. Many peers are using it to cut manual handoffs and keep operations resilient during transition.\n\nWould you have 20 minutes next week to explore how this could support your restructuring? Happy to share a quick example.\n\nBest,\n[Your name]"
+    },
+    "slack": "P&G is cutting 20–30% supply-chain headcount and accelerating automation. The [VP Supply Chain Operations] is our entry point to sell Workflow Automation—currently not owned—as a force multiplier for reduced teams. CSM to lead, AE to support expansion play. If pilot closes, this is a high-ACV expansion and strong retention signal. Pls advise if any existing open issues or risk we should know.",
+    "crmTask": {
+      "title": "Workflow Automation pilot: P&G supply-chain restructuring",
+      "due": "In 14 days",
+      "notes": "Signal: P&G supply-chain workforce restructuring (20–30% headcount reduction, AI/automation acceleration). Play: onboard_expand. Goal: Position Workflow Automation as resilience and risk-mitigation tool during transition; protect renewal and expand ACV. Owner: CSM/Acct Mgr. + AE. Contact: [VP Supply Chain Operations]. Proposed pilot: 2–3 playbooks (alerts, approvals, routing) for 1 team, 60-day runway. Success metric: reduced manual handoffs, faster decisions, improved SLA adherence."
+    },
+    "doneWhen": "Workflow Automation pilot proposal approved by [VP Supply Chain Operations] with signed SOW and 60-day start date.",
+    "generatedAt": "2026-12-08T23:57:18.361Z"
+  },
+  "a_khib2f": {
+    "signalId": "a_khib2f",
+    "account": "Target",
+    "signalTitle": "Agentic commerce exploration",
+    "play": "onboard_expand",
+    "goal": "Establish Account Intelligence's data integrations as the data backbone for Target's agentic commerce roadmap by connecting real-time inventory, pricing, and product feeds to autonomous shopping agents.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP E-Commerce and Chief Technology Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Target's agentic commerce roadmap timeline, scope (channel, SKU breadth), and integration requirements via existing analytics and platform contacts.",
+          "Map current data gaps: which integrations (POS, inventory, pricing, product attributes) are needed vs. already live on our platform.",
+          "Flag any renewal risk or open support issues that could complicate a simultaneous expansion conversation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive, Solutions Engineer, and Product on agentic commerce use case; confirm Product's API roadmap supports real-time feeds and third-party middleware.",
+          "Agree that Account Executive leads the expansion pitch; CSM/Acct Mgr. continues to own platform/analytics relationship and renewal.",
+          "Identify if integrations team needs to scope a pilot or proof-of-concept for real-time data delivery."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "CSM/Acct Mgr. reaches out to [VP E-Commerce] with a warm intro; offer to connect them with an Account Executive who specializes in data integrations for emerging commerce workflows.",
+          "Lead with Target's strategic move into agentic commerce and position Account Intelligence's APIs as the data backbone (not a sales push).",
+          "Propose a brief 20-min call with [CTO] and [VP E-Commerce] to map data requirements and integration priorities."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Account Executive + Solutions Engineer leads a technical deep-dive with [CTO] and engineering leads on real-time API architecture, latency, and feed customization for autonomous agents.",
+          "Co-develop a 60–90-day integration roadmap and business case; identify pilot scope (e.g., one product category, one channel).",
+          "Document integration requirements in a formal Statement of Work or Expansion Addendum for contract and billing.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion opportunity in CRM with deal stage, estimated contract value (APIs priced on data volume and query frequency), and integration milestones.",
+          "Monthly sync with [VP E-Commerce] and [CTO] to track agentic commerce rollout and validate that data feeds meet agent performance SLAs.",
+          "Share Target's learnings (anonymized) with Product team to inform future agentic-commerce and real-time API capabilities."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Real-time data for autonomous shopping: Exploring Account Intelligence APIs for your agentic commerce roadmap",
+      "body": "Hi [VP E-Commerce],\n\nWe've been reading about Target's move into agentic commerce—a genuinely exciting frontier. Our [VP Analytics] team mentioned you're exploring autonomous shopping agents that need real-time inventory, pricing, and product-attribute feeds. That's exactly what our data integrations are built for: seamless APIs that keep autonomous agents in sync with live retail data.\n\nWe'd love to explore how Account Intelligence's APIs could support your roadmap—especially real-time feeds, latency guarantees, and customization for your agents. Would you and [CTO] be open to a brief technical conversation with our team?\n\nBest,\n[Your Name]\nCSM/Account Manager, Account Intelligence"
+    },
+    "slack": "🎯 **Target | Agentic Commerce Expansion Play**\n\nTarget is evaluating agentic commerce (autonomous shopping agents) and will need real-time, granular data feeds and third-party integrations—a whitespace product for us. Signal came in Dec 8; we're positioning Account Intelligence's data integrations as the data backbone for their agents. AE + SE lead technical conversation; CSM holds platform/analytics. Kick-off call with [VP E-Commerce] and [CTO] in next 5 days to scope integration requirements and pilot.",
+    "crmTask": {
+      "title": "Target | Agentic Commerce Data Integrations Expansion",
+      "due": "In 5 days",
+      "notes": "Strategic expansion opportunity: Target exploring agentic commerce (AI-driven autonomous shopping agents). Real-time inventory, pricing, and product feeds required. Whitespace product: Data Integrations. Contacts: VP E-Commerce, CTO. Next: Technical discovery call with AE + SE to map integration requirements and pilot scope (target: 60–90-day roadmap). Renewal status: Healthy (platform + analytics). Revenue opportunity: TBD based on data volume and query frequency."
+    },
+    "doneWhen": "Technical discovery call completed with [VP E-Commerce] and [CTO]; integration requirements and 60–90-day pilot roadmap documented.",
+    "generatedAt": "2026-12-08T23:57:18.665Z"
+  },
+  "a_8jcrif": {
+    "signalId": "a_8jcrif",
+    "account": "Kroger",
+    "signalTitle": "Store expansion / Real estate acquisition",
+    "play": "onboard_expand",
+    "goal": "Confirm onboarding plans for the Battle Creek location and any Q1 store openings to scope platform data-volume and team expansion.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Real Estate or VP Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Kroger's store-opening roadmap for Q1 2027: which new locations and launch dates.",
+          "Check current platform coverage: how many stores and supply-chain nodes are live today, and which team(s) manage alerts.",
+          "Review renewal date and any open platform scalability or performance issues."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief the Account Executive and Solutions Architect on the opportunity: new stores = new platform seats, data connectors, and automation rules.",
+          "Confirm CSM leads the engagement and that SA owns technical scoping and timeline."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Store Operations] to congratulate the Battle Creek acquisition and ask about onboarding plans for new locations and existing platform rollout status."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-7",
+        "tasks": [
+          "Schedule scoping call with [VP Store Operations] and [VP Supply Chain] to map new-store setup (data sources, alert rules, team seats) and estimate Q1 platform expansion.",
+          "Prepare platform expansion proposal: seats, data volume, automation rules, and integration dependencies (e.g., POS or inventory systems at Battle Creek)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log scoping call outcomes and onboarding timeline in CRM; set renewal-readiness checkpoint.",
+          "Track Q1 store-opening status and confirm platform adds are on the customer's capex or project roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Congrats on the Battle Creek store – let's plan the platform rollout",
+      "body": "Hi [VP Store Operations],\n\nCongrats on acquiring the Battle Creek location—another strong move in your expansion strategy. As you bring new stores online, we want to make sure the platform scales smoothly alongside your store network. A few quick questions:\n\nAre new locations like Battle Creek onboarded to the core platform for supply-chain and store alerts? And do you have a Q1 store-opening roadmap we should know about? Our team can help scope the data connectors, alert rules, and team seats needed to keep visibility and automation running across your growing footprint.\n\nLet's sync up soon.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger acquired Battle Creek Sears building—signals store expansion. Play: confirm onboarding plans for new locations and scope platform data-volume/seat expansion. CSM leads engagement with Store Operations; SA owns technical scoping. Goal: land platform expansion proposal before Q1 store launches. Flags: check renewal status and any scalability issues on current deployment.",
+    "crmTask": {
+      "title": "Kroger Battle Creek Store Expansion – Platform Onboarding & Scoping",
+      "due": "In 7 days",
+      "notes": "Signal: Kroger acquired Battle Creek Sears building ($1.8M). Analyst note: confirm Q1 store-opening roadmap and onboarding plans for core platform. Current products: platform + automation. Whitespace: analytics (pricing/demand) and integrations (acquired banners). Opportunity: new stores = platform expansion (seats, data volume, automation rules). Action: scoping call with Store Ops and Supply Chain to map new-store setup and estimate platform ARR impact."
+    },
+    "doneWhen": "Platform expansion proposal scoped and presented to [VP Store Operations] with Q1 onboarding timeline and data-volume/seat estimates.",
+    "generatedAt": "2026-12-08T23:57:27.707Z"
   }
 }

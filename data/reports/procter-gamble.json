@@ -1646,5 +1646,35 @@
         "publishedAt": "2026-12-07T06:19:27.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-08T23:57:02.563Z",
+    "source": "daily",
+    "headline": "P&G scaling AI-driven data activation and automating supply operations; workforce restructuring signals platform consolidation and automation opportunity",
+    "signals": [
+      {
+        "category": "AI and Data Platform Initiative",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 2,
+        "summary": "P&G announced unified AI activation of 200 terabytes of daily data in a consumer-first engine. This signals aggressive investment in data-driven decision-making and AI-powered analytics across the enterprise.",
+        "suggestedAction": "Contact P&G's Chief Analytics or Chief Data Officer to understand how Account Intelligence's Analytics Suite and advanced forecasting (demand, pricing, market-share) are being leveraged in this unified AI initiative. Explore whether new business units or categories are being onboarded to the platform to feed this engine, and assess expansion of analytics coverage across brand teams.",
+        "sourceName": "Consumer Goods Technology",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0JTQ0RfbUFheVh5bHZZYTM3d1ZvSzFwdldydHE3OWd0QzFsWG5FZ1RTZmNnUHNzX3JzMlFXbFQ5RFM0YnNzOTM4eExQVVpFZjJ2dzRfWTNqc1VtNHJOdFNYdEo2SkdCMk5BVUQ2LXk3TG9pbmZpYTFVZXpYYl9ueTVpY0dONWh2UG9LbHQyQVp3Y3dfV1dUbk9SY1dVWFRDWi0xSy1OdlMwV0hfQ0g2QWd3?oc=5",
+        "publishedAt": "2026-12-08T15:27:45.000Z"
+      },
+      {
+        "category": "Supply Chain Workforce Restructuring and Automation",
+        "updateType": "restructuring",
+        "play": "automation",
+        "score": 1,
+        "summary": "P&G is cutting 20–30% of product supply workforce while accelerating AI and automation. This indicates a major operational transformation focused on automating supply-chain workflows and decision-making.",
+        "suggestedAction": "Reach out to P&G's VP of Supply Chain Operations to discuss how Workflow Automation (currently not owned) can support the transition—specifically alerting, approvals, and playbooks to route supply-chain insights to merchandising and logistics teams as headcount is reduced. Position this as a retention and risk-mitigation play to ensure supply resilience during restructuring.",
+        "sourceName": "World Socialist Web Site",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GeFhPbGhFX1QyTXVhVVhSOG5XV29meFRjSjgwbXhhWkNEMmpnWHV1MlRrWkxvT095Y25mWkF1eVEta0xvcjJhX3FmbWdoblRZZGxSVlBiYm9JMzc5WkdyeDgzYUpET0pu?oc=5",
+        "publishedAt": "2026-12-08T04:52:52.000Z"
+      }
+    ]
   }
 ]

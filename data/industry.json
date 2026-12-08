@@ -1,5 +1,259 @@
 [
   {
+    "id": "1OdVRIcHdWM1J3TUE_b2M9NQ",
+    "title": "Teamsters, Associated Grocers resume pension talks as strike continues",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNzFoZzBINDB3RnFCYmh5N1hKc1J1RGFMRG1KS0I4ZUIyc2lEU1Q2bkFXV19XUGJFQkd2dGFZcnVtSC1zS2hQdlN1SXo5TjM5WU04XzhUN3g2QUxVX21yalRXNjY5OV9VQ21hcXF4OVVndVVxLXNYNVVxWDlzOVRhLUMwcjBUYWxBcTlLVll3NENtSTBBa0pyZGduZnAzX3RJZlVaRnBUdnBFcHJSeEZCQ3hjWjRDamNuTHpwV3RwMA?oc=5",
+    "sourceName": "New Hampshire Union Leader",
+    "publishedAt": "2026-12-08T22:01:17.000Z",
+    "analyzedAt": "2026-12-08T23:58:07.044Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Teamsters and Associated Grocers are in active pension negotiations as a strike continues, affecting grocery supply and logistics operations.",
+    "angle": "Labor actions at key grocery suppliers disrupt distribution networks and inventory flow—critical operational signals for customers managing supply-chain visibility and automation workflows.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Y3dZVFY1YjA1UmFsQT9vYz01",
+    "title": "Peace Coffee Workers Authorize Strike Amid Contract Dispute and Unfair Labor Practice Charges, Allegations of Illegal Surveillance",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kZmRMN2tyMEtkVjE5VElVSXVqb3JVc0hqWUZQaUdYZHAxdmRaRTNDQTR5cVgtNWdKeDE5S0M0SXF3QnJCVDJpU3R4UmZiRkxxSFdheV8tZUJWU2NSOVNyYU1zdUVrZTU1TjBkZ1FLMFFXUWcwYTV5b05RalA?oc=5",
+    "sourceName": "CoffeeTalk Magazine",
+    "publishedAt": "2026-12-08T19:05:33.000Z",
+    "analyzedAt": "2026-12-08T23:58:07.044Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Peace Coffee workers have authorized a strike over contract disputes and alleged unfair labor practices, signaling potential supply disruptions in the coffee segment.",
+    "angle": "Coffee supply disruptions affect CPG manufacturers like Coca-Cola and PepsiCo who rely on stable coffee sourcing; signals emerging labor cost and supply-chain volatility.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "SVVNsTlVTbmhCTkZFP29jPTU",
+    "title": "Outbreak Fallout, Cost Squeezes and Regulatory Shifts Define Fresh Produce in 2026",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDVsOTZwaFp2eTlNUUFEQ0tCNEJ4SENLellDSmV1eDdnN25qY0NrM1FSNVAyTG9wZ01HOHRLLXN2QXRDTnhrVFNQa2pZOHU5alh2bVM0dGhwLWJnaVBxN1RhTW8xU0hFNTU5ZXJQdU56cXBKNk5iQlNWVFFPbGVSeXRFQ2Vyb2diVmdzQzhQZzdCX0lGdWVQZ25LMl9kZUE1QWhBb1RUSlNUSnhBNFE?oc=5",
+    "sourceName": "The Packer",
+    "publishedAt": "2026-12-08T18:45:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:52.185Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Fresh produce supply in 2026 is marked by disease outbreaks, cost squeezes, and shifting regulations, creating operational and compliance challenges for retailers and CPG manufacturers.",
+    "angle": "Supply-chain disruptions in fresh produce require cross-functional coordination to manage sourcing, compliance, and inventory. Workflow automation and integrations help route alerts and ensure regulatory adherence across buying and merchandising teams.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xUXlWM2d5Y1RJMFl3P29jPTU",
+    "title": "Search Is Footing Retail Media's Bill in 2027",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUNYOFJNNDJPWmwwZXVXNTVHNWkyZjcxeHRNbVh3VHRTMkRWWFZtNEgza2pmeW9ma2pHWEN0S3pKckFwdGdpYjlFMlhFOUUxb2dPR1F5LW1xUHMzc1ZqS2tkcEJVMHRtQlFFUTNkWWZaZVQ4YlZIMUs1Q1QyV3gycTI0Yw?oc=5",
+    "sourceName": "ADWEEK",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Search platforms becoming a major driver of retail media spending in 2027. Shift in media-spend allocation and performance metrics.",
+    "angle": "Retailers investing in retail media platforms need analytics and insights to understand ROI across channels; analytics suite helps optimize spend allocation and forecast revenue from media.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Naa3hOVWtoV2NtTjM_b2M9NQ",
+    "title": "Trump administration SNAP proposal could leave 310,000 Pennsylvanians without food assistance",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkltOHhiZFlpeFhXWjByRWNrTHoyWjh6MzJFRGt5MXdmS2FtOXdBb2s3UDdXdk1zWXVFbXVVZGhUdl9XeHdmSE8yV3BCZUNJVkQ0UXBFM0taNnFNV0dSSTQwdW9xeHl2TFdnVjlhQ2JhczNNME9oWlJMUHUyOFJnNzJBRm1YTE5jeUtMem1oRUtKNDdrcDlkc3dZZlB3d0Qwc3lIcFRfZ2ROSjkwLVBIUzBCZkxNUkhWcmN3?oc=5",
+    "sourceName": "90.5 WESA",
+    "publishedAt": "2026-12-08T17:55:00.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Trump administration SNAP proposal could remove food assistance for 310,000 Pennsylvanians. Major policy shift affecting consumer purchasing power and retail traffic.",
+    "angle": "Retailers and CPG manufacturers depend on SNAP eligibility and benefit levels to forecast demand; loss of benefits reduces addressable market for lower-income consumers and impacts sales forecasting and promotional planning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "cy1oaXQtMTYwMC84NzY1NDMv",
+    "title": "Dollar General’s SKU cuts hit 1,600",
+    "link": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-08T17:26:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:37.854Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Dollar General is cutting 1,600 SKUs and implementing store-specific inventory reductions as part of ongoing assortment optimization.",
+    "angle": "SKU rationalization and inventory reduction at scale signal broader retail consolidation and margin pressure. This creates a need for deeper category and assortment analytics to understand which products survive and thrive.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xaDZjblF0U21kVlVRP29jPTU",
+    "title": "How grocers can capitalize on retail media’s next wave",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbG13YUp5dUZlNEx1UVNaRWI3TlFSd3FSdEFKdlNPYnZWSXVfN2UxS2ItTjRVM1RDQ053VUpFS3FjOXlPT2NabXgzelI5dXZDSWdoVnJNYkphdDk1S1VTN2JUZVI2clRpbHczVVNEaTRQZ1NkbHpVNVM2M1h6cnQtSmdVUQ?oc=5",
+    "sourceName": "Canadian Grocer",
+    "publishedAt": "2026-12-08T16:39:16.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Article on grocer strategy to capitalize on retail media growth. Operational and revenue opportunity discussion.",
+    "angle": "Grocer customers like Kroger need to instrument retail media performance, track vendor participation, and optimize shelf allocation; analytics and integrations help maximize monetization.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "vbi1ncm9jZXJ5Lzg3NjUwOC8",
+    "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
+    "link": "https://www.grocerydive.com/news/aldi-price-match-united-kingdom-affordability-inflation-grocery/876508/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-08T16:30:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:37.854Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "UK grocers (Tesco, Sainsbury's, Co-op) are running heavy 'Aldi Price Match' campaigns, demonstrating how discount retailers are reshaping competitive positioning across markets.",
+    "angle": "Price-match programs and discount-driven competition are spreading globally. Your CPG and retail customers need real-time pricing intelligence and market-share analytics to respond to competitive threats and optimize promotional spending.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bnZlcnN0aW9ucy84NzY2NTkv",
+    "title": "Aldi closes 2026 with Florida opening spree",
+    "link": "https://www.grocerydive.com/news/aldi-florida-opening-spree-2026-winn-dixie-store-converstions/876659/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:37.854Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Aldi is aggressively expanding in Florida with 15 new store openings this month, continuing its U.S. market penetration and competitive threat to traditional grocers.",
+    "angle": "Aldi's expansion signals intensifying price-based competition in a key market. Your grocery and big-box customers need visibility into competitive assortment, pricing, and promotional strategies to protect share—a core use case for our analytics and automation capabilities.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "uLWJsb29tLWM0Lzg3NjY2Mi8",
+    "title": "Nutrabolt elevates former Hershey exec to CEO",
+    "link": "https://www.fooddive.com/news/nutrabolt-ceo-transition-bloom-c4/876662/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-08T14:30:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:44.187Z",
+    "updateType": "leadership",
+    "relevance": 1,
+    "summary": "Nutrabolt elevates former Hershey exec Andrew Archambault to CEO; previous CEO Doss Cunningham moves to executive chairman.",
+    "angle": "Leadership shifts at mid-sized CPG brands often signal strategic refocus or growth initiatives that may affect category dynamics and retailer relationships.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1sYWd1bml0YXMvODc2NjU1Lw",
+    "title": "Heineken restructures US business",
+    "link": "https://www.fooddive.com/news/heineken-usa-ceo-lagunitas/876655/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-08T14:12:00.000Z",
+    "analyzedAt": "2026-12-08T23:57:44.187Z",
+    "updateType": "restructuring",
+    "relevance": 2,
+    "summary": "Heineken restructures US business and combines it with Lagunitas; CEO Maggie Timoney is departing.",
+    "angle": "Major restructuring at significant beer supplier signals portfolio consolidation and potential shifts in go-to-market strategy—important for retail and CPG customers tracking supplier stability and category strategy.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hKYjJ4M2VXRkVSWGM_b2M9NQ",
+    "title": "Hungry to cash in on the protein craze, candy giant Hershey agrees to buy popular Utah brand BUILT bars for $2.8B",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOE1pSGR2QzkwemROWTMtUzZPQmVGUVI0UEd3NmpBWjlFeENkVWhRdUNxVV9kdU15UGFPNHpqZVoyeFlZaTBjeFo5QlpCSjEzTHpEdFU0T0hOUkF3NjlLcHFQREM3UEdJNmxJQ2hJb2x3eWFERXc?oc=5",
+    "sourceName": "The Salt Lake Tribune",
+    "publishedAt": "2026-12-08T13:01:16.000Z",
+    "analyzedAt": "2026-12-08T23:57:44.187Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "Hershey acquires BUILT bars, a popular protein-focused brand, for $2.8B to capitalize on the protein snacking trend.",
+    "angle": "Major CPG M&A in growing protein category signals category expansion strategies. Account Intelligence customers tracking competitive moves and portfolio shifts need visibility into how peers are reshaping portfolios and what data/analytics inform these bets.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VMXRaMnB1UzBoa1p3P29jPTU",
+    "title": "Tariffs add pressure as holiday shoppers keep a closer eye on spending",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG94WmpNRVlGYzBMck1tMlhzd1puZjJiTnZ0eFJOV044b3NSMnF3SUhQcmstTTdGNHdaUlc1eW90SDhONmJINmhxN2laMkNkbGxuUGFseFM4Z3RBUXhuMHNNX1pHSVJXcDZjQ0dnRGV2dnJYS2hiMEdGemtWNklxUERndEtOb2xDcG9XSC1faDBES1lNamM3TmdsNHRfMkhFNGxHcmg0WUlYa1BQb2t4OXQtQ2FjRzZRYU1tZ2puS0hkZw?oc=5",
+    "sourceName": "ClickOnDetroit | WDIV Local 4",
+    "publishedAt": "2026-12-08T12:52:49.000Z",
+    "analyzedAt": "2026-12-08T23:57:44.187Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariff pressure is affecting holiday shoppers' spending behavior, with consumers becoming more price-sensitive during peak retail season.",
+    "angle": "Tariff headwinds and consumer elasticity are top-of-mind for retail and CPG planning. Customers need analytics and automation to model promotional strategy, inventory, and margin impact in a constrained demand environment.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "QwUTI5M2MwRkpUMjg_b2M9NQ",
+    "title": "Avocado Supply Faces Renewed Risks as USDA Inspections Resume in Mexico",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNy1FMV90UllaeXNHNzFLVkxpWXZSbXJLOXBqckJzRTNBMzRDR3psUWxLcEdYNUlrT2hTRlF1dHFSR01lX0loN1BoVWZKVXYtaUZ0b3I3TEVfdHRkWXd1QTR2T1RhY1dYUUdXazh2YmFFdlZyMkdLYnc4aFNYOXVHTjRCNGhqX0w5NkFyMl9XeDJBLWphX3dkOUpTbVVpRTVJWmd0Q293c0FJT28?oc=5",
+    "sourceName": "AgroLatam",
+    "publishedAt": "2026-12-08T11:05:49.000Z",
+    "analyzedAt": "2026-12-08T23:57:52.185Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Avocado supply in Mexico faces renewed operational risks as USDA inspections resume, creating potential sourcing disruptions for U.S. retailers and food companies.",
+    "angle": "Specific commodity sourcing risks require close monitoring and rapid communication to procurement and merchandising teams; integrations and automation enable real-time supply-chain visibility and contingency planning.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "IQkpjelpWUkVwVE5BP29jPTU",
+    "title": "Post Recalls 22 Cereals Sold at Walmart, Aldi and Amazon After Hard Clumps Prompt Choking and Dental Complaints",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1SHdWcnNTRGhkaFFEVXM1R1NhamxIbGNqWkctX3dGeGJzUWw0LTY4eWtsQUIzWUl5bG0yQzM4MnlnbndmZ2YyQV9WT1Iyc0l6VUZQYVQzVUZtLThxdjBNZWpaYy1ZX1BEQ3BwVXRleGtLNHBJczZVREpTNA?oc=5",
+    "sourceName": "Medical Daily",
+    "publishedAt": "2026-12-08T02:51:17.000Z",
+    "analyzedAt": "2026-12-08T23:57:52.185Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Post Consumer Brands has recalled 22 cereal products sold at Walmart, Aldi, and Amazon due to hard clumps causing choking and dental damage complaints.",
+    "angle": "Major recalls at named retailers require rapid cross-functional coordination across quality, logistics, merchandising, and finance. Automation and integrations help manage recall communications, inventory adjustments, and financial impact across systems.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "VmlUbmRmY1hRd04wcz9vYz01",
     "title": "FDA Announces Nationwide Recall of 22 Cereals After Reports of Choking and Dental Damage",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEJBM3c5VTlqNXdUTXlsUktFbXVFVG16dlhDU20wUTJhdTdNSHBucFczQ2JFOUx4WXdYX0J4dHNvYWdLeC1YNE9jQnoxZ09YMVNVTEpPVXFkM1VjOGpQMEVFSzdoRFd5RHBxWkNJSnJBNDk5ZkFydWhlblViTndfcXQwN0s?oc=5",
@@ -35,6 +289,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "9Ra1phVWtoQ1IxQm4_b2M9NQ",
+    "title": "FDA Announces Nationwide Cereal Recall After Reports of Choking and Dental Injuries",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FZVYzT3VoaURuVzFKUllQZ1dUUWNJNThQR1hNYTBSbGd2MXo2b25BUzlLUmJLTi10aE0zUUluZDBkU0FlWmozYmkxUnhLcnhIRkVxWXIwNk1HMy1VM2NiMjlOQkZaUkhCR1Bn?oc=5",
+    "sourceName": "Health.com",
+    "publishedAt": "2026-12-07T21:43:12.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA announces nationwide cereal recall following reports of choking and dental injuries. Major food-safety incident affecting category and production.",
+    "angle": "Cereal manufacturers and retailers need to coordinate rapid recall response, track inventory removal, and communicate with consumers; automation and integrations are critical to sync across POS, ERP, and logistics systems.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "RkZtUkVFeU5UZFZPQT9vYz01",
     "title": "W23 Global fund backed by Ahold Delhaize & Tesco invests in AI firms",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUlkSmJVbjZzai0wLWN2MWY3VGNnZ0U2OVNxdXBNbV9YOWRaVzQwdm50RXVLS3ZqdnoxZ3NnNzV1YVJNWDVWc2pOT21lWndRZ0pfN0tXTlp6aXBZeWdPTGwweE93Rm81SzhOZXpYWGR6ZEFUMzF4MjRjZnRZQWttT3hQazBtUFFmREEyNTdVOA?oc=5",
@@ -48,6 +320,42 @@
     "play": "platform",
     "products": [
       "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VmlaREZCVTJWeWN6RT9vYz01",
+    "title": "Do not serve: Popular kids’ snack bar now under FDA’s most serious recalls",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yOU10bjdna2ZBd01XZzVCdGpscVIyc3U3bllmLVgteWRtcUQ5U3pERVdJTHBSZGFzcmxvZTF2bXJsUFROa3ZfY2FwSE55R3FRcUdTOW5XUXp5UU5naC1ucVFwR01fUDZjdWk1NGt3TDhRMlViZDFBU2VyczE?oc=5",
+    "sourceName": "AOL.com",
+    "publishedAt": "2026-12-07T17:35:17.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Popular kids' snack bar placed under FDA's most serious recall classification. Supply-chain and quality-control implications for CPG manufacturers.",
+    "angle": "CPG customers managing recalls need to track impact across distribution channels and retail partners; automation and platform workflows can help coordinate response with retailers like Walmart, Costco, Target, and Kroger.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "S00zRnRkbVpOUzAxST9vYz01",
+    "title": "In-Store Media’s 2027 Breakout Depends on Making the Store Buyable",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzNvOHBZNVZNaVBPSjViSkFick02LXNvN2FCQTJ5NTJrSFlVanBNQzR2RUVMSnNua3NhcGcwMlUxZklVUlNIM1dlNEJjUmhBZUJkckdnSEwwS2FoazJYUjRKb3RKRi1WV05mVWpRYXVCeXluNkFJMHZmbWxoNTl6Sk9xTFNDZDlUV3hoSkNyZ2o5UTZBNzRDbFFfTl81MUhsOGRHNWFNX0ltLUlBY1lKM3FtdmZNS01I?oc=5",
+    "sourceName": "Retail TouchPoints",
+    "publishedAt": "2026-12-07T17:03:47.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "In-store media platforms moving toward shoppable, transactional integration to drive 2027 growth. Retail media evolution and consumer engagement shift.",
+    "angle": "Retailers scaling in-store media need real-time data integration with POS and e-commerce to close the loop from ad to transaction; integrations product critical for connecting media platform data to core operations.",
+    "play": "integrations",
+    "products": [
+      "integrations",
       "analytics"
     ],
     "mentionedAccounts": []
@@ -240,6 +548,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "HdEdUbkZCWld4SlVRP29jPTU",
+    "title": "World Food Prices Extend Monthly Fall in November",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWRWLUpaMUJtZ1hfRU9jLVYyR2lCVGkxTlJ6XzFpVjJXb0wtYVp4Wi1xR3VEeVFwdFdfQWh2YWxKdzFkY0lBVkNPbWFmMVp3aF9WLWF6aXVvVlhPRUd2ME8yRnNBTW5yYmg5SVQzOTNIc2psR3JPdnZlN0o1SXRVZ0tITmd1aU5ILW9pa3cyVXZ4RjBWT2xFOERGUVdVS05IeGpDNEFjaHBsLWRkN0RkZUFJTkJDVWk3aGtGTnFBZWxJUQ?oc=5",
+    "sourceName": "SupplyChainBrain",
+    "publishedAt": "2026-12-06T19:25:26.000Z",
+    "analyzedAt": "2026-12-08T23:57:52.185Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Global food prices continued to decline in November, extending a monthly downward trend that may ease near-term cost pressures.",
+    "angle": "Commodity price trends provide important context for CPG manufacturers and retailers evaluating cost-of-goods and pricing strategy; monitoring these trends helps forecast margin recovery.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "wNlVuRnVTeTFGT0djP29jPTU",
     "title": "FDA locks horns with California Dairies, Inc. over Salmonella in milk powder",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5",
@@ -253,6 +578,23 @@
     "play": "automation",
     "products": [
       "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1dmNGVk9aMHBTWVU0P29jPTU",
+    "title": "Tariffs drive up costs for U.S. retailers, consumers ahead of Christmas",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGxRWmlFUGk1c21jOTdWMTlxbTR4RFJkYjVEWjBlMmtKSWI2VWhqNUNoNUtxbWZpZnpLdkY1WktneXc3RW13Nkh4R2Zvdk0zdHZHZlBwNkdBMXBkRF92NVUtdTRDTnBuZ3R6RndjNWxKaHYzbmVjeThWV0FoZUg0WGxDbHhDTUFRNVBpazFGc3Fjdm5vcFVOZ0pSYU4?oc=5",
+    "sourceName": "Macau Business",
+    "publishedAt": "2026-12-06T09:59:41.000Z",
+    "analyzedAt": "2026-12-08T23:57:52.185Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariffs are increasing costs for U.S. retailers and consumers in the lead-up to the Christmas shopping season, creating margin pressure across the retail and CPG sectors.",
+    "angle": "Retailers and CPG manufacturers are facing tariff-driven cost pressures that require rapid repricing, margin analysis, and demand forecasting. Account Intelligence analytics and automation can help model scenarios and communicate pricing changes.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -284,6 +626,23 @@
     "relevance": 2,
     "summary": "Trump tariffs are creating cost pressure on small retailers during the holiday season, with retailers reporting significant margin impact from imported goods.",
     "angle": "Tariff impacts are rippling through retail cost structures and require agile pricing and cost modeling. Large retailers and CPG suppliers need real-time analytics to model tariff scenarios and adjust pricing and promotion strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "JOWVZ6Vm9WakZwUlE_b2M9NQ",
+    "title": "Food Tank’s Weekly News Roundup: Children Lose SNAP Benefits, High Schoolers Help Farmers, USAID.gov Comes Back Online",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYmM4V0tlWllkckY2aGlMZ0NIaDdSMWRUWjhNREtaNXhhNEZwYVBYZXVpQUhKZlJLVzZwdzl2dXJpSy1PRlR2cW5CSzdRTlV6c21XMFNEVnlaeTdjekltQVdmd1FDZzduT2l3RjcwNjQ5cVlBWTNvaVBCS1ZSMmpVb0dHUTdtNXp3aDltUVJkUkk0aThqdmdSWk1BSWlfTGI1aXpiZGpFdUwyT0Y3cUZwN0p6TGRkZGw1Q244MXlDSDl3ektfNk94QVFDcEo0Q1p6bzRHYmtOQXRMM2NYVzVoVjFpRQ?oc=5",
+    "sourceName": "Food Tank",
+    "publishedAt": "2026-12-05T11:00:25.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Children losing SNAP benefits as part of broader policy changes; also includes unrelated farming and government updates. Regulatory impact on consumer purchasing.",
+    "angle": "Loss of child SNAP benefits reduces purchasing power among lower-income households; retailers and CPG brands need demand analytics to adjust forecasts and promotional mix.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -825,6 +1184,23 @@
     "play": "integrations",
     "products": [
       "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "TmpPV00xT0hKUFpXYz9vYz01",
+    "title": "Veterans Lose Their SNAP Work-Rule Exemption. Here's What Could Cost Them Food Benefits",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQel83dFRzVXpzSHVVdWlWaGtJSUN6R1pfOVk0cVhTWUhyU3hNRXJ5cGl2T0d0U1BFZExSQmhxNFRvclp1N2RjYTVOZ2JwMEdWMElnRjB2UWVuTjd0VnFOOTVuZlVjMklza2s4RzVfWEhxRkZpUWJRLTJEN3FLMG9JUmNjOXJqbl83MDBqazNjOWM1OHJPZWc?oc=5",
+    "sourceName": "Military.com",
+    "publishedAt": "2026-12-03T08:00:16.000Z",
+    "analyzedAt": "2026-12-08T23:58:03.727Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Veterans losing SNAP work-rule exemption, affecting food-benefit eligibility for military population. Consumer demand and spending-power shift.",
+    "angle": "Retailers and CPG brands tracking demographic demand shifts need to understand SNAP policy changes and adjust consumer targeting and promotional strategies accordingly.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

@@ -1225,5 +1225,35 @@
         "publishedAt": "2026-12-02T12:05:24.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-08T23:57:03.105Z",
+    "source": "daily",
+    "headline": "Target shifts merchandising mix toward compact, higher-velocity SKUs; explores agentic commerce positioning",
+    "signals": [
+      {
+        "category": "Merchandising strategy shift",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target is reallocating shelf space from bulky electronics to trading cards and low-priced toys, signaling a strategic shift toward higher-velocity, compact merchandise that improves inventory turns and store productivity.",
+        "suggestedAction": "Schedule a brief check-in with the merchandising analytics team to understand how this shift is impacting their demand forecasting and pricing strategies. Offer to surface analytics on category-level velocity trends and margin mix to help optimize the new assortment strategy.",
+        "sourceName": "The Business Journals",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhCOGJyQ2VtWjctckNiSVhGb3czb2FjUWRydXUwOW5MbHQzVEpiaWRCZUJzSXpKV2xiaFk1U3VySHU0Y05ydkxnRk1BbEFQQW9XZzk4bzJPLXVEaGg1UHNpRlowUWZfQ1hsOGt3UHRCakRqSjBmdVk4Qk9VcVptamR5MW1VeGxKTFpLbktTUXp2UERmdmdLcEhoMnA5ZkQ4dy1sdGdnNTFrUEJ0?oc=5",
+        "publishedAt": "2026-12-08T18:23:00.000Z"
+      },
+      {
+        "category": "Agentic commerce exploration",
+        "updateType": "technology",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Target is evaluating agentic commerce (AI-driven autonomous shopping agents), a next-generation e-commerce capability that requires real-time, granular data feeds and seamless third-party integrations.",
+        "suggestedAction": "Reach out to their VP of E-Commerce or Chief Technology Officer to explore how Account Intelligence's data integrations could support agentic-commerce workflows—specifically APIs for real-time inventory, pricing, and product-attribute feeds that autonomous agents would require.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXd1ZG5KeEtVWEdiU2tpMFhhRXlta3h3dnMxZDQ3anNsakdXZFB4Y3hOaTlTUXpmVlU0X0N0NlJfaHRtcjRXMTFwMDF6eUczRldfbmtmOFNBNDhYT0J5S3VnYnVUN0V3OUY5eGNES3dRS3pBVFBsbDVqUm9OQklrdnQwMUcyRWxrZXc1MFVvRDh4SkJMR1RYUWRoTmV6THBHajhsaTRuM1ZNNV9SUHlQc3VyVTVVRkU?oc=5",
+        "publishedAt": "2026-12-08T15:11:00.000Z"
+      }
+    ]
   }
 ]

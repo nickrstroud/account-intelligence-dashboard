@@ -2084,5 +2084,35 @@
         "publishedAt": "2026-12-04T11:34:25.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-08T02:49:46.375Z",
+    "source": "daily",
+    "headline": "PepsiCo shifts portfolio mix and marketing leadership, signaling renewed strategic focus on premiumization and brand positioning",
+    "signals": [
+      {
+        "category": "Portfolio Shift to Premium Brands",
+        "updateType": "expansion",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo is strategically shifting from traditional soft drinks toward higher-margin brands: Gatorade, Celsius, and Pepsi Zero Sugar. This portfolio rebalancing will require new pricing, demand forecasting, and category-mix analytics across beverage lines.",
+        "suggestedAction": "Reach out to their VP of Finance or Chief Strategy Officer to discuss how the Analytics Suite can support pricing optimization and market-share tracking for their premium beverage portfolio—especially as they shift volume and margin mix between traditional and growth brands.",
+        "sourceName": "Revista Merca2.0",
+        "sourceLink": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWXM2bVFnTE43cElWT3JOdHRTc1JhTTRKZ1N0VFFHVkFLUzFtUDFwVHVyZE1NNFZIVjM3MXljX240TGM1bnd6NFJMT3N0M21RR1EtaHNYSk1KenFObkdBbDFsU3lWSmJuaWt6cXhfOW1LaXB4eXpKVWQtT290V0tZcWdEeWtjeVZ6em5HUTN5MjRCc3BQQm9jRTEycGdPM21UNENaSDljVXQyUE5zcGRkUWpWb041OExzMDlDZm92ZnZ2U2hEVTUtOHJnQ2Y4ZUgyRkNzdmN4OGM0QmVDYzZYZ3hjMFBKc2JUM1RKNmtURENBdXJNZzNDc252dlUtT2RjalZ3?oc=5",
+        "publishedAt": "2026-12-01T21:04:28.000Z"
+      },
+      {
+        "category": "Chief Commercial Officer Departure",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "Chris Manzini, PepsiCo's Chief Commercial Officer, has been named Chief Commercial Officer at Microsoft. This is a named leadership exit at the account.",
+        "suggestedAction": "Monitor for CCO replacement announcement and schedule a re-introduction call with the incoming CCO to review current Account Intelligence usage and ensure continuity of the relationship.",
+        "sourceName": "PRovoke Media",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEVtSlVsVlQ2WTkzekdlSTFsblZubUFTY1JEODNwa2N2LWVWYXJUbnFjWl80N1RNUW9Xa1AwWVJJNF9qWEx0YXhtUDl2WUJwR3RZSWgxaldid2d4UkpDTnVKZGxETzNpYnk1MXo4RzZUOWJ0cC1zWjVhNlQ3a3BwTlJqUE9UREtDbUpuaUcwWm01Q0dI?oc=5",
+        "publishedAt": "2026-12-03T12:23:00.000Z"
+      }
+    ]
   }
 ]

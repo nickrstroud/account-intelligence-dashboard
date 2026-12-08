@@ -68335,5 +68335,76 @@
     },
     "doneWhen": "CFO/Strategy confirms split timeline and structure; CSM + AE secure 30-min planning call and document platform continuity + expansion scope (integrations, analytics) for each post-split entity; SOW drafted with ACV target by Day 21.",
     "generatedAt": "2026-12-06T21:07:52.646Z"
+  },
+  "a_o9tnl9": {
+    "signalId": "a_o9tnl9",
+    "account": "PepsiCo",
+    "signalTitle": "Portfolio Shift to Premium Brands",
+    "play": "onboard_expand",
+    "goal": "Introduce Analytics Suite to finance and strategy teams to support premium portfolio pricing optimization and margin-mix tracking across beverage lines.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review existing platform usage and automation workflows; confirm coverage across Frito-Lay, Quaker, and Pepsi beverage BUs.",
+          "Check renewal date and expansion budget headroom in account plan.",
+          "Internal intel: validate premium brand shift strategy via recent earnings calls or public announcements."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive on expansion appetite and finance buyer readiness.",
+          "Brief Product on demand forecasting and pricing optimization roadmap for beverage category mix.",
+          "Confirm CSM/Account Executive co-lead; agree on [VP Finance or Chief Strategy Officer] as primary contact."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance or Chief Strategy Officer] with specific insight on how Analytics Suite powers premium-mix pricing and share tracking.",
+          "Propose a 20-minute call to walk through demand and pricing use cases for Gatorade/Celsius vs. traditional beverage line margin optimization."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call; map Analytics Suite to their pricing, demand, and category-mix workflows for premium portfolio.",
+          "Develop lightweight business case showing pricing and margin-mix analytics ROI; identify pilot BU (e.g., premium beverage line).",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery findings, and business case in CRM.",
+          "Set next milestone: pilot scope sign-off or executive alignment on expansion roadmap by end of Q1 2026."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Premium Portfolio Pricing & Share Analytics | PepsiCo Beverage Growth",
+      "body": "Hi [VP Finance or Chief Strategy Officer],\n\nYour shift toward premium brands (Gatorade, Celsius, Pepsi Zero Sugar) is a smart margin play—but it demands new pricing and demand insights across beverage lines.\n\nWe've seen peers use our Analytics Suite to track pricing elasticity and volume-share trade-offs as they rebalance premium vs. traditional mix. Your Workflow Automation foundation puts you in a strong spot to add forecasting and pricing analytics without heavy lifting.\n\nWould a brief call this week work? I'd love to explore how this could apply to your portfolio.\n\nBest,\n[CSM/Acct Mgr]"
+    },
+    "slack": "PepsiCo signaled a strategic portfolio shift to premium beverage brands (Gatorade, Celsius, Pepsi Zero Sugar), requiring new pricing and demand-mix analytics. We own platform + automation; Analytics Suite is a natural expansion to support pricing optimization and category-share tracking. CSM/Acct Mgr. leading outreach to [VP Finance or Chief Strategy Officer]. Need Account Executive confirmation on expansion budget and buying motion.",
+    "crmTask": {
+      "title": "Expansion: Analytics Suite for Premium Beverage Portfolio Pricing & Share",
+      "due": "In 5 days",
+      "notes": "Signal: PepsiCo portfolio shift from traditional soft drinks to premium brands (Gatorade, Celsius, Pepsi Zero Sugar). Strategic opportunity to expand Analytics Suite for pricing elasticity, demand forecasting, and category-mix tracking across beverage BUs. Existing platform + automation foundation. Whitespace: pricing and market-share analytics across snacks and beverage portfolios."
+    },
+    "doneWhen": "Discovery call scheduled and completed with [VP Finance or Chief Strategy Officer]; pricing + demand-mix use case mapped to customer workflow and pilot BU identified.",
+    "generatedAt": "2026-12-08T02:49:58.751Z"
   }
 }

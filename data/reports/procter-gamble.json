@@ -1627,5 +1627,24 @@
         "publishedAt": "2026-12-01T05:56:47.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-08T02:49:44.826Z",
+    "source": "daily",
+    "headline": "P&G India CFO transition; no material vendor or expansion signals",
+    "signals": [
+      {
+        "category": "India CFO transition",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "P&G's India Hygiene and Health CFO Srinivasan is stepping down; a P&G veteran is replacing her. This is a routine regional financial leadership change with no direct bearing on the global Account Intelligence relationship or expansion roadmap.",
+        "suggestedAction": "Monitor for any shifts in India-based team budgets or analytics initiatives over the next two quarters; no immediate outreach required. Regional CFO changes rarely surface platform or product expansion decisions at P&G's global scale.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjM4LWl6VWhZSHEteXhyeVVWNmNxN1dKdGNPNnh6OGZvRjlXaXd6Z3VDSzBncndiWjdQNklpU0RjQy1qUHFYX1ZxY244enlOY2p0aHNsM1A2ajJsalBQSDYxQVk0LUpkR0Rza016WENCb3JJYkY5SzhtOTZ5SG51OHl4WFFHajFaUXgzZThOZlJWVnlKdHJlNzc5UQ?oc=5",
+        "publishedAt": "2026-12-07T06:19:27.000Z"
+      }
+    ]
   }
 ]

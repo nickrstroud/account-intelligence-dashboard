@@ -1,5 +1,245 @@
 [
   {
+    "id": "VmlUbmRmY1hRd04wcz9vYz01",
+    "title": "FDA Announces Nationwide Recall of 22 Cereals After Reports of Choking and Dental Damage",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEJBM3c5VTlqNXdUTXlsUktFbXVFVG16dlhDU20wUTJhdTdNSHBucFczQ2JFOUx4WXdYX0J4dHNvYWdLeC1YNE9jQnoxZ09YMVNVTEpPVXFkM1VjOGpQMEVFSzdoRFd5RHBxWkNJSnJBNDk5ZkFydWhlblViTndfcXQwN0s?oc=5",
+    "sourceName": "Allrecipes",
+    "publishedAt": "2026-12-07T23:30:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:28.038Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA announced a nationwide recall of 22 cereals due to choking and dental damage reports. This is a significant food-safety event affecting multiple manufacturers and retailers.",
+    "angle": "Major recalls require CPG and retail customers to quickly trace affected SKUs, coordinate with suppliers, adjust forecasts, and communicate with retailers and consumers; automation and platform capabilities help triage response.",
+    "play": "automation",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "5U1dJMk16QkJjM0ZuP29jPTU",
+    "title": "The Supply Chain Decisions Behind Retail Affordability",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0pxN0w1MXgyTWIycDJTVWdlcnEzRGFkYUxYclpsT1VhU2V6RmJxakxSVTFtR2kxdk9XTWxWQncxbklYckQ2WDJVbl9pb1FiM3RLeGFQa2xnY1N5QU9jOEEtZ2tvOWFOenpkMHFKN1pia2FBVjl5cjNUc2tTSjZiaGNkWmUzM0RGNjF5UHV3ZkZySWI2MzBBc3Fn?oc=5",
+    "sourceName": "The Maritime Executive",
+    "publishedAt": "2026-12-07T22:26:41.000Z",
+    "analyzedAt": "2026-12-08T02:50:22.346Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Supply chain decision-making is becoming central to retail affordability and competitiveness. Strategic sourcing and logistics optimization affect consumer pricing.",
+    "angle": "Retail affordability pressure is driving scrutiny of supply chain efficiency; this is context for conversations about workflow automation and visibility across sourcing, logistics, and pricing decisions.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RkZtUkVFeU5UZFZPQT9vYz01",
+    "title": "W23 Global fund backed by Ahold Delhaize & Tesco invests in AI firms",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUlkSmJVbjZzai0wLWN2MWY3VGNnZ0U2OVNxdXBNbV9YOWRaVzQwdm50RXVLS3ZqdnoxZ3NnNzV1YVJNWDVWc2pOT21lWndRZ0pfN0tXTlp6aXBZeWdPTGwweE93Rm81SzhOZXpYWGR6ZEFUMzF4MjRjZnRZQWttT3hQazBtUFFmREEyNTdVOA?oc=5",
+    "sourceName": "Chain Store Age",
+    "publishedAt": "2026-12-07T20:22:23.000Z",
+    "analyzedAt": "2026-12-08T02:50:22.346Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "W23 Global, a fund backed by retail giants Ahold Delhaize and Tesco, is investing in AI firms. This signals major retailers' commitment to AI-driven capabilities.",
+    "angle": "Leading global retailers are actively investing in AI and analytics platforms to drive competitive advantage; this underscores the strategic importance of AI and data platforms for the broader retail and CPG sector.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VFF3VG1obk0zazFRUT9vYz01",
+    "title": "How Tariffs Hit Packaging, and How Brands Respond",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBycjhEU3Yxdm42bTlNdlVqX1dGaUtVWVM2azlod3FJWGo1bXF1Z1lfOVBLREVpcUpaT3huX0puYlgwcW5IZWNBekNyaDYtUUZ4Z291ejJub3lLY09RMXRPeV9TWkxTMlZFUHQ2Rm5URmFMQ2s0TTQwTmhnM3k1QQ?oc=5",
+    "sourceName": "Racine County Eye",
+    "publishedAt": "2026-12-07T14:59:24.000Z",
+    "analyzedAt": "2026-12-08T02:50:22.346Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariffs are significantly impacting packaging costs for consumer brands, forcing them to rethink sourcing and pricing strategies.",
+    "angle": "Tariff-driven packaging cost increases directly affect margin and pricing decisions for CPG manufacturers and retailers; Account Intelligence can help model cost scenarios and pricing strategies in response.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VzLWdyb2NlcnkvODc2NDM2Lw",
+    "title": "Dollar stores sharpen their edge against traditional grocers",
+    "link": "https://www.grocerydive.com/news/dollar-stores-comparable-store-sales-consumables-grocery/876436/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-07T14:55:46.000Z",
+    "analyzedAt": "2026-12-08T02:50:10.045Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Dollar Tree and Dollar General are gaining traction in consumables and grocery, with Dollar General building strong online grocery baskets and competing directly with traditional grocers.",
+    "angle": "Traditional grocery and CPG customers face margin pressure from dollar-store incursion into consumables and online grocery—a category and pricing strategy question that drives analytics and platform expansion conversations.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "haW5zLWluLXExLzg3NjA5NS8",
+    "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+    "link": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-07T14:29:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:16.261Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Compressed production and shipping timeline ahead of Lunar New Year (Year of the Fire Goat) may drive shippers to compete for capacity in Q1 2027.",
+    "angle": "CPG and retail customers shipping goods through Asia-Pacific need to plan inventory and logistics now; this is a demand signal for supply-chain automation to route alerts and approvals as capacity constraints tighten.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "b24tYnVkZ2V0cy84NzU5OTcv",
+    "title": "Consumer spending beyond the holidays",
+    "link": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-07T14:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:10.045Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Middle-income household spending is expected to tighten in 2027 as the cost of living rises without strong economic momentum, signaling continued consumer demand pressure.",
+    "angle": "CPG and retail customers need deeper demand forecasting and pricing elasticity analysis as middle-market consumers constrain spending—a key analytics and category-planning motion.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "LWVwaXNvZGUtMy84NzYzMTEv",
+    "title": "[Podcast] Cold Chain 2026 – Evolving Under Pressure Episode 3",
+    "link": "https://www.fooddive.com/spons/podcast-cold-chain-2026-evolving-under-pressure-episode-3/876311/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-07T13:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:16.261Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Cold Chain 2026 podcast series examines forces reshaping cold chain operations, including trade volatility, tariffs, AI adoption, and supply chain resilience.",
+    "angle": "Signals growing focus on cold-chain resilience and AI/data adoption in CPG and retail supply chains; reinforces need for visibility and automation across temperature-controlled logistics.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "R2hQY2sxRFVVUndkdz9vYz01",
+    "title": "Consumer Brands Rethink 2027 Planning as 73% of Marketers Report Rising Ad Costs",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOamNMR2s2MG4tRFRpWXdibFo4cW9ZeXNyTE9GQTdBdDZkLUJ2bzNULUI2cEdmaUZXWFl3ZmE0dWd6SnRVc2xLN3BFRTF3M1FHREhMWC1qTjdKTl93elIzeG5nMkg5Q3hvZXV3VDlmaFlFVjlVdWk4X3hrUC1JMS1USGRNT0JCZnlraWppN3ZEcjBhLVo3NmlhNDJmeDQteTFDay1QR2U3MlJpU3oyQnpDbVJ2dzAtNFFVQUhmdlBOSW8tZzd6bGhPck1DUURwdw?oc=5",
+    "sourceName": "The Oklahoman",
+    "publishedAt": "2026-12-07T12:54:11.000Z",
+    "analyzedAt": "2026-12-08T02:50:22.346Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "73% of consumer brand marketers report rising ad costs and are rethinking 2027 planning. This reflects broad pressures on marketing spend efficiency across CPG companies.",
+    "angle": "Major CPG marketers are facing rising promotional and advertising costs; this is a prompt to discuss how Account Intelligence analytics can help optimize marketing ROI and forecast demand amid pricing pressure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RoZWlyLWJ1c2kvODc2MTY0Lw",
+    "title": "Retail AI has been all talk. In 2027, grocers need AI that knows their business.",
+    "link": "https://www.grocerydive.com/spons/retail-ai-has-been-all-talk-in-2027-grocers-need-ai-that-knows-their-busi/876164/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-07T10:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:10.045Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Grocery retailers are shifting focus to AI systems that understand their specific business operations and drive actionable decisions, moving beyond generic AI implementations.",
+    "angle": "Grocers and CPG teams need AI that maps to their workflows and data—a core value of Account Intelligence's platform and automation products for category, finance, and supply-chain teams.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aWxsLW1hdHRlci84NzYzMDAv",
+    "title": "When an AI agent builds the basket, does loyalty still matter?",
+    "link": "https://www.grocerydive.com/spons/when-an-ai-agent-builds-the-basket-does-loyalty-still-matter/876300/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-07T10:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:10.045Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "AI agents handling shopping basket building are disrupting traditional loyalty programs, forcing grocers to rethink how loyalty drives customer behavior in an AI-mediated environment.",
+    "angle": "Grocery customers need to understand how AI adoption affects loyalty ROI and basket composition—a conversation starter for analytics and pricing strategy expansions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1zaXQtc3RpbGwvODc2MDk5Lw",
+    "title": "R&D’s next challenge: Innovate more in a market that won’t sit still",
+    "link": "https://www.fooddive.com/spons/rds-next-challenge-innovate-more-in-a-market-that-wont-sit-still/876099/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-07T10:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:16.261Z",
+    "updateType": "trade",
+    "relevance": 1,
+    "summary": "Trade shifts are reshaping R&D investment landscape, forcing innovation teams to deliver more with constrained budgets.",
+    "angle": "Trade volatility is forcing CPG R&D to become leaner; analytics and demand forecasting become critical to prioritize portfolio investments and market entry decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dWRWVURkxZM0JyWnc_b2M9NQ",
+    "title": "Yahoo News: Teamsters negotiations with Beverage Market ongoing",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5teDJBTUd0ZEJPY3EtbXhETUI5ZHhlVmJ0NHlpRUFKQnpfOXpIY0dra2ZkbVZsNWQyREUtTW1PTlV2ZkJ4LWloZFp5VGpoVzgydmw4UC11NHJyQVM5TWVEeTFLY3BrZw?oc=5",
+    "sourceName": "University of Cincinnati",
+    "publishedAt": "2026-12-07T03:23:15.000Z",
+    "analyzedAt": "2026-12-08T02:50:31.491Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Teamsters union is negotiating with Beverage Market, signaling ongoing labor negotiations in the beverage distribution sector.",
+    "angle": "Labor cost and operational disruption risks in beverage supply chains directly affect CPG manufacturers like Coca-Cola and PepsiCo; this may surface pricing and wage pressures in customer conversations.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xclpFdGxZakV5ZEdNP29jPTU",
+    "title": "DoorDash To Acquire Instacart For $17B, Consolidate Retail Media 10/29/2026",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc1Ywa0ZDbmQ2TV9zNE9SbUhMQnR0ZFM5Z0JKX1BOQVQ3dUZfVFN1Rm5Sa1lBU0llNHZnT0hFV0s2TDhzQ2V3YTVvTWtTRU1CbWY2YWFFQUpwclVzX0xOTl9LZlBILXJkMGc0elNMelRqc29uSXlZX3A3Sm5zVWtwZG5sdjFxYjQwVWZHZ05oLTBQU3lSVEV2Y0hFNXV0cHRpRTZleUxLOFBoUl8xVU1rZEtlYjEydGM?oc=5",
+    "sourceName": "MediaPost",
+    "publishedAt": "2026-12-06T20:17:12.000Z",
+    "analyzedAt": "2026-12-08T02:50:28.038Z",
+    "updateType": "ma",
+    "relevance": 3,
+    "summary": "DoorDash announced a $17B acquisition of Instacart to consolidate retail media capabilities. This marks a major shift in the retail delivery and media landscape affecting how CPG brands reach consumers.",
+    "angle": "Major consolidation in retail media and e-commerce signals that Account Intelligence customers need to rethink media spend tracking, retailer relationship management, and demand forecasting across a more concentrated set of platforms.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "wNlVuRnVTeTFGT0djP29jPTU",
     "title": "FDA locks horns with California Dairies, Inc. over Salmonella in milk powder",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdwaXVqQzNqMGE2WU5RcU5Od3hwQ1BIYU1XVmR2emFnamFHenkxV2dvYU1PSF9NSVlJbkZwMDVTa3B4cEE1UkEySmVXTmxmSDUwdEtMcTRCaEoteXdjblU1RWxsTjBsQ056blF6VUMxMXJUdjJqN01vR09IVk1aRHgxejRxRmJ3Y3pBMHhkOVJad3NaWjlGeHAxQWtrNk1zcUM0cGp6UnFuSy1FOGc?oc=5",
@@ -495,6 +735,25 @@
       "analytics"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "zbHBXVFl0YWxsWGNRP29jPTU",
+    "title": "Walmart Global Ad Sales Jump 25% In Q3 11/19/2026",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHhlbk8yc29CSFFLcEthTHdBN290ZEVQZG0teDROM3RyZUJlcGJTVmZHUWVfQ2huSGg2bl9ORWVoY1BUamNsVFc5VG4yREJjN1drcXF3MlBUQmliNW4wMmdRQWN4LUhKTXpOcm9QVjV4Y2V5N252SmFfSldSZm96WVFLSWdRVXJTdmVRSmZVRkRRZ0xFWmZ0eDFENHNjOXZIVVgwZTFQX3lpWTYtallXcQ?oc=5",
+    "sourceName": "MediaPost",
+    "publishedAt": "2026-12-03T12:44:38.000Z",
+    "analyzedAt": "2026-12-08T02:50:28.038Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Walmart's global ad sales grew 25% in Q3 2026, signaling rapid expansion of retail media at the largest U.S. retailer. This reflects a structural shift toward advertising as a material profit driver.",
+    "angle": "Retail media growth at Walmart creates urgency for CPG manufacturers to track ad performance, ROI, and pricing strategies across a new revenue stream; analytics and automation capabilities help brand teams measure incrementality.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
   },
   {
     "id": "Itc2hpcHBpbmcvODc2MjAyLw",
@@ -1029,6 +1288,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "TkNkRU5XWXpKNVp6UT9vYz01",
+    "title": "Coffee prices remain high as shoppers turn to store brands",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU1BDS3dNWFJjS1ZqTzBoVDJxUVFmVDhvclpmVklqUFp5Tk5ZQXd6dnFGT0dIcks0bmJkRDB0UlNWaC0xRzZpRkhIRl8yZnVIWG1RV0dZS3BQNU9nVVF1NXRmdm5hUkIxb1NZcWF6RlZGWU1iQUFWUXdBLTNCdENWYzJ5ZzQ?oc=5",
+    "sourceName": "AOL.com",
+    "publishedAt": "2026-12-01T15:12:02.000Z",
+    "analyzedAt": "2026-12-08T02:50:16.261Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Coffee prices remain elevated, driving shoppers to shift toward store brands and private label alternatives.",
+    "angle": "Private-label growth and category deflation signal competitive pressure on branded CPG; retailers and manufacturers need pricing and share analytics to defend positions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "yYWdlLWNhcGV4Lzg3NTk3My8",
     "title": "Coca-Cola hires pharma vet for CFO",
     "link": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
@@ -1179,6 +1455,23 @@
     "products": [
       "analytics",
       "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1ZdGFXNWxjbmxHTUE_b2M9NQ",
+    "title": "The rise of retail AI activist CFO",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWpjVlhldFlObDhDVmxiOWVOYjdIWXpPSTBBRXMwWGJvQmFhMklYZ3hwY21QYy1IZ3BOc2dVTmdwcEp4YzJ0TDcwUExFQ1NnNWIzRGE1UzFrbkZDdlNaZV8zRGhlazdBV3NyUXFGR1BQZlJFS3RwUmYtaW5lcnlGMA?oc=5",
+    "sourceName": "EY",
+    "publishedAt": "2026-12-01T08:00:00.000Z",
+    "analyzedAt": "2026-12-08T02:50:31.491Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "EY highlights the growing trend of AI-empowered CFOs in retail, emphasizing data-driven decision-making and operational efficiency.",
+    "angle": "Retail and CPG finance leaders increasingly expect AI-powered analytics and insights to drive strategic decisions; this supports conversations around advanced analytics adoption and ROI expansion.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

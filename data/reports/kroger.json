@@ -2010,5 +2010,35 @@
         "publishedAt": "2026-12-07T22:17:06.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-10T03:58:15.904Z",
+    "source": "daily",
+    "headline": "Kroger pursuing aggressive automation and cost-cutting; mixed growth backdrop creates both margin pressure and technology investment opportunity",
+    "signals": [
+      {
+        "category": "Operational efficiency & automation push",
+        "updateType": "expansion",
+        "play": "automation",
+        "score": 1,
+        "summary": "CEO Greg Foran tying store robots and digital labels to a $4B annual savings goal signals material capex into automation and operational modernization. This aligns with Kroger's existing Workflow Automation investment and indicates appetite for tech-driven operational improvements.",
+        "suggestedAction": "Contact VP of Operations or Automation Center of Excellence lead to explore how Workflow Automation alerting and playbooks can orchestrate responses to store-level automation events (robot downtime, digital-label sync failures, supply disruptions). Position as force-multiplier for the $4B efficiency program.",
+        "sourceName": "The Business Journals",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2JNT2R1RklSSHFmS3lDaTAwdlpESjNabWF5MEN1dHpZUmYwdEJjdnZyZnRzWDZQQ3ZEaEJnU1JiOXhvVDJ3bE9XMXhBa05IaGlRMERxcmh3TjQwbmk2WDE5UXFKNDZMUWsyTWlyMnFCdS1GMm1kLXN6VldDM0xuX1hMamJZYXQ5dk5hTG5VMVNscFJPV25vbkNOUFRqRVhNbXRXaXBrZXB0dw?oc=5",
+        "publishedAt": "2026-12-08T18:36:00.000Z"
+      },
+      {
+        "category": "Flat comps and cost-cutting pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Flat comparable sales with heavy reliance on cost-cutting efforts indicates margin pressure and limited organic growth. Analytics Suite for pricing and demand analysis is a timely cross-sell to help Kroger isolate pricing power, margin protection, and demand drivers amid competitive pressure.",
+        "suggestedAction": "Schedule discussion with Chief Merchandiser or Pricing lead to present Analytics Suite demand and pricing-analysis use cases—specifically category-level margin recovery and competitive price positioning. Frame as adjacent to their cost-containment strategy.",
+        "sourceName": "Grocery Dive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnhjMkJfamhaTFZrWXFTcEV3a3lFYnNObWVWZ05WczZpUlhBYmdqTTlKZlZ3Q0lVaV82amVWZlo2NXkxZXZBeWhlWHZuNGs2c3R0TGlTMXdvbm1sZEk2NzFYS3JrUU1sa2dBeG03NExJV2xqLTNEMVltNWJwVlJ5V0pFcVN0aVRzRlFaNVUyLWhQU2FENE5uQW1CX1Q?oc=5",
+        "publishedAt": "2026-12-03T17:06:24.000Z"
+      }
+    ]
   }
 ]

@@ -2114,5 +2114,35 @@
         "publishedAt": "2026-12-03T12:23:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-10T03:58:12.165Z",
+    "source": "daily",
+    "headline": "PepsiCo halts major supply-chain consolidation pilot; U.S. leadership restructure signals operational challenges and near-term focus on stabilization over expansion",
+    "signals": [
+      {
+        "category": "Supply chain pilot failure and leadership restructure",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "PepsiCo is halting a major pilot that combined food (Frito-Lay) and beverage delivery networks and reshuffling U.S. leadership. The failed consolidation suggests operational complexity and potential workflow gaps in coordinating cross-category logistics.",
+        "suggestedAction": "Reach out to the VP of Supply Chain and Logistics to understand the root causes of the pilot failure. Position Account Intelligence's Workflow Automation as a tool to orchestrate alerts and approvals across beverage and snacks distribution networks—especially for demand sensing and inventory routing—to surface issues earlier next time.",
+        "sourceName": "CNBC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGlJdUxjelNETVZTamREZ3VtbWdiVjExZkQzWlBnNnVnNDZlM1ZkOVltNGNlMEVxc0pWa1NtUWpMLTBDYzV2MzhJeUhHSzFFaXl6NmY0Z2puU2ExTHZDdW5MbkNPZXoxSUNBcDB1ZnJabHctM3NZcERDZWFXWDFxQ0ZDSFdEUGhua3NMNnlEdWIyRkp2UGxnNnVJS2U5TVRzcThLZEFaWjIxcFVwQmphQtIBtgFBVV95cUxPRmVIQzVNdTJmVlVUUU9sS29zY0o0WnkyREV1V05WTVpmRXdJVTZMTlhOTDd2T0FvLVQyakxYUUVBMFZJZV9GcUNkZ3hZcExMcjQxUXRKSHdYdTdJNzhDWE0zOFZpV3ZvazhjVmY4Mjc5LXZVWnBWWjVmbzk2RlFfTFp5NWk4Zmc5LUxIZ3dTel93X3JnbndMZDJ2Wk02WFpkNTRfQ191QW5FMlVWNWRKUE4yZy0yUQ?oc=5",
+        "publishedAt": "2026-12-09T17:30:43.000Z"
+      },
+      {
+        "category": "New product innovation (Doritos protein line)",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "PepsiCo is launching 'swicy' protein Doritos, a new product line extension within the existing snacks portfolio. This represents incremental demand planning and supply complexity for the Core Platform.",
+        "suggestedAction": "Ask the Frito-Lay demand planning lead if the new protein Doritos SKU has been onboarded to the platform's demand forecasting and supply-chain workflows. If not, offer a quick integration to ensure the new line is tracked alongside existing snacks analytics.",
+        "sourceName": "Food Business News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmxJNXpWMUVxaU51bFJZbWZlOWx0aURVQVlwbG00VDNmT3VlZE9JWll6XzFnSl9aNVlzQ1FGclotRjRFT19xUWhtNnVkSTFRWGZEMXhvcjVXeUw3WURTVG5WVWxfcGxBbjRUWGo0b0FHRGp2c2l5c3BBTXlGbzJDbFBoUkJFZGhUWGc?oc=5",
+        "publishedAt": "2026-12-09T14:00:00.000Z"
+      }
+    ]
   }
 ]

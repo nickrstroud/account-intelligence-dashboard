@@ -1,5 +1,217 @@
 [
   {
+    "id": "SWVIxTnFiM2R0TVdjP29jPTU",
+    "title": "Import Cargo Still Strong Amid High Consumer Demand and Announcement of Proposed New Tariffs",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJ5bVZSU2Nhd3hrd2tzUmlxc0IxZXU0cEdVUmc0NG1RWDZnbUdZYnNEVVBCYVE3Z01kWXRxSE0yNmM5TGlNUkVDN2l3V2xnelFZc3Nrc2l5SklOOG5ERk1oU2R1Y1p2TUZwX3p4TTNRN0MtOF92ZXN4YmhSc3R6V2ktUjNrUUhNVUoya0tFUGJaXzd0WDVkVlZjOHpzRjhIMUFiS2dac0lLUVJjNGxkNjBOdG9Ob2JTR2xQcDNGY3cyY2pYbFpxRzRYR1Nqb3dtMWc?oc=5",
+    "sourceName": "National Retail Federation | NRF",
+    "publishedAt": "2026-12-09T22:46:23.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "NRF reports strong import cargo amid high consumer demand but announces proposed new tariffs on the horizon.",
+    "angle": "Tariff uncertainty is a major cost driver for retail and CPG; customers need to model scenarios and automate alerts on tariff rule changes and landed-cost impacts.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0V1hwVVRWRkxNak5CP29jPTU",
+    "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzFTQ1htWHQ3ZExwNGFNczFYTFN1ajlxV2lKWW5admxRRXo3X1c3eEFFdG10MTNTYTFhWmoxU1VRQ25NXzhfV1NxZFdvTkNRaktjaTlIYkpqTFR6ZWhHeWNWUWZsZXZIcUNvelprN3A3ZnZZSk95cEtCa0hOc00xb2JlOUJHeGtGbmZjeDg5RjBleUYxenlyQXhYS2JWQ293QVlVR0Zhd2VkY1Y0dmZBSGsyOFhtWXpUTVFLMjNB?oc=5",
+    "sourceName": "FreightWaves",
+    "publishedAt": "2026-12-09T21:15:59.000Z",
+    "analyzedAt": "2026-12-10T03:59:14.279Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "LA-Long Beach port security workers vote on union contract after ILWU averted strike, resolving potential port disruption for West Coast supply chains.",
+    "angle": "Port labor and logistics are critical for CPG and retail supply chains; resolution reduces near-term disruption risk but highlights need for real-time supply-chain monitoring and automation workflows.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1VUdGS0xVZFdjRmRxP29jPTU",
+    "title": "Demand, Duties & Disruption Keep Import Volumes at Record Heights",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUdTc1ZCRFZMT3ZROUdvLVBkbFE3b0Jza1VyRTdNUkw3UzBiQmdqVTRVQ1BRSXM5MXkzMWx4WktzeHhUSG5QalphU1VaMW5BbmJocGlWdjlSWGpTcWxVWWE0cjliN3JVcGlrNG9MWFpJLWpkby1iRlZPTzZhRGMydEYxc0NYOS13MEV6Mng5Q05PdzBXMTE3SFhyaFZMcWE1U3puUGFKLUdWcFdq?oc=5",
+    "sourceName": "HomePage News",
+    "publishedAt": "2026-12-09T18:08:11.000Z",
+    "analyzedAt": "2026-12-10T03:59:09.375Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Import volumes remain at record heights despite tariffs and disruptions, signaling sustained demand pressures on retail and CPG supply chains.",
+    "angle": "High import volumes amid tariff uncertainty require real-time visibility into cost structures and demand forecasting; this is a key talking point for CPG and retail customers managing margin compression.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WOUpOMHBLUnkxRGN3P29jPTU",
+    "title": "How warmer weather pushes shoppers to pick cheaper private-label brands",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc1l6dG10djNHOHlPSUdoTnFyYWRhUmJ0S1VWLW56YjdfQUxyejBoaTBkdEdTMWRqSGROUkhKSEZScWFyTndHbWRIRnh1Y3FTb2xfUUk5RTdUYWZyNVJBVkJJaWt5MnR4Sjc2WVJtVGVydE9LOXVjN0JFZDlBcFhHcWRCQVM2d3lWaVVjUmp5UmxraFJEcDJFcHJ4VEdmWUtmOGp1RzRNNFlnZVJ4UkhQbUlScTJBbHZBMWQ3bEVvQVFEcGQ5dmNJRjBZa20yVTU1S01IcGMxN2tpUWpZWE5NWnQwWUlaVV9JN0pKRy1Dcw?oc=5",
+    "sourceName": "GazetteXtra",
+    "publishedAt": "2026-12-09T18:00:00.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Warmer weather is driving consumer shift toward cheaper private-label brands over name brands, signaling increased price sensitivity and trading down.",
+    "angle": "CPG and retail customers need to track private-label performance and consumer demand shifts in real time; this is a key input for pricing and category strategy analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wZXJtYXJrZXRzLzg3NjYxMi8",
+    "title": "3 big numbers that highlight Kroger’s recent performance",
+    "link": "https://www.grocerydive.com/news/kroger-cost-savings-pharmacy-technology-grocery-supermarkets/876612/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-09T16:17:00.000Z",
+    "analyzedAt": "2026-12-10T03:58:56.538Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Kroger is pushing underperforming stores to improve while leveraging technology and pharmacy operations for growth.",
+    "angle": "Kroger's focus on store optimization and technology-driven growth is a conversation opener about how advanced analytics and automation can improve store-level decision-making and profitability.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "EQjBWRlp0ZG1KRWR3P29jPTU",
+    "title": "NRF, other industry groups seek delay in new customs requirements",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemlRZ2JaYVpmbmRYX2Rsc2VMdzk4ZGpSUzZrV0hnTDdIMDA0UGc1UXZpT0RtTnhlazJ6SGJjV1pkT05yaUF4VEFXOUxVRHpiQ2tpY3Jnc3pTRVBjMnRzSVppMjBYVVRLbGxEbmVlWi1hM3FIMjhfeFpMT3puSjdaR190WC1FeXZDcGRiVTN5cGh5LU9vWDB0VFZtdmJEdw?oc=5",
+    "sourceName": "Mass Market Retailers",
+    "publishedAt": "2026-12-09T15:31:35.000Z",
+    "analyzedAt": "2026-12-10T03:59:09.375Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "NRF and industry groups are seeking a delay in new customs requirements that would affect mass-market retailers and importers.",
+    "angle": "New customs requirements could increase compliance costs and operational complexity for retailers managing inventory and supply chains; customers need visibility into tariff and regulatory impacts on their import strategies.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rTTRWM2hJZUVWcll3P29jPTU",
+    "title": "Campbell's sticks to annual targets on muted consumer spending, flags rising costs",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEFCSllDYzY1T1ZiVTNIODliUW9BVU8xY3FvczJSQzhiVXkxYm9jNWxqS0RoYmljTC1NVzE5VWNqVlZLUkFadHRhbmt1S0E3b0I3Qk43X2RSRVlwS2VNdG1PMzN0VzlkRGg2eUlCYjFld3pnOXFFVmJFSDlFTmVKdFVnNkFqbFhJVU5fUHU0bnNJYjQ4VFdfclZ4cTl4eHdLb1hjdEdsZkM4V3hIeEVrYw?oc=5",
+    "sourceName": "Reuters",
+    "publishedAt": "2026-12-09T15:28:36.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "earnings",
+    "relevance": 2,
+    "summary": "Campbell's maintains guidance despite muted consumer spending and flags rising costs as a headwind.",
+    "angle": "CPG manufacturers are caught between stagnant demand and cost inflation; they need real-time cost and demand data to optimize pricing and supply-chain decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "R2xxUjI4MVNEVTNadz9vYz01",
+    "title": "First Shift: Record imports and freight constraints",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWURMSTJPb191ZzdXMmZiOVpUZEhzclEyS0RwQzh6aUZyc0FydFJsekdGekV1YU43RjkwNVd6UklfbFJKLUk4MV9xbXN1Wk9WelZ1a2NmZzRaWjk0MVlObGtGSml5RGJXSmszZGV2cGE2Y2FxYjZKeGUxMFgteGlqR281SDU3Zw?oc=5",
+    "sourceName": "Supply Chain Management Review",
+    "publishedAt": "2026-12-09T15:24:00.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Record imports and freight constraints are creating bottlenecks in inbound logistics and transportation.",
+    "angle": "Supply-chain tightness is a backdrop for customers' distribution and procurement planning; relevant to supply-chain automation and workflow optimization.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RheS1yZXRhaWwvODc2Njc0Lw",
+    "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
+    "link": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-09T15:07:00.000Z",
+    "analyzedAt": "2026-12-10T03:58:56.538Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "AI-assisted shopping influenced nearly $1 of every $4 spent during Cyber Week, with AI users spending more than average.",
+    "angle": "Major retailers and CPG brands must understand AI's impact on consumer behavior and retail media; analytics and integrations are critical to capture and act on this shift.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "uLXN0YWtlaG9sLzg3NjcwNi8",
+    "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+    "link": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-09T14:38:51.000Z",
+    "analyzedAt": "2026-12-10T03:58:56.538Z",
+    "updateType": "regulatory",
+    "relevance": 3,
+    "summary": "CBP (Customs and Border Protection) is implementing new import restrictions on foreign importers, effective Jan. 5, with industry groups urging a delay.",
+    "angle": "This regulatory deadline affects supply chain planning and cost of goods for CPG and retail; companies need real-time visibility and automation to adapt sourcing and inventory strategies.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "FeDBNbXhuWW5BeVVRP29jPTU",
+    "title": "The Company Behind That Massive Powdered Milk Recall Declined to Expand It When the FDA Asked",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0psRE83VkZCdFZsa0l4R3kwT1RRRXREOVZGai1ZV1djNndQRHY0a0tLZ1FvS2xMZlJ4WWtBXzQ3LTFVZ2xJcGpGd1Q3NFdrdmVsY18xM200Z0hMcG5UY05qNFFNUC02WkU2YTdNQVJjcjNTT3RGamduaTZkaDBwQTNUVDZ4XzR3ZThFUlhYTi1KTlV4Vk1OQWlpYjM0RmdPV3dQNk5DRTRfeU5VTnpHY2E3dUZRd296NEx0MmxnYnAyUQ?oc=5",
+    "sourceName": "Gizmodo",
+    "publishedAt": "2026-12-09T00:21:31.000Z",
+    "analyzedAt": "2026-12-10T03:59:09.375Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "A major powdered milk recall saw the responsible company decline to expand the recall scope when FDA requested it, raising regulatory and reputational risk.",
+    "angle": "Food safety recalls and regulatory compliance are mission-critical; customers need automated alerting and playbooks to manage recalls across product portfolios and distribution networks—critical for infant formula and dairy manufacturers.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "yY21VeFRWVlZXbDlqP29jPTU",
+    "title": "Start with ChatGPT and Gemini for product selection! As AI shopping assistants compete for search entry points, is Amazon's $80 billion e-commerce advertising revenue model facing disruption?",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0RMMGpiM0dPczNyMW45RDkwZi0zOVJJVUlRc3dRbjYybWhOTlQtaXZvWnR2V3I4c0xGRkZ1SS1jY3JWYTFwSzFvT1RSN01ydkNsRGc3cjRyZGJDZng2UVdYZWpuRDliT0Zqam9UcVJkcUNEZ3VJajBNU1FTZUlsVWVKR2FMYXBQNXV4M1FMSmZyTXlmcUxHWXY2cmUxTVVVWl9j?oc=5",
+    "sourceName": "Moomoo",
+    "publishedAt": "2026-12-08T23:34:00.000Z",
+    "analyzedAt": "2026-12-10T03:59:14.279Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "AI shopping assistants (ChatGPT, Gemini) are competing for retail search entry points, potentially disrupting Amazon's $80B e-commerce advertising model.",
+    "angle": "Retail and CPG customers face shifting e-commerce discovery and retail media dynamics; understanding how AI agents redirect traffic and attribution requires new data integration and analytics capabilities.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "1OdVRIcHdWM1J3TUE_b2M9NQ",
     "title": "Teamsters, Associated Grocers resume pension talks as strike continues",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNzFoZzBINDB3RnFCYmh5N1hKc1J1RGFMRG1KS0I4ZUIyc2lEU1Q2bkFXV19XUGJFQkd2dGFZcnVtSC1zS2hQdlN1SXo5TjM5WU04XzhUN3g2QUxVX21yalRXNjY5OV9VQ21hcXF4OVVndVVxLXNYNVVxWDlzOVRhLUMwcjBUYWxBcTlLVll3NENtSTBBa0pyZGduZnAzX3RJZlVaRnBUdnBFcHJSeEZCQ3hjWjRDamNuTHpwV3RwMA?oc=5",
@@ -147,6 +359,24 @@
     "angle": "Aldi's expansion signals intensifying price-based competition in a key market. Your grocery and big-box customers need visibility into competitive assortment, pricing, and promotional strategies to protect share—a core use case for our analytics and automation capabilities.",
     "play": "analytics",
     "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZS1kZWxpdmVyeS84NzY3Mjcv",
+    "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
+    "link": "https://www.grocerydive.com/news/amazon-expands-same-day-grocery-delivery-perishables-app-website-updates-ecommerce-delivery/876727/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "analyzedAt": "2026-12-10T03:58:56.538Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Amazon expanded same-day fresh grocery delivery to 3,000+ cities and towns, adding a dedicated Grocery tab to its app.",
+    "angle": "Amazon's aggressive grocery expansion and direct-to-consumer model is reshaping competitive dynamics for traditional grocers like Kroger, Costco, and Walmart, who need sharper data and automation to respond.",
+    "play": "automation",
+    "products": [
+      "automation",
       "analytics"
     ],
     "mentionedAccounts": []
@@ -361,6 +591,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "pWTNKU01qTlpRMkYzP29jPTU",
+    "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcU50eXBUcHdBRkI0YWVpQTVnS3FfWEdTaWRaTUF1ekwxT2x0Ti1tb2E4QjlXeXZuUExOeUU1QURHU0U2T1ZoV1hYQWJpeVBzWEl1eFVaenVLck01cXBPTVEzWG1mZDdOTTVUdFptZWtjamhnVjVGaUVoQ0tlbFZWemRuVDNUMXdSWWkxVnJFUUVGeXI4bC13SjJiY3JSMjNZQ2F3?oc=5",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-07T15:23:04.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Earlier Lunar New Year in 2027 could disrupt supply chains and compress Q1 procurement and fulfillment windows.",
+    "angle": "Seasonal and calendar-based supply-chain shocks require automated monitoring and playbooks; this is a workflow-automation use case for inventory and logistics teams.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "VFF3VG1obk0zazFRUT9vYz01",
     "title": "How Tariffs Hit Packaging, and How Brands Respond",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBycjhEU3Yxdm42bTlNdlVqX1dGaUtVWVM2azlod3FJWGo1bXF1Z1lfOVBLREVpcUpaT3huX0puYlgwcW5IZWNBekNyaDYtUUZ4Z291ejJub3lLY09RMXRPeV9TWkxTMlZFUHQ2Rm5URmFMQ2s0TTQwTmhnM3k1QQ?oc=5",
@@ -508,6 +755,23 @@
     "relevance": 1,
     "summary": "Trade shifts are reshaping R&D investment landscape, forcing innovation teams to deliver more with constrained budgets.",
     "angle": "Trade volatility is forcing CPG R&D to become leaner; analytics and demand forecasting become critical to prioritize portfolio investments and market entry decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "kyVUhkWlFrTjNVMEU_b2M9NQ",
+    "title": "Republicans Make Major SNAP Benefit Concession in Farm Bill Deal",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkhVdXJfUWVoNzBDekhtczNBcnFWc0ZUbW5WamxSaUdtTm1sZ2dRZ2tpZnp4UHdxQkNCRmhEdDNyYy1sbUdxUGRBaEJabVVDRnFXTXpmME9pQ0NlNGlOdVBzb3RnejJjZXFhaWhNdUN5Z0Z4Slh5RkxTMVMyQW56Z0czZ1dXU1FuZkVWZDhoZ016bzdMdGlBQVI2UHdZQkN3U0E?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-07T09:38:00.000Z",
+    "analyzedAt": "2026-12-10T03:59:14.279Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Farm Bill deal includes major SNAP benefit concession from Republicans, affecting food benefit spending and consumer purchasing power for low-income households.",
+    "angle": "SNAP benefit changes directly impact demand signals for CPG and retail customers; analytics on consumer basket composition and pricing elasticity become critical planning inputs.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -933,6 +1197,25 @@
       "platform"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "aHVaREY0VlRObE1HOD9vYz01",
+    "title": "Kroger’s quarterly earnings were flat. Are shoppers trading down?",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEliRE1peUdZbk1oNUhobTlZUVhxcmFYS0Q3WGFYeFhVVjd2c0JlVXBjUDZNcUtKRGJCdXE3a05uRUJPdFZmRUtrQzVIdTJ4VkotOFl5d2l4dG8zVEdQOWJ1Q1F0NE9pUHY1Q1ZvdkFLaUtjYWhZTzhuWTJUSkk3YjNsZ3pFcmpZOUgydDlrcVdJbXRFRHlLQjI0dEZvRUhuZDF4VTNlMG8?oc=5",
+    "sourceName": "Marketplace.org",
+    "publishedAt": "2026-12-03T21:45:00.000Z",
+    "analyzedAt": "2026-12-10T03:59:04.305Z",
+    "updateType": "earnings",
+    "relevance": 2,
+    "summary": "Kroger reported flat quarterly earnings with signs of consumer trading down to cheaper alternatives.",
+    "angle": "Kroger is managing margin pressure and customer consolidation; they need advanced visibility into basket-level demand and private-label mix to inform assortment and pricing decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
   },
   {
     "id": "UVDNocGRqazNWbWRKP29jPTU",

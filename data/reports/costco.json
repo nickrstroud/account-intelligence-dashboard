@@ -1407,5 +1407,35 @@
         "publishedAt": "2026-11-26T02:12:58.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-10T03:58:12.818Z",
+    "source": "daily",
+    "headline": "Costco shows momentum with stock recovery and new store expansion underway",
+    "signals": [
+      {
+        "category": "Stock recovery and positive momentum",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco's stock has regained momentum, with CNBC highlighting two key metrics to watch for the next move. Strong market sentiment and financial performance signal healthy business trajectory and budget availability for technology investments.",
+        "suggestedAction": "Schedule a brief check-in with Costco's Chief Strategy or Finance leadership to discuss how advanced analytics on membership trends and category performance could support their next phase of growth—particularly pricing and mix optimization as they scale.",
+        "sourceName": "CNBC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ29HMmVLYXpTa0VqOFFsRnRNUjRzdjM4cm5Ya0lYck14WVVodlVxcFQ5UlR2QVNLNWFLRUNJQ1Q4Q0MxQzB1S0I3Nm9LdkhqeTVqU1ltR0VWb3l3SmU0RnVBeUJFWFQ5TUNGR25GV3RSdS1TSHBRUFQ1cnptM2dkSU9rVkFBNnFVVFF1M3JRRDZiUHJDMEYxTWlmQ2E3M19pNURkd0VsenA?oc=5",
+        "publishedAt": "2026-12-09T19:06:18.000Z"
+      },
+      {
+        "category": "New store expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Costco is actively planning and securing land for a new warehouse location in Lindenhurst, Illinois, after years of negotiations. New store rollouts require platform coverage for merchandise planning, inventory, and member data across the new location.",
+        "suggestedAction": "Confirm whether the Lindenhurst store (and any other new locations in the pipeline) will be onboarded to the core platform this quarter. Offer to map the data model and integration needs for the new warehouse's POS, inventory, and membership systems.",
+        "sourceName": "Lake and McHenry County Scanner",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUnVjSlhzcThIdlA3ekRTX3RvLWZUNTZPZTF3dU9lUWx0RkR3WVhlcml2U1BscW9sRjBRMWw4TURXTkhWdTJnRUVqckprbGQyT2tKM2Z2VHVNM001QUs1U3RjS21jTkVZaURINkdNanBPZGJxaDdlZzFPM1FhU3lCdXV5WjJ2NDR3dWEzNW1sdjc1ajNkTm05X2xvbHhVR1JWY1lnbGFlZ1pUUllKUHJLbVhiWFpWM3NwYUVCUEU1RmxrRVd5MjZoMnJIS1pOSUZoTU9heFNQUVBRZDl3M21HU2ZJMGdBRm9hQVFsTFpnbjZLS080?oc=5",
+        "publishedAt": "2026-12-08T17:40:56.000Z"
+      }
+    ]
   }
 ]

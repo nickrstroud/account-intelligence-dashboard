@@ -1676,5 +1676,24 @@
         "publishedAt": "2026-12-08T04:52:52.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-10T03:58:11.054Z",
+    "source": "daily",
+    "headline": "P&G layoffs signal restructuring headwinds; watch near-term budget constraints and platform adoption risks.",
+    "signals": [
+      {
+        "category": "AI-driven layoffs and workforce restructuring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "P&G is targeting thousands of roles in a surge of AI layoffs (November 2026), suggesting aggressive automation of internal functions and potential cost-containment mode. While this reflects AI adoption, it signals near-term budget tightness and organizational disruption that often freezes discretionary tech spending and reduces headcount on data/analytics teams.",
+        "suggestedAction": "Reach out to your primary contact and sponsor to understand whether their team is affected and confirm current fiscal-year budget status. Acknowledge the transition: 'We know P&G is modernizing operations—want to make sure your analytics and integration investments stay on track. Any support we can provide during the transition?' Position Account Intelligence as a productivity lever, not an add-on cost.",
+        "sourceName": "HR Executive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0RyWlBhdnRRUUdrQ25lcEFxWjR3aXQyUnNtZFJKbmJZNGcxd3RpNjBzaUIyTjZtVDRJdmVhNkpMZk1zNDdGQjcxRzJJQ1VKekQ5alltTmI1ZjdEMnNLaHNrS1kxRFJLWjkyWkZ5VDNaMzhzTFpxamhEZThYZ3FFd0dxNTh3UVFYTkMwbGZudw?oc=5",
+        "publishedAt": "2026-12-07T12:33:31.000Z"
+      }
+    ]
   }
 ]

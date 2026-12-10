@@ -68762,5 +68762,513 @@
     },
     "doneWhen": "Platform expansion proposal scoped and presented to [VP Store Operations] with Q1 onboarding timeline and data-volume/seat estimates.",
     "generatedAt": "2026-12-08T23:57:27.707Z"
+  },
+  "a_1u4jl5f": {
+    "signalId": "a_1u4jl5f",
+    "account": "Costco",
+    "signalTitle": "Stock recovery and positive momentum",
+    "play": "onboard_expand",
+    "goal": "Introduce advanced analytics capabilities to unlock membership and category insights that drive pricing and product-mix optimization as Costco scales internationally.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy or Chief Financial Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current platform scope: which business units and geographies are live, and what data is flowing today.",
+          "Review Costco's recent earnings and strategic announcements for context on international expansion and category focus (e.g., Kirkland Signature growth).",
+          "Check renewal timeline and budget cycle to ensure timing aligns with their planning window."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: analytics + integrations for new-market rollouts.",
+          "Align with Product on use-case fit: membership segmentation, category pricing elasticity, and private-label performance benchmarking.",
+          "Confirm CSM/Acct Mgr. leads outreach; identify champion or executive sponsor on our side if warm intro exists."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach out with a brief check-in anchored to their stock recovery and strategic growth phase—not a sales pitch.",
+          "Propose a 20-min conversation with [VP Strategy] to explore how peers use analytics to optimize pricing and mix during expansion."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If interest confirmed: scope a pilot or phased analytics rollout focused on membership trends and category performance in a priority market.",
+          "Prepare ROI narrative: member retention, margin lift, and time-to-insight on new-market launches.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, response, and next step in CRM with renewal and expansion flags.",
+          "Measure success: meeting confirmed, stakeholder aligned, analytics pilot scoped, or expansion deal kicked off within 90 days."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in: Analytics + growth strategy at Costco",
+      "body": "Hi [VP Strategy],\n\nSaw the recent momentum in Costco's stock and the strong guidance on membership and category growth. Impressive trajectory as you scale internationally and expand Kirkland Signature.\n\nWe've been working with retailers on using advanced analytics to optimize pricing and product mix during expansion—especially when entering new markets or scaling private label. Would be worth a brief 20-min check-in to explore what's working for peers and whether there are insights we can unlock from your data.\n\nHappy to work around your schedule.\n\nBest,\n[Your name]"
+    },
+    "slack": "Costco stock recovery + positive momentum signal. Opportunity to introduce Analytics Suite for membership segmentation and category pricing optimization during their international expansion phase. CSM/Acct Mgr. + AE to co-lead outreach to [VP Strategy]. Target: get meeting within 5 days, scope analytics pilot if interest confirmed. This is an expansion play—member and category analytics are clear whitespace.",
+    "crmTask": {
+      "title": "Costco expansion: Analytics for membership and category insights",
+      "due": "In 5 days",
+      "notes": "Signal: Costco stock recovery, positive earnings momentum, and strategic growth focus on international expansion and Kirkland Signature scale. Current state: core platform only. Whitespace: Analytics Suite (membership trends, category performance, pricing optimization) + Data Integrations (new-market rollouts). Recommended play: Outreach to strategy/finance leadership, anchor to their growth phase and pricing/mix optimization use case. Pilot scope: membership segmentation, category elasticity, private-label benchmarking."
+    },
+    "doneWhen": "Meeting confirmed with [VP Strategy] or Chief Financial Officer to discuss analytics pilot for membership and category insights within 90 days.",
+    "generatedAt": "2026-12-10T03:58:28.399Z"
+  },
+  "a_1co3w3e": {
+    "signalId": "a_1co3w3e",
+    "account": "PepsiCo",
+    "signalTitle": "Supply chain pilot failure and leadership restructure",
+    "play": "protect_renewal",
+    "goal": "Deepen Workflow Automation usage by positioning it as the missing coordination layer for cross-category logistics and prevent attrition risk from operational distress.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain and Logistics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review PepsiCo's platform usage and automation workflows; note gaps in cross-category demand/inventory orchestration.",
+          "Check renewal status and renewal date; flag any risk signals tied to the pilot failure or leadership changes.",
+          "Gather internal intel: what do Support and Sales know about the pilot cancellation and new leadership priorities?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales and Account Executive on the leadership restructure and pilot context; clarify expansion opportunity into analytics if demand sensing improves.",
+          "Align with CS team on renewal risk posture: is this a protect play or a growth moment after stabilization?",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Supply Chain and Logistics] with empathy on the pilot challenge and an offer to review how our automation can surface cross-category logistics issues earlier—no hard sell, focus on the operational problem."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Schedule a working session to map the failed pilot's coordination gaps and walk through how Workflow Automation can route alerts/approvals across beverage and snacks networks.",
+          "If receptive, propose a small automation expansion focused on demand sensing and inventory routing for the reorganized logistics structure.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all outreach, meeting notes, and any new automation feature requests in CRM under renewal risk watch.",
+          "Measure success: [VP Supply Chain and Logistics] attends the working session and agrees to a workflow expansion scope by end of Q1 2027.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Following up after the beverage + snacks logistics pilot — ways we can help next time",
+      "body": "Hi [VP Supply Chain and Logistics],\n\nWe heard about the pilot pause and the leadership changes in U.S. supply chain. Coordinating Frito-Lay and beverage distribution networks is genuinely complex, and we have a hunch some of the friction could be surfaced earlier with the right alerts and playbooks.\n\nWe'd love to learn what you discovered from the pilot—especially around demand sensing and inventory routing across categories—so we can show you how our automation can help orchestrate those decisions faster next time.\n\nWould you have 30 minutes in the next two weeks to walk through it?\n\nBest regards,\n[Your Name]"
+    },
+    "slack": "PepsiCo supply chain pilot failed and U.S. leadership is restructuring. This is renewal risk + expansion opportunity: their core problem is cross-category logistics coordination. We're positioning Workflow Automation as the missing orchestration layer for demand/inventory routing. CSM/Acct Mgr. leads. Set up a working session with [VP Supply Chain and Logistics] within two weeks to map the pilot gaps and propose automation expansion. Watch for renewal signals.",
+    "crmTask": {
+      "title": "PepsiCo: Protect renewal + expand Workflow Automation post-pilot failure",
+      "due": "In 14 days",
+      "notes": "Signal: Supply chain pilot failure (beverage + snacks consolidation) + U.S. leadership restructure (2026-12-09). Root cause: likely gaps in cross-category coordination and real-time visibility. Opportunity: expand Workflow Automation to route alerts/approvals across distribution networks. Renewal status flagged as at-risk; reengagement critical. Next: validate internal context, align with Sales and CS team, reach [VP Supply Chain and Logistics] with empathy, propose working session on logistics coordination."
+    },
+    "doneWhen": "[VP Supply Chain and Logistics] attends a working session and agrees to scope a Workflow Automation expansion focused on demand sensing and inventory routing by end of Q1 2027.",
+    "generatedAt": "2026-12-10T03:58:28.651Z"
+  },
+  "a_ptx1nc": {
+    "signalId": "a_ptx1nc",
+    "account": "PepsiCo",
+    "signalTitle": "New product innovation (Doritos protein line)",
+    "play": "onboard_expand",
+    "goal": "Ensure new Doritos protein line is tracked in demand forecasting and supply-chain workflows to prevent demand planning gaps as the product ramps.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Frito-Lay Demand Planning Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check Account Intelligence data model for new Doritos protein SKUs; confirm whether they've been added to existing Frito-Lay demand forecasting and supply workflows.",
+          "Review renewal status and current platform usage (team count, data volume, automation playbooks active) to map where new SKUs sit in the coverage picture.",
+          "Internal sync: confirm Frito-Lay's go-to-market timeline for protein Doritos and any known supply-chain concerns."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on expansion opportunity: new SKU volume + potential for analytics cross-sell (pricing analysis across snacks portfolio).",
+          "Align with Ops/Support on integration lift: data connectors, forecast model refresh, automation rule setup.",
+          "Confirm CSM/Acct Mgr. leads outreach; Sales shadowed for expansion context."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [Frito-Lay Demand Planning Lead] with quick win: highlight new protein line launch and offer a check-in to ensure the SKUs are live in demand forecasting and alerts.",
+          "Reference existing success: remind them how automation workflows caught supply risks in the core Doritos line.",
+          "Propose 15-min call to validate setup and walk through any integration needed."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–7",
+        "tasks": [
+          "If SKUs not yet in platform: execute quick integration plan (map SKU hierarchies, refresh demand models, activate supply-chain alerts).",
+          "If already live: validate accuracy of forecasts and automation rules; flag any tuning needed for new product velocity.",
+          "In call, surface analytics expansion: share how pricing and market-share analysis could inform the protein line's go-to-market strategy across snacks.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7+",
+        "tasks": [
+          "Log CRM: SKU integration status, any new automation rules activated, and expansion conversation outcome.",
+          "Confirm success metric: protein Doritos SKUs generating demand forecasts and supply alerts within 7 days.",
+          "Flag to Product: new SKU velocity patterns and automation rule requests for future snacks innovation cycles."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check: Doritos protein line in your demand plan?",
+      "body": "Hi [Frito-Lay Demand Planning Lead],\n\nSaw the exciting launch of the new Doritos protein line. We're thinking about your team's demand planning—is the new SKU live in our platform's forecasting and supply-chain alerts?\n\nWe want to make sure the protein line gets the same early-warning coverage your core Doritos have. If there's any setup work needed, we can run through it quickly. \n\nAlso thinking: once you're live, our analytics suite could give you pricing and market-share insight across your snacks portfolio to inform the launch strategy.\n\nWorth a brief call?\n\nBest,\n[Your name]"
+    },
+    "slack": "PepsiCo launching Doritos protein line—new SKU demand planning complexity. CSM to check if protein SKUs are live in platform forecasting and automation workflows; if not, quick integration play. Opportunity to flag analytics expansion for pricing/share analysis across snacks. Sales to shadow for bigger-picture coverage and revenue conversation. Win: SKUs generating demand forecasts and alerts within 7 days.",
+    "crmTask": {
+      "title": "PepsiCo Frito-Lay: Doritos protein line demand planning integration",
+      "due": "In 3 days",
+      "notes": "Signal: New Doritos protein SKU launch (12/2026). Validate whether new SKU is onboarded to Core Platform demand forecasting and Workflow Automation supply-chain alerts. Quick integration if needed. Expansion flag: analytics suite for pricing and market-share analysis across snacks portfolio. Align with Sales on broader coverage and revenue lift."
+    },
+    "doneWhen": "New Doritos protein line SKUs are generating demand forecasts and supply-chain alerts in the Account Intelligence platform within 7 days.",
+    "generatedAt": "2026-12-10T03:58:30.457Z"
+  },
+  "a_1cdy7ht": {
+    "signalId": "a_1cdy7ht",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI-driven layoffs and workforce restructuring",
+    "play": "protect_renewal",
+    "goal": "Confirm P&G's FY budget status and analytics team stability post-restructuring; position Account Intelligence as a cost-mitigation and productivity tool to protect renewal and near-term expansion.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Analytics or Chief Data Officer + Finance/Procurement lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check internal account health dashboard: renewal date, NRR, open support tickets, and any noted headcount changes in analytics or supply-chain teams.",
+          "Review LinkedIn and internal Slack: confirm whether key contacts (data sponsors, procurement) are still at P&G or affected by November layoffs.",
+          "Pull last QBR deck and budget-cycle notes to identify any prior concerns about discretionary spend or team constraints."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Finance Ops on budget-risk scenario; agree whether Account Executive leads expansion conversation or CSM leads protection-first outreach.",
+          "Align with Product on cost-of-ownership and ROI messaging: how does automation reduce headcount demand or accelerate insights per FTE?",
+          "Flag to CSM/Acct Mgr. if any contacts are confirmed laid off; consider secondary sponsor outreach.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Procter & Gamble right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Warm call or email from CSM to [VP Analytics] or [CDO]: lead with empathy on restructuring, not a pitch. Ask directly: team stability, budget freeze status, and how Account Intelligence is prioritized in the new operating model.",
+          "Offer a brief 'productivity audit': show how our platform and automation reduce manual work (e.g., alert triage, dashboard refresh cycles) for smaller teams doing more with less."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "If budget is intact and team is stable: confirm renewal terms and open lightweight expansion conversation (e.g., workflow automation pilot for top 1–2 retailer alerts).",
+          "If budget is frozen or team is depleted: document the constraint, secure a verbal renewal commitment ('we'll resume expansion in Q2'), and schedule a follow-up check-in for Feb 2027.",
+          "If contact was laid off: pivot to new sponsor; reintroduce Account Intelligence value and confirm sponsorship status with incoming leader."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10+",
+        "tasks": [
+          "Log renewal status and budget constraints in CRM; flag for executive business review if renewal is at risk.",
+          "Record team changes and new decision-maker contacts; update account plan with 'protect phase' end date (e.g., next budget cycle, Q2 2027).",
+          "Schedule 60-day check-in to monitor budget normalization and re-open expansion roadmap.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Navigating the transition—keeping your analytics momentum",
+      "body": "Hi [VP Analytics],\n\nWe're following the news on P&G's operational transformation and wanted to check in on you and the team. We know that change like this can shift priorities and stretch resources.\n\nI'd love a brief conversation to understand: (1) how your team is affected, (2) whether your FY budget and Account Intelligence plans are still on track, and (3) any ways we can support your team during the transition. Our platform and automation tools are built to do more with smaller teams—so we're here to be a productivity lever, not an add-on cost.\n\nAre you available for a 15-min call next week?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is in restructuring mode (Nov 2026 AI-driven layoffs)—budget and team stability unknown. CSM + AE to call [VP Analytics] this week: confirm renewal, assess team impact, and reposition automation as a cost-mitigation play. If team was cut or budget frozen, secure verbal renewal and defer expansion to Q2. DRI: CSM. Exec sponsor flag if renewal at risk.",
+    "crmTask": {
+      "title": "P&G Restructuring Check-in: Renewal & Team Impact",
+      "due": "In 3 days",
+      "notes": "Signal: AI-driven layoffs and workforce restructuring (Nov 2026). Action: Warm outreach to [VP Analytics] and [CFO/Procurement] to validate renewal budget, confirm analytics team stability, and assess appetite for cost-mitigation narratives. Whitespace: workflow automation for retailer alerts—defer if team/budget constrained. Next: schedule follow-up for Feb 2027 (post-restructuring stabilization) if budget is frozen in Dec/Jan."
+    },
+    "doneWhen": "Renewal budget status and analytics team impact confirmed; committed follow-up date (renewal signature or restart conversation) logged in CRM.",
+    "generatedAt": "2026-12-10T03:58:31.942Z"
+  },
+  "a_o89jkc": {
+    "signalId": "a_o89jkc",
+    "account": "Costco",
+    "signalTitle": "New store expansion",
+    "play": "onboard_expand",
+    "goal": "Secure platform coverage and data integrations for Lindenhurst warehouse and pipeline store rollouts to drive incremental revenue and strengthen member/inventory visibility across new locations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Merchandise Planning",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Lindenhurst warehouse onboarding timeline and scope (platform, POS, inventory, membership data coverage).",
+          "Map Costco's current platform footprint by location and identify other new stores in pipeline beyond Lindenhurst.",
+          "Check renewal date and open feature/integration requests that could be bundled with store expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Sales on expansion revenue opportunity (new locations = incremental platform seats and data volume).",
+          "Align with Integrations product team on POS, inventory, and membership system connectors needed for Lindenhurst launch.",
+          "Confirm CSM ownership and identify if Account Executive support is needed for data integration scoping."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [Director of Merchandise Planning] with congratulations on Lindenhurst expansion and offer to map platform setup for new location.",
+          "Request a brief call to understand store launch timeline, data requirements (POS go-live, member sync cadence), and any pilot or phased rollout plans."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Co-create a data model and integration roadmap for Lindenhurst and other pipeline locations.",
+          "Propose new platform license SKU and integration services scope; align on go-live date and success metrics (data freshness, inventory visibility, member segmentation).",
+          "Brief customer on Workflow Automation and Analytics opportunities for member insights and category planning across new locations (whitespace).",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion deal (platform seats + integrations), expected close date, and store launch date in CRM.",
+          "Schedule monthly check-ins through store go-live to monitor data flow and adoption; capture feedback for integrations and analytics roadmap.",
+          "Track upsell win: measure incremental MRR from new location coverage and integration volume."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Costco's Lindenhurst Expansion: Platform & Data Setup",
+      "body": "Hi [Director of Merchandise Planning],\n\nCongratulations on the Lindenhurst warehouse expansion—exciting news for the team. We'd love to help you get the new location up and running on the platform from day one.\n\nWe can map out the data model, POS integration, inventory feeds, and member data sync needed to give you full visibility across Lindenhurst right at launch. I'd also like to understand your timeline and whether there are other stores coming online this year.\n\nWould you have 30 minutes this week to walk through the technical and operational setup? Happy to work around your schedule.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Costco is launching Lindenhurst warehouse (Illinois) and likely has other new locations in the pipeline. This is a natural expansion play to cover new store with platform licenses and POS/inventory/membership integrations. CSM leads outreach to Merchandise Planning lead; Sales to scope contract. Confirm Q1 rollout feasibility and integration priorities this week.",
+    "crmTask": {
+      "title": "Costco Lindenhurst Warehouse Expansion: Platform & Integration Onboarding",
+      "due": "In 5 days",
+      "notes": "Signal: Costco securing Lindenhurst, IL warehouse; new store requires platform coverage for merchandise planning, inventory, member data. Whitespace: Analytics Suite (member/category insights) and Workflow Automation for supply chain/merchandising. Action: Confirm onboarding timeline, map data model and integration needs (POS, inventory, membership), scope platform expansion and integrations deal. Pipeline: Monitor for other store rollouts. Potential upsell: Analytics and Automation for category and fulfillment optimization across locations."
+    },
+    "doneWhen": "Platform expansion deal signed for Lindenhurst (and other confirmed new locations) with integration roadmap and go-live date locked in by end of Q4 2026.",
+    "generatedAt": "2026-12-10T03:58:42.362Z"
+  },
+  "a_pys0u3": {
+    "signalId": "a_pys0u3",
+    "account": "Kroger",
+    "signalTitle": "Operational efficiency & automation push",
+    "play": "onboard_expand",
+    "goal": "Deepen Workflow Automation footprint by positioning alerting and playbooks as operational nerve-center for Kroger's store-level automation and $4B savings initiative.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Operations or Automation Center of Excellence lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Kroger's current Workflow Automation use (scope: store alerts, supply-chain playbooks; gaps in store-ops and robotics orchestration).",
+          "Confirm CEO savings goal context, capital automation timeline, and which teams own store-robotics, digital-label tech, and supply disruption response.",
+          "Check renewal date, expansion budget, and any active capability or integration requests from operations or supply-chain teams."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive and Product on store-automation use cases (robot downtime alerting, digital-label sync failures, real-time escalation workflows).",
+          "Agree on positioning: Workflow Automation as force-multiplier for efficiency gains and RoI acceleration of store-robotics capex.",
+          "Assign CSM as lead; identify if Store Ops or Supply-Chain Automation owner should co-lead first engagement."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Operations or Automation Center of Excellence lead] with specific use case: how real-time alerting and smart playbooks turn store-automation events into orchestrated operational responses.",
+          "Propose a brief discovery call: map current store-ops pain points (downtime, manual escalations, label-sync delays) and explore how Workflow Automation can automate resolution paths."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct discovery: document top 3 store-automation/supply-disruption scenarios, response-time targets, and current manual-intervention costs.",
+          "Design and demo a quick playbook for one use case (e.g., robot downtime → alert supply-chain + store ops + regional manager → escalation rules).",
+          "Co-create a 90-day pilot scope and success metrics tied to efficiency gains (uptime, response time, labor cost savings)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21–60",
+        "tasks": [
+          "Log pilot project in CRM with owner, scope, and go-live date; align on sponsor and exec steering.",
+          "Weekly pulse on pilot: escalation velocity, automation adoption, and early impact metrics.",
+          "Measure: pilot playbooks live and responding to ≥80% of target events with <30% manual override within 60 days."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Turning Store Automation Into Operational Advantage: Workflow Automation for Kroger's Efficiency Goals",
+      "body": "Hi [VP Operations or Automation Center of Excellence lead],\n\nWe're following Kroger's $4B efficiency initiative and wanted to explore how Workflow Automation can amplify your store-robotics and digital-label investments. Right now, automating *detection* is only half the win—automating the *response* (alerts, escalations, playbooks) is where real uptime and cost savings compound.\n\nWould you have 20 minutes next week to map a few store-ops pain points (robot downtime, label-sync delays, supply disruptions) and see how our alerting and playbook tools can orchestrate faster resolution?\n\nLooking forward to connecting.\n\nBest,\n[CSM/Acct Mgr. name]"
+    },
+    "slack": "🚀 Kroger expansion signal: CEO efficiency drive ($4B) is fueling capex into store robotics and digital labels. We own Workflow Automation and can position alerting + playbooks as the operational nerve-center—automating responses to store-level automation events. CSM to lead; we'll need AE for scope convo and Product input on store-ops use cases. Goal: 90-day pilot on 1–2 playbooks, measure against uptime and response-time gains.",
+    "crmTask": {
+      "title": "Kroger: Workflow Automation Expansion – Store Robotics & Efficiency Automation",
+      "due": "In 5 days",
+      "notes": "Signal: CEO Greg Foran tied $4B annual savings goal to store robots and digital labels. Aligns with Kroger's existing Workflow Automation investment. Whitespace: position alerting and playbooks to orchestrate store-level automation events (robot downtime, digital-label sync, supply disruptions). Goal is to deepen automation footprint and pilot playbooks to accelerate efficiency gains. Next step: discovery call with [VP Operations or Automation CoE lead] to map pain points and pilot scope."
+    },
+    "doneWhen": "Workflow Automation pilot playbook(s) live and responding to ≥80% of target store-automation events with &lt;30% manual override within 60 days of go-live.",
+    "generatedAt": "2026-12-10T03:58:44.017Z"
+  },
+  "a_xuwjhe": {
+    "signalId": "a_xuwjhe",
+    "account": "Kroger",
+    "signalTitle": "Flat comps and cost-cutting pressure",
+    "play": "onboard_expand",
+    "goal": "Introduce Analytics Suite to Kroger's pricing and merchandising teams as a margin-recovery lever within their cost-containment strategy.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Merchandiser or VP Pricing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's last two earnings calls for commentary on margin pressure, promotional spend, and pricing strategy.",
+          "Confirm current platform and automation coverage (store alerts, supply chain workflows); identify which merchandising and pricing teams are upstream users.",
+          "Check renewal date and health score; flag any open support or optimization issues that could weaken trust before expansion conversation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on the expansion opportunity: Analytics Suite + potential integrations for acquired banners later.",
+          "Align with [CSM/Acct Mgr.] peer covering supply chain or finance on shared customer context and account priorities.",
+          "Confirm [CSM/Acct Mgr.] will lead the conversation; agree on positioning (margin protection, not cost-cutting) and success criteria."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send email to [Chief Merchandiser] introducing demand and pricing analytics as a way to protect margin amid flat comps—anchor to their public cost-containment narrative.",
+          "Propose a brief 30-min call to walk through one live use case: category-level margin recovery or competitive price positioning relevant to their banner.",
+          "Reference existing Workflow Automation success (e.g., alert routing, decision velocity) as proof of partnership value."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call with [Chief Merchandiser] and [VP Pricing]: map current pricing-analysis process, margin-protection priorities, and category P&L pain points.",
+          "Build a simple ROI sketch: show how Analytics Suite could isolate 20-50 bps of margin recovery through pricing and mix optimization—use Kroger's category data.",
+          "If fit is strong, schedule a proof-of-concept or demo-and-pilot proposal for next 2-3 weeks; include commercial terms and timeline."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the conversation in CRM: attendees, pricing/margin priorities heard, next steps, and Analytics Suite fit rating.",
+          "Set a follow-up task for 10 days post-call to check if [Chief Merchandiser] has shared feedback or pilot interest internally.",
+          "Close the loop: measure success by advancement of a pilot or proof-of-concept within 60 days, or a clear no-go decision."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Turning flat comps into margin wins: Category analytics for Kroger",
+      "body": "Hi [Chief Merchandiser],\n\nFlat comps and cost pressure are tough—but they also sharpen the case for precision. We've seen our retail peers use advanced category and demand analytics to isolate pricing power and margin recovery, even as volumes stay flat.\n\nGiven your automation workflows are already live for supply alerts, we thought you'd want to see how Analytics Suite works upstream: demand sensing, competitive price positioning, and category-level margin optimization—all in one view.\n\nWould you have 30 minutes next week to explore one use case with our team? Happy to start with the category or SKU set that matters most to your margin picture.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Kroger signal: flat comps + cost-cutting pressure = margin-recovery opportunity. Analytics Suite is a natural adjacent sell to their existing Platform + Automation footprint—pricing and merchandising teams are likely under pressure to find margin gains. CSM/Acct Mgr. to reach Chief Merchandiser with a category-level use case and pilot proposal. Sales: stand by for potential follow-on integrations play (acquired banners). Success: pilot or PoC agreement within 60 days.",
+    "crmTask": {
+      "title": "Analytics Suite Expansion: Kroger Pricing & Margin Recovery",
+      "due": "In 10 days",
+      "notes": "Market signal: flat YoY comps, margin pressure from cost-cutting. Play: position Analytics Suite as margin-recovery lever within cost-containment strategy. Outreach to Chief Merchandiser or VP Pricing with category-level use case (demand + pricing analysis). Existing Platform + Automation workflows provide credibility. Whitespace: Analytics Suite + integrations for acquired banners (follow-on). Expected outcome: discovery call + pilot proposal within 2-3 weeks if fit is strong."
+    },
+    "doneWhen": "Analytics Suite pilot or proof-of-concept agreement signed, or clear no-go decision recorded.",
+    "generatedAt": "2026-12-10T03:58:45.311Z"
   }
 }

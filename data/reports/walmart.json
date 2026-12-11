@@ -1392,5 +1392,35 @@
         "publishedAt": "2026-12-04T21:44:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-11T06:26:46.919Z",
+    "source": "daily",
+    "headline": "Product recall and marketplace expansion signal operational alerting opportunity; most news items non-material to vendor relationship",
+    "signals": [
+      {
+        "category": "Product recall",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Cereal product recall affecting multiple retailers including Walmart. Requires rapid communication to stores and customers about returns and inventory management.",
+        "suggestedAction": "Reach out to VP of Merchandise Operations or Supply Chain: Does the recall require cross-functional alerts to store managers or category teams? If so, offer a brief review of how Workflow Automation playbooks could have routed and tracked the recall response in real-time.",
+        "sourceName": "Cleveland.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFo0VTJUWHEtejVYeDNpSURGYzgtUV9nZVV3NGhQTDZxeHBoQWh1T0xDb2w4VTVCY3pqTWtWT1FESVdzeFpIOUtmT3RtSlg4QVdYcFdSNEtiY2FjZnlJcUNMeFVEMWloR2Z0NDY3SVVQeExkUzV0aUJkd0NtWGJ3OWZlRVExSy1XNDQ0TFVJSTd4VEVXS21CSzduS255bnFUVUhTV29BdzRmTEVtUkg40gHDAUFVX3lxTE5vX3UwZ0VrMG5jT09rZy0wMmNGdzBkdURPV3llUzRKaVFvVmxBdFI1b2N5ekpTRTJkSndvVERjZ1NWeXNUQ095R3lCckZXWk9FUlV4TVVlNkpZckZhZ1NzdEtpQW4ydGxnOUR1VElaZGg2WGd0bmU0TTVpekNURkx3TUl6eXE5SXd2WmliZzdCSDY2Q2ZYb2MtWnhhSjZIX0hBTW1kN0ZRWFRnYW9RbnR6TmhURUtQYU1NSW1ZWk5hWEVZVQ?oc=5",
+        "publishedAt": "2026-12-10T16:18:00.000Z"
+      },
+      {
+        "category": "Marketplace expansion (third-party sellers)",
+        "updateType": "expansion",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Lowe's now selling appliances on Walmart's marketplace, expanding Walmart's third-party seller network and product catalog.",
+        "suggestedAction": "Ask their VP of Marketplace Strategy: Are new third-party seller categories (appliances, tools, etc.) being tracked in the platform for pricing, inventory, and demand analytics? If not, this is a Data Integrations expansion opportunity to ingest Lowe's and other new seller feeds.",
+        "sourceName": "Retail Dive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXBjRVpKNTQzSDZxUGFLV1JwRDdQY21CZnBCamxWM1hHRHhZQlQ0YWV1Nks5S01QX3UyNExmSVF4OU8tbXdGWDZIZ3F3aUlmeTFFT0tXY29ldV91dG8xN0Y0WjZJbUJaNnc4ejhickU0U3ZyZm40WXNwT3lEQURqZHloUUdXdDl4dTdSaW1n?oc=5",
+        "publishedAt": "2026-12-10T17:45:39.000Z"
+      }
+    ]
   }
 ]

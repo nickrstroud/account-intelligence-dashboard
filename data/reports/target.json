@@ -1255,5 +1255,24 @@
         "publishedAt": "2026-12-08T15:11:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-11T06:26:49.085Z",
+    "source": "daily",
+    "headline": "Goldman Sachs downgrade signals margin pressure; near-term headwind for expansion budget",
+    "signals": [
+      {
+        "category": "Stock downgrade / Margin pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": -1,
+        "summary": "Goldman Sachs downgraded Target shares on 10 Dec 2026, triggering stock decline. Downgrade signals analyst concern about margins or operational efficiency—typical of retail stress in competitive/promotional environments.",
+        "suggestedAction": "Call the VP of Finance or Chief Strategy Officer to understand what drove the downgrade and whether it impacts their budget for analytics expansion (e.g., pricing and demand forecasting work they had discussed). Frame as: 'We saw the GS note—wanted to check in on priorities for Q1. If margin pressure is the issue, our pricing and promotional-mix analytics can help model recovery scenarios.'",
+        "sourceName": "Proactive financial news",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkdTLXVMNGFpVkZpS3dmZHlDVExmN3NaV0xFdjNsdENWMGtkY1NlWEIzRldMZnBzc1h1M2hPTUs0VEN5OVVvTDJMOGhoYkZLNjdMOWFEbUNNV2oxNzdiN0ZBYXNFUFNhX3BQUmxRYXdJYmJMS2FGLTJmM3pHNmFjNHVCNjhIMDJnLUVEMl90UHozWVJqd0JJSWlyUUFEdE9FdjJMNWZhS2IwZy1CbDluQWhib0FJWW5kWG9F?oc=5",
+        "publishedAt": "2026-12-10T16:53:00.000Z"
+      }
+    ]
   }
 ]

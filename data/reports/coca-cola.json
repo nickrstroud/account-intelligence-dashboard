@@ -1729,5 +1729,35 @@
         "publishedAt": "2026-12-05T06:33:20.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-11T06:26:45.559Z",
+    "source": "daily",
+    "headline": "Coca-Cola week: board appointment and sustainability expansion signal stability; geopolitical bottler risk noted but immaterial to core operations",
+    "signals": [
+      {
+        "category": "Berkshire Hathaway Chairman Board Appointment",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "Berkshire Hathaway Chairman rejoins Coca-Cola Board. Standard governance event with no direct impact on vendor relationships or business expansion.",
+        "suggestedAction": "Monitor for any strategic shifts under new board composition, but no immediate action required. Mark for quarterly business review discussion.",
+        "sourceName": "The Shelby Report",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVotVVpZeXJ0bnFGekpKTVBXbXg3SkdVZkRNNlowTDZ4R0ZTQWV6UUJlY2M3R3pxMUt6NjRSLU9BTVQ5VXNRYWhZRTFramwyeHhvVVlOQzRjcGdpNG5aT3VJOHc2cWc2OGx5ZnVsSTRMZmNyRE1rNUd4WDNsa09JbGFlbFhZbEx0NlB4a2VLOUhQMHgxZlE?oc=5",
+        "publishedAt": "2026-12-10T15:56:48.000Z"
+      },
+      {
+        "category": "Africa Plastics Sustainability Expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "$10M expansion of plastics sustainability initiatives in Africa represents geographic and operational expansion. New sustainability business unit/initiative will generate new data volumes and require reporting across bottler networks.",
+        "suggestedAction": "Ask sustainability/supply-chain leadership how the Africa plastics expansion will be tracked and reported. Discuss whether the Core Platform can be extended to cover this new initiative's bottler-partner network data and KPIs.",
+        "sourceName": "Plastics News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQjZHcXV6WFA3YTVYc2s3SlZoalpOaTExb2VUSmlLV1FZTTdaR0JXQy1uRlFSVURmS2ZaSWpHMWJjZ3VZbVpuanNIenBUMi1IS005S3cyLUp5YWt3WmhwYmtjYk0xemV4bkFFSXk1S2o0N1Z0am1UUG45OGtOMHplT0F5WWhLZmE1eG05VWNzNFRHNm5Fa19ZTDQtaw?oc=5",
+        "publishedAt": "2026-12-09T12:45:00.000Z"
+      }
+    ]
   }
 ]

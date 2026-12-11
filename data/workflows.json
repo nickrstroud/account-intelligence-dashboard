@@ -69270,5 +69270,570 @@
     },
     "doneWhen": "Analytics Suite pilot or proof-of-concept agreement signed, or clear no-go decision recorded.",
     "generatedAt": "2026-12-10T03:58:45.311Z"
+  },
+  "a_hkynlp": {
+    "signalId": "a_hkynlp",
+    "account": "Walmart",
+    "signalTitle": "Marketplace expansion (third-party sellers)",
+    "play": "onboard_expand",
+    "goal": "Expand Data Integrations coverage to ingest and track new third-party seller categories (appliances, tools) in platform analytics for pricing and demand visibility.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Marketplace Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check current platform coverage: confirm which third-party seller categories are live and which are planned (appliances, tools, etc.).",
+          "Review existing Data Integrations contract scope: validate whether Lowe's or new seller feeds are already in scope or require expansion.",
+          "Flag any renewal discussions or category expansion roadmaps in CRM for context."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive on whitespace: pricing and demand analytics for third-party seller categories.",
+          "Brief Product/Integrations team on new seller data requirements (Lowe's appliance feed, schema, volume).",
+          "Confirm CSM leads outreach; AE supports expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Email [VP Marketplace Strategy] with congrats on Lowe's appliance launch and a question: Are new seller categories being tracked in platform for pricing/demand analytics today?",
+          "Request 15-min call to explore how visibility into third-party seller data could inform merchant strategy and category expansion decisions."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "In call, uncover: which new seller categories matter most, current analytics gaps, and timeline for integration demand.",
+          "Scope Data Integrations expansion: seller feed ingestion, platform schema updates, and pricing/demand analytics enablement.",
+          "Co-create 30/60/90 integration plan with [VP Marketplace Strategy] and Account Executive."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion opportunity in CRM with estimated contract value and integration timeline.",
+          "Track seller category ingestion milestones and analytics adoption metrics.",
+          "Schedule 30-day check-in to validate pricing and demand visibility impact on merchant strategy."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Lowe's on Walmart Marketplace: tracking new seller categories in your platform",
+      "body": "Hi [VP Marketplace Strategy],\n\nCongrats on the Lowe's appliance launch on Walmart Marketplace—exciting expansion of your third-party seller network.\n\nQuick question: As you onboard new seller categories (appliances, tools, etc.), are you tracking them in your platform today for pricing, inventory, and demand analytics? If that visibility is a gap, we'd love to explore how our Data Integrations can ingest new seller feeds and surface those insights to your merchants and category teams.\n\nHappy to hop on a brief call this week to understand your roadmap. Let me know what works.\n\nBest,\n[Your name]"
+    },
+    "slack": "🎯 Walmart signal: Lowe's appliance launch on marketplace = third-party seller expansion. Current platform coverage likely doesn't include new sellers for pricing/demand analytics. CSM to outreach VP Marketplace Strategy on data integration whitespace and scoping potential expansion. If positive, AE owns growth conversation. Goal: ingest new seller feeds + enable category-level pricing/demand visibility.",
+    "crmTask": {
+      "title": "Expansion: Data Integrations for third-party seller analytics (appliances, tools)",
+      "due": "In 3 days",
+      "notes": "Signal: Lowe's appliance launch on Walmart Marketplace. Whitespace: Data Integrations to ingest new third-party seller categories and enable pricing/demand analytics. Contact: VP Marketplace Strategy. Next step: validate current platform coverage and ingest scope; outreach to explore analytics gap and integration opportunity."
+    },
+    "doneWhen": "Call scheduled with [VP Marketplace Strategy] to scope Data Integrations expansion for third-party seller feeds and pricing/demand analytics.",
+    "generatedAt": "2026-12-11T06:27:02.497Z"
+  },
+  "a_1gex7qb": {
+    "signalId": "a_1gex7qb",
+    "account": "Coca-Cola",
+    "signalTitle": "Africa Plastics Sustainability Expansion",
+    "play": "onboard_expand",
+    "goal": "Extend Core Platform coverage to Africa plastics sustainability initiative and position workflow automation for supply-chain bottler-network alerting.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain / Sustainability Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm scope: Africa plastics initiative coverage areas, bottler partners involved, and reporting cadence.",
+          "Check current Platform architecture: which markets/business units are live, data model fit for sustainability KPIs.",
+          "Identify if Workflow Automation is already in scope; assess supply-chain alerting use cases across bottler network."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Align with Account Executive and Sales on expansion revenue opportunity (new data volumes, possible automation upsell).",
+          "Brief Product team on sustainability reporting requirements and bottler-network data integration needs for feedback.",
+          "Agree: CSM leads scope discovery; AE supports expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Schedule call with [VP Supply Chain] and [Sustainability Officer]: lead with the expansion news, ask how reporting is planned.",
+          "Share how Core Platform extensions have worked for other geographic/business-unit expansions at large beverage accounts."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-build data model and bottler-network KPI dashboard for Africa sustainability tracking.",
+          "Develop Workflow Automation proposal: alerting playbook for supply-chain KPI breaches across bottler partners.",
+          "Scope implementation timeline, training, and partner integration with [Operations Lead]."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion scope (new business unit, data volumes, automation SKU potential) in CRM.",
+          "Monthly check-in on Africa initiative progress; track Platform adoption and automation readiness.",
+          "Close loop with Product on bottler-network integration requirements."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Africa Plastics Expansion: Extending Our Reporting to Bottler-Network Data",
+      "body": "Hi [VP Supply Chain],\n\nCongratulations on the $10M Africa plastics sustainability expansion—a significant move for the company.\n\nAs you scale tracking and reporting across bottler partners, we'd like to explore how to extend our Core Platform to cover this new initiative's KPIs and partner data. We've supported similar geographic expansions for other large beverage accounts and can build a bottler-network dashboard quickly.\n\nWould you have 30 minutes next week to walk through your reporting roadmap? We can also discuss how workflow automation could keep supply-chain teams alerted on key metrics in real time.\n\nLooking forward to supporting this growth.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 **Signal: Africa Plastics Expansion** | Coca-Cola is investing $10M in Africa sustainability initiatives with new bottler-partner network data needs. **Play: onboard_expand** – extend Core Platform to new initiative + pitch Workflow Automation for supply-chain alerting. CSM leads discovery; AE supports expansion revenue conversation. **Ask: Schedule call with Supply Chain/Sustainability leadership this week to validate reporting scope and architecture fit.**",
+    "crmTask": {
+      "title": "Coca-Cola Africa Plastics Sustainability Expansion - Platform Extension + Workflow Automation",
+      "due": "In 7 days",
+      "notes": "$10M Africa sustainability initiative with new bottler-partner network. Opportunity: extend Core Platform for geographic/initiative coverage + Workflow Automation for supply-chain KPI alerting across bottler network. Currently on Platform + Analytics. Key contacts: VP Supply Chain, Sustainability Officer. Next step: discovery call on reporting roadmap and data model fit. Whitespace: automation for bottler-network alerting."
+    },
+    "doneWhen": "Call completed with [VP Supply Chain] and reporting scope validated; Platform extension scope and Workflow Automation use case documented and socialized with internal team.",
+    "generatedAt": "2026-12-11T06:27:03.451Z"
+  },
+  "a_1sulzz": {
+    "signalId": "a_1sulzz",
+    "account": "PepsiCo",
+    "signalTitle": "Supply chain transformation pause",
+    "play": "protect_renewal",
+    "goal": "Understand the supply chain pause, clarify automation impact, and position PepsiCo to accelerate cross-unit workflows when strategy realigns.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain (Frito-Lay) + VP Supply Chain (Pepsi Beverages)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review PepsiCo's current automation footprint: which demand, inventory, and fulfillment workflows are active in Frito-Lay vs. Pepsi Beverages, and which depend on cross-unit integrations.",
+          "Check renewal date and expansion budget health; flag any risk signals tied to the supply chain pause.",
+          "Confirm new leader names and org structure for both divisions from recent press or LinkedIn."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive on strategic intent: is this a cost pause, capability reorg, or strategy pivot? Assess renewal risk.",
+          "Brief Ops/Support on current automation SLA and usage trends to assess potential impact of paused integration.",
+          "Agree: CSM owns relationship continuity and technical roadmap; AE owns renewal and expansion conversation.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email the new [VP Supply Chain, Frito-Lay] and [VP Supply Chain, Pepsi Beverages] with specific, non-urgent questions about how the pause affects shared demand and inventory workflows.",
+          "Request a brief call (30 min) to map the new org structure, clarify automation dependencies, and explore whether a phased roadmap fits future plans."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Conduct joint call with both supply chain leads to document workflow dependencies, pause scope, and timeline for strategy re-evaluation.",
+          "Propose a 'phased automation roadmap' that supports independent workflows now and cross-unit consolidation when supply chain integration resumes.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call outcomes and automation roadmap in CRM; set quarterly check-ins to monitor supply chain strategy shifts.",
+          "Measure success: clarity on automation impact, confirmed roadmap alignment, and zero reduction in platform/automation seat count or renewal confidence.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check: how the new supply chain structure affects your demand and inventory workflows",
+      "body": "Hi [VP Supply Chain, Frito-Lay] and [VP Supply Chain, Pepsi Beverages],\n\nWe've seen the news on the new leadership structure and supply chain pause. Great to have fresh focus on each division's operational health.\n\nWe want to make sure our automation workflows—demand alerts, inventory playbooks, and fulfillment signals—continue to serve both units well through this transition. Quick question: does the pause affect any shared workflows between Frito-Lay and Pepsi Beverages today, or is each division running independently for now?\n\nWe'd love to understand your priorities over the next 6-12 months and can sketch a phased automation roadmap that supports both your near-term needs and future integration plans, whenever those align.\n\nCan we find 30 minutes in the next week?\n\nThanks,\n[CSM name]"
+    },
+    "slack": "PepsiCo supply chain pause signals potential risk to Workflow Automation expansion and cross-unit integration roadmap. New division leaders may deprioritize shared workflows. Play: protect renewal and understand scope of pause. CSM owns roadmap design and continuity; AE owns renewal conversation. Ask for a joint call to map dependencies, confirm zero impact on current automation, and propose phased roadmap for future consolidation.",
+    "crmTask": {
+      "title": "Supply Chain Pause—Automation Roadmap & Renewal Health Check",
+      "due": "In 7 days",
+      "notes": "PepsiCo paused US food and beverage supply chain integration; new leadership appointed to both divisions. Risk: Workflow Automation expansion depends on cross-unit alerting and playbooks. Action: Confirm current workflow dependencies, assess pause scope and timeline, propose phased automation roadmap that supports independent operations now and consolidation later. Renewal and analytics expansion opportunity still open if we clarify strategy fit."
+    },
+    "doneWhen": "Joint call completed, automation workflow dependencies mapped, and phased roadmap agreed by both supply chain leaders.",
+    "generatedAt": "2026-12-11T06:27:03.957Z"
+  },
+  "a_tj6iv4": {
+    "signalId": "a_tj6iv4",
+    "account": "Kroger",
+    "signalTitle": "Product recall",
+    "play": "help_first",
+    "goal": "Help Kroger coordinate a rapid, documented recall response across store and supply chain teams using existing Workflow Automation—demonstrating value of real-time alerting and audit trails for regulatory compliance.",
+    "owner": "CSM/Acct Mgr. + Supply Chain Operations",
+    "contactRole": "Director of Quality Assurance or Director of Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm scope: which Kroger banners and SKUs are affected by the cereal recall.",
+          "Review current Workflow Automation setup: are alerting and approval workflows already running for recall scenarios?",
+          "Check renewal timeline and any open support issues that may compound urgency."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Sync with Supply Chain Ops to understand recall coordination challenges (inventory pulls, store comms, timeline).",
+          "Brief Product team: gather best-practice alert and approval workflow templates from other large retailers for rapid deployment."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Call [Director of Quality Assurance or Supply Chain]: position as immediate support, not a sale—offer to help configure real-time recall alerts and approval routing to merchandising and store teams."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Co-design a recall alert workflow: triggering condition → escalation path → approval & documentation.",
+          "Deploy workflow template to Workflow Automation for this recall and future incidents; ensure audit trail captures all approvals and actions."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log workflow execution: number of stores alerted, time-to-action, audit trail completeness.",
+          "Post-recall debrief: document gaps and successes; use as case study for Analytics and Integrations expansion to other banners."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Help with Recall Coordination—Workflow Automation for Real-Time Store & Supply Alerts",
+      "body": "Hi [Director of Quality Assurance or Supply Chain],\n\nWe heard about the cereal recall and wanted to reach out. We know you're coordinating fast across your stores and supply chain right now.\n\nWe already run Workflow Automation in your environment—and we think this is exactly the moment to put it to work. Real-time alerts to merchandising and store teams, plus documented approvals and audit trails, can help you move faster and have full proof for regulators.\n\nIf it would help, we'd like to jump on a quick call today or tomorrow to talk through your recall workflow and see how we can support the rollout. No pitch—just helping you get this done.\n\nBest,\n[Your name]"
+    },
+    "slack": "Kroger: Product recall requiring rapid inventory and comms coordination across banners. CSM to offer real-time alert and approval workflow setup using existing Workflow Automation—lead with regulatory audit trail value. Supply Chain Ops to co-design recall playbook. Push for a call within 24h and document as future blueprint for other retailers.",
+    "crmTask": {
+      "title": "Kroger: Product Recall Response – Workflow Automation Deployment",
+      "due": "In 2 days",
+      "notes": "Signal: Cereal product recall affecting Kroger and other retailers (2026-12-10). Reached out to [Director of Quality Assurance or Supply Chain] to position Workflow Automation as rapid-deployment tool for alert routing and regulatory documentation. Opportunity to demonstrate value and lock in adoption before Analytics and Integrations expansion conversations. Post-recall, capture workflow metrics and customer feedback for playbook reuse."
+    },
+    "doneWhen": "Workflow Automation recall alert and approval workflow deployed and live; at least one cycle of alerts successfully routed and audit-trailed.",
+    "generatedAt": "2026-12-11T06:27:17.396Z"
+  },
+  "a_43ri7y": {
+    "signalId": "a_43ri7y",
+    "account": "Costco",
+    "signalTitle": "Strong earnings & guidance",
+    "play": "onboard_expand",
+    "goal": "Expand from core platform to analytics suite to unlock membership and category insights that support Costco's next-phase growth strategy.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance + VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Costco's earnings release and analyst notes for growth priorities (international expansion, Kirkland Signature strategy, member engagement)",
+          "Check coverage map: confirm core platform adoption across merchandising and supply chain; identify analytics gaps in member lifetime value and category margin tracking",
+          "Scan renewal timeline and open issues to ensure no competing risks"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on earnings beat and budget timing; agree on expansion play for analytics and future integrations roadmap",
+          "Align with Product on member LTV and category margin analytics capabilities; confirm demo flow and competitive positioning"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance] and [VP Strategy] with warmth on earnings beat; invite 20-min call to explore how analytics on membership trends and category performance can support next-phase growth (private label, international)",
+          "Offer a focused demo on member lifetime value and category margin analysis tailored to their financial planning cycle"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Conduct demo call with Finance & Strategy; map current analytics gaps to their FY27 planning priorities",
+          "Develop scoped proposal for analytics suite onboarding focused on membership and category use cases; include timeline and training plan",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call notes and proposal in CRM; flag analytics expansion for executive review",
+          "Schedule 30-day check-in post-demo to validate use-case fit and move toward signed SOW"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Congrats on the earnings beat—let's talk membership and category insights",
+      "body": "Hi [VP Finance] and [VP Strategy],\n\nCongrats on Costco's strong quarter and the analyst raise. Your solid performance and financial position caught our attention—and we thought it was a good moment to chat.\n\nWe've been thinking about how the analytics we can unlock on membership trends and category performance could complement your platform work and support your next-phase growth (Kirkland Signature expansion, international rollout, member engagement).\n\nWould you have 20 minutes in the next week for a quick call? We'll walk through member lifetime value and category margin analytics tailored to your business.\n\nBest,\n[Account Team]"
+    },
+    "slack": "Costco beat earnings and raised guidance—strong signal for budget availability. We're proposing an expansion play to analytics suite (membership LTV and category margin insights) to support their FY27 growth priorities. CSM/AE to lead; will demo focused analytics capabilities and develop scoped proposal. Goal: signed SOW for analytics onboarding by end of Q1.",
+    "crmTask": {
+      "title": "Costco Expansion: Analytics Suite—Membership & Category Insights",
+      "due": "In 7 days",
+      "notes": "Earnings beat and analyst raise create budget and strategic tailwind for analytics expansion. Contact VP Finance and VP Strategy with focused demo on member LTV and category margin analysis. Map to FY27 planning cycle and international/Kirkland growth priorities. Next step: proposal scoping after demo call."
+    },
+    "doneWhen": "Analytics suite demo completed with Finance & Strategy and scoped expansion proposal delivered.",
+    "generatedAt": "2026-12-11T06:27:12.947Z"
+  },
+  "a_forsh2": {
+    "signalId": "a_forsh2",
+    "account": "Target",
+    "signalTitle": "Stock downgrade / Margin pressure",
+    "play": "protect_renewal",
+    "goal": "Understand margin pressure drivers and position analytics suite expansion (pricing/promotional-mix forecasting) as a lever for recovery, protecting Q1 budget and renewal confidence.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Target's 10-K and recent earnings calls to identify margin pressure areas (promotional intensity, inventory, shrink, labor).",
+          "Check CRM: current analytics suite usage (pricing/demand forecasting adoption), renewal timeline, and any Q1 budget discussions with merchandising or category teams.",
+          "Confirm key stakeholders: [VP Finance], [Chief Strategy Officer], and merchandising/pricing leads."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive: GS downgrade signals analyst concern; confirm renewal timing and any early budget cuts flagged by customer.",
+          "Brief Product: margin pressure + competitive promo environment = opportunity to showcase pricing/promotional-mix analytics ROI; flag for case study/reference.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Target right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Finance] or [Chief Strategy Officer]: Lead with GS note, acknowledge margin headwinds, offer a conversation on how pricing and promotional-mix analytics can model recovery scenarios."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Call/meeting with [VP Finance] and merchandising stakeholder: Present 2–3 use cases (pricing elasticity, promotional ROI, demand sensing) and map to Target's margin recovery priorities.",
+          "If receptive: Co-plan a quick analytics pilot or expanded rollout for Q1 (e.g., new category, new team).",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log meeting notes, margin recovery priorities, and Q1 budget status in CRM.",
+          "Schedule follow-up at Day 14 to confirm renewal and expansion next steps.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Margin recovery: pricing & promo analytics for Q1 planning",
+      "body": "Hi [VP Finance or Chief Strategy Officer],\n\nWe saw the GS note on margin pressure and wanted to check in. If competitive/promotional intensity is a factor, our pricing and promotional-mix analytics can help you model recovery scenarios—demand sensing, elasticity analysis, and promo ROI are all levers your merchandising and pricing teams can run now.\n\nNo hard sell, just wanted to see if Q1 planning includes analytics expansion and if we can help. Free to chat this week if useful.\n\nBest,\n[Your name]"
+    },
+    "slack": "Target flagged by GS downgrade (margin concern). Play: protect renewal + position analytics suite expansion (pricing/promo/demand forecasting) as margin-recovery lever. CSM to call [VP Finance]/[Chief Strategy Officer] with pricing-mix use cases. If receptive, quick pilot for Q1. Confirm renewal timing and budget status—critical account.",
+    "crmTask": {
+      "title": "Target: GS downgrade—margin pressure. Protect renewal + pitch analytics expansion (pricing/promo) as recovery lever.",
+      "due": "In 3 days",
+      "notes": "Goldman Sachs downgraded TGT (10 Dec 2026) on margin/operational-efficiency concerns. Customer owns Core Platform + Analytics Suite (merchandising). Whitespace: workflow automation + integrations (supply chain). Signal: analyst margin pressure may trigger budget scrutiny in Q1. Play: Proactive outreach to [VP Finance]/[Chief Strategy Officer] with pricing/promotional-mix analytics as margin-recovery tool. Tie to renewal confidence and expansion opportunity. Update: earnings call date, renewal timeline, and merchandising team adoption metrics once validated."
+    },
+    "doneWhen": "Call/meeting held with [VP Finance] or [Chief Strategy Officer]; margin priorities documented; Q1 analytics expansion or renewal next steps confirmed in CRM.",
+    "generatedAt": "2026-12-11T06:27:15.238Z"
+  },
+  "a_sf1l0j": {
+    "signalId": "a_sf1l0j",
+    "account": "Kroger",
+    "signalTitle": "Labor Department penalty",
+    "play": "protect_renewal",
+    "goal": "Help Kroger manage operational continuity and audit transparency during regulatory remediation, strengthening our role in their compliance and supply-chain workflows.",
+    "owner": "CSM/Acct Mgr. + VP Operations or General Counsel support",
+    "contactRole": "VP Operations or General Counsel",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm scope of Labor Dept. penalty and any supply-chain or HR workflow impact via our existing ops contacts.",
+          "Review current Workflow Automation footprint at Kroger (which processes/teams are covered).",
+          "Check renewal date and any open support or escalation tickets tied to compliance or operational resilience."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief Account Executive and CSM leadership on regulatory context and renewal risk; confirm lead and escalation path if Kroger brings compliance concerns to us.",
+          "Ensure Product team is looped in on how Workflow Automation's audit trail and alerting capabilities could map to remediation workflows.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Reach out to [VP Operations] with a focus on support: acknowledge the complexity of regulatory remediation and offer a brief conversation about how our automation platform can reduce manual audit burden and strengthen control visibility during compliance review."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "If [VP Operations] agrees to conversation, propose a focused workshop with their ops and compliance leads to map current alerting and approval workflows to Labor Dept. remediation requirements.",
+          "Develop a simple one-pager on audit-trail and alerting best practices for regulatory environments to position Account Intelligence as a compliance enabler."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, conversation outcomes, and any workflow adjustments in CRM; track as a retention touch tied to regulatory risk mitigation.",
+          "Monitor for any expansion opportunities in HR or compliance workflow automation post-remediation.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Kroger operations support during regulatory review",
+      "body": "Hi [VP Operations],\n\nWe follow your business news closely and are aware of the recent Labor Dept. review. Operational remediation can be complex—especially when it involves audit trails and cross-functional alignment.\n\nOur Workflow Automation platform is built to reduce manual audit burden and enforce control visibility across alerts and approvals. We'd like to offer a brief conversation about whether our alerting and audit capabilities could help simplify compliance review and strengthen your operational continuity during remediation.\n\nHappy to listen first—no pressure. Let me know if a short call makes sense.\n\nBest,\n[Your name]"
+    },
+    "slack": "Kroger hit with Labor Dept. penalty for alleged layoff/job relocation violations—potential ops and compliance impact. We own their platform + automation footprint. Play: protect renewal and position audit/alerting capabilities as a compliance enabler during remediation. CSM leads outreach to VP Operations; loop Account Executive and Product on compliance angle. Win condition: conversation scheduled with ops/compliance leads within 5 days.",
+    "crmTask": {
+      "title": "Regulatory risk: Labor Dept. penalty—engagement and retention play",
+      "due": "In 3 days",
+      "notes": "Labor Department penalty issued 2026-12-11 for layoffs and alleged overseas job relocations. Potential operational disruption and compliance review scope unknown. Outreach focus: VP Operations or General Counsel. Position Workflow Automation audit trail and alerting as risk mitigation. Renewal date and account health to be validated in day-0 research. Escalate to Account Executive if remediation requirements are broader than operations."
+    },
+    "doneWhen": "Conversation scheduled with [VP Operations] or General Counsel to assess remediation workflow needs and audit-transparency requirements.",
+    "generatedAt": "2026-12-11T06:27:15.620Z"
+  },
+  "a_b4yskt": {
+    "signalId": "a_b4yskt",
+    "account": "Kroger",
+    "signalTitle": "New store format launch",
+    "play": "onboard_expand",
+    "goal": "Confirm data onboarding plan for Marketplace format and position Data Integrations to close coverage gap across new store types.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Real Estate or Regional Store Operations Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's Marketplace format announcement and store rollout timeline; confirm current platform data model covers only traditional store format.",
+          "Check account coverage: which Kroger banners and regions are live on platform today; identify any recent merger-related data integration work.",
+          "Confirm renewal status and expansion headroom with current AE."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product on the Marketplace data gap; confirm whether integrations resource is available for new POS/ops connectors.",
+          "Agree: CSM leads initial customer discovery; AE joins conversation if expansion conversation emerges."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Call [VP Real Estate or Regional Store Operations Lead] with specific question: how is Marketplace format data flowing to current platform and operations teams? Flag any manual workarounds or separate systems.",
+          "Listen for data silos or integration friction; offer a brief 15-min follow-up with our ops/integrations team to map the best path."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If new POS or ops systems are in Marketplace format, propose Data Integrations assessment to unify data model across store types and eliminate manual updates.",
+          "Develop simple business case: data consistency + faster alerts across Marketplace + traditional stores."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and customer feedback in CRM; share learning with Product on Marketplace data model and expansion opportunity.",
+          "Confirm in 30 days whether Marketplace rollout is live and whether integrations conversation has advanced."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Question on Marketplace data flow—and how we can help",
+      "body": "Hi [VP Real Estate or Regional Store Operations Lead],\n\nCongrats on the Marketplace launch in Fort Worth. We're following your format expansion and want to make sure the new stores have seamless data flow into your existing platform and alerting setup.\n\nQuick question: are Marketplace stores being onboarded with the same data model as traditional locations, or do they run separate POS/ops systems? If there's any manual bridge or separate integration needed, we'd love to explore a cleaner path—especially as you scale to more locations.\n\nHappy to set up a brief call with our ops team to review options.\n\nBest,\n[Your name]"
+    },
+    "slack": "Kroger is launching a new Marketplace store format in Fort Worth, potentially outside current platform data coverage. This is a signal to validate data onboarding plan and pitch Data Integrations for new POS/ops connectivity. CSM to lead discovery call with Regional VP/Real Estate; AE to join if expansion conversation emerges. Ask: does Marketplace use same data model as traditional stores, or is separate integration needed?",
+    "crmTask": {
+      "title": "Marketplace Format Launch—Validate Data Coverage & Integrations Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal: Kroger debuts Marketplace store format (Fort Worth, Dec 2026). Whitespace: Data Integrations for new store-type POS/ops connectivity. Action: Confirm whether Marketplace format uses same platform data model or requires separate integration; position integrations expansion if gap exists. Account context: Platform + Automation live; Analytics and Integrations are expansion targets."
+    },
+    "doneWhen": "Call completed with [VP Real Estate or Regional Store Operations Lead]; data onboarding plan clarified and integrations assessment proposed (if needed) or confirmed as already in place.",
+    "generatedAt": "2026-12-11T06:27:24.872Z"
   }
 }

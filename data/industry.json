@@ -1,5 +1,237 @@
 [
   {
+    "id": "lvbi1vbi1pY2UvODc2OTc1Lw",
+    "title": "PepsiCo puts food, beverage supply chain combination on ice",
+    "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-10T21:30:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:35.176Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "PepsiCo halted a pilot program in Texas to unify food and beverage supply chains, citing complexity and resource strain that outweighed operational benefits.",
+    "angle": "PepsiCo's decision to keep food and beverage supply chains separate signals ongoing complexity in managing distributed operations—a window to discuss how workflow automation and integrations can simplify multi-unit orchestration without full consolidation.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
+    "id": "NWNYWTBkSFp6Wm1aRj9vYz01",
+    "title": "Cold Chain Risks Grow as Weather, Fuel Costs, Cyber Threats Hit Fresh Produce",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzhlWV9tRkxZVDB1R1B2YV9wd2hpYmFDeEZMNXNRb1lKdEtWR0JNZWRFckhoem1EbGRObmVGb213RDI3NmxIbHJDbjRXRzdReXlVaW42dVkwS09QV0xrdWxXOVc4OFVtMkJIT0N0M3k5RUtBR2w5SFZZcHRoVkdzN3RVOXpuTFhzYk13bDU5V0x5MzcteGZTNzFER1RmaXlub3Bxamc5cXY0dHZzZmZF?oc=5",
+    "sourceName": "The Packer",
+    "publishedAt": "2026-12-10T19:45:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Cold chain risks are rising due to weather disruption, fuel costs, and cyber threats impacting fresh produce supply.",
+    "angle": "Fresh-produce disruptions create urgency around supply-chain monitoring and automation. Customers need real-time alerts and playbooks to respond to cold-chain failures.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "zaW5nLWNvc3RzLzg3NjA0MC8",
+    "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+    "link": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-10T18:58:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:35.176Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "CPG companies including Procter & Gamble are reworking supply chains to absorb rising costs through tighter supplier relationships, simplified packaging, and fixed-price freight agreements.",
+    "angle": "P&G and peers are optimizing procurement and supplier data to protect margins in an inflationary environment—an opportunity to discuss advanced analytics for cost modeling, supplier performance tracking, and scenario planning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Procter & Gamble"
+    ]
+  },
+  {
+    "id": "wcm9iaW90aWNzLzg3Njk4OC8",
+    "title": "Protein-maxxing for kids? How functional ingredients are changing children’s food",
+    "link": "https://www.fooddive.com/news/functional-ingredients-kids-food-protein-probiotics/876988/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-10T18:11:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:35.176Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "CPG brands are reformulating children's products with functional ingredients to match parent purchasing behavior, creating formulation and marketing complexity.",
+    "angle": "Functional ingredient adoption in children's foods requires cross-functional coordination on product strategy, pricing, and category positioning—background context on shifting consumer demand that affects category and marketing strategy teams using the platform.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aFpRWFF0T0hWeVNIYz9vYz01",
+    "title": "FDA gives toddler snack most serious recall rating due to possible deadly choking hazard",
+    "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQcHpaLVBEcDF6Ty1yQUZTeDZhY2huQjlXV0ZfNklRV0tMU3FUeENsbXFZV3F0azUza1NZblZJV19YQnZScHA4LUpoWXhCdzE2U2dsdUhNbUJjdk9KTjJKX0ZrM29aak1vNVVPbTQtV3pZTEEzTU9ieEczREtFVGQ2Q1Jxa3NnS1VPZHlUbmVadFNIcmZ3eVYzZ2dUYTNscGhBTXMtTkNDZllSNk8wUVhXWTJyN2kwdUxHaml4YWZKclBJUWltRzNJSlJ0RUNCN0x6TGNLa0RubF8wQTFjZkt2QWZWZzlFb0xDVEEtRzdDLU5INWdoa1AzbVlDLWludk5qMGVYN1Q3NWNYeWxVNE5FdlFhZFlDVml1MG5raUlKVFVyT3RueWd4Z0dJQzdMRFJuNnByajhyVV9EN0dtUFBwQXo0NVVlaXFuZFhHVllscnNhd3QxV3BTVmFEaGxUQ0p5RVl1eGN5eDdscmpqNWFwYW1LYUF0bXVSbTZmUjlPdnhaZU41VnQ4RmFIWkNHNGRSTGh1NzhXUmRTSWt1SGtyblhDYm9JQXJrNjdyU1hZQXQtOHVySHc?oc=5",
+    "sourceName": "WPEC",
+    "publishedAt": "2026-12-10T17:43:52.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FDA issues highest-severity recall rating for toddler snack due to choking hazard, signaling urgent food-safety enforcement.",
+    "angle": "High-severity recall underscores need for real-time safety monitoring and cross-functional alert workflows. Platform and automation help customers respond faster and reduce liability.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WnVXbEl6V2xKbVEyYz9vYz01",
+    "title": "Cereal Recall 2026: Choking hazard leads to major recall of cereal brands",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOElEeF9RUnNwUkgybTBlVHpHcjU2TmpycWhDaEVXd2FHZlY1VjlRSFJYNnFZaU5XM0p1RUViUUs4UUhJRmNWcVlYalZiV0tIUFEtbS1USFpzSGw3QV9RdEZyR2d5UGJsZThPR2xFM1ludmVpQzlueGt1M2R5TWhlWDROVnFxVTNaT056cTg5SWo1VHNUeV9Wby12dy1MWEg10gGmAUFVX3lxTE9Bc2hUSmRoMkxaUml4eFNjcUdjRWlMZ2dUeTVSd2U1SkpJQnFjOWdhSjVJZ3M5V3ZKY3FjZ0dRV0NCN0JIY1NDVTMyUHBjeG9xNk04SlNPQWREM0ZXOTJpWTNsN0gxUFowaFU2OEdNaWFKTjFqS3BHZXVBRXBERUVzbVV1YkJJQ3pOaDZQWUd4Y21XeDVKMW1ERVNVeFZuWlIzWlJmQ2c?oc=5",
+    "sourceName": "FOX 2 Detroit",
+    "publishedAt": "2026-12-10T17:41:37.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Major cereal brand recall due to choking hazard raises food-safety compliance and product-safety tracking needs.",
+    "angle": "Recalls demand rapid cross-functional coordination and audit trails. Customers need platform-based workflows to manage safety alerts, recalls, and compliance.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "R1ZuVTRiR2d6Y1ZSbj9vYz01",
+    "title": "PepsiCo reportedly shakes up U.S. leadership",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2pUQWIxbmlnNG9fcXZydkhiakVpZklObVpJSTRSeTB0a3Fsc1dDamU3WnZneWxiaUUzOW5MdWxVWmNaQUo1TW1LaDlEY0oyYXVWWDZPRjZ3dDFYbDh5VHZob0tmaFdGcW5uMTNJaTVUYzRtV1VkWGtGVnU4bGgzcVRn?oc=5",
+    "sourceName": "Mass Market Retailers",
+    "publishedAt": "2026-12-10T16:24:52.000Z",
+    "analyzedAt": "2026-12-11T06:27:51.205Z",
+    "updateType": "leadership",
+    "relevance": 2,
+    "summary": "PepsiCo is reportedly restructuring its U.S. leadership team.",
+    "angle": "Leadership changes at a named account often signal strategic shifts and present a window to reconnect with new decision-makers and discuss how Account Intelligence supports evolving business priorities.",
+    "play": "retention",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
+    "id": "Blcm1hcmtldHMvODc2OTA5Lw",
+    "title": "Kroger looks to sharpen its image as a meal destination",
+    "link": "https://www.grocerydive.com/news/kroger-app-meals-hub-convenience-grocery-supermarkets/876909/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-10T15:10:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:35.176Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Kroger is expanding its prepared-foods strategy with new app features to help shoppers discover meal options, positioning itself as a meal destination beyond traditional grocery retail.",
+    "angle": "Kroger's shift toward prepared foods and meal discovery requires deeper customer behavior analytics and inventory visibility across prepared-food categories—a conversation about analytics and automation to track demand patterns and optimize prepared-food assortment.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "V4ZWN1dGl2ZXMvODc2ODcwLw",
+    "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
+    "link": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:38.507Z",
+    "updateType": "leadership",
+    "relevance": 3,
+    "summary": "PepsiCo is overhauling US leadership and pausing supply chain transformation initiatives as it prioritizes faster growth amid sales challenges.",
+    "angle": "PepsiCo is a key account undergoing supply-chain strategy reset; this is a critical moment to understand new priorities and ensure Account Intelligence automation and integrations remain aligned with their revised roadmap.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
+    "id": "rdDBPR1JaY1d4eFJ3P29jPTU",
+    "title": "Build resilience before supply chain disruptions strike",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2FGZldObWJNNWFYdUZxdUxYeHJHeFc1Q19NLTlaYzViVU15R3BpcmY0QVdvMHFUWEtHQXRGVlhLekhJbFNVMHI1T0NocHRwdGhjRi1IemtkcUNDcUgwNmprZUtLcTdfWmw4akxBV1B6dEJzcWI3alVTbHRJbEcwenRNMkt0OGRZcWxxRw?oc=5",
+    "sourceName": "SiouxFalls.Business",
+    "publishedAt": "2026-12-10T14:29:20.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Advisory to build supply-chain resilience before disruptions strike.",
+    "angle": "Reinforces importance of supply-chain visibility and automation—timely reminder for customers to audit their monitoring and response capabilities.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "6Tk1VVWxsYVMxUFp3P29jPTU",
+    "title": "Food and beverage braces for a decade of change",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHF4Z2l6cDdCLWxEZHVTLVFGMEZETnVrZEhMM09najlXMGs1QXpzbXk0dktVZ3RmWFY2LXpQUi1OVV9NRWtQTXo4VXBWUTlxYkprcmVDMkJoVVAwRzZ3YnJmQWlKVkNWS0ozY1NXMWxfTlRXaUtMeHNjbXRJZmN2Vlo2NlFldExwYW9VZl9tZ0lRWXk5MnpCOTFoOTRndzNMUUllaS1PZw?oc=5",
+    "sourceName": "FoodNavigator.com",
+    "publishedAt": "2026-12-10T12:56:52.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Food and beverage industry braces for a decade of structural change, signaling broad shifts in business model and operations.",
+    "angle": "Signals transformation across CPG and retail; relevant context for understanding where customers are investing in data and automation capabilities.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MU5FZEtNWEpPU1RWRj9vYz01",
+    "title": "SNAP participation plummets, forcing CPG and retailers to rethink strategy",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk5pVm56M3JEOHB3MTB3TWdfeE5xd1Jpc0pqM045SUFqaGNRckNZQVZCSXBVbENMOTlQUXh3QzZ1bE9LblVfTnJ6MzZJNGZLeHlySGJ3MnVCYWFzRkZmWE1HNmNIRkRIeU1xYUNfUWpwNmhiTDZaU0pUdlRncXMxTUdPX1N0VlpsN21SZDdhLWxsd2ppVEhidVg2Z0s5eHVsa1FhMks1NEdKMXJOSTVF?oc=5",
+    "sourceName": "FoodNavigator.com",
+    "publishedAt": "2026-12-10T11:41:55.000Z",
+    "analyzedAt": "2026-12-11T06:27:51.205Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "SNAP participation has plummeted, forcing CPG manufacturers and retailers to recalibrate their strategies around lower benefit-eligible volumes.",
+    "angle": "Declining SNAP participation is a material demand headwind for CPG and retail customers; they need better demand forecasting and category analytics to model shifted consumer behavior and identify winning price/mix strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "SlBVUzFOT0d4TFlsUT9vYz01",
+    "title": "Northwest Grocery Stores Bargaining Begins!",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMUNwcjdDTm5HYm9qbmh1ZE9Kd1J4V3YwRHBkbzdYd3VHUDhTam1aT1JoTVZwSlRFZHBMaGZBbzVLWTFhc1BKYzRBUnUzNVFfVGltUGJzRGZyb0hCaFFPWkk4ejBaZ01mVHRnbU5faUxUdHhvaEI1Tkg2NlJPUS1NOGxLYlQ?oc=5",
+    "sourceName": "UFCW 3000",
+    "publishedAt": "2026-12-10T02:14:26.000Z",
+    "analyzedAt": "2026-12-11T06:27:53.387Z",
+    "updateType": "labor",
+    "relevance": 2,
+    "summary": "UFCW Local 3000 begins contract bargaining with Northwest grocery stores. Timing and wage demands could affect labor costs and operational planning for regional grocers.",
+    "angle": "Grocery chains in the Northwest face upcoming labor negotiations; this affects labor costs, store operations, and merchandising execution. Customers need visibility into wage and staffing changes that ripple through supply-chain and promotion planning.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "SWVIxTnFiM2R0TVdjP29jPTU",
     "title": "Import Cargo Still Strong Amid High Consumer Demand and Announcement of Proposed New Tariffs",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjJ5bVZSU2Nhd3hrd2tzUmlxc0IxZXU0cEdVUmc0NG1RWDZnbUdZYnNEVVBCYVE3Z01kWXRxSE0yNmM5TGlNUkVDN2l3V2xnelFZc3Nrc2l5SklOOG5ERk1oU2R1Y1p2TUZwX3p4TTNRN0MtOF92ZXN4YmhSc3R6V2ktUjNrUUhNVUoya0tFUGJaXzd0WDVkVlZjOHpzRjhIMUFiS2dac0lLUVJjNGxkNjBOdG9Ob2JTR2xQcDNGY3cyY2pYbFpxRzRYR1Nqb3dtMWc?oc=5",
@@ -62,6 +294,23 @@
     "relevance": 2,
     "summary": "Warmer weather is driving consumer shift toward cheaper private-label brands over name brands, signaling increased price sensitivity and trading down.",
     "angle": "CPG and retail customers need to track private-label performance and consumer demand shifts in real time; this is a key input for pricing and category strategy analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pWWlZtTnZPRE5RZFE_b2M9NQ",
+    "title": "How warmer weather pushes shoppers to pick cheaper private-label brands - apg-wi.com",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRmI5bHZ1eUF6UVVYMWdvbDRWazJXUnM2MmJxcnU2Q3VnbUJGeko4dmFrUzNwbk9ydmxoTVk1dG1WTnZQZ2ZLU2o3WHJVSmgwVEg1SUxKSm1IZ2l3cWpzYUpjSzNfY1BUR1BORnBWZWF5c2ZLX194cnJZUGZrQkdPWV9HQXd3bll6b0xxSmIyTEJyQ0ZQSUJxWkFGSnd6aXVlVW1wd1NtTDdhNU94Y1dmV2dsQUJKb2lab1NGVmZJQWtwc3RNR1pkMXp2dGUxVWpwd2huYW0xRERZX1NfU2xsSGFiZFBYSlo2anVESHZoWFd3bWZqLWVDcS1zYk0wZFhySG9RZ0dPbjVZVmNvODNQdQ?oc=5",
+    "sourceName": "apg-wi.com",
+    "publishedAt": "2026-12-09T18:00:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:38.507Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Warmer weather is driving consumer shift toward cheaper private-label brands, intensifying competition for branded CPG manufacturers.",
+    "angle": "Pricing and market-share pressure from private-label growth is a core driver for CPG customers to invest in advanced analytics and pricing optimization to defend margins.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -710,6 +959,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "bGRQTURsVU4yOXZWZz9vYz01",
+    "title": "Food stamp shoppers in Nebraska lose soda and energy drink purchases Jan. 1, 2027 under a USDA approval, and Tennessee seeks processed-food limits from Oct. 1, 2027",
+    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQUlFTR1FsWjluLTRheHJKTUFfWDE3VTkydU9MR0V2UktJMWw1LTBGYnVnZWlCcFR4NTJ2OUNkbHFUWWx4T2x2WTNNckxhM0lXRjl4Sm8wTEc5Y0xwdjBSWFpJSXZLWjFXbU90ZXZuYkxSd1BRYXgxbEJGbENSeDZoa3FlaDlSWTZjakdVc3J5WlV0TFAwTDRYeGN6RjAwU3VqV0lqajdzeDRVbmVWRmx3TjFrbHk0UzZGNThoVl9XYkk4bXFXT1VfZndhVldLUHhXOGdmbVRIU2RMQlZMTWNkbm9XVFU2R0lVY2Q4bHBibVJnQmEwa3daSmVGTEtucEVqWjBiWlJaZEdGVUlQSVZfSXZrLV9fQm9xbnQxaWhySEVkQ2t3YlNuOWZMY1p0OTRDejk5dlpzaFJoejdvYlFIVDRVeldPMDlUN29vVg?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-07T12:12:37.000Z",
+    "analyzedAt": "2026-12-11T06:27:51.205Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Nebraska will ban SNAP purchases of soda and energy drinks effective Jan. 1, 2027; Tennessee is seeking processed-food restrictions effective Oct. 1, 2027, with USDA approval.",
+    "angle": "State-level SNAP restrictions on beverages and processed foods directly threaten CPG revenue in categories like soft drinks and packaged snacks; customers need rapid category and geography-level impact modeling and price/assortment automation to respond.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "RoZWlyLWJ1c2kvODc2MTY0Lw",
     "title": "Retail AI has been all talk. In 2027, grocers need AI that knows their business.",
     "link": "https://www.grocerydive.com/spons/retail-ai-has-been-all-talk-in-2027-grocers-need-ai-that-knows-their-busi/876164/",
@@ -856,6 +1123,23 @@
     "relevance": 2,
     "summary": "Tariffs are increasing costs for U.S. retailers and consumers in the lead-up to the Christmas shopping season, creating margin pressure across the retail and CPG sectors.",
     "angle": "Retailers and CPG manufacturers are facing tariff-driven cost pressures that require rapid repricing, margin analysis, and demand forecasting. Account Intelligence analytics and automation can help model scenarios and communicate pricing changes.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "OUdiM2RsZERaNk1GST9vYz01",
+    "title": "Tariffs drive up costs for U.S. retailers, consumers ahead of Christmas",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BNV9WcjE3TnZfRXdTMDhpekU1ZlBvWWJSa1JIZ2hTZkRvNG1rZkxDUnBMOW1lUng3WmE2MkpxcUFwc3dMeWszbTRTZDRZeHlreTBxSXBSTVZaUWJLS0daaDdtLTJLd1dmdkJSTjR5U0k0bF9Gb3dldDZ6MFI?oc=5",
+    "sourceName": "Xinhua",
+    "publishedAt": "2026-12-06T02:58:15.000Z",
+    "analyzedAt": "2026-12-11T06:27:45.386Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariffs are driving up costs for U.S. retailers and consumers ahead of the holiday season, with broader implications for 2027.",
+    "angle": "Major cost-of-goods pressure across retail and CPG. Customers need visibility into tariff impacts on margins and pricing strategies—a core use case for analytics and planning.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -1100,6 +1384,25 @@
     "relevance": 2,
     "summary": "Walmart and other major retailers are receiving tariff refunds from the Trump administration and deploying capital into price cuts, bonuses, and strategic investments.",
     "angle": "Tariff refunds are reshaping retail pricing and cost strategy; Walmart's decision to cut prices has competitive implications across the sector and requires close margin and promotion analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "HaFVhRmRwYW1aQ1FRP29jPTU",
+    "title": "Walmart Global Ad Sales Jump 25% In Q3 11/19/2026",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajNMakxHdUpuY0w1U2I5YUhQbDdXdW1YeUg4b0Nyc29fQ3BOVTlpdkg1YlM4bkRfam9BdnFqUzJXdkZoaHZFN3V0UDNVdlRJUkF4d05GM25DTTNYZlI2Q2FoSVlqaHZ0RHlyTTBORW1RXzZuNS1mdERCdjQ1TUY4QUpIeGxyN2VDQW5lSjV6aWF6cnp4cVlQOUFESXVZc0xpWUhacUpwaGhUaFdpamZCQQ?oc=5",
+    "sourceName": "MediaPost",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "analyzedAt": "2026-12-11T06:27:51.205Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Walmart's global ad sales grew 25% in Q3 2026, reflecting strong momentum in its retail media business.",
+    "angle": "Walmart's accelerating retail media revenue signals intensifying competition for CPG marketing budgets and underscores the need for data-driven campaign optimization and measurement—a core conversation for existing Account Intelligence customers.",
     "play": "analytics",
     "products": [
       "analytics"

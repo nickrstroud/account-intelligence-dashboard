@@ -2144,5 +2144,24 @@
         "publishedAt": "2026-12-09T14:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-11T06:26:47.056Z",
+    "source": "daily",
+    "headline": "PepsiCo pauses supply chain integration and reshuffles US food/beverage leadership—potential workflow automation and cross-sell risk",
+    "signals": [
+      {
+        "category": "Supply chain transformation pause",
+        "updateType": "restructuring",
+        "play": "automation",
+        "score": -1,
+        "summary": "PepsiCo has paused plans to integrate its US food and beverage supply chains and named new leaders for both divisions. The pause signals either cost discipline or internal misalignment on supply chain strategy—both risks to Workflow Automation expansion that depends on cross-unit alerting and playbooks.",
+        "suggestedAction": "Contact the new US food and beverage leaders to understand the scope and timeline of the supply chain pause. Ask specifically whether the pause affects automation workflows for demand, inventory, or fulfillment alerts between Frito-Lay and Pepsi beverage units. Clarify whether the new leadership intends to revisit integration later and offer to design a phased automation roadmap that supports future consolidation.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdVhtVEtQOENuS3pKTk9LOU1wT2dlejFjUzhmVUE4S0lNZF9pV3NDbHVMNVdOYzY5R1k3NW1WaXN1cVFXZ0dpdVR3RmNnWXdpTDI0MFhscGhEaGlMYXg0UFc5OERNNnJuYk9aamVIajRvQXdIczV2ZGR3aHFmT3h6UC1tZ0VjcENmYVVNS3VpazBFamQ3UmtWS2E1MHZLT2czNzR4Vk0zR25nRGY4emtHVHNfVUstcnhHLVg0eXdXVFFZNFBRY3hKOHl3RjJkQ3Zhck0wODljMA?oc=5",
+        "publishedAt": "2026-12-09T19:17:43.000Z"
+      }
+    ]
   }
 ]

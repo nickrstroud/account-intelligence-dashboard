@@ -1437,5 +1437,24 @@
         "publishedAt": "2026-12-08T17:40:56.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-11T06:26:45.666Z",
+    "source": "daily",
+    "headline": "Costco posts strong earnings beat with raised price target; solid growth momentum supports analytics and automation expansion",
+    "signals": [
+      {
+        "category": "Strong earnings & guidance",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco beat earnings expectations with solid quarter performance; analyst raised price target. Strong financial position creates budget availability for new platform capabilities.",
+        "suggestedAction": "Schedule a brief call with their Finance & Strategy leadership to discuss how analytics on membership trends and category performance could support their next-phase growth. Mention the raise as a positive signal and offer a demo focused on member lifetime value and category margin analysis.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEowMHNYa1BuUXZWdi1zRVFBYXZnOWV6TU9WR0tFaXBhUlB2WlZWaGotZEViRi1WbWYySi1TRUc2aXN3elIwMUNsaU9NNXYwMlpuelpXQVFva19xZ05SMTJHd0U4TjdkQzBINnJZYzJKbjZpMDNHWGF1M01FRDJncEJkeGFDS1FoNTBrX2gyelB6WFNaa05tV3c5cjVSaVhZQ3QtRS1jREwySG1xaVZaSA?oc=5",
+        "publishedAt": "2026-12-10T22:10:55.000Z"
+      }
+    ]
   }
 ]

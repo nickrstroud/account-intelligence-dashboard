@@ -2040,5 +2040,46 @@
         "publishedAt": "2026-12-03T17:06:24.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-11T06:26:51.186Z",
+    "source": "daily",
+    "headline": "Kroger faces labor scrutiny and product recall; expands Fort Worth footprint with new store format",
+    "signals": [
+      {
+        "category": "Labor Department penalty",
+        "updateType": "regulatory",
+        "play": "retention",
+        "score": -1,
+        "summary": "U.S. Labor Department penalized Kroger following an investigation into layoffs and alleged job relocations overseas. Potential operational and compliance disruption.",
+        "suggestedAction": "Reach out to VP of Operations or General Counsel to understand scope of remediation and whether supply-chain or HR workflows need adjustment; position Workflow Automation's alerting and audit-trail capabilities as a safeguard during regulatory compliance review.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmZ6RVJyOWhWa2tMRS1kS2p3WHBxSm5KQm4xSzM4OGx6bklaNkM2ZzhsUlRxRDhKaFdnQ2JXOHhraXhpdjMwM2FINnBueUczckU2dEs2cDdqbVMzTWdOaHEyTFRndVFYa2NCNmxvTjRLbmh4cVhqRUhUemNNVDZZYV91a01hTERob0NUZjNlR1Z5cEhoelBnRmR0NDM?oc=5",
+        "publishedAt": "2026-12-11T02:48:00.000Z"
+      },
+      {
+        "category": "Product recall",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Cereal product recall affecting Kroger and other retailers. Requires rapid inventory and customer communication coordination across banners.",
+        "suggestedAction": "Contact Director of Quality Assurance or Supply Chain to discuss how Workflow Automation can help route recall alerts and approval workflows to merchandising and store teams in real time; highlight value of audit trails for regulatory documentation.",
+        "sourceName": "Cleveland.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFo0VTJUWHEtejVYeDNpSURGYzgtUV9nZVV3NGhQTDZxeHBoQWh1T0xDb2w4VTVCY3pqTWtWT1FESVdzeFpIOUtmT3RtSlg4QVdYcFdSNEtiY2FjZnlJcUNMeFVEMWloR2Z0NDY3SVVQeExkUzV0aUJkd0NtWGJ3OWZlRVExSy1XNDQ0TFVJSTd4VEVXS21CSzduS255bnFUVUhTV29BdzRmTEVtUkg40gHDAUFVX3lxTE5vX3UwZ0VrMG5jT09rZy0wMmNGdzBkdURPV3llUzRKaVFvVmxBdFI1b2N5ekpTRTJkSndvVERjZ1NWeXNUQ095R3lCckZXWk9FUlV4TVVlNkpZckZhZ1NzdEtpQW4ydGxnOUR1VElaZGg2WGd0bmU0TTVpekNURkx3TUl6eXE5SXd2WmliZzdCSDY2Q2ZYb2MtWnhhSjZIX0hBTW1kN0ZRWFRnYW9RbnR6TmhURUtQYU1NSW1ZWk5hWEVZVQ?oc=5",
+        "publishedAt": "2026-12-10T16:18:00.000Z"
+      },
+      {
+        "category": "New store format launch",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Kroger debuts new Marketplace store concept in Fort Worth, signaling expansion of retail format and potential data coverage gap for new store type.",
+        "suggestedAction": "Ask Regional VP or Real Estate lead whether the new Marketplace format will be onboarded to the platform with the same data model as traditional stores, or if separate integration is needed; this is a good opening to pitch Data Integrations for new store-format POS and operations connectivity.",
+        "sourceName": "CultureMap Fort Worth",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHBmU2pSTHh2NUREdDdVTGtYRU5xLWktQy1ERnhxNElLbV84ZG9UZWlpeWo3aTdIWEdHUTFYSzJkLWpCa0F5ajZiLThCaEg0T1RjR3J1MU9YMzBNcERteHcxUUxYOXFtUnVkcGNBT3BZRVhQWG9SOE0tVExtcDdmTlFlelBkaUlqa1U2ekd4dXdWamZjV080LUpVdHc?oc=5",
+        "publishedAt": "2026-12-08T15:01:39.000Z"
+      }
+    ]
   }
 ]

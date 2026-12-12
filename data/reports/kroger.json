@@ -2081,5 +2081,35 @@
         "publishedAt": "2026-12-08T15:01:39.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-12T06:24:19.959Z",
+    "source": "daily",
+    "headline": "Kroger faces labor investigation and significant restructuring amid offshore hiring scrutiny and 3,000 job cuts",
+    "signals": [
+      {
+        "category": "Labor investigation and offshore hiring",
+        "updateType": "legal",
+        "play": "retention",
+        "score": -1,
+        "summary": "US Labor Department suspended Kroger's green card applications and launched an investigation into foreign hiring practices. Senator Moreno publicly criticized the company for offshoreing American jobs, with reports of 3,000 job cuts. This signals internal disruption, potential cost-cutting pressures, and possible reputational/operational challenges.",
+        "suggestedAction": "Reach out to Kroger's VP of Operations or CFO to understand scope of cost-reduction initiatives and whether this may impact IT/data team budgets or platform expansion plans in 2027. Reaffirm Account Intelligence's role in driving operational efficiency and supply-chain visibility during periods of organizational change.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25JaWMxTFd0YnFTRElMOE1nYjNxN1BCRm56QjBrNkhaLUdfY092aW12R3U1TW1IaktKUHY1VEJiNG1vUTFxVXFfMVZYaFVRNnRUZkFOYzFVRjJweTV0dV9LUmF0MlI2TFN1MGpPVkdleGU1YUdZUGJvWjhLVWtpZWh6YVEtQlZEdEkxMFFpcTVTYlBsT2hfdktlbGNLZkhWOC1IdVBuUkllbFNQWGVYUFZDa1ZJZk9USGFkNGdJckFsSlRnYVhhVnZiYldqZw?oc=5",
+        "publishedAt": "2026-12-11T03:56:00.000Z"
+      },
+      {
+        "category": "Job cuts and restructuring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger announced or is undergoing 3,000 job cuts, signaling cost-containment measures and organizational restructuring. This is material for a large operator and may constrain discretionary IT and data-platform spending.",
+        "suggestedAction": "Proactively schedule a business review with Kroger's CFO and IT leadership to map any planned reductions affecting data, analytics, or operations teams. Emphasize how Core Platform and Workflow Automation can reduce manual headcount and automate routine tasks, protecting ROI during restructuring.",
+        "sourceName": "Cleveland.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGFQYkUxUm0ySEt0VllZc1BPaUZwbUI3a04xcDRIbTUtVkl5N2MzWF9TdlU0MWRIeVJWTGRCend0Z0RsZlYwMFVUNUxxS0FnNDI5anJfckc2dUNCV3lXVk5EUjZGckVpSFN6UHJOaU5mRm53aHRtbzNNV09WRkJPZWdQdHQ2Rzl2azg5a2R0Rk1mWkV3Z2dJa3YwZ01QemI5MWNj0gG3AUFVX3lxTFBvOWo2SG5yYlpySXdrajAybldMaFV2dkNNNmxSQmh5UWNYOFJId2tHSWd5MXA0NC1JRmx0SV9GcnVYbE81R1hUNk9ocTNQSV9OWmkwUEFSY0tyT3g0RVEwSG0tSlotNTlXUXpPdnNsdTlZVXZfMjdoUXB3dEwxUWF3c2NvdjJILU1JUEkwLVozXzgtSzFhbkhsdjcwUkxoRVNpU3ZtcG1vOHc0OXNSdWg5c0Q5dFloWQ?oc=5",
+        "publishedAt": "2026-12-10T21:45:00.000Z"
+      }
+    ]
   }
 ]

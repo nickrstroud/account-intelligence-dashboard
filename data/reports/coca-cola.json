@@ -1759,5 +1759,24 @@
         "publishedAt": "2026-12-09T12:45:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-12T06:24:14.265Z",
+    "source": "daily",
+    "headline": "Howard G. Buffett joins Coca-Cola board; otherwise quiet week—no material expansion, supply-chain, or competitive signals",
+    "signals": [
+      {
+        "category": "Board appointment",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "Howard G. Buffett elected back to Coca-Cola's board of directors. No indication of change in strategy, operations, or data initiatives.",
+        "suggestedAction": "Monitor for any strategic shifts under new board composition; no immediate action needed. Buffett's return is ceremonial and market-positive but does not signal product expansion or account risk.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGI5MVA1V1ZVVUlzYzREMjZtWmJKMVJxQ2RxdmRwQlYzdnRrZGhjSEpHMnZqU2pnWUNSVmVreUdSZ0k1X1VrdzMzZHZjMHVlM1ZvY2t4THJ4UUpJeXd3RG16QVRiak4xUHlINWVlT1VpeVd2QWJWY05MS3gtOURvNmNjM080bGZ1Q2J6OWpsTnEwSVpzcnc?oc=5",
+        "publishedAt": "2026-12-10T10:13:31.000Z"
+      }
+    ]
   }
 ]

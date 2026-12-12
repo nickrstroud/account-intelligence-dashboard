@@ -1,5 +1,218 @@
 [
   {
+    "id": "VGRpTmpGZlF6ZG9kUT9vYz01",
+    "title": "#2026InReview: How retail media moved beyond performance marketing",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmJkMndXZDJqUnBsVGdWR0tveWI4TEdJdzZhYUVhWXJia05XNU5TOUw5V1Y1cjlCUlhmdnVDcS0yektnVFVYbmFCWXhhcnZQbzBCWng4LVRES3dhV0I4STBtMXFyMVFndGRIT3V1aDBFUzhxNm9yVXBlMFdid1ZyS1hGVEUwYUlUNmxCdzhPeHdyV2g0blFPN2FtS2xaajVuNmhpZlIzOW1yT1hvTElxa3h0YTdiNjFfQzdodQ?oc=5",
+    "sourceName": "Exchange4Media",
+    "publishedAt": "2026-12-12T03:43:40.000Z",
+    "analyzedAt": "2026-12-12T06:25:08.664Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Retail media networks are expanding beyond performance marketing into strategic media partnerships and first-party data ecosystems. Major trend in 2026.",
+    "angle": "Retailers are building proprietary data platforms to monetize shopper and product data. CPG manufacturers need better visibility into retail media ROI and consumer behavior—a conversation about advanced analytics, data integrations, and cross-retailer benchmarking.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "azVRa1pXV0dGc01VRT9vYz01",
+    "title": "UNFI: Some Shoppers Trade Down, Costs Up About 2%",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnV2X3BWN2hXa2ltaUxOMHM5SmFFZkRKYjFPVUVsUWduZVByQWllUmNVR3BJVkMxWjhPMHVpa2h0RDd1My0tNDdjTnFwQkl1YXdFMEdQOWhFdzJxejV3WXc1SHpxOVNJckpKZTRNbUt1d0lrSjE2Vi1FM2JBdU5IVUVxV0lLT2xhb1NiVUhDOGZwRExXLVk5QkZWWGFsMUE?oc=5",
+    "sourceName": "Uprise RI",
+    "publishedAt": "2026-12-11T22:46:13.000Z",
+    "analyzedAt": "2026-12-12T06:25:08.664Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "UNFI reports shoppers trading down to lower-cost options while supplier costs rise approximately 2%. Signals margin pressure across CPG and retail as consumers shift to private label and value brands.",
+    "angle": "Your customers face dual pressure: rising input costs and downtrading behavior. Analytics and automation capabilities help identify margin erosion by SKU and category, and flag which private-label SKUs are winning share.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Blcm1hcmtldHMvODc3MDc1Lw",
+    "title": "Ohio senator assails Kroger over layoffs",
+    "link": "https://www.grocerydive.com/news/kroger-bernie-moreno-letter-layoffs-grocery-supermarkets/877075/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-11T22:42:00.000Z",
+    "analyzedAt": "2026-12-12T06:24:56.058Z",
+    "updateType": "restructuring",
+    "relevance": 2,
+    "summary": "Kroger is cutting thousands of corporate roles while expanding operations in India, drawing criticism from Sen. Bernie Moreno for offshoring American jobs.",
+    "angle": "Kroger customers should understand how labor restructuring and offshoring may affect operational continuity, data governance, and integration timelines on the Account Intelligence platform as they reorganize.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "JU2kwdE9WRmhkVzVKP29jPTU",
+    "title": "The 2026 Farm Bill Aims to Bring Back Beef Labels, Crack Down on Fake Honey, and Expand SNAP Options",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rRVBjTlE0S1VFSGpfYlpvZTk2TVhONW1LdlVvNGRzdWRJVjdpZDVQSm85QWpGbV93RVR4RGNmVkVVMkdfSHNpbHZXN1NxcmxIVkdOd2JfOV9sam0zUFJVak9GMi1QZjJMaWVJQ1hISi0tOVFhdW5J?oc=5",
+    "sourceName": "Food & Wine",
+    "publishedAt": "2026-12-11T19:08:46.000Z",
+    "analyzedAt": "2026-12-12T06:25:15.242Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "The 2026 Farm Bill includes provisions for mandatory beef labels, stricter honey authenticity rules, and expanded SNAP options, signaling regulatory focus on labeling transparency and benefit program scope.",
+    "angle": "New labeling rules and SNAP expansion affect product compliance and demand modeling for CPG and retail customers. Analytics and platform capabilities help track regulatory impact on category mix and consumer eligibility.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "XV1RGRlgxUTBXRzVFP29jPTU",
+    "title": "Southern California watchmen ratify contract averting potential strike at ports, employers say",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcEhWX2RNZk91Y2w2bEgzQko1bER5N1FkZ005U0NRNlYtV2owU2xwUmhpcXFHTElnRDhqS3FsclVDMzBYVjJIby11VVU5azh6VzNzaXZfeUVnZHZUY0pfaUhkYTRQZ3lBNnktRFl3RGtzRFprTGRWS1FvWG9HMVB2a05TTXlKcG9ZQ1Vvb3Z5VklENGNvZEtSQ05rbEh3TVBLRUE1VnFsOEpISzdwZ0N6Sko5OWJlZEdsTmw5TTAzc3BNZW9KeHdWWTFFX1Q0WG5E?oc=5",
+    "sourceName": "Reuters",
+    "publishedAt": "2026-12-11T17:46:53.000Z",
+    "analyzedAt": "2026-12-12T06:25:15.242Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Port security workers at LA-Long Beach ports ratified a labor contract, avoiding a potential strike that could have disrupted inbound logistics for West Coast retailers and CPG manufacturers.",
+    "angle": "Port labor peace reduces near-term supply-chain risk, but ongoing labor cost pressures remain. Customers should validate demand and supply assumptions and monitor for renegotiation cycles ahead.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "uYms5cldYbExiSEJEP29jPTU",
+    "title": "GEP: Stockpiling Accelerates as Supply Chain Pressures Ease",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFFLR1FQdTlYOGdTU05mazJETkMwbjhsZ1IyUW5ieHRDT2RIY2hsNXNrblFUdi1aYjUtbUxyTGF6anlEek8wenhRZm15d3RPbVNSSWVocVhCUC1idGtCVVZYajU5SVlfQ3J2NExHY21nU290Y0UtMUtibmxjX0pxQU0tTE80V0hZdmNKYUxlNjdwVGZYOVpYUW80Z0t3dld3aENnbk9rWXlLbHBD?oc=5",
+    "sourceName": "Supply Chain Digital",
+    "publishedAt": "2026-12-11T16:34:36.000Z",
+    "analyzedAt": "2026-12-12T06:25:08.664Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Supply chain pressures easing, but companies are accelerating inventory stockpiling in response. Signals shift from just-in-time to defensive inventory posture.",
+    "angle": "Stockpiling changes working-capital and demand-forecasting dynamics. Workflow automation and analytics help monitor inventory health and flag overstock or aged inventory risk; integrations with ERP pull real-time inventory data.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VyYWwtbWlsbHMvODc3MDY4Lw",
+    "title": "Food and beverage giants undergo wave of restructuring",
+    "link": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-11T15:57:00.000Z",
+    "analyzedAt": "2026-12-12T06:24:56.058Z",
+    "updateType": "restructuring",
+    "relevance": 2,
+    "summary": "Food and beverage giants including Hershey and General Mills are undergoing aggressive restructuring efforts to jumpstart growth and improve profitability.",
+    "angle": "CPG restructurings often involve consolidating teams and business units; Account Intelligence customers need platform scalability and workflow automation to manage realigned reporting structures and cross-functional initiatives.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tY2Fyb2xpbmFzLzg3NzA2OS8",
+    "title": "Harris Teeter bolsters Southeast presence",
+    "link": "https://www.grocerydive.com/news/harris-teeter-kroger-store-expansion-southeast-florida-georgia-carolinas/877069/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-11T15:47:46.000Z",
+    "analyzedAt": "2026-12-12T06:24:56.058Z",
+    "updateType": "expansion",
+    "relevance": 1,
+    "summary": "Harris Teeter, a Kroger banner, is opening six new stores across four southeastern states as part of its strategic growth plan.",
+    "angle": "New store openings require data integration of POS systems, inventory, and merchandising workflows—an opportunity to expand analytics and automation coverage across Kroger's banners.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "VMVEoxVUhRMGVuRko_b2M9NQ",
+    "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
+    "sourceName": "Mining.com",
+    "publishedAt": "2026-12-11T15:08:00.000Z",
+    "analyzedAt": "2026-12-12T06:25:08.664Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariff expectations shifting; speculation that Trump administration may reverse aluminum tariffs, potentially lowering costs for US buyers. Market pricing in tariff relief for key metals.",
+    "angle": "If aluminum tariffs ease, CPG and retail customers with beverage, packaging, and equipment exposure should model cost benefits—and prepare for reversal risk. Analytics and scenario modeling help quantify margin upside and downside.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tZ3JvY2VyaWVzLzg3NjgwNi8",
+    "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+    "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "analyzedAt": "2026-12-12T06:24:56.058Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Amazon has expanded same-day delivery to hundreds of new markets for fresh groceries and launched a dedicated Grocery tab in its shopping app.",
+    "angle": "Amazon's aggressive fresh grocery expansion intensifies competition for Walmart and Costco; these customers need advanced analytics to track share loss, pricing pressure, and demand shifts in real time.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "5VlVraFJNbkZxUkZVP29jPTU",
+    "title": "The tug of war for Americans' wallets is putting retail stocks and grocery brands to the test",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVdnMmxPT0o1RnhzN3RVZkZJUXVFSEZFZFpWLUNDWHgzajBqX052aURvbWNzOU5kMG02UHdfdk8xZFpDRmRBQnJJa0dNUklEbGhZeFFLTHpfVnV6MHFpRk5kREQ4TEd3VzNCRVYxZWw3SFZhTHo0eHdCanR0VGNnWjNpSmZLcjItcTlGMllpZldoUHpFVDFFcHlYd2JMTENsTGpicklxQjQyZ3RIaG9VUkhRMnFqRFU?oc=5",
+    "sourceName": "Business Insider",
+    "publishedAt": "2026-12-11T10:50:00.000Z",
+    "analyzedAt": "2026-12-12T06:25:01.434Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Consumer wallet pressures are testing both retail stocks and grocery brands, signaling intensifying competitive and pricing dynamics in the sector.",
+    "angle": "Wallet competition will drive demand for deeper customer-level analytics and category performance tracking to identify share-shift opportunities and optimize pricing and promotion strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hdGlvbi1vZi1lZmZlY3RpdmU",
+    "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+    "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+    "sourceName": "Federal Register (Rule)",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "analyzedAt": "2026-12-12T06:25:15.242Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FDA confirms an effective date of December 14, 2026, for amendments to dairy standards of identity allowing use of salt substitutes to reduce sodium content in standardized foods.",
+    "angle": "New dairy labeling and formulation rules are now in effect. Dairy companies and food manufacturers need to track compliance impact on product SKUs and reformulation roadmaps.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "lvbi1vbi1pY2UvODc2OTc1Lw",
     "title": "PepsiCo puts food, beverage supply chain combination on ice",
     "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
@@ -426,6 +639,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "dENlbHB5VTJwS1oxRT9vYz01",
+    "title": "Judge blocks Iowa SNAP restrictions on soda, candy & more",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeDNZbHNjTDRZemZ2c0lLVkltV2RzOGhBRWxTZWNwbXZZVnZaSERpcVRPNEpSQnlIZXhUMmFueTlmYnMyOVdZQXd5aGFockF4a3poa2RHb0dtY0YwRHR6cUI3QVdOcjdQbVQ3dlR1QXVwRmdBT285c2UwUi02U1VlN3lrVVVwZE1HVDl2MGpIVWdQc1I4dzdSWDNVTnpPR3RPbW83dVl0aGFtTDBGYUhjYkp4VjZ2YnVJMWF4dEZrR3Fib2JBaUtJUUJLVUQ4ZWdDWFFqeWtCelpyU2pKZ1E?oc=5",
+    "sourceName": "The Gazette",
+    "publishedAt": "2026-12-09T03:06:38.000Z",
+    "analyzedAt": "2026-12-12T06:25:15.242Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "A federal judge blocked Iowa's proposed restrictions on SNAP purchases of soda, candy, and other items, ruling the state lacks authority to impose categorical restrictions on eligible foods.",
+    "angle": "SNAP policy remains a key lever for CPG beverage and confectionery makers. This ruling protects their market access to SNAP recipients; customers should track ongoing state-level attempts to restrict categories and prepare demand forecasts.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "FeDBNbXhuWW5BeVVRP29jPTU",
     "title": "The Company Behind That Massive Powdered Milk Recall Declined to Expand It When the FDA Asked",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0psRE83VkZCdFZsa0l4R3kwT1RRRXREOVZGai1ZV1djNndQRHY0a0tLZ1FvS2xMZlJ4WWtBXzQ3LTFVZ2xJcGpGd1Q3NFdrdmVsY18xM200Z0hMcG5UY05qNFFNUC02WkU2YTdNQVJjcjNTT3RGamduaTZkaDBwQTNUVDZ4XzR3ZThFUlhYTi1KTlV4Vk1OQWlpYjM0RmdPV3dQNk5DRTRfeU5VTnpHY2E3dUZRd296NEx0MmxnYnAyUQ?oc=5",
@@ -661,6 +891,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "LZFVwT1VHMVFaMGc0P29jPTU",
+    "title": "Hungry to cash in on the protein craze, candy giant Hershey agrees to buy popular Utah brand BUILT bars for $2.8B",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TaUMyam91Z0ZJakQ5aFBTdkhkY1pBNXhPN2VwV2dYcWJjYWFsdExlM0xCQUItcUlMN2FhZWV2ZEtjYlhoMEJfUjYwUVBGWHhVR1V0WkhYa056LVJJX1NPN1dfdWhnQm53QzZoWU1KdUpOUG1QZ0g4?oc=5",
+    "sourceName": "The Salt Lake Tribune",
+    "publishedAt": "2026-12-08T13:11:08.000Z",
+    "analyzedAt": "2026-12-12T06:25:01.434Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "Hershey Company agrees to acquire BUILT Brands for $2.8B, expanding into the high-growth protein snacking category.",
+    "angle": "Major CPG M&A signal of portfolio consolidation and category expansion into protein—relevant for PepsiCo and other CPG customers managing acquisitions and new business-unit integration into shared data platforms.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "hKYjJ4M2VXRkVSWGM_b2M9NQ",
     "title": "Hungry to cash in on the protein craze, candy giant Hershey agrees to buy popular Utah brand BUILT bars for $2.8B",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOE1pSGR2QzkwemROWTMtUzZPQmVGUVI0UEd3NmpBWjlFeENkVWhRdUNxVV9kdU15UGFPNHpqZVoyeFlZaTBjeFo5QlpCSjEzTHpEdFU0T0hOUkF3NjlLcHFQREM3UEdJNmxJQ2hJb2x3eWFERXc?oc=5",
@@ -852,6 +1100,24 @@
     "angle": "Seasonal and calendar-based supply-chain shocks require automated monitoring and playbooks; this is a workflow-automation use case for inventory and logistics teams.",
     "play": "automation",
     "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bXRaVjBaaVdIUXpRUT9vYz01",
+    "title": "Retailers Facing Risks to Earnings Estimates Due to New Tariffs",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZQYTMzUVZ4WjVJY3B4aUE4QWFGVXJwN3hQTi1HRndFbW5SRmtmcFYzNnFaZENjaDhCS2pxMDZBWW9xWXFQU2NVMVZJd2gxN1FvbUo0bXNUUkdsTGRQWU15UHBFZUVGbHZ0LUd6OWdldGtSY0ZiLVEyZ1VIck9aUHRUaWdSUE51UEE5bkdvRVB1T0p1YXItNjB4X3BEWFZpTmtZV0ZiWHQzQQ?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-07T15:00:00.000Z",
+    "analyzedAt": "2026-12-12T06:25:01.434Z",
+    "updateType": "trade",
+    "relevance": 3,
+    "summary": "New tariffs pose earnings risks to retailers, potentially affecting cost of goods, margins, and pricing strategies across the sector.",
+    "angle": "Tariff impacts will force rapid scenario modeling and pricing analysis—a core use case for Account Intelligence's analytics and automation to help retailers model margin impacts and optimize pricing decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics",
       "automation"
     ],
     "mentionedAccounts": []

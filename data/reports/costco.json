@@ -1456,5 +1456,24 @@
         "publishedAt": "2026-12-10T22:10:55.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-12T06:24:16.316Z",
+    "source": "daily",
+    "headline": "Costco posts higher profit driven by U.S. sales growth; panic buying from tech outages boosted demand",
+    "signals": [
+      {
+        "category": "Strong earnings and sales growth",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco reported higher profit driven by U.S. sales growth. CEO noted that panic buying during tech outages boosted sales performance, including discretionary categories like $1,300 massage chairs, signaling strong demand and member spending momentum.",
+        "suggestedAction": "Reach out to VP of Finance or Strategy to explore Analytics Suite adoption for member demand forecasting and category performance analysis. With strong sales growth momentum, they may have budget to invest in deeper pricing and demand insights for Kirkland Signature and new merchandise categories.",
+        "sourceName": "WSJ",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOG1oQ3BIaXA3ZHFxcUNuR0FObnlqSDA3cVhCanlnN2stLUowUE52ZWhscmdCR3dGQVlpV2R5VEVvaXNSMVJLYm92NjJYTUVFOWRPV0hNV1NFODRNWG1IbThjamRMOEVNNFJtdk9OU1BmaGttYUZjUVJHTzBscF9ZX0tjeV9LQmJfM1dNRUlnUHF6UXlkX0VIUjdR?oc=5",
+        "publishedAt": "2026-12-10T21:37:00.000Z"
+      }
+    ]
   }
 ]

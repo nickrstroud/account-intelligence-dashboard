@@ -69835,5 +69835,435 @@
     },
     "doneWhen": "Call completed with [VP Real Estate or Regional Store Operations Lead]; data onboarding plan clarified and integrations assessment proposed (if needed) or confirmed as already in place.",
     "generatedAt": "2026-12-11T06:27:24.872Z"
+  },
+  "a_dbefse": {
+    "signalId": "a_dbefse",
+    "account": "Procter & Gamble",
+    "signalTitle": "Stock Performance & Market Confidence",
+    "play": "onboard_expand",
+    "goal": "Capitalize on P&G's strong financial position to expand analytics coverage across new brand teams and deepen pricing/demand forecasting capabilities.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance or VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review current platform footprint: which brands, teams, and business units are live today; map whitespace",
+          "Check FY2026 renewal status and budget cycle; confirm no open support or product issues",
+          "Pull usage trends on analytics suite to identify high-velocity teams ready to expand"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Kick Slack note to Account Executive and Finance/Ops: strong signal for expansion; align on lead and ask",
+          "Brief Product on potential new use cases (pricing, demand forecasting, new brand coverage) if expansion surfaces feature gaps"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Send warm check-in email to [VP Finance or Strategy] anchoring on market momentum and opportunity to deepen analytics across the organization",
+          "Propose brief 20-min call to explore how expanded forecasting or new brand coverage could support strategic priorities"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "On call: map current coverage, listen for budget priorities and business-unit expansion plans",
+          "Build a simple expansion proposal: identify 2-3 high-impact brand teams or business units for near-term onboarding with analytics suite depth"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Log outcomes in CRM: expansion opportunity size, budget timeline, and next review gate",
+          "If interest confirmed, hand off to Account Executive for proposal; CSM owns ongoing adoption and success"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "P&G's Strong Market Position—Opportunity to Deepen Analytics Across Your Organization",
+      "body": "Hi [VP Finance or Strategy],\n\nI wanted to reach out as P&G's strong financial performance and market momentum create a great moment to expand how your teams use data and analytics. \n\nWe've seen your brand teams drive significant value from our platform and analytics suite. With your position strengthening, there's real opportunity to deepen forecasting (pricing, demand) across more brands and business units.\n\nWould you have 20 minutes this week to explore where expanded analytics coverage could move the needle most—and what that timeline looks like for your team?\n\nBest,\n[Your name]"
+    },
+    "slack": "P&G stock up 30% YTD—strong signal for budget availability and expansion appetite. CSM to validate current footprint, check renewal/budget cycle, and reach [VP Finance or Strategy] with expansion opportunity (new brand teams, deeper analytics). AE to support proposal if interest surfaces. Lead: CSM. Ask: 20-min exploratory call this week.",
+    "crmTask": {
+      "title": "Expansion Opportunity: Deepen Analytics Across New Brand Teams & Forecasting",
+      "due": "In 3 days",
+      "notes": "Strong external signal: P&G stock performance +30% YTD indicates budget availability and strategic confidence. Current coverage: Core Platform + Analytics Suite across select brand teams. Whitespace: workflow automation and expanded analytics to new business units. Next steps: validate current deployment footprint, engage [VP Finance or Strategy] on expansion priorities, build scoped proposal for high-impact teams."
+    },
+    "doneWhen": "Exploratory call completed with [VP Finance or Strategy]; expansion opportunity scope and timeline documented in CRM for proposal handoff to Account Executive.",
+    "generatedAt": "2026-12-12T06:24:30.989Z"
+  },
+  "a_1q6vp9p": {
+    "signalId": "a_1q6vp9p",
+    "account": "Walmart",
+    "signalTitle": "New store openings",
+    "play": "onboard_expand",
+    "goal": "Confirm new store data will flow into the platform by launch and explore automation adoption for merchant workflows across the new clusters.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Operations / Director of Retail Systems",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-2",
+        "tasks": [
+          "Review Walmart's 2027 store roadmap: location count, regions, POS and e-commerce integration scope.",
+          "Check current platform coverage (store count, business units, data volume) and confirm POS/e-commerce integrations are live.",
+          "Identify any open support tickets or data quality issues that may impact rollout readiness."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Sales on expansion potential: new store clusters + merchant workflow automation whitespace.",
+          "Align with Ops/Support on integration capacity and rollout schedule for new POS locations.",
+          "Loop in Product to gather feedback on automation use cases for retail and supply-chain teams."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Schedule a brief call with [VP Operations] and [Director of Retail Systems] to discuss 2027 rollout plan and integration readiness.",
+          "Lead with their announcement and position Account Intelligence as a planning partner for seamless data flow and new operational workflows."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Co-create a 2027 store-onboarding roadmap: POS/e-commerce integration timeline, data quality gates, and launch readiness criteria.",
+          "Propose a pilot of Workflow Automation for high-priority merchant alerts and supply-chain visibility in a select cluster (e.g., fastest-growing region)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log rollout milestones and integration status in CRM; track automation pilot adoption and merchant feedback.",
+          "Monthly check-ins on onboarding progress; escalate any data or integration blockers to Ops and Product."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Planning for Walmart's 2027 Store Expansion: Platform Readiness & Workflow Opportunities",
+      "body": "Hi [VP Operations],\n\nCongratulations on the announced store expansion. We're excited to help ensure your new locations have seamless data flow into Account Intelligence from day one.\n\nAs you plan the 2027 rollout, we'd like to discuss: (1) POS and e-commerce integration readiness for new clusters, and (2) how Workflow Automation can help your merchants and supply-chain teams respond faster to inventory and demand signals across the new regions.\n\nWould you have 20 minutes next week to map out the roadmap together?\n\nBest regards,\n[Your Name]"
+    },
+    "slack": "🛒 **Walmart 2027 Store Expansion – Onboard & Expand Play**\n\nWalmart announced new store openings in 2027. This is integration + automation whitespace: confirm POS/e-commerce integration plan for new clusters AND pitch merchant workflow automation as a high-value add. CSM + AE to co-lead discovery call with Ops/Retail Systems. Goal: signed integration roadmap + automation pilot in one region by Q2 2027.",
+    "crmTask": {
+      "title": "Walmart 2027 Store Expansion: Integration & Workflow Automation Roadmap",
+      "due": "In 7 days",
+      "notes": "Signal: Walmart announced 2027 store openings. Action: Validate integration readiness for new POS/e-commerce clusters, propose Workflow Automation pilot for merchant workflows in select region. Owner: CSM + AE. Whitespace: Analytics (pricing/demand) and Automation (merchant alerting, supply-chain visibility)."
+    },
+    "doneWhen": "Signed integration roadmap for 2027 new stores and commitment to automation pilot in at least one geographic cluster.",
+    "generatedAt": "2026-12-12T06:24:31.022Z"
+  },
+  "a_1pgfdqx": {
+    "signalId": "a_1pgfdqx",
+    "account": "Costco",
+    "signalTitle": "Strong earnings and sales growth",
+    "play": "onboard_expand",
+    "goal": "Expand from Core Platform to Analytics Suite to deepen demand forecasting and category insights on the back of strong sales momentum and Kirkland Signature growth.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance or VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm current Core Platform footprint: which business units, teams, and member/category data are live today.",
+          "Check internal notes on prior Analytics Suite conversations, budget cycles, and category/pricing priorities.",
+          "Verify renewal timing and any open support or feature requests from the merchandising or strategy teams."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Sync with Account Executive on expansion lens: Kirkland Signature and discretionary category pricing/demand upside.",
+          "Brief internal Product and Analytics teams on Costco's earnings momentum and member spending strength to inform positioning.",
+          "Confirm CSM + AE will co-lead the approach; agree on initial call objective and champion identification."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Outreach email to [VP Finance or VP Strategy] referencing strong earnings and member spending momentum; invite a brief call to explore demand forecasting for growth categories.",
+          "Lead with their news and strategic need (member insights, Kirkland Signature optimization), not our pitch."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Discovery call: understand current demand forecasting process, gaps in category pricing and member segment insight, and how Analytics Suite could reduce planning cycle time.",
+          "Develop scoped Analytics Suite proposal focused on member demand and Kirkland Signature category performance, tied to their FY budget cycle.",
+          "Offer a 30-day proof-of-concept on 2–3 high-velocity categories if budget discussions are early-stage.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery outcomes, and proposal status in CRM with next steps.",
+          "Success measure: proposal sent and champion committed to evaluation timeline within 21 days."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Member demand insights amid strong sales momentum",
+      "body": "Hi [VP Finance or VP Strategy],\n\nCongratulations on a strong quarter—the member spending momentum, especially on discretionary categories, is a signal of real strength in demand. We know from your Core Platform data that you're capturing rich member and category signals; we'd love to explore how our Analytics Suite could help you forecast and optimize pricing and selection for growth categories like Kirkland Signature even faster.\n\nWould you have 20 minutes next week for a brief call to chat about how your merchandising and strategy teams are thinking about demand planning and category insights?\n\n[Your name]"
+    },
+    "slack": "Costco reported strong Q earnings with US sales growth and member spending momentum (CEO called out discretionary demand). We're seeing whitespace for Analytics Suite to deepen member demand forecasting and Kirkland Signature category optimization. CSM + AE will co-lead outreach to [VP Finance or Strategy] this week; discovery call and scoped proposal next. Key ask: confirm Kirkland and discretionary category priorities and budget timeline.",
+    "crmTask": {
+      "title": "Expansion: Analytics Suite for member demand and category optimization",
+      "due": "In 3 days",
+      "notes": "Signal: Strong earnings (12/10/2026), US sales growth, member spending momentum noted by CEO. Whitespace: Analytics Suite for demand forecasting, member insights, Kirkland Signature and discretionary category optimization. Current state: Core Platform only. Next: validate footprint, align CSM + AE + Product, outreach to [VP Finance or Strategy], discovery and proposal within 2–3 weeks."
+    },
+    "doneWhen": "Analytics Suite proposal sent to [VP Finance or Strategy] with scoped scope and champion commitment to evaluation timeline.",
+    "generatedAt": "2026-12-12T06:24:31.767Z"
+  },
+  "a_8z7o7x": {
+    "signalId": "a_8z7o7x",
+    "account": "Procter & Gamble",
+    "signalTitle": "LLM and Brand OS Technology Initiative",
+    "play": "onboard_expand",
+    "goal": "Position Account Intelligence's data integrations and analytics as a trusted real-time data source for P&G's LLM-powered Brand OS, unlocking demand and category insights to improve recommendation accuracy and retail performance.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP or Director, Data Strategy / AI & Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review current Account Intelligence footprint at P&G (platform coverage by brand, analytics use, integrations in flight) and confirm no overlap with LLM/Brand OS governance.",
+          "Scan internal intel and earnings reports for LLM/Brand OS timeline, budget cycle, and known stakeholders (Product, Supply Chain, Marketing).",
+          "Check renewal status and expansion budget headroom for 2026–2027."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on expansion play: position AI/data infra as an expansion vector, not a renewal risk.",
+          "Align with Product on Brand OS use case: what real-time data, APIs, and analytics would an LLM recommendation engine need (demand signals, category trends, retail velocity)?",
+          "Secure executive sponsor or CSM peer for warm intro to [VP Data Strategy / AI & Analytics]."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Send brief, friendly outreach to [VP Data Strategy / AI & Analytics] anchored on Brand OS architecture—not our pitch.",
+          "Offer a small research agenda: 30-min discovery on how real-time retail and category data might improve LLM recommendation fidelity.",
+          "Reference a public use case or Product roadmap insight if relevant (e.g., demand-forecasting or attribution for LLM fine-tuning)."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5–14",
+        "tasks": [
+          "Conduct discovery call: map Brand OS architecture, data sources, and decision timeline; identify gaps in real-time retail or demand signals.",
+          "Co-create a data-integration or analytics brief with Product that shows how Account Intelligence feeds the LLM pipeline (e.g., real-time POS, demand forecasts, category benchmarks).",
+          "Outline a pilot scope: one brand or category, 60–90 days, to validate data quality and LLM recommendation improvement."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log discovery outcomes, Brand OS decision timeline, and pilot scope in CRM; identify next review gate.",
+          "Schedule 30-day check-in to track pilot results and expansion roadmap alignment.",
+          "Flag Product for feedback on LLM/recommendation engine feature requests (if any arise)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Fueling P&G's Brand OS: Real-time Data for LLM Recommendations",
+      "body": "Hi [VP Data Strategy / AI & Analytics],\n\nWe've been following P&G's Brand OS initiative and the multi-voice content flywheel powered by LLMs. It's an exciting step forward for data-driven brand decisions.\n\nWe'd love to explore how Account Intelligence's real-time retail data, demand signals, and category analytics could strengthen the data foundation feeding your recommendation engine. High-quality, fresh signals often make the difference in LLM accuracy—especially for fast-moving categories.\n\nWould you have 30 minutes in the next week to chat about your data architecture and where you see the biggest opportunities to improve recommendation fidelity? No pitch—just a conversation about how we might support your roadmap.\n\nWarm regards,\n[Your Name]\nAccount Intelligence"
+    },
+    "slack": "P&G is building a Brand OS powered by LLMs for recommendations—a signal of data infra modernization and AI-driven platform expansion. We own core platform, analytics, and integrations across their brands. Play: position real-time retail data and category analytics as a trusted source for LLM training and inference. CSM to reach [VP Data Strategy / AI & Analytics] with a friendly discovery on how we can fuel the Brand OS pipeline. Warm intro and Product alignment needed; 60–90 day pilot is the target ask.",
+    "crmTask": {
+      "title": "P&G Brand OS LLM Initiative – Data Integration & Analytics Expansion Discovery",
+      "due": "In 5 days",
+      "notes": "Signal: P&G launching LLM-powered Brand OS and multi-voice content flywheel (2026-12-11). Whitespace: real-time retail data, demand signals, category insights for LLM recommendations. Current products: core platform, analytics suite, data integrations (no automation). Play: onboard_expand—position Account Intelligence as trusted data source for Brand OS pipeline. Validate footprint and renewal status; align Sales and Product; engage [VP Data Strategy / AI & Analytics] with discovery on LLM data needs; propose 60–90 day pilot (one brand/category). Success metric: pilot kickoff with signed SOW and resource commitment by Day 30–45."
+    },
+    "doneWhen": "Pilot project signed and kicked off (data integration + analytics serving LLM recommendation pipeline for one brand or category).",
+    "generatedAt": "2026-12-12T06:24:34.605Z"
+  },
+  "a_spv90g": {
+    "signalId": "a_spv90g",
+    "account": "Kroger",
+    "signalTitle": "Labor investigation and offshore hiring",
+    "play": "protect_renewal",
+    "goal": "Understand Kroger's cost-reduction initiatives and affirm Account Intelligence as an operational efficiency and supply-chain visibility partner during organizational change.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Operations or CFO",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review current platform and automation usage: which teams, alerting volume, ROI metrics from supply-chain or store-operations visibility.",
+          "Check renewal date, contract terms, and any cost-reduction flags in account notes.",
+          "Internal: assess whether Kroger has mentioned 2027 budget constraints in recent touchpoints."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Align with Account Executive and Sales on expansion risk and budget outlook for 2027.",
+          "Brief Ops/Support: flag account for potential budget pressure; ensure support SLAs are strong to reinforce value.",
+          "Determine if CSM or Account Executive leads outreach based on relationship depth.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach out to [VP Operations] or [CFO] with a warm, supportive note anchored to supply-chain resilience and cost visibility—not layoffs.",
+          "Offer a brief conversation: 'As your teams navigate operational changes, we want to ensure Account Intelligence continues to deliver visibility and efficiency where it matters most.'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "In conversation, listen for cost-cutting scope and 2027 budget signals; map to platform/automation ROI (e.g., alert efficiency, store-network visibility).",
+          "If renewal is at risk, propose a value refresh: quantify supply-chain or store-operations savings and position analytics or integrations as high-ROI expansions."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7+",
+        "tasks": [
+          "Log call summary and budget outlook in CRM with renewal risk flag if appropriate.",
+          "Schedule follow-up aligned to Kroger's budget cycle; confirm renewal commitment and expansion appetite by EOM Q1 2027.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Ensuring Account Intelligence Delivers During Operational Transitions",
+      "body": "Hi [VP Operations],\n\nWe're following Kroger's recent operational announcements and want to reach out with support, not questions. We know periods of organizational change create complexity—and that's exactly when real-time supply-chain visibility and store-operations alerts matter most.\n\nOver the past [X period], your team has built strong workflows around our platform and automation. As your cost and efficiency priorities evolve, we'd like to ensure Account Intelligence continues to be a core tool for that work.\n\nWould you have 20 minutes in the next week to reconnect? We'd love to discuss how we're helping you drive operational resilience right now.\n\nBest,  \n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚩 **Kroger account risk signal**: US Labor Dept. investigation + public criticism of offshore hiring + reported 3,000 job cuts. High likelihood of 2027 budget constraints and IT/data team disruption. **Play**: Protect renewal by proactively connecting with [VP Ops/CFO] on supply-chain ROI and cost visibility—reaffirm Account Intelligence as an efficiency partner during change. **Lead**: CSM/Acct Mgr. **Ask**: Align on renewal risk level and 2027 budget outlook in next call; flag for Sales if expansion at risk.",
+    "crmTask": {
+      "title": "Kroger: Protect Renewal—Labor Investigation & Cost-Reduction Risk",
+      "due": "In 3 days",
+      "notes": "Signal: US Labor Dept. suspended green card applications; Senator Moreno publicly criticized offshoreing; 3K job cuts reported. Risk: 2027 budget pressure, IT/data team disruption, potential platform expansion freeze. Action: Outreach to VP Operations or CFO to understand cost-reduction scope and renewal/expansion outlook. Position Account Intelligence as operational efficiency and supply-chain visibility partner. Watch for renewal risk and budget constraints in conversation."
+    },
+    "doneWhen": "Call completed with [VP Operations] or [CFO]; 2027 budget outlook and renewal confidence level documented in CRM.",
+    "generatedAt": "2026-12-12T06:24:43.339Z"
+  },
+  "a_18cft9f": {
+    "signalId": "a_18cft9f",
+    "account": "Kroger",
+    "signalTitle": "Job cuts and restructuring",
+    "play": "protect_renewal",
+    "goal": "Demonstrate how our platform and automation reduce manual headcount and protect ROI during Kroger's cost restructuring, ensuring continued investment in data and operations tooling.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance / CFO, VP Operations, VP IT",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm scope of job cuts and which teams are affected (data, supply chain, merchandising, finance reporting).",
+          "Review Kroger's current platform usage: volume of automated alerts, workflows, and manual tasks displaced by automation.",
+          "Check renewal status and renewal date; flag any risk of budget freeze or scope reduction."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Account Executive and Finance/Ops stakeholders on cost-protection narrative: how platform automation reduces FTE dependency.",
+          "Align with Product on data ROI case studies relevant to retailer headcount reduction (similar restructuring wins).",
+          "Confirm CSM leads outreach; AE supports CFO/Finance conversation.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–7",
+        "tasks": [
+          "Reach out to [VP Finance] with invitation to a 30-min cost-efficiency review: map current automation impact and identify new workflows to reduce manual ops.",
+          "Reference the restructuring publicly (acknowledge the news), then pivot to business continuity: 'We want to ensure your data and supply-chain teams stay efficient during the transition.'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct business review with [VP Finance], [VP Operations], and [VP IT]: quantify headcount savings from existing automation (alerts, approvals, playbooks).",
+          "Propose 2–3 high-ROI workflow expansions (e.g., automated supply-chain exception handling, demand forecasting alerts) that offset planned reductions.",
+          "Confirm renewal commitment and budget alignment for next fiscal year."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log business review summary, headcount-reduction impact, and renewal confidence in CRM.",
+          "Schedule quarterly check-ins to track workflow adoption and cost savings during restructuring.",
+          "Report back to Product on cost-containment use cases and feature requests.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Protecting efficiency during transition: Account Intelligence + Kroger operations review",
+      "body": "Hi [VP Finance],\n\nWe saw Kroger's recent restructuring announcement and want to support your operations team through the transition. Our platform and automation workflows have saved your supply-chain and merchandising teams significant manual work this year—and there's an opportunity to deepen that efficiency as you optimize headcount.\n\nWould you have 30 minutes in the next two weeks for a quick review? We'd walk through the automation impact today and explore workflows that could reduce manual ops further without adding complexity.\n\nLooking forward to staying close.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger announced 3K job cuts and restructuring. This is a renewal risk (budget freeze) and a protection play opportunity. We should proactively show [VP Finance] + ops leadership how our platform automation reduces FTE dependency and protects their data/supply chain coverage. CSM to lead outreach with AE supporting. Confirm renewal strength and secure budget alignment during the restructuring window.",
+    "crmTask": {
+      "title": "Kroger Cost Restructuring: Efficiency & Renewal Review",
+      "due": "In 7 days",
+      "notes": "Signal: Kroger announced 3,000 job cuts and restructuring (2026-12-10). Renewal risk: budget and scope reduction during cost-containment phase. Opportunity: position Core Platform and Workflow Automation as headcount-reduction tools. Current products: Platform, Automation. Whitespace: Analytics (pricing/demand), Integrations (acquired banners). Action: Schedule business review with CFO/Finance/IT to map automation ROI, propose new cost-saving workflows, and confirm renewal and budget alignment. Analyst recommended proactive outreach to protect discretionary spending during restructuring."
+    },
+    "doneWhen": "Business review scheduled and held with [VP Finance] and ops leadership; renewal confidence confirmed and budget alignment secured for next fiscal year.",
+    "generatedAt": "2026-12-12T06:24:44.972Z"
   }
 }

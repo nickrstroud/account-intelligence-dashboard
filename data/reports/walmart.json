@@ -1422,5 +1422,24 @@
         "publishedAt": "2026-12-10T17:45:39.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-12T06:24:16.122Z",
+    "source": "daily",
+    "headline": "Walmart opening new stores in 2027; routine expansion activity",
+    "signals": [
+      {
+        "category": "New store openings",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart announced plans to open new stores in 2027. For a retailer of Walmart's scale (5,000+ stores globally), new store openings are routine business; however, each new location represents incremental POS, inventory, and merchandising data flowing through the platform.",
+        "suggestedAction": "Confirm with the Walmart operations team whether the 2027 store openings will be fully integrated into the platform from day-one onboarding, and assess whether new store clusters represent an opportunity to expand Workflow Automation for merchant and supply-chain alerting in those regions.",
+        "sourceName": "AL.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1BZSkFWaTBTZUlPV1lKVXFDV1FEemZyT0s1ZnB2ckllamJvc1RkcFNjczZyUFYyVHJpMEdReVptekk0TnRtMTJFWk93eVlFMEIzazVuV2l5RXo1THA4R3FORXZoV1lNbWlzQ2wtVDdIRXI3dENHUVBhZU1nM3htWWliOWw0bnFyLXlYakN4SkZZUEMz0gGoAUFVX3lxTE16ZE5vOHpZZF96UmNEaFdsUzJLcy1aWDU0SnRIUHh0T3lJRlVJalFHNUNYSFl6eWVfU2llb241cFViSXQ1OG1pNHZuczZfX0picVYtdFJDMlJWOEtLSVNqMlVlakwybzF4aWZxTzhORUxGVnZTVzFQemxkcTZ2ZFJTa0VWTkFlek05YmFIdGxqbXJHQkxMamFJOUtNU1BOZGRCNm9FdTdoNA?oc=5",
+        "publishedAt": "2026-12-10T16:59:00.000Z"
+      }
+    ]
   }
 ]

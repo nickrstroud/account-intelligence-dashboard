@@ -2163,5 +2163,35 @@
         "publishedAt": "2026-12-09T19:17:43.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-13T05:06:04.245Z",
+    "source": "daily",
+    "headline": "CEO transition underway; soil-health innovation signals supply-chain focus but no immediate platform impact",
+    "signals": [
+      {
+        "category": "CEO Departure",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": 0,
+        "summary": "PepsiCo's Board is actively considering replacements for CEO Ramon Laguarta. Leadership transitions at this scale trigger vendor reviews and relationship re-grounding.",
+        "suggestedAction": "Schedule a congratulatory check-in with the incoming CEO's office (once named) and Finance leadership. Prepare a brief on how the Core Platform and Workflow Automation support PepsiCo's demand-and-supply visibility across Frito-Lay, Quaker, and Pepsi—positioning AI-ready analytics as a tool for the new CEO's strategic priorities.",
+        "sourceName": "WSJ",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemJDNEJrd3VMa0VrWnF6LUJIakxkLVB3Y2ZWa2FZX3ktY3BteGx1RGtVenVUS2ZqMUJXWS1qNVE0Q1J3bjZUZXk5WVNKTVQwRl9Ob1ZvNFhHU2RBaGd6RExaOVdJRUdtVEtWSUhDRFBveFF3S2VVU3NCRGJIRVlsSG9saVJndGt5M3RxSHQ4R3ZOZzM4TVZSbHEwbFRlY2ZoTVU0RE9yS3Q?oc=5",
+        "publishedAt": "2026-12-12T19:55:00.000Z"
+      },
+      {
+        "category": "Agricultural Technology & Supply-Chain Innovation",
+        "updateType": "supply_chain",
+        "play": "none",
+        "score": 0,
+        "summary": "PepsiCo is deploying acoustic soil-health assessment for regenerative agriculture. This signals supply-chain resilience and sustainability focus but does not indicate new data or analytics needs on the Account Intelligence platform.",
+        "suggestedAction": "Monitor for broader supply-chain digitalization announcements. If PepsiCo expands regenerative agriculture data collection or integrates soil-health sensors into supply-chain planning, flag as a potential Data Integrations and Workflow Automation play for sustainability alerting.",
+        "sourceName": "FoodNavigator.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVg0cUhGRFFyQUw0eTZzLXd4SmY0MWdjTW56alllSFg3UzBNVDhwV3o1bWVURGE0ZTNmejlkTkowX1FnUzFTRVNUNE5ON2t3LU5vRzJLNUZoMzM3ZkdwV0E0U0ZtXzJBeE9uRG1BTi1OMUpiejZ4SWpKOW1uSGs2YWNlMjFHQlJuZXVQcFNUQTlvUm1vemdUTGFyQnYzUFNzVXRhRkVlc0kwYnhYLU1LMzZ1QnY4QQ?oc=5",
+        "publishedAt": "2026-12-10T17:10:02.000Z"
+      }
+    ]
   }
 ]

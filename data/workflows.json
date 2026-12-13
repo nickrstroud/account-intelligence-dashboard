@@ -70265,5 +70265,79 @@
     },
     "doneWhen": "Business review scheduled and held with [VP Finance] and ops leadership; renewal confidence confirmed and budget alignment secured for next fiscal year.",
     "generatedAt": "2026-12-12T06:24:44.972Z"
+  },
+  "a_2k33pv": {
+    "signalId": "a_2k33pv",
+    "account": "Kroger",
+    "signalTitle": "US layoffs and restructuring",
+    "play": "protect_renewal",
+    "goal": "Confirm that Kroger's platform and automation investments are insulated from restructuring, and position AI tools as force multipliers for the leaner operations they're building.",
+    "owner": "CSM/Acct Mgr. + VP Finance or Ops (internal alignment)",
+    "contactRole": "VP Operations or VP Finance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Kroger's renewal timeline, platform/automation utilization (store alerts, supply chain playbooks), and any recent executive changes or cost-reduction initiatives.",
+          "Check with Support and Ops: Are there any open support tickets, performance issues, or low adoption areas in automation that could signal churn risk during restructuring?",
+          "Brief the Account Executive on the scope: Is this layoffs-driven cost-cutting, or are platform/automation seen as strategic efficiency levers?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align internally: Does our Sales/Executive stakeholder have recent Kroger context? Any feedback from [VP Operations] or Finance on headcount/budget pressure?",
+          "Agree on narrative: Position AI platform + automation as a way to maintain (or improve) operational resilience with smaller teams, not as a cost to cut.",
+          "Decide lead: CSM owns the outreach; bring in AE if expansion (integrations for acquired banners) is in scope.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach [VP Operations] or [VP Finance] with a brief, warm message: acknowledge the news, express support, and offer a 20-min check-in on how Account Intelligence can help Kroger run leaner operations.",
+          "Lead with their win: Show 1-2 concrete examples from their own data (store alert efficiency, automation ROI) that prove platform value scales down headcount."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "In the call, ask directly: Which teams/functions are affected? Are there supply-chain or store-operations roles being reduced where automation can backfill?",
+          "If automation adoption is low in any area, offer a quick 'efficiency sprint': co-led workshop on under-used playbooks or alert workflows that could reduce manual work.",
+          "If integrations for acquired banners are deprioritized due to restructuring, acknowledge it but keep the door open: outline the timeline if/when M&A integration resumes."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Log call notes and exec sentiment: Is platform/automation secure, or is there budget pressure? Flag if renewal conversations shift.",
+          "If risk is confirmed, escalate to CSM/Acct Mgr. + AE for account defense plan (e.g., CFO business case, cost-avoidance story).",
+          "Set a 30-day check-in to track any changes in team structure, usage, or renewal timing.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in: How we can help Kroger run leaner",
+      "body": "Hi [VP Operations],\n\nI saw the news about Kroger's restructuring, and I wanted to reach out with support. These transitions are always challenging.\n\nI'd love to spend 20 minutes understanding what your teams are navigating right now—and explore how Account Intelligence can help you do more with fewer people. Our automation and platform have already cut manual work in your store and supply-chain teams; this could be a good time to double down on the ROI.\n\nLet me know if next week works for a quick call.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger announced US layoffs and restructuring (cost-cutting signal). We own Core Platform + Automation here; renewal is at risk if headcount cuts hit supply-chain or store-ops teams. CSM to call [VP Operations] this week to validate scope and position AI tools as productivity levers, not costs to cut. If budget pressure emerges, we'll escalate to CFO business case. Flag any changes in team structure or adoption.",
+    "crmTask": {
+      "title": "Protect: Kroger layoffs & restructuring — validate platform/automation security",
+      "due": "In 3 days",
+      "notes": "Signal: US layoffs + India expansion announced 2026-12-11. Cost-cutting expected. Products at risk: Core Platform, Automation (store/supply alerts). Action: Call [VP Operations] or [VP Finance] to confirm restructuring scope, platform/automation status, and headcount impact on our customer teams. Position as efficiency multiplier. Whitespace to revisit: analytics (pricing/demand) and integrations (acquired banners) may be deprioritized during restructuring."
+    },
+    "doneWhen": "Call completed with [VP Operations] or [VP Finance]; confirmation that platform and automation remain funded and strategic, or account defense plan escalated to CSM/Acct Mgr. if risk is confirmed.",
+    "generatedAt": "2026-12-13T05:06:20.549Z"
   }
 }

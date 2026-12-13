@@ -2111,5 +2111,24 @@
         "publishedAt": "2026-12-10T21:45:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-13T05:06:04.759Z",
+    "source": "daily",
+    "headline": "Kroger layoffs and restructuring trigger policy scrutiny; potential cost-cutting headwinds for platform expansion",
+    "signals": [
+      {
+        "category": "US layoffs and restructuring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger announced U.S. layoffs and expansion in India, drawing criticism from Ohio senator and Trump administration scrutiny over green-card hiring practices. Layoffs signal cost-cutting and potential headcount reduction across operations.",
+        "suggestedAction": "Contact Kroger's VP of Operations or Finance to understand the scope and timeline of layoffs. Clarify whether automation and platform initiatives are affected, and position Account Intelligence as a tool to drive efficiency and reduce headcount needs in supply chain and store operations — turning a cost-cutting narrative into one of productivity.",
+        "sourceName": "The American Bazaar",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3FyOVJEQXVqanFHa2FwMktVZW9TLXZWQWlsNU1NbTFKS01TeG12RTJ3MXFTQW40ZHd0YjVXa2RaNkc2X0ZhNzFXRm9qN2hQYUptUVJ3Rkk5ODhMbHAzNV9jWGxjVkJxeXg2cUR5TnlRLVByR1VMbnRnVndNSC03YjNfUmRnUHo1azhCZG44UHNkX1E5LU5aa2gwWGNUSWNBQk8yLWxqVzFLZTJUbEcwYTZoLTVEVC1aSUE?oc=5",
+        "publishedAt": "2026-12-11T11:58:55.000Z"
+      }
+    ]
   }
 ]

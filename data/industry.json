@@ -1,5 +1,41 @@
 [
   {
+    "id": "Vzd1pHbzBTVE00V2c_b2M9NQ",
+    "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-12T15:35:00.000Z",
+    "analyzedAt": "2026-12-13T05:06:29.934Z",
+    "updateType": "trade",
+    "relevance": 3,
+    "summary": "Walmart faces a fresh lawsuit over $2.9 billion in Trump tariff refunds, highlighting ongoing tariff disputes and financial exposure for major retailers.",
+    "angle": "Tariff exposure and trade policy uncertainty directly impact cost of goods and procurement strategy. This is an immediate talking point for Walmart and CPG suppliers navigating tariff pass-through and pricing decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "JWRnBWV0RWMlVFZGo_b2M9NQ",
+    "title": "Changing SNAP requirements frustrate Iowa small businesses",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjhCOWgzcnVGRE91SElxUGRwcW44ejlWSWZERGhsRlh3YkZ5dndGcTM4ZWJ4ekFySkxQajJaLWkzRkotYVJjRTZneFRtSG93NHNTb0J2RGZmdGRSRFJBR0l0d0JFWEx0MHB2RHc1NzhzcDNpeFJ0Y0w4ajB2NEFVMzUwakp0WElFUVhTTFdjTWdIeVNwcVlSWWd5VENzUVR0dG9TVmZST192WGtweXhyV1pKb2JNM2VSanNOMC1lbmZYVVV5RUVQZkhHSTlVVjJZVnNOd3J2VFpVWDV2UEdj?oc=5",
+    "sourceName": "The Gazette",
+    "publishedAt": "2026-12-12T11:30:00.000Z",
+    "analyzedAt": "2026-12-13T05:06:29.934Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Changing SNAP requirements are frustrating Iowa small businesses, signaling potential regulatory shifts that could affect benefit-eligible product eligibility and low-income consumer purchasing patterns.",
+    "angle": "SNAP policy changes directly shape consumer demand and basket composition for CPG manufacturers and grocers. Analytics on demand shifts and affordability pressure are critical for pricing and assortment planning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "VGRpTmpGZlF6ZG9kUT9vYz01",
     "title": "#2026InReview: How retail media moved beyond performance marketing",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmJkMndXZDJqUnBsVGdWR0tveWI4TEdJdzZhYUVhWXJia05XNU5TOUw5V1Y1cjlCUlhmdnVDcS0yektnVFVYbmFCWXhhcnZQbzBCWng4LVRES3dhV0I4STBtMXFyMVFndGRIT3V1aDBFUzhxNm9yVXBlMFdid1ZyS1hGVEUwYUlUNmxCdzhPeHdyV2g0blFPN2FtS2xaajVuNmhpZlIzOW1yT1hvTElxa3h0YTdiNjFfQzdodQ?oc=5",
@@ -67,6 +103,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NoVFNVbHhhVXRsVEE_b2M9NQ",
+    "title": "Southern California watchmen ratify contract averting potential strike at ports, employers say",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjUzhJSjB0Yld6eG9mN1NDc0s3Xy1oUTRMODd6OGNzX0lPZGV0UWhQWTBfaUVrT1E4dVp1S1pGWG9UNTlsVnAtaUtxaUJTRjZQOUppQVhyanBIRDBfYmdrb1ZzUzBDLUM1bFlyRERPZ3hTSUlxaUtlTA?oc=5",
+    "sourceName": "Charlotte Observer",
+    "publishedAt": "2026-12-11T17:54:05.000Z",
+    "analyzedAt": "2026-12-13T05:06:34.041Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Southern California port workers' union ratified a new contract, averting a potential strike at LA-LB ports. This avoids a major supply-chain disruption for CPG and retail companies dependent on West Coast import logistics.",
+    "angle": "Port labor stability matters directly to CPG manufacturers and retailers moving goods through LA-LB. Customers managing supply-chain risk and routing should use this as a moment to review their logistics contingency planning and demand forecasting.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },
@@ -175,6 +228,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VjbEJEVmkwMGMxaFY_b2M9NQ",
+    "title": "ILWU Local 26 ratifies new LA-LB labor contract with PMA",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd29EQTA2TmFFbWFubTR2ZGRLYzBZSjloWFZ1UUx1ejQzMUR6NjM0SHdOY2ZRQWM2RGZFLVlZbHVfNzJfSDlKdllyTzRjNFZiOEszWkdaeUt6VHR4aW9aNDg3Z2RhZWdVX3Nhc0FwQ0ZuRzRLWFZZTFU2bTE1UXNaLTd3S0d4cDhiUmxJdGM5clBDVi00c1hV?oc=5",
+    "sourceName": "Journal of Commerce",
+    "publishedAt": "2026-12-11T13:03:00.000Z",
+    "analyzedAt": "2026-12-13T05:06:34.041Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "ILWU Local 26 ratified a new labor contract with the Port of LA-LB (PMA). The contract secures labor peace at one of the largest U.S. container ports handling significant CPG and retail imports.",
+    "angle": "Port labor stability is a critical input to supply-chain risk management and demand-driven logistics planning. Customers should re-baseline their cost assumptions, inventory planning, and order-to-delivery workflows with this new labor cost structure.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },
@@ -788,6 +858,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "V2JuVlljMGwzWkVWbj9vYz01",
+    "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard - ABC News",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR05RTHQ1Qy1nWlRPQTlBRDg1YVc5aUJMQ2x1VUlQZ0JaTUZFbERJLWcyMzlfam9VZUt0U2RacHgzNGVwQnRET1c4UmYxWGphcGlXWFJ6TnlSc3MxdDExVm4tam1lQUtwMlVrdHVUQzd6Q05rS2huc3hlY2JaZGZITmY1RTFnMmhwczJqRGhveEEycGdGbkZxd2tkTE5pelR4bjhNVnR5c0_SAa4BQVVfeXFMTS1pRjZXdmt6UjVoZkt3M2tTOUdYNno4STZQRXpGZzRGYVJCT05zYVFOYTJraWpvUUFrYUU3WUtmRldXVjV1MkJNWFgzNFRITEFxbFNSSVFmR05xR255dDBDZzMwZ0tiYVA3YWMtSU5EQkkxMU14cTVzcGFsVGY3WktqemVVenc5dkJSaHVmT0RQWG5WQmtBaW5RRWw2NWo4SnJubnBWbnVYc0l3ZEVn?oc=5",
+    "sourceName": "ABC News - Breaking News, Latest News and Videos",
+    "publishedAt": "2026-12-08T16:41:40.000Z",
+    "analyzedAt": "2026-12-13T05:06:29.934Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Post voluntarily recalls 22 cereal products due to potential choking hazard, triggering product safety and supply-chain disruption across retail and CPG channels.",
+    "angle": "Major recalls require immediate coordination across supply chain, inventory, and merchandising teams. This creates urgency for automation and alerting workflows to route recall execution to the right stakeholders.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },

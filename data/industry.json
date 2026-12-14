@@ -1,5 +1,42 @@
 [
   {
+    "id": "llVnBHUWxOblVqUlY_b2M9NQ",
+    "title": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFFwczV6cnVfZEwwakQ3X2o1b05oUzFzZHJVd0NkSnR5Q3hBaTRENFBObFhUWU01MmhvUzVuMnp4NmV5Uk9CQWQ4YkFpRlZqRWd2ZDhnLTNweWVxdF8welpfOGNQSTFPeThYZU9oYmt0SVZaMUItQmtiVUlBbDg3bDRzSkY4MU50Z2NmLXNIeVpGQlNnUjRV?oc=5",
+    "sourceName": "Uprise RI",
+    "publishedAt": "2026-12-13T20:29:15.000Z",
+    "analyzedAt": "2026-12-14T04:11:29.148Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Walmart and other major retailers received tariff refunds, raising questions about how refund proceeds are deployed and cost-of-goods impact going forward.",
+    "angle": "Walmart and other retailers managing tariff refunds need visibility into cost savings and how to reinvest them; this is a conversation starter on trade impact across the supply chain and product pricing.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "YQjRkemR5VFZGV1dnP29jPTU",
+    "title": "Retail media outgrows its performance-marketing roots",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjBJRVc2RGEyclRLV0IxVnNpcDJ6NGZZTnpiU05scThoZlhXWmY5YjBzRWotNEo2WXRBb0J1V1c4MFQ5VnFSNDU1VGxSMVJrWEUtNV9sbXljMUotQXBNdktmUHJIQy1SVUw5SDhZT3pEN3NWTkRrcXkyX1luMEdZSnBZdXB4dzdyTVFWWg?oc=5",
+    "sourceName": "MarkHub24",
+    "publishedAt": "2026-12-13T07:46:57.000Z",
+    "analyzedAt": "2026-12-14T04:11:29.148Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Retail media networks are expanding beyond performance marketing into broader e-commerce and customer-data strategies.",
+    "angle": "Retailers like Walmart, Kroger, and Costco are building retail media as a key revenue and data asset; analytics and integrations with vendor marketing platforms help CPG brands measure ROI and optimize spend on these networks.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "Vzd1pHbzBTVE00V2c_b2M9NQ",
     "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
@@ -36,6 +73,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "VRmZUMFZHV2pkUmF3P29jPTU",
+    "title": "Republicans want DoorDash for SNAP",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHJqMFY4VkEtN3JDdTN5LVRpbWVmVTd3cnJKUjJSOW9hUlc4aXdNSUdSVUtsT0lqYkFhSGxDaVB5a3N0YkMtZnZfcnVmZUJlZF9XV1FzSC1hQXdPVzNTMTR4VzFxOWd1aG5odnZCQnJxTkd2dWhaQlVLNXlTTi1ZTHNSWkJneUp1dlFLS1U0aTliVW5KU0hhY0tVUHlYaUFfT0VGWjdRaw?oc=5",
+    "sourceName": "The Alpena News",
+    "publishedAt": "2026-12-12T07:05:39.000Z",
+    "analyzedAt": "2026-12-14T04:11:32.594Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Republican lawmakers are proposing changes to enable SNAP recipients to use benefits for delivery services like DoorDash, expanding digital access to food purchasing.",
+    "angle": "SNAP policy changes directly affect CPG and retail customer shopper behavior and demand patterns. Understanding evolving benefit usage—especially delivery adoption—helps customers model demand and plan e-commerce strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "VGRpTmpGZlF6ZG9kUT9vYz01",
     "title": "#2026InReview: How retail media moved beyond performance marketing",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmJkMndXZDJqUnBsVGdWR0tveWI4TEdJdzZhYUVhWXJia05XNU5TOUw5V1Y1cjlCUlhmdnVDcS0yektnVFVYbmFCWXhhcnZQbzBCWng4LVRES3dhV0I4STBtMXFyMVFndGRIT3V1aDBFUzhxNm9yVXBlMFdid1ZyS1hGVEUwYUlUNmxCdzhPeHdyV2g0blFPN2FtS2xaajVuNmhpZlIzOW1yT1hvTElxa3h0YTdiNjFfQzdodQ?oc=5",
@@ -50,6 +104,23 @@
     "products": [
       "analytics",
       "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MnhJVDJKaFZrazJZdz9vYz01",
+    "title": "Food pantries deal with higher demand with fewer Ohioans using SNAP benefits",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWtBRDhzTEUwSWg1MlhIUFpQYVBTSG5XXzRzTE5iYmRxZ1hvSXZJcW9tbThKSmhYUmVmaVp5b1ZXNG9CODljWWV5VnJldlY5OFJZUXF5R2pGS3gxc09GSGxfV0h6NHZuaTQ3R0FyNWJOcXpLSjgza0pxLVZoREtPMVgtdVZ0R2xIT2JhVkk2Yw?oc=5",
+    "sourceName": "Yahoo",
+    "publishedAt": "2026-12-11T23:08:15.000Z",
+    "analyzedAt": "2026-12-14T04:11:32.594Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Food pantries in Ohio are reporting higher demand as fewer residents use SNAP benefits, signaling a shift in food assistance reliance.",
+    "angle": "Declining SNAP participation is a leading indicator of consumer demand softness in CPG categories and retail traffic, relevant for demand forecasting and pricing strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -88,6 +159,23 @@
     "mentionedAccounts": [
       "Kroger"
     ]
+  },
+  {
+    "id": "5TRFYzT0dvMVMyNVI_b2M9NQ",
+    "title": "2026 Holiday Shopping Trends: Value Seekers Check Every Price Twice",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdU4xUy1kUTJWRFI3WFltSk53ekFFX1A4ZTNLUkxDOHZsWktLVHYxczJfc3poczZnWHNZenQwREwzM2JMY19LX1JNYkVJZy11ZERxa0tOcHE5V0pjak01M3JtLTRJeGM1X0s5amp3aVdvQ0s0SFVkaE43TnNDSnUwSV9aU3NNSDV3OGo1S25R?oc=5",
+    "sourceName": "Bain & Company",
+    "publishedAt": "2026-12-11T20:26:05.000Z",
+    "analyzedAt": "2026-12-14T04:11:29.148Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "2026 holiday shopping shows consumers are price-conscious and comparing options closely, signaling sustained pressure on retail margins and pricing power.",
+    "angle": "CPG and retail customers need to understand price elasticity and consumer trade-downs in real time; analytics and demand forecasting become critical as shoppers become more price-sensitive.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "JU2kwdE9WRmhkVzVKP29jPTU",
@@ -407,6 +495,24 @@
     "mentionedAccounts": [
       "PepsiCo"
     ]
+  },
+  {
+    "id": "QXlSbkp0Tlc1NlRXYz9vYz01",
+    "title": "First Shift: EU sourcing rules and U.S. import pressure ramps up",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbTlXVGlvSWtjTmMyYnFad3FqZFExalhIMlJxLW5FTGlwVXJTUW5yVGZDaWVfVmNPcml1bEtBUE83d3pZd3JrVm8zUF9aTnhvX09fYW1XZFJxNVY3cUx6bTdYc2tUbDRfb1lybGRWYXFIWXJRdS1JSUdUSUlQTmljNmNISG1DMHdPUlhEZHAyRnJtNW56TWc?oc=5",
+    "sourceName": "Supply Chain Management Review",
+    "publishedAt": "2026-12-10T15:27:00.000Z",
+    "analyzedAt": "2026-12-14T04:11:29.148Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "EU sourcing rules and U.S. import pressure are raising complexity and cost for companies with global supply chains.",
+    "angle": "CPG and retail customers with international operations need to model sourcing options and tariff scenarios; automation and integrations help flag supply-chain changes and trigger mitigation workflows.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "Blcm1hcmtldHMvODc2OTA5Lw",
@@ -1305,6 +1411,23 @@
     "relevance": 2,
     "summary": "73% of consumer brand marketers report rising ad costs and are rethinking 2027 planning. This reflects broad pressures on marketing spend efficiency across CPG companies.",
     "angle": "Major CPG marketers are facing rising promotional and advertising costs; this is a prompt to discuss how Account Intelligence analytics can help optimize marketing ROI and forecast demand amid pricing pressure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "2UmpGbVdrSmpja2h5P29jPTU",
+    "title": "Consumer Brands Rethink 2027 Planning as 73% of Marketers Report Rising Ad Costs",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVVVOUI2d2gxMS1jdzUtMnRQeVRyMzRNam5qZ0ZHQ3B3NmxKVDRKZ09VOFYyZm1FLWM4cW5SblBwUm5zVE9tcG4wMldsSkgwMi1hMG9yLUZGcllaclA5d0MzRHM4RFRmWF80Mm9SZVJ2c2hLblBMOVpsYlliMVJzNGpwLWlMZkhzMk8wR0pFdGpSdGJEek16RGZPaDExZ09jX2ltbTBIck15RzFLNFVzWFZobkVUT3Y4bHBEMC1qQjVLUnhyTWtvRjFmWkJjckhy?oc=5",
+    "sourceName": "The Detroit News",
+    "publishedAt": "2026-12-07T12:47:16.000Z",
+    "analyzedAt": "2026-12-14T04:11:29.148Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "73% of consumer-brand marketers report rising ad costs in 2027, forcing rethinking of promotional budgets and channel allocation.",
+    "angle": "CPG brands need to optimize marketing spend and ROI across channels; analytics on marketing effectiveness and trade spend will help identify high-return campaigns and reduce waste.",
     "play": "analytics",
     "products": [
       "analytics"

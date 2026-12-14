@@ -2130,5 +2130,24 @@
         "publishedAt": "2026-12-11T11:58:55.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-14T04:11:17.329Z",
+    "source": "daily",
+    "headline": "Labor Department investigation into Kroger's foreign hiring practices creates potential legal and HR exposure.",
+    "signals": [
+      {
+        "category": "Labor Department Investigation",
+        "updateType": "regulatory",
+        "play": "none",
+        "score": 0,
+        "summary": "US Labor Department has opened an investigation into Kroger's foreign hiring practices. While this represents regulatory scrutiny and potential compliance risk, it does not directly impact platform usage, data needs, or business expansion at this time.",
+        "suggestedAction": "Monitor for any HR or staffing restructuring that might follow. If Kroger implements new hiring or compliance workflows, check in to see whether Workflow Automation capabilities for approvals and alerts could support their compliance documentation or reporting to regulators.",
+        "sourceName": "Progressive Grocer",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXU1YmlTd1lYNDVtY2JHZ01rMDFJOFplU0tfZ1FCUmctZjdzaEwzZjE5TEdnWHpSNmJ0SjQ1RFU5SXdpSG1FQURrQkJKRG9tZWZyc2FLcU9qU0lCckNoX3MzY0g5TUZ0VEs0b0JWLVRET0Jvd0Y1d1FYODhrXzBGSjh1R2Z1RUdhSjh3cGgwd3lCOEJLN0Z4ZkJDZ3hpb3Ex?oc=5",
+        "publishedAt": "2026-12-11T19:53:47.000Z"
+      }
+    ]
   }
 ]

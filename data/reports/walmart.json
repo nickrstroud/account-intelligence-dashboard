@@ -1441,5 +1441,35 @@
         "publishedAt": "2026-12-10T16:59:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-15T10:38:29.954Z",
+    "source": "daily",
+    "headline": "Walmart DC expansion and international regulatory headwind; modest expansion play offset by minor compliance risk",
+    "signals": [
+      {
+        "category": "New distribution center",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart is proposing a new distribution center in Fort Worth, Texas. As the largest US retailer, DC expansion is routine; however, any new DC adds logistics and supply-chain data that could be onboarded to the platform and tracked via workflow automation.",
+        "suggestedAction": "Confirm whether the Fort Worth DC is incremental capacity or a strategic hub. If incremental, ask the VP of Supply Chain whether this new facility will be integrated into their platform data model, and offer to scope a quick integration of the facility's inventory and shipment data.",
+        "sourceName": "NBC 5 Dallas-Fort Worth",
+        "sourceLink": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTmVZOVpBQVNiMkpxR2gxdkIxcGxXdDFzMEJqU1BDNng5eUl3cmE0OTZtWFRyUldrNzlxLTA1ZWt4QXduQkhNM0dkOTJzLUQwQ2RVN3lXcFlPRnJOTndNaG5iZ1dVMFlKak1ETG02Mm5LYWh1blRmMFZzMEhQcXpBOGUwU1NLSXZpdW1qZ3hXRVotTFpOeTR5ZmM3S3ZTNnJhajJma0c3blZIUjd0NmtMcWp0dlpJNU5hTV9laUh2RdIBxwFBVV95cUxNVnpZeE5Zd2swVHEtTm85VENMcjk3UWFVbHZhYWxvSnJWMFg3Q1V6VE1UdGJFZG8zYnFsTkRaLW9nTG0yV0lPdFhlY1hnVFBlT2k1eFl6VUFRaEMyTTJUaGd4T3RlN2xYX1pkMloxSVNUWnZEM3B5QjBBWUN2NXFWWWZNVHFIMGItWDBLbXdwSUliNVc1Tm8tRXFWQ2FJQmU1Z0JSM0wwelpXbFVhY0E5MUltN01xT0htWWNHcm9WWkZzdnNKdE1R?oc=5",
+        "publishedAt": "2026-12-09T22:49:35.000Z"
+      },
+      {
+        "category": "International regulatory probe",
+        "updateType": "regulatory",
+        "play": "retention",
+        "score": -1,
+        "summary": "India is warning Walmart's e-commerce subsidiary Myntra of penalties in an e-commerce probe. Regulatory pressure on international units can trigger cost controls and data/vendor scrutiny, particularly for high-ticket platform and analytics spend.",
+        "suggestedAction": "Monitor Walmart's overall compliance posture around the Myntra probe. Proactively check in with the Global Category Team lead to confirm that the India e-commerce unit remains covered on the platform and that any data-residency or compliance requirements are met; flag any risk to renewal for India operations.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVfbHlzanRMUDY3ajBvYkEycmdGRmJzMURFcmdXOUJMcExHSS1SR0F4Sk1rOXpJdUJrYW9OYS1UNjIxaXBWYXF0ZG16ZjBSbm85dk1Hck5WTUFXME1ESkVfRUNiTmRwbVBaTjUyRVBXcTV5UTUwT0pkNlRzbjh4UjdzMHF2dnZrYlhZbWw4eFRIYkNrU3hPZTVKYWNHZUN4eFJ0SVZ0Y0NTSVBJaUU4U3Y3OA?oc=5",
+        "publishedAt": "2026-12-14T12:31:32.000Z"
+      }
+    ]
   }
 ]

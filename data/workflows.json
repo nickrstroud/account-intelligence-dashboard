@@ -70339,5 +70339,582 @@
     },
     "doneWhen": "Call completed with [VP Operations] or [VP Finance]; confirmation that platform and automation remain funded and strategic, or account defense plan escalated to CSM/Acct Mgr. if risk is confirmed.",
     "generatedAt": "2026-12-13T05:06:20.549Z"
+  },
+  "a_ite6eb": {
+    "signalId": "a_ite6eb",
+    "account": "Coca-Cola",
+    "signalTitle": "New production facility",
+    "play": "onboard_expand",
+    "goal": "Establish data connectivity and visibility for the new Saratoga production facility across the core platform and supply-chain workflows.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm facility scope: brands, SKUs, production timeline, and business unit structure for Saratoga.",
+          "Review current core platform coverage (bottler network, geographies, data model) to identify integration gaps.",
+          "Check renewal status and existing automation/integrations roadmap for supply-chain use cases."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on expansion potential: new data volumes, possible automation scope (alerts, POs), and cross-team adoption.",
+          "Loop in Integrations and Data Ops to assess effort and timeline for facility data onboarding to core platform.",
+          "Align with Product on supply-chain workflow automation feedback (bottler network visibility, production planning alerts)."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Supply Chain Operations] with congrats on facility + invitation to brief session on how new production data flows into existing platform and supply-chain tooling.",
+          "Propose a technical working session with [VP Supply Chain Operations], [Manufacturing/Operations lead], and Account Intelligence integrations team to map facility data schema and onboarding plan."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-develop facility data integration plan: ERP connectors, POS feeds, production metrics, and go-live timeline aligned to facility ramp.",
+          "Build business case for workflow automation expansion: supply-chain alerts for bottler network, Saratoga production flags, and cross-facility visibility.",
+          "Define success metrics: data freshness SLA, adoption by supply-chain and category teams, alert response time."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log facility onboarding project in CRM with integration timeline and automation business case.",
+          "Track facility data go-live date and cross-team adoption metrics monthly.",
+          "Close loop with Product on supply-chain workflow automation feedback and bottler network visibility requirements."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Congrats on the Saratoga Facility – Let's Connect Production Data to Your Platform",
+      "body": "Hi [VP Supply Chain Operations],\n\nCongrats on the new Saratoga facility opening. We know new production capacity drives visibility needs across supply chain, manufacturing, and category teams.\n\nWe'd like to brief your team on how facility production data can flow into your core platform reporting and trigger real-time alerts for bottler network coordination and production planning. A technical working session with your ops and [Manufacturing/Operations lead] would help us map the right data connectors and onboarding timeline.\n\nHappy to chat this week. Looking forward to supporting the ramp.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚀 Coca-Cola facility expansion signal (Saratoga, $45M). New production capacity = data integration + supply-chain automation opportunity. CSM to validate scope with [VP Supply Chain Operations], align Sales/Integrations/Product on expansion play, and propose onboarding + workflow automation business case by Day 5. Lead: CSM/Acct Mgr. | Ask: confirm facility structure, brands/SKUs, and data onboarding timeline.",
+    "crmTask": {
+      "title": "Coca-Cola Saratoga Facility – Core Platform + Automation Expansion",
+      "due": "In 5 days",
+      "notes": "New $45M production facility in Saratoga County opens material expansion opportunity. Likely requires: (1) facility data integration to core platform for real-time production and category reporting, (2) supply-chain workflow automation for bottler network alerts and production planning visibility. Contact [VP Supply Chain Operations] to confirm facility structure (brands, SKUs, BU ownership), current bottler data model, and appetite for automation. Integrations team to assess onboarding effort. Product to gather supply-chain workflow automation feedback. Target: data go-live 60-90 days post-facility ramp; expand automation scope to include facility-level alerts."
+    },
+    "doneWhen": "Facility data integration project scope and timeline documented; workflow automation business case drafted and reviewed with [VP Supply Chain Operations].",
+    "generatedAt": "2026-12-15T10:38:48.215Z"
+  },
+  "a_bcj2cm": {
+    "signalId": "a_bcj2cm",
+    "account": "Walmart",
+    "signalTitle": "New distribution center",
+    "play": "onboard_expand",
+    "goal": "Onboard Fort Worth DC inventory and shipment data to the platform, and explore workflow automation opportunities for supply chain operations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Fort Worth DC is incremental capacity or strategic hub via supply chain or real estate contact; check if live date is known",
+          "Review current platform coverage: which DCs and logistics partners are currently integrated; identify data gaps",
+          "Assess renewal timing and expansion headroom; flag if Fort Worth aligns with existing contract or requires amendment"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales/Account Exec on expansion scope (new data volume, potential automation upsell); align on support role if contract discussion needed",
+          "Sync with Ops/Support on POS and e-commerce integrations currently running; identify DC integration pattern and dependencies",
+          "Brief Product on supply chain data modeling; gather automation use cases (inventory alerts, shipment routing, exception handling)"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach [VP Supply Chain] with a brief note: Fort Worth expansion news + offer to scope quick integration plan for the facility's data",
+          "Ask one discovery question: Will the new DC operate on the same POS/e-commerce platforms currently integrated, or new systems?",
+          "Suggest a 15-minute call to map the data feed and automation workflow opportunities"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Co-facilitate discovery call with [VP Supply Chain], [Supply Chain Data Lead], and Account Exec to scope DC data sources and integration timeline",
+          "Document: DC live date, data systems (inventory, shipment, labor), refresh cadence, and highest-impact automation workflows (e.g., low-stock alerts, carrier selection)",
+          "Prepare quick 1-page integration scope and timeline; include workflow automation pilots in scope"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log engagement and scope in CRM; set integration project milestone tied to DC go-live",
+          "Track data onboarding progress and automation workflow adoption in platform; report adoption and expansion revenue impact to leadership monthly",
+          "Close loop: confirm Fort Worth DC data live on platform and at least one automation workflow in production"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Fort Worth DC expansion—let's map the data integration",
+      "body": "Hi [VP Supply Chain],\n\nCongrats on the Fort Worth expansion. We saw the news and wanted to reach out early—this is a great opportunity to bring the new facility's inventory and shipment data into the platform alongside your existing DCs.\n\nA quick question: will Fort Worth use the same POS and e-commerce systems as your current facilities? If so, we can scope a simple data feed in parallel with your infrastructure rollout.\n\nWe'd also like to show you a few automation workflows our supply chain customers use for new facilities—low-stock alerts, carrier assignments, exception handling. Happy to do a quick 15-minute call if that's helpful.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚀 Walmart Fort Worth DC expansion signal. Supply chain data onboarding + automation play. CSM to validate integration scope and confirm live date with [VP Supply Chain]; Sales to loop in if contract expansion needed. Quick discovery call Day 7–14 to scope data feed and automation workflows. DRI: CSM/Acct Mgr.",
+    "crmTask": {
+      "title": "Walmart Fort Worth DC: Data Integration + Automation Scope",
+      "due": "In 14 days",
+      "notes": "Signal: Walmart announced Fort Worth, TX distribution center expansion. Analyst suggests confirming if incremental or strategic hub; if incremental, offer to scope DC inventory/shipment data integration into platform. Current products: Core Platform + POS/e-commerce integrations. Whitespace: DC data, analytics for pricing/demand, automation for merchant workflows. Approach: validate DC scope and go-live date → align Sales/Ops/Product → engage [VP Supply Chain] with integration offer → discovery call to scope data sources and automation pilots → track onboarding progress to platform go-live."
+    },
+    "doneWhen": "Fort Worth DC inventory and shipment data live on the platform, and at least one supply-chain automation workflow (e.g., low-stock alert or carrier assignment) is in production.",
+    "generatedAt": "2026-12-15T10:38:48.847Z"
+  },
+  "a_1q3pgyx": {
+    "signalId": "a_1q3pgyx",
+    "account": "Procter & Gamble",
+    "signalTitle": "Brand OS platform initiative",
+    "play": "onboard_expand",
+    "goal": "Understand Brand OS architecture and position Account Intelligence platform as the unified analytics and insights layer for cross-brand operations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Digital Officer or VP Brand Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review P&G's Brand OS announcement and architecture docs (if public); confirm scope across brand teams and data sources.",
+          "Audit current Account Intelligence footprint: which brands/teams own platform, analytics, and integrations; identify data gaps.",
+          "Check renewal timeline and any open expansion conversations; flag internal risks or dependencies."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and CSM leadership: Brand OS signals modernization and potential new data flows; alignment needed on expansion positioning.",
+          "Loop in Product team: gather early input on integration roadmap with Brand OS; flag cross-brand analytics and forecasting use cases for feedback.",
+          "Agree who leads outreach: CSM takes relationship, AE joins conversation if expansion opportunity emerges."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send brief email to [Chief Digital Officer] or [VP Brand Operations] referencing Brand OS initiative and offering a 20-min sync to explore how Account Intelligence can support unified analytics across brand teams.",
+          "Lead with their business priority (operational unification), not our product pitch; mention cross-brand demand forecasting and analytics as natural fit."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct sync: listen for Brand OS data architecture, integration needs, and timeline; share how our Core Platform, Analytics, and Integrations layer together for cross-brand insights.",
+          "If Brand OS feeds new data sources into Account Intelligence platform, propose technical discovery with Product and their data/engineering leads.",
+          "Identify whitespace: explore Workflow Automation as alerting layer for retailer-specific insights and merchandising workflows across brands."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outcomes in CRM: Brand OS scope, data flows, integration timeline, and expansion opportunity size (new users, analytics, automation, integrations).",
+          "Schedule follow-up with internal team (Account Executive, Product) to align on proposal scope and pricing.",
+          "Measure success: agreement to joint discovery workshop or technical integration roadmap by end of Q1."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Aligning Account Intelligence with P&G's Brand OS—Cross-Brand Analytics Opportunity",
+      "body": "Hi [Chief Digital Officer / VP Brand Operations],\n\nWe've been following P&G's Brand OS initiative with great interest. As your brand teams unify operations and data, we'd love to explore how Account Intelligence can serve as the unified analytics and forecasting backbone across your brand portfolio.\n\nOver the past [tenure], your teams have built strong demand, pricing, and market-share analytics on our platform. With Brand OS bringing new data sources and integration points, we see an opportunity to deepen coverage—especially cross-brand demand forecasting and retailer-specific alerts for merchandising teams.\n\nWould you have 20 minutes in the next week to walk through Brand OS architecture and explore how we can support your roadmap?\n\nBest regards,\n[Your Name]"
+    },
+    "slack": "P&G Brand OS initiative signals tech modernization and expanded data infrastructure. We own Core Platform + Analytics across brands; whitespace is Workflow Automation for retailer alerts. Play: onboard_expand. CSM leads outreach to CDO/VP Brand Operations to understand integration needs and position analytics suite as cross-brand insights layer. Ask: schedule discovery call by Day 5; target joint technical discovery by Q1.",
+    "crmTask": {
+      "title": "P&G Brand OS: Explore unified analytics and integration opportunity",
+      "due": "In 7 days",
+      "notes": "Signal: P&G investing in Brand OS platform for brand operations unification. Current coverage: Core Platform + Analytics Suite + Data Integrations across brand teams. Whitespace: Workflow Automation for retailer-specific alerts. Next step: sync with CDO or VP Brand Operations to understand architecture, data flows, and integration roadmap. Expansion opportunity: new data sources, cross-brand analytics, automation workflows. Joint discovery with Product recommended if integration feasible."
+    },
+    "doneWhen": "First conversation completed with [Chief Digital Officer] or [VP Brand Operations]; technical discovery workshop scheduled or integration roadmap aligned by end of Q1.",
+    "generatedAt": "2026-12-15T10:38:48.885Z"
+  },
+  "a_3c2bm5": {
+    "signalId": "a_3c2bm5",
+    "account": "Procter & Gamble",
+    "signalTitle": "Portfolio rationalization / asset sale",
+    "play": "protect_renewal",
+    "goal": "Confirm that P&G's Karachi divestiture does not create gaps in platform coverage, data integrations, or regional team access that could affect renewal value or expansion plans.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance (Asia-Pacific) or VP Operations (EMEA)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review P&G's current platform footprint: which business units, brands, and regions run on Account Intelligence today (Karachi plant included or not).",
+          "Check integrations tied to Karachi operations (ERP, POS, production data)—confirm whether decommissioning is needed or whether data flow continues.",
+          "Identify which internal P&G teams rely on Karachi data for EMEA/Asia-Pacific analytics, and whether divestiture creates orphaned data or team coverage gaps."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive and Customer Support to assess risk: is this a contract amendment (reducing scope/seats/data volume), or are teams simply shifting to new legal entity?",
+          "Brief Product on the divestiture: flag whether Colgate customer win or retention risk exists, and what platform decommissioning looks like operationally.",
+          "Agree on CSM lead and Account Executive support for outreach.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Procter & Gamble right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–4",
+        "tasks": [
+          "Reach [VP Finance (Asia-Pacific)] or [VP Operations (EMEA)] with a note framed around *operational continuity*: 'We noticed the Karachi transition—want to make sure your team's visibility and data flow stay seamless.'",
+          "Listen for scope of change: team headcount reduction, data integration endpoints, or business unit realignment affecting platform usage.",
+          "Offer support: data decommissioning, re-mapping of integrations, or team user-seat adjustments post-transition."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 4–14",
+        "tasks": [
+          "If material scope reduction confirmed, document and proposal: adjust contract (data volume, integrations, or seats), confirm renewal timeline impact, and confirm whether decommissioning is on P&G or Account Intelligence roadmap.",
+          "If no material change, confirm in writing for renewal file: Karachi data/team coverage status quo or transition completed without platform impact.",
+          "Identify expansion offset: pitch Workflow Automation for retailer alerts to other P&G regions (EMEA, APAC) to offset any headcount loss in Karachi."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal risk assessment and scope-change decision in CRM. Close ticket when contract amendment or renewal confirmation is in writing.",
+          "Track Colgate as new prospect (Analyst handoff: does Colgate run Account Intelligence for Karachi plant operations?).",
+          "Flag Workflow Automation expansion opportunity in next business review.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Karachi transition—keeping your Account Intelligence deployment seamless",
+      "body": "Hi [VP Finance (Asia-Pacific)],\n\nWe caught news of the Karachi plant transition to Colgate. Wanted to reach out early—not to add to your plate, but to make sure your team's data and visibility stay intact during the shift.\n\nQuick questions: Does the divestiture affect the business units or teams running Account Intelligence in EMEA or Asia-Pacific? Any integrations or data sources tied to Karachi operations that need a refresh on our side?\n\nWe're here to help smooth the transition—whether that's updating integrations, adjusting team access, or just confirming everything stays connected. Let me know what timing works best.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G divested Karachi plant to Colgate. Need to confirm impact on platform footprint (teams, data volume, integrations) in APAC/EMEA. CSM to reach [VP Finance or Ops] by Day 2. If material scope reduction: contract amendment. If clean: renewal file confirmation + Automation expansion pitch for other regions. AE support on risk assessment and Colgate prospect handoff.",
+    "crmTask": {
+      "title": "P&G Karachi divestiture – renewal risk assessment & scope validation",
+      "due": "In 4 days",
+      "notes": "Portfolio rationalization signal: P&G divested Karachi manufacturing plant to Colgate (Dec 2026). Flag: potential impact to APAC/EMEA platform coverage, team headcount, or data integrations. CSM to validate scope of change and confirm renewal impact. If reduction confirmed, prepare contract amendment. If no material change, close with renewal confidence. Opportunity: Automation product pitch to offset headcount loss. Colgate handoff to Sales as new prospect."
+    },
+    "doneWhen": "P&G confirms in writing (email or renewal amendment) that platform scope is unchanged post-transition, or contract amendment is signed reflecting reduced coverage/seats/data volume.",
+    "generatedAt": "2026-12-15T10:38:50.671Z"
+  },
+  "a_1xy57k8": {
+    "signalId": "a_1xy57k8",
+    "account": "Walmart",
+    "signalTitle": "International regulatory probe",
+    "play": "protect_renewal",
+    "goal": "Confirm that Walmart's India e-commerce operations remain compliant on our platform and secure the India renewal before regulatory pressure triggers cost or vendor cuts.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Global Category Team Lead; India Regional Head (Compliance/Operations)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Pull India e-commerce unit's current platform coverage, data residency config, and renewal timeline. Flag any data stored outside India.",
+          "Check internal compliance and legal notes for any prior Myntra-related issues or audit findings.",
+          "Confirm whether India e-commerce operations are on a separate contract or bundled into global renewal."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and CSM on renewal risk and compliance sensitivity; agree on outreach lead.",
+          "Loop in Account Operations to flag any India residency or compliance constraints for contract renewal.",
+          "Prepare talking points: how our platform meets India data-localization rules and audit readiness.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Walmart right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Outreach from CSM/Acct Mgr.: warm check-in on India e-commerce operations and any data or compliance changes needed in light of regulatory environment.",
+          "Offer: audit of current data-residency setup and compliance controls; no pitch."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "If compliance gap found: work with [India Regional Head] to scope and document remediation (e.g., data migration, encryption, audit log enhancements).",
+          "Lock India renewal terms early (before Q1 budget review) and anchor renewal to compliance framework.",
+          "If no gap: document compliance confirmation in writing for their audit trail; use as renewal anchor."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal conversation and compliance status in CRM. Set monthly check-in through renewal close.",
+          "Flag any escalation from Myntra probe to Product team for future India data-handling roadmap input.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "India e-commerce + compliance: quick check-in on data setup",
+      "body": "Hi [Global Category Team Lead],\n\nWe've been following recent developments in the India e-commerce regulatory environment and wanted to reach out proactively. With Myntra under review, many retailers are taking a close look at data-residency and compliance posture.\n\nWe'd like to do a quick audit of your current setup on our platform for India operations—make sure we're meeting all local data-localization and audit requirements, and confirm you have everything you need for compliance discussions with regulators.\n\nNo changes needed unless you spot a gap. Happy to walk through our residency config and controls in a brief call.\n\nBest,  \n[Your name]"
+    },
+    "slack": "🚨 Regulatory risk flag: Myntra (Walmart India e-commerce) under probe. This could trigger cost controls and vendor scrutiny across Walmart's international footprint. CSM to reach out to [Global Category Team Lead] and [India Regional Head] to confirm India operations are compliant on our platform and lock renewal early before Q1 budget review. High risk if we lose India coverage. CSM leads outreach; AE supports for renewal conversation.",
+    "crmTask": {
+      "title": "Protect: Walmart India e-commerce compliance & renewal",
+      "due": "In 3 days",
+      "notes": "Myntra regulatory probe (India) – potential trigger for cost controls and vendor scrutiny. Need to confirm: (1) India e-commerce unit's current platform coverage and data-residency config; (2) any compliance gaps vs. India data-localization rules; (3) India renewal timeline and contract structure. Proactive compliance audit + early renewal lock are key to protect against budget cuts."
+    },
+    "doneWhen": "India e-commerce renewal terms locked in writing, with signed compliance confirmation attached to renewal agreement.",
+    "generatedAt": "2026-12-15T10:39:01.486Z"
+  },
+  "a_1ph623b": {
+    "signalId": "a_1ph623b",
+    "account": "Kroger",
+    "signalTitle": "Merger Opposition & Regulatory Risk",
+    "play": "protect_renewal",
+    "goal": "Confirm that Kroger's platform and automation roadmap remains stable despite merger uncertainty, and strengthen our relationship with strategy leadership during a critical period.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Strategy or VP M&A",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's renewal timeline, current platform/automation usage, and any recent roadmap pauses or changes in deployment velocity",
+          "Check internal notes for any recent product feedback, blockers, or strategy shifts flagged by Support or Product",
+          "Confirm Kroger's deal timeline and regulatory risk exposure via public filings or news"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief Account Executive and CSM/Acct Mgr. leadership: highlight retention risk if deal is delayed; clarify whether expansion (analytics, integrations) is paused",
+          "Align with Product on any known customer concerns about roadmap stability or feature prioritization during M&A",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach [VP Strategy] or [VP M&A] with a brief, supportive note: acknowledge the merger complexity, signal stability of our platform/automation partnership, and request a brief call to understand Kroger's current priorities"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Call [VP Strategy/M&A]: listen to merger timeline and risk; confirm platform/automation roadmap remains a priority; ask if regulatory uncertainty is affecting IT/analytics spend or business unit planning",
+          "If deal is at risk: propose a 'business continuity' conversation to show how Core Platform and Workflow Automation support scenario planning (store network, supply chain, pricing sensitivity during divestment/restructuring)"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Log call outcome and any roadmap shifts or renewal risk in CRM; flag to CS leadership if merger delay or deal block becomes likely",
+          "Schedule quarterly check-in to stay close as regulatory timeline evolves",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Kroger's Strategic Priorities During Merger—Let's Connect",
+      "body": "Hi [VP Strategy],\n\nWe've been closely following the Giant Eagle acquisition and the regulatory discussions unfolding. We know M&A complexity can shift IT and analytics priorities at a moment's notice.\n\nWe wanted to reach out simply to understand how the current timeline is affecting your platform and automation roadmap. Our Core Platform and Workflow Automation are core to your store and supply operations—we want to make sure we're aligned on your priorities through this period.\n\nWould you have 20 minutes this week to sync? We're here to support whatever comes next.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚨 Kroger merger opposition campaign in Ohio could delay/block Giant Eagle deal. Regulatory risk is real. We need to validate that Core Platform + Workflow Automation roadmap remains stable and isn't being de-prioritized during M&A uncertainty. CSM/Acct Mgr. to call [VP Strategy/M&A] this week to listen, confirm commitment, and position Account Intelligence as a business continuity partner if deal timeline shifts. Flag renewal risk if deal blocks. /cc @account-executive",
+    "crmTask": {
+      "title": "Kroger: Merger Uncertainty—Validate Platform/Automation Roadmap Stability",
+      "due": "In 3 days",
+      "notes": "Regulatory opposition campaign launched against Kroger-Giant Eagle merger in Ohio. Call [VP Strategy] or [VP M&A] to: (1) confirm Core Platform and Workflow Automation remain prioritized; (2) understand merger timeline and risk; (3) identify any IT spend freezes or business-unit planning changes. If deal is at risk, reposition Account Intelligence as business-continuity tool for scenario planning (store network, supply-chain, pricing). Renewal context: validate no pause in adoption or deployment. Whitespace (analytics, integrations for acquired banners) on hold pending deal resolution."
+    },
+    "doneWhen": "Call completed with [VP Strategy] or [VP M&A]; confirmed platform/automation roadmap status and merger timeline; CRM logged with renewal risk assessment.",
+    "generatedAt": "2026-12-15T10:39:02.378Z"
+  },
+  "a_15mambk": {
+    "signalId": "a_15mambk",
+    "account": "Costco",
+    "signalTitle": "Q4 Earnings Beat",
+    "play": "onboard_expand",
+    "goal": "Expand from Core Platform to Analytics Suite to unlock member behavior and private-label pricing insights ahead of Q1 budget planning cycle.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Strategy or VP Finance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Q4 beat and budget availability timeline with [Account Executive] and Account Intelligence Finance stakeholder.",
+          "Review Costco's current platform footprint: team coverage, business units live, and renewal date.",
+          "Pull 2–3 use cases from grocery and big-box retailers using Analytics Suite for private-label pricing and member demand forecasting."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief [Account Executive] and Sales expansion lead on Q4 momentum and Analytics Suite fit for Kirkland Signature strategy.",
+          "Confirm [VP Strategy/Finance] is the right sponsor and confirm intro path (direct or through existing contact).",
+          "Align with Product on member-behavior analytics roadmap to reference in outreach."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Send email to [VP Strategy or VP Finance] congratulating Q4 beat and offering a brief conversation on how Analytics Suite can inform holiday-driven member insights and Kirkland pricing.",
+          "If positive, schedule 20-min call with [VP Strategy/Finance] + [Account Executive] to explore use cases."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Co-host discovery call: walk through 2–3 use cases on demand forecasting and private-label margin optimization from comparable retailers.",
+          "If fit is clear, scope Analytics Suite pilot: initial data sources, team, 60-day pilot success criteria, and pricing model.",
+          "Develop proposal with tied metrics (e.g., % lift in Kirkland sell-through or member-segment insight) and Q1 budget ask.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery summary, and proposal status in CRM with renewal context and expansion flag.",
+          "Schedule 30-day check-in post-pilot to measure data quality and business impact.",
+          "Bring member-behavior use cases and Kirkland pricing insights back to Product for roadmap input."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Celebrating Your Q4 Beat + a Quick Idea for Kirkland Pricing Strategy",
+      "body": "Hi [VP Strategy or VP Finance],\n\nCongratulations on a strong Q4—that holiday demand and member-stocking momentum is exactly the kind of insight that fuels strategy.\n\nWe've been helping similar retailers unlock member-behavior and private-label pricing patterns in real time. Given Kirkland Signature's scale and Costco's growth trajectory, there's a real opportunity to layer Analytics Suite on top of your existing platform—especially as you plan Q1 moves.\n\nWould it be worth a brief conversation to walk through how leading retailers are using demand and pricing analytics to maximize margin on high-velocity SKUs?\n\nHappy to share a couple of relevant use cases.\n\nBest,\n[Your name]"
+    },
+    "slack": "Costco beat Q4 earnings—strong budget signal. Pitching Analytics Suite expansion to [VP Strategy/Finance] for Kirkland Signature pricing and member-behavior analytics. CSM leads discovery; AE supports. If fit is clear, we move to pilot scoping in January ahead of budget-lock. Bring use cases and member-insight patterns.",
+    "crmTask": {
+      "title": "Costco: Analytics Suite Expansion – Kirkland Pricing & Member Insight (Q1 Budget Play)",
+      "due": "In 5 days",
+      "notes": "Signal: Q4 earnings beat (12/10/26) with strong holiday demand and member spending. Budget availability likely. Play: Expand to Analytics Suite for private-label pricing strategy and member-behavior forecasting. Owner: CSM. Contact: [VP Strategy or VP Finance]. Next: validate internal alignment, then reach with use cases. Whitespace: also consider integrations for international rollout in Phase 2."
+    },
+    "doneWhen": "Analytics Suite discovery call scheduled with [VP Strategy/Finance] and [Account Executive], and pilot scope (data sources, timeline, success metrics) documented.",
+    "generatedAt": "2026-12-15T10:39:02.632Z"
+  },
+  "a_13r4cfm": {
+    "signalId": "a_13r4cfm",
+    "account": "Kroger",
+    "signalTitle": "Inflation & Margin Pressure",
+    "play": "onboard_expand",
+    "goal": "Pilot Analytics Suite for demand and pricing optimization across private-label or retail-media to help Kroger protect margins amid rising inflation.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Kroger's current platform and automation usage; confirm pricing and category strategy teams are not yet on the platform.",
+          "Check renewal timeline and any open support issues with workflow automation.",
+          "Pull recent wins (private-label margin trends, retail-media growth) from prior account reviews."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics) on Kroger's inflation pressure and pilot opportunity scope (private-label vs. retail-media pricing).",
+          "Agree with AE on lead role and confirm pricing/demand-forecasting analytics roadmap fits Kroger's timeline."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Pricing] with specific insight on grocery inflation impact and brief description of how demand-forecasting and price elasticity can help protect margins.",
+          "Propose 30-min call to explore a 60-day pilot on one high-margin category or retail-media pricing model."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-14",
+        "tasks": [
+          "Co-create pilot scope with [VP Pricing] and category/retail-media team lead: define success metrics (margin protection, forecast accuracy).",
+          "Kick off analytics onboarding and data-mapping for pilot category or retail-media segment."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot outcomes weekly; track margin and forecast-accuracy uplift vs. baseline.",
+          "Plan 60-day pilot review with expansion roadmap to other categories and banners (acquired chains)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Demand Forecasting for Inflation: 60-Day Pilot for [Category/Retail-Media]",
+      "body": "Hi [VP Pricing],\n\nWe've been tracking inflation pressures in grocery and wanted to reach out. With input costs rising and category margins under pressure, demand-forecasting and price-elasticity analytics are becoming critical tools for protecting margin.\n\nWe're proposing a 60-day pilot on a high-margin private-label category or retail-media pricing model, using our Analytics Suite to show how better demand insights can optimize pricing and volume. Early outcomes often include 2-4% margin lift and stronger forecast accuracy.\n\nWould a brief 30-min call work this week to scope it out?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger signal: inflation creating urgent demand-forecasting and pricing-optimization need. We have Analytics Suite whitespace and a natural expansion path from their current Platform + Automation stack. Proposing 60-day pilot on private-label or retail-media pricing. CSM/AE lead; need Product Analytics input on data-mapping. Goal: pilot conversion + roadmap to multi-category and acquired-banner rollout.",
+    "crmTask": {
+      "title": "Kroger Analytics Suite Pilot – Private-Label & Retail-Media Pricing",
+      "due": "In 3 days",
+      "notes": "Signal: Inflation & margin pressure driving demand for price elasticity and demand-forecasting analytics. Contact: [VP Pricing] or Chief Strategy Officer. Whitespace: Analytics Suite + integrations for acquired banners. Pilot scope: 60 days on high-margin category or retail-media pricing model. Success metric: 2-4% margin lift, forecast accuracy. Expansion: multi-category rollout + data integrations for other acquired chains."
+    },
+    "doneWhen": "Analytics Suite pilot kicks off with signed scope document and data-mapping plan in place.",
+    "generatedAt": "2026-12-15T10:39:02.841Z"
   }
 }

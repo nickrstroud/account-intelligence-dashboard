@@ -1274,5 +1274,24 @@
         "publishedAt": "2026-12-10T16:53:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-15T10:38:30.033Z",
+    "source": "daily",
+    "headline": "Stock decline signals margin/operational pressure; no immediate retention risk but monitor for cost-cutting impact on expansion plans",
+    "signals": [
+      {
+        "category": "Stock valuation decline",
+        "updateType": "market",
+        "play": "none",
+        "score": 0,
+        "summary": "Target's stock has declined 4.0% and trades above intrinsic valuation (GuruFocus). This suggests market concerns about profitability, operational efficiency, or competitive pressure in general merchandise and grocery.",
+        "suggestedAction": "Monitor Target's next earnings call and quarterly results for commentary on margin pressure, inventory challenges, or cost-reduction initiatives. If they cite supply-chain inefficiency or merchandising challenges, flag as an opportunity to position Workflow Automation and Analytics Suite for cost savings and optimization.",
+        "sourceName": "GuruFocus",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWZtaXlRRUhNalBmek91WHBsOTZ4QVFQTUNDSmtkd1ZWWWZvWTNmeF80TXMxRHd5MGUycTFKU29wZWpjX2d5ZkRJdVktd3VKS3djX2xFbEdfYVBxMUJtMVVGMlFRMkkyQnUzYmVYYXQ1d2JzN0MxeEoxZnYtSUFFZDliQm5LUE41Vk9WYVkxNElHUjRNbW8yc3ZtNGUxbElyYUU1TnlXOVRiTGhPeTJLbA?oc=5",
+        "publishedAt": "2026-12-10T23:31:38.000Z"
+      }
+    ]
   }
 ]

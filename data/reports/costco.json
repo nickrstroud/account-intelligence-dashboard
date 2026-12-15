@@ -1475,5 +1475,24 @@
         "publishedAt": "2026-12-10T21:37:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-15T10:38:29.645Z",
+    "source": "daily",
+    "headline": "Costco beats Q4 earnings on resilient demand and holiday shopping; strong budget position for data expansion",
+    "signals": [
+      {
+        "category": "Q4 Earnings Beat",
+        "updateType": "earnings",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco beat quarterly estimates with resilient demand heading into holidays, driven by gas sales and emergency-provision stocking. Strong financial performance signals budget availability.",
+        "suggestedAction": "Reach out to VP of Strategy or Finance to discuss Analytics Suite expansion: pricing strategy for private label (Kirkland) and member-behavior analytics to capitalize on holiday demand insights; offer to share use cases from similar high-volume retailers on demand forecasting.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwREtEU0RsVmxPV2k2ZzZXeF9CelVRYmFtVEtlSW83WFBvSV92eDhuVm1xWG5OcUVfRk9yRFVoa1RYUzFHODhPOUk4?oc=5",
+        "publishedAt": "2026-12-10T21:24:00.000Z"
+      }
+    ]
   }
 ]

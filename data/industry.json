@@ -1,5 +1,197 @@
 [
   {
+    "id": "Utc2hvcHBlcnMvODc3MjE5Lw",
+    "title": "Holiday spending is up, thanks to lower-income shoppers",
+    "link": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-14T17:28:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Lower-income shoppers and Gen Z are driving holiday sales growth, but average transaction sizes remain under pressure.",
+    "angle": "Understanding demand shifts by customer cohort and sensitivity to discounting is a key talking point for retail and CPG customers managing volume and margin.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "lcy1sZXR0dWNlLzg3NzIyMi8",
+    "title": "Grocery inflation spikes as tomato prices soar",
+    "link": "https://www.grocerydive.com/news/grocery-inflation-november-2026-tomatoes-lettuce/877222/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-14T16:28:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Food-at-home prices rose 3.1% year-over-year in November, the highest since mid-2023, driven by commodity shocks including soaring tomato prices.",
+    "angle": "CPG and retail customers need to track and forecast pricing trends and their margin impact across categories; analytics and demand forecasting capabilities help quantify cost-of-goods pressures and inform pricing strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "cGxpY2F0aW9ucy84NzcxOTAv",
+    "title": "Kroger under investigation by Labor Department",
+    "link": "https://www.grocerydive.com/news/kroger-labor-department-investigation-perm-applications/877190/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-14T16:23:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "The U.S. Labor Department suspended Kroger's processing of applications to bring in foreign workers and is investigating the grocer's use of foreign labor programs.",
+    "angle": "Labor compliance and wage cost volatility are operational risks; this investigation signals potential restrictions on labor supply, which could increase wages and staffing complexity for Kroger and other large retailers.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "yZXMtcmVtYWluLzg3NjgwMy8",
+    "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+    "link": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-14T15:03:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Manufacturers' Q4 outlook improves, but rising raw material costs remain their top business challenge, per the National Association of Manufacturers.",
+    "angle": "Raw material cost volatility is the defining operational and financial challenge for CPG manufacturers; analytics on commodity trends, supply-chain costs, and pricing scenarios are critical.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VyYWwtc3VnYXIvODc2OTkyLw",
+    "title": "Chobani launches unsweetened coffee creamer as consumers cut back on sugar",
+    "link": "https://www.fooddive.com/news/chobani-innovation-coffee-creamer-natural-sugar/876992/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-14T15:00:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Chobani, which controls 12.9% of the creamer market, launched an unsweetened coffee creamer in response to consumer demand for reduced sugar products.",
+    "angle": "Consumer health trends are reshaping category demand; CPG and retail customers need real-time demand signals and category analytics to respond to shifting preferences and competitive moves.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MtaGl0LTE2MDAvODc2Nzk3Lw",
+    "title": "Dollar General’s SKU cuts hit 1,600",
+    "link": "https://www.retaildive.com/news/dollar-generals-sku-cuts-hit-1600/876797/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-14T14:00:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Dollar General has cut 1,600 SKUs and is rolling out store-specific inventory initiatives to further reduce assortment.",
+    "angle": "SKU rationalization and store-level inventory optimization are ongoing challenges; competitors' moves signal competitive pressure on retailers managing margin and category performance.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1amR6ZDZVRWx0TFhNP29jPTU",
+    "title": "FDA gives November biscuit recall its highest risk rating over possible Listeria contamination",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaEZDVEN5WGVLWjlZdGxVbVBLSjIxcjRJTUhKSkpnOFZ2a2IzdnhQRU1seTZjWXpWZElnWXRheS1tS1JCOUVweGtxdnYzLXA3M29vTkJXZElrem9Gb2UxWnV3VHl2eWdvRWVTaVRaTDhpaHpwTkxmNWtld2JxaERROUFyT1RVWnA2V3JiMWR0bW1ZU1ZLbHR6NEw2SnpBLV9wRkhmd21kaEMxYm9DbTVFd3gwNmhvdHhzU01fZ3lLbERZREtSZnM5bzRoX09uS0xBZ05jdzd6UEltLXM?oc=5",
+    "sourceName": "ConsumerAffairs",
+    "publishedAt": "2026-12-14T12:13:07.000Z",
+    "analyzedAt": "2026-12-15T10:39:28.925Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "FDA elevated a biscuit recall to its highest risk rating (Class I) due to possible Listeria contamination. High-risk recalls demand immediate visibility, coordinated response across quality, logistics, and retail partners.",
+    "angle": "Class I recalls require real-time alerting and coordinated playbook execution; customers managing food safety compliance and recall response need platform-based orchestration and audit trails to demonstrate control.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "URjBZVkJmVGtsVVZRP29jPTU",
+    "title": "Charting the future of premium-tier private label brands",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnUxQm9pY2x5V2JJalZFQzNKOFBmdUxyTXhXOTd6NENLSWZjSlk0U2duMUlXM1RjdnVsU3pzOGFDSEhCN3UwakFfQ25HUnJNanEzZ2xHSHBHTFB6TFVlYkxlaDNoRzNZVU90ZDZmUXcyaEFZOGMtZ0w2cFR1QnJmR1Jrdk5UWjZoZ0hkT0xwSlpfNFV0SkZJQTI4WW92dTF0YVBfTklUVQ?oc=5",
+    "sourceName": "Food Business News",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:23.818Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Premium-tier private label brands are growing as a category. Food Business News examines the future of upscale own-brand offerings.",
+    "angle": "Private label premiumization is reshaping retailer and CPG share dynamics. Retailers and brands need analytics to track share and pricing across value, mid-tier, and premium segments.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WTTBaWFh6UlRXRmhSP29jPTU",
+    "title": "Coalition of nonprofits seeks to block Kroger-Giant Eagle merger",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWS1pYkVLNWNSRGtmTDhHSnU2VGN6QVV4LXN3N2t2VGVwMXE5UV9uUXZlN3FxNFVrVzcyc2w4S19na3IxcTFvM1JsTXNma09fOTJ1bzhoMTY3YkZ2cVZXUnQ0X19NV3prTFNRbnRjYXBvNGRWNU5vU04ycFNxUUxNakdFbldCSV9VOGtUSkVsdWxVM0ZXXzRTWFhR?oc=5",
+    "sourceName": "SeafoodSource",
+    "publishedAt": "2026-12-14T10:42:36.000Z",
+    "analyzedAt": "2026-12-15T10:39:23.818Z",
+    "updateType": "ma",
+    "relevance": 3,
+    "summary": "A coalition of nonprofits is seeking to block the Kroger-Giant Eagle merger. The challenge signals ongoing regulatory and competitive scrutiny around grocery consolidation.",
+    "angle": "Major grocery M&A faces regulatory and advocacy pressure. If the Kroger-Giant Eagle deal proceeds or stalls, Kroger's IT integration, data harmonization, and customer coverage planning becomes a material conversation.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "RpZW50LWxhd3MvODc2NjM5Lw",
+    "title": "How should food manufacturers handle a patchwork of state ingredient laws?",
+    "link": "https://www.fooddive.com/spons/how-should-food-manufacturers-handle-a-patchwork-of-state-ingredient-laws/876639/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:16.877Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "States are increasingly writing their own food ingredient rules, creating a patchwork of regulatory requirements for food manufacturers.",
+    "angle": "State-level ingredient regulations are creating compliance complexity; manufacturers need systems to track, map, and respond to divergent rules across markets—a data and analytics challenge.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "F4UlY4emNrRnJSRUU_b2M9NQ",
+    "title": "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFpjc1djV3U3cER5VG45c19jM1Nhd2pvbk9Pb21EV1hBRnE2S0VESzloUHI3OVdkRXJtcnlIMkhTV2pQWGI0ZVlNNWxjSmZacTZ6d3R0M3lJT1JjUDVMcTQ2SUtoLVBFNWVoSXdqXzMtV24wb0k2S2NVN0NJekdsNU1DQmNYUUNMdld5dXd0ZFlDVXVQeVhYXzVFWUJOdTVmaGNQXzJaZXBSTVQxRV8zckFrREE?oc=5",
+    "sourceName": "Food Safety News",
+    "publishedAt": "2026-12-14T05:09:31.000Z",
+    "analyzedAt": "2026-12-15T10:39:32.622Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA identified Listeria in peaches and enoki mushrooms, and Salmonella in dog treats, triggering food safety alerts across the supply chain.",
+    "angle": "Food safety incidents require rapid supply-chain visibility and cross-team coordination. Account Intelligence's automation and integrations help trace contaminated inventory across retail and CPG networks and trigger alerts to affected teams.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "llVnBHUWxOblVqUlY_b2M9NQ",
     "title": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFFwczV6cnVfZEwwakQ3X2o1b05oUzFzZHJVd0NkSnR5Q3hBaTRENFBObFhUWU01MmhvUzVuMnp4NmV5Uk9CQWQ4YkFpRlZqRWd2ZDhnLTNweWVxdF8welpfOGNQSTFPeThYZU9oYmt0SVZaMUItQmtiVUlBbDg3bDRzSkY4MU50Z2NmLXNIeVpGQlNnUjRV?oc=5",
@@ -222,6 +414,23 @@
     "relevance": 2,
     "summary": "Port security workers at LA-Long Beach ports ratified a labor contract, avoiding a potential strike that could have disrupted inbound logistics for West Coast retailers and CPG manufacturers.",
     "angle": "Port labor peace reduces near-term supply-chain risk, but ongoing labor cost pressures remain. Customers should validate demand and supply assumptions and monitor for renegotiation cycles ahead.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dGVVODJjVVY2WldSMz9vYz01",
+    "title": "Biscuits sold at Waffle House, Wendy's and more recalled due to possible listeria contamination",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjFUbW9MWE9NOF8tVHhmeDZISHRQTnczdnUzMVF3OENNaG1hQmowV1h0S18yd0U2Um1iNTRKMkpsbllFVXZEdVRRdVJwQjlDc3BoZ1o1eTlfdGwzU3hKUmJER2pzWmRQVV9lYlRsWk5GSXR6eVNRaG1JV3g4N3dGcjJkLUQ0NW80YVNsbkVjWFZsekpPSF9xRE4yRFFteU82cUV6ZWR3?oc=5",
+    "sourceName": "CBS News",
+    "publishedAt": "2026-12-11T17:40:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:32.622Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Listeria-contaminated biscuits recalled from multiple quick-service restaurants and retail channels, expanding the scope of a food-safety incident.",
+    "angle": "Multi-channel recalls demand real-time visibility into which customers and locations are affected. Automation workflows help notify merchandising and supply-chain teams instantly to pull affected SKUs.",
     "play": "automation",
     "products": [
       "automation"
@@ -656,6 +865,26 @@
     "mentionedAccounts": []
   },
   {
+    "id": "BWdVRrUjJaamhoT0E_b2M9NQ",
+    "title": "Walmart, Aldi, 6 others involved in massive cereal recall",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlctalFBb003cHZqRDNOQ0N1WWFnYVpid0RJOVNkNW42THVUdk1MVjF5UmpKMDUyZkF2UXVqOEU1Y1RQX2hieDNKbzlHaUhCODdJNUdVLVF0WUJ2Y2g5SVdmYnctNDhZOTJPcDF4UDlRU1drVk9MWmpNZVJqZ0UzbUxfdlI1UExxcHphay0yVVBjQ0VuTkR2ZjhhOA?oc=5",
+    "sourceName": "Supermarket News",
+    "publishedAt": "2026-12-09T19:11:39.000Z",
+    "analyzedAt": "2026-12-15T10:39:23.818Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Walmart and Aldi, among 8 retailers, are involved in a massive cereal recall. The recall affects multiple retailers and likely multiple suppliers.",
+    "angle": "A multi-retailer cereal recall requires rapid cross-organization visibility into affected SKUs, locations, and customer impact. Automation and integration capabilities help surface and coordinate recall response.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "1VUdGS0xVZFdjRmRxP29jPTU",
     "title": "Demand, Duties & Disruption Keep Import Volumes at Record Heights",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUdTc1ZCRFZMT3ZROUdvLVBkbFE3b0Jza1VyRTdNUkw3UzBiQmdqVTRVQ1BRSXM5MXkzMWx4WktzeHhUSG5QalphU1VaMW5BbmJocGlWdjlSWGpTcWxVWWE0cjliN3JVcGlrNG9MWFpJLWpkby1iRlZPTzZhRGMydEYxc0NYOS13MEV6Mng5Q05PdzBXMTE3SFhyaFZMcWE1U3puUGFKLUdWcFdq?oc=5",
@@ -815,6 +1044,24 @@
     "mentionedAccounts": []
   },
   {
+    "id": "1aQ056QjNhMFpsVVE_b2M9NQ",
+    "title": "Disruption is the new supply chain normal",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8teDgwYzFvaVRSTzVsbnMzZm9QSGdiZnVZeEVjSWtOSWQza1EzRE80Mk96c2lyOHp4UXRjT1dSamRJUW1xUmRnQzItWXNTemdxc3BFV0VTX2NVTWZHOG9yeXd1MFpfamZCNzB3a0ZlUQ?oc=5",
+    "sourceName": "National Retail Federation | NRF",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "analyzedAt": "2026-12-15T10:39:28.925Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "National Retail Federation highlights that supply chain disruption has become normalized across retail and CPG sectors. This reflects ongoing operational challenges requiring continuous monitoring and adaptation.",
+    "angle": "A timely reminder that supply chain volatility is a persistent challenge for large retailers and CPG manufacturers; companies running forecasting and automation workflows on Account Intelligence need to continuously adapt to new disruption patterns.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "dENlbHB5VTJwS1oxRT9vYz01",
     "title": "Judge blocks Iowa SNAP restrictions on soda, candy & more",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeDNZbHNjTDRZemZ2c0lLVkltV2RzOGhBRWxTZWNwbXZZVnZaSERpcVRPNEpSQnlIZXhUMmFueTlmYnMyOVdZQXd5aGFockF4a3poa2RHb0dtY0YwRHR6cUI3QVdOcjdQbVQ3dlR1QXVwRmdBT285c2UwUi02U1VlN3lrVVVwZE1HVDl2MGpIVWdQc1I4dzdSWDNVTnpPR3RPbW83dVl0aGFtTDBGYUhjYkp4VjZ2YnVJMWF4dEZrR3Fib2JBaUtJUUJLVUQ4ZWdDWFFqeWtCelpyU2pKZ1E?oc=5",
@@ -828,6 +1075,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "M2hSTWtKWVpsOVlOZz9vYz01",
+    "title": "Detroit Free Press. . Post Consumer Brands is recalling several cereals due to a potential choking risk.",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZEs4SVZVVVJIdWthaHZ3dWVQWEtRWG51dElXVFA2bXVuMUxfcXpYeWJfU3ZkQlQ1SzJGMFNPVG5rZElKVExaNmdqd0JjbXV5eVA3eWpvdW1HYmlreEpaX01zV1F2d0M4TTFUOTRQYVo4dkpuX1dhalB1dDU0eE5jSHUyVDNzeVFwSVVkUnY5NGxyWlByOWYtUVRxUzhwTDlrR0JXYWswWVFkUW0wWTRJYmw1QjlRRzJHemNTczJ2X0JuWGFTb2toQ185OTJ1akx3SUpqa2MtY3hRMkJYZl9YNg?oc=5",
+    "sourceName": "Facebook",
+    "publishedAt": "2026-12-09T01:30:06.000Z",
+    "analyzedAt": "2026-12-15T10:39:28.925Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Post Consumer Brands is recalling several cereals due to a potential choking risk. Food safety recalls require rapid communication and coordinated response across supply chain and customer-facing teams.",
+    "angle": "A product recall requires coordinated alerts, approvals, and playbook execution across supply chain, quality, and customer teams—exactly the kind of operational cross-functional workflow that automation and platform orchestration can help scale.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
     ],
     "mentionedAccounts": []
   },
@@ -961,6 +1226,23 @@
     "relevance": 1,
     "summary": "Dollar General is cutting 1,600 SKUs and implementing store-specific inventory reductions as part of ongoing assortment optimization.",
     "angle": "SKU rationalization and inventory reduction at scale signal broader retail consolidation and margin pressure. This creates a need for deeper category and assortment analytics to understand which products survive and thrive.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "HZEtXVlZxYjAxTFp3P29jPTU",
+    "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWFham93Y3A1OGpwVU1rS1lHb2F3c3BQSDFEbjYwX0FQYXh2Y256YWdraWFuV1cwc0Z3Z2VNcmw4bVg4MUc3a2l4VEVGZHZqV2hBQ2VDQUVRTVR5Rlh2NXlPOFk1UEZrNVdfZGVEUlplem1peTJrQUFCcjl5Qy1fczNnamtRZ1hqbWcza01mazc3RXlhdVpzX1MwNFpEVGdKWVVqb01LZw?oc=5",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-08T16:48:06.000Z",
+    "analyzedAt": "2026-12-15T10:39:23.818Z",
+    "updateType": "competitive",
+    "relevance": 1,
+    "summary": "UK food retailers are price-matching Aldi, signaling aggressive competitive pricing pressure in grocery. The article explores what this dynamic could mean for US grocers facing similar discount-driven competition.",
+    "angle": "US grocery retailers are watching UK price wars intensify around discount players like Aldi. This signals potential margin pressure and category share shifts that analytics and pricing models need to anticipate.",
     "play": "analytics",
     "products": [
       "analytics"

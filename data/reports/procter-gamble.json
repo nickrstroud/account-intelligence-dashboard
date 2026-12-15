@@ -1725,5 +1725,35 @@
         "publishedAt": "2026-12-11T17:14:51.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-15T10:38:28.496Z",
+    "source": "daily",
+    "headline": "P&G launches Brand OS platform initiative; mixed signals on operational scale and asset optimization",
+    "signals": [
+      {
+        "category": "Brand OS platform initiative",
+        "updateType": "technology",
+        "play": "platform",
+        "score": 1,
+        "summary": "P&G is investing in a new 'Brand OS' platform to unify brand operations and digital capabilities. This signals internal tech modernization and potentially expanded data infrastructure needs across brand teams.",
+        "suggestedAction": "Schedule a brief sync with their Chief Digital Officer or brand operations lead to understand Brand OS scope and architecture. Clarify whether the initiative will feed new data into Account Intelligence's platform for cross-brand analytics and demand forecasting, and explore opportunities to deepen integration with their existing Core Platform deployment.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzdOOXlvSE1nanphUGd6bWN5bjBzUlh6R0VPNUYxRlJyVTZ1Vmo5OXlReUpoTmlhekt6QmljTW5ta3RxWU5RYXVpdERXSkZSZFh5UGVDNjhpckppdzg3TkV2Q1dSRHZrQVkzbXlRdElWTUJjN2V1WDhBVXUwbDcwRXJwMEcza2tQODZSdmlybmtzVmpjUTFqblZWNUE?oc=5",
+        "publishedAt": "2026-12-14T17:09:14.000Z"
+      },
+      {
+        "category": "Portfolio rationalization / asset sale",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": -1,
+        "summary": "P&G divested a manufacturing plant in Karachi to Colgate. Suggests portfolio optimization and potential headcount or data coverage reduction in that region.",
+        "suggestedAction": "Confirm whether the Karachi plant divestiture affects P&G's footprint on the Account Intelligence platform (data volume, regional team coverage, or integration endpoints). If material to their EMEA or Asia-Pacific deployment, assess whether any teams or business units need to be decommissioned.",
+        "sourceName": "Dawn",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jVE9PWGV4VmFYR19XaG1xXzRjcGs0Zi1rdDZiU20yV3VHb2xkVm1YalBwWGxYRVhYb0dBaW1KLU9VY09rWm02bQ?oc=5",
+        "publishedAt": "2026-12-09T02:00:38.000Z"
+      }
+    ]
   }
 ]

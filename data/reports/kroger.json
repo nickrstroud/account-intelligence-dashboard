@@ -2149,5 +2149,46 @@
         "publishedAt": "2026-12-11T19:53:47.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-15T10:38:34.639Z",
+    "source": "daily",
+    "headline": "Kroger faces regulatory headwinds (DOL investigation, merger opposition) amid inflation concerns; merger risk could disrupt platform consolidation and automation priorities.",
+    "signals": [
+      {
+        "category": "Merger Opposition & Regulatory Risk",
+        "updateType": "regulatory",
+        "play": "retention",
+        "score": -1,
+        "summary": "Campaign launched in Ohio urging state to block Kroger-Giant Eagle merger. Regulatory and political opposition emerging to what was positioned as a growth acquisition.",
+        "suggestedAction": "Call Kroger's VP of Strategy or M&A to understand merger timeline and risk; if deal is delayed or blocked, clarify whether Core Platform and Workflow Automation roadmap remains stable or is being deprioritized pending resolution.",
+        "sourceName": "NBC4 WCMH-TV",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWtnTFZ2OFFXRDZBSnR2V0lOM0tZXzBpT0hqVWtwb1pHNFo4U2laUUE0M0xSNFl5emJaN2ZScU4zYS1QQ2FWN2x5a0RXdWxqRFd0dGZzQXRNeU9fdGVJdkw4aFd4WFJUaW1KSVZXQ2JHQVI2YlRfdDR0UllDVmpqREdoTUxmc3JteTVyUzZtZ0xVN29rWm9MaVJmaHBXREN4aUFTQmFFc0RnOGhBN2x5MkZDZFNmM0RSZkNB0gHAAUFVX3lxTE5ZX1Z0dnpOV1FCVWFXTl85WFNjUHI2WjJ2ekN1RzJtNGdIY2FVMUNKUjFGTzgtSzZFTy1OVXo4NkVEUi01aUdGeG5wQjlQQng3aDlGOXlVWVpGRjVSaWhKZmp2eXV4QUhUaFVjZmp0ZG9zTy15OWpBSnlZRmpuUWE2aDREVDBsNWxtdGdPZ3NmWjR3MzlEWDJBUWtXZ3p0Vktwd2FWajFIbUhadnlmejIwOUJqOWwtMnRZeWZBeGRYXw?oc=5",
+        "publishedAt": "2026-12-14T10:30:00.000Z"
+      },
+      {
+        "category": "DOL Investigation",
+        "updateType": "regulatory",
+        "play": "none",
+        "score": 0,
+        "summary": "U.S. Department of Labor investigating Kroger over foreign labor programs. Early-stage compliance matter.",
+        "suggestedAction": "Monitor for escalation; if this expands into internal audits or operational reviews, offer Workflow Automation alerting and audit-trail capabilities to support compliance documentation.",
+        "sourceName": "CBS News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1RLV2tCdDYzQ3VFWUF4aTlNbEhMLWhoZGxueXhZOU1uZHoxaklqa1FUbWo3SmtlQXdjWG1fZGJUNEQtU3JKTHNralN3bFl5UXA3WkNMMFpnSU8xaExVRVNyUThhRV9ZVlBaNlFzbVJkV3duLUExSnZZTWRvYmpFZi1zaXZCR2JLV1JNVFhOZ1Qzb29EdW5qMWt3blJ3VzZZV0Zz?oc=5",
+        "publishedAt": "2026-12-14T20:45:00.000Z"
+      },
+      {
+        "category": "Inflation & Margin Pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger sees grocery inflation getting worse in 2027. Rising input costs and category margin pressure create demand for price elasticity and demand-forecasting analytics.",
+        "suggestedAction": "Reach out to Kroger's VP of Pricing or Chief Strategy Officer: position Analytics Suite for demand and pricing optimization as inflation pressures deepen; offer a pilot on private-label or retail-media pricing.",
+        "sourceName": "Supermarket News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnBHQVFyYlN6WF9nUW5URDlVYmwwVnF1eHpseVVsaTVBZGY0Z0oxYWtfaGN4RlFISXhhOTAxVHlNVXpvRXhLWXgwRVJxcXk1RDBNb3U1RlB6emoxNDZkTVBsT0Q4cklxZ3VNLWRWVzJ5R2JZV1NNV2tjdHhiNmdaaGV6UDRIdndrbE5ZNE9EeUlfOF85SEpLekpoTXNLSG5qWDFUTQ?oc=5",
+        "publishedAt": "2026-12-08T20:26:57.000Z"
+      }
+    ]
   }
 ]

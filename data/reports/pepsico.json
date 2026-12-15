@@ -2193,5 +2193,24 @@
         "publishedAt": "2026-12-10T17:10:02.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-15T10:38:26.722Z",
+    "source": "daily",
+    "headline": "PepsiCo CEO succession in motion; board exploring replacement candidates amid turnaround narrative",
+    "signals": [
+      {
+        "category": "CEO Succession / Leadership Change",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": 0,
+        "summary": "PepsiCo board is actively considering candidates to replace CEO Ramon Laguarta. Market reaction has been positive (share price climb), suggesting investor confidence in a potential leadership transition. This is a material change at the C-suite level for a global Fortune 100 account.",
+        "suggestedAction": "Schedule a brief check-in with the VP of Strategy or Chief Analytics Officer this week to introduce the new CSM/account lead and confirm continuity of support during the transition. New CEOs often review vendor relationships; proactive outreach now prevents displacement.",
+        "sourceName": "CNBC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wcE45cFljX04xZ1JuaWxhN1lwMV9UNFFTbndEcTdKMHVxcll3MkM0cmhBWUM4d3JSdHFVcUhCSWFnOXFtV3N2TkdLRGxjR3Y1bjBWS3dxb2VlNHo2MFVrTnFOQTFYWURLYjN4cm52QlHSAXZBVV95cUxOQmExcnBOQTBMV1dZekFpazYtTHBlOU4ybXNyRmxBSmRSS1hZSDlWZ3Z0ZnpqdnBZNjZrdXlXeUpMN2drMWdzSVctMTR1SDNoMUgxVmN5amwzdUxxV1NjdFktOWFhZHRtRVUtRFNuYldZUUJpeTZ3?oc=5",
+        "publishedAt": "2026-12-12T23:34:52.000Z"
+      }
+    ]
   }
 ]

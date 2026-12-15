@@ -1778,5 +1778,24 @@
         "publishedAt": "2026-12-10T10:13:31.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-15T10:38:26.493Z",
+    "source": "daily",
+    "headline": "Coca-Cola opens new $45M production facility in Saratoga County; material capacity expansion opportunity for platform and automation coverage",
+    "signals": [
+      {
+        "category": "New production facility",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Coca-Cola opened a new $45M facility in Saratoga County, representing material capacity expansion. New facilities typically require data integration, production planning, and cross-functional visibility across supply-chain and manufacturing teams.",
+        "suggestedAction": "Contact the VP of Supply Chain Operations to understand what brands/SKUs will run through the new Saratoga facility, whether a new business unit structure will be created for it, and whether the facility data will be onboarded to the core platform for real-time category and production reporting alongside existing bottler network data.",
+        "sourceName": "NEWS10 ABC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFItMm5GWXdiYmFzWEtQR3cwUmpoMGF0Qi15dFlfMlhMZlFOaENHaU1sQ0tsUk9ubFN1WlFEYVJOUHJpbmNEakw2LWxuWWZ1Tm14ekxtTFhRZllBYTRGTTZOdGNJR1ZnY3dvLTdFUWhKMmJSWEh6eDNfelRXLXo1bVYwSlBxbE5FNmpYcVdHWTZKc2sxc04yTHRKVUnSAaIBQVVfeXFMT1hWUVlES2p6eW5mUjJ3cm1DWlFvRlpHdk9YZHhoSkdodUU0YnBWSWh4ejBONm50aXJfbFhNNkNHemVZSGFRN09uc204UFh3SlRuVk9PakJ0RFRzWXFUNXdOaXktMm80VUVjTnB2Nm5qcGhhYkdRd0NER0VOaXZkaHJMcjl1OEQ0cHhQVmJPYXRGejRPQzVsNHlJMk92N0phY1RB?oc=5",
+        "publishedAt": "2026-12-14T22:02:09.000Z"
+      }
+    ]
   }
 ]

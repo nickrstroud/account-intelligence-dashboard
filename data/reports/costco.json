@@ -1494,5 +1494,24 @@
         "publishedAt": "2026-12-10T21:24:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-16T21:34:15.356Z",
+    "source": "daily",
+    "headline": "Costco acquires two office buildings near HQ; real-estate consolidation with potential for new team/capability onboarding",
+    "signals": [
+      {
+        "category": "Real Estate Consolidation",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Costco acquired two office buildings formerly occupied by Microsoft in Issaquah near its headquarters. This signals potential organizational growth, new team hires, or capability expansion in core functions.",
+        "suggestedAction": "Confirm whether the acquired buildings will house new teams (e.g., data analytics, supply chain, merchandising, or international expansion groups) and assess if any new business units or team expansions will drive Core Platform seat growth or require onboarding of additional data sources via integrations.",
+        "sourceName": "MyNorthwest.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BX3ptdi02T1l4OGNER2FUbW1VM2dVNmNmTzF1OFZyaUp6cWo1LTdBa0Nka0dudDRVajRvem9XQ2RveUZ0ZFdNdmpEdmQxTnZHWi1pV2VpUlI2Vnd6UC1vYkFxNWVjVWt0RnU5cHl4UThURWZmMHh6azJn?oc=5",
+        "publishedAt": "2026-12-15T02:53:36.000Z"
+      }
+    ]
   }
 ]

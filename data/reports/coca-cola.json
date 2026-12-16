@@ -1797,5 +1797,24 @@
         "publishedAt": "2026-12-14T22:02:09.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-16T21:34:12.754Z",
+    "source": "daily",
+    "headline": "Coca-Cola Indian Ocean expansion investment signals supply-chain scale opportunity",
+    "signals": [
+      {
+        "category": "Indian Ocean region expansion",
+        "updateType": "expansion",
+        "play": "automation",
+        "score": 1,
+        "summary": "Coca-Cola is investing $126M in Indian Ocean growth, likely spanning distribution, production, and bottler-partner networks across multiple island and coastal markets. This geographic expansion increases operational complexity and cross-bottler coordination needs.",
+        "suggestedAction": "Contact the VP of Supply Chain Operations to understand which markets/bottlers are being added to the expansion. Propose a Workflow Automation pilot for cross-bottler alerting and demand-sync playbooks to manage the new region's supply-chain coordination—a natural fit given their existing analytics foundation.",
+        "sourceName": "Environment+Energy Leader",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVpjb0dtX2tXTzVJNVA3dGItYjdfTEpBYmY4REtSZTdsdWdIRmZZUUxOWmhyQTR0RnVRNk1JZ2FWTVU5QXhlQnVQVFRoU0xndGJOVXhYc2xiRXVYSjI4RGYwVlNlU1lUdUU5OENSUGJjako0UUVMNDdSQmdXbVh6RzVnbFBhY3VGdm5SV1RPZmdjMHk0eElFMVFUTUhsejRYRENPckcycw?oc=5",
+        "publishedAt": "2026-12-14T23:00:00.000Z"
+      }
+    ]
   }
 ]

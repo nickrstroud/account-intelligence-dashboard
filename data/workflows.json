@@ -71355,5 +71355,368 @@
     },
     "doneWhen": "Renewal signed or extended with contingency clause tied to deal status; dual-scenario roadmap documented in writing with [VP M&A Integration].",
     "generatedAt": "2026-12-16T06:23:26.471Z"
+  },
+  "a_1oocbq6": {
+    "signalId": "a_1oocbq6",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI and analytics initiatives",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption across new P&G business units and reinforce positioning as a core AI/analytics modernization partner aligned with their public strategy.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance, VP Category Management, VP Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review P&G's current analytics coverage by business unit and geography; identify which brands/segments lack demand forecasting or pricing analytics",
+          "Pull analyst reports (Piper Sandler, Citi) on P&G's AI/analytics investment thesis and confirm messaging alignment with our Analytics Suite roadmap",
+          "Check renewal timeline and any open product feedback from existing Platform and Analytics users"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product team on analyst momentum; align on how to frame Analytics Suite as accelerant for P&G's public AI strategy",
+          "Confirm which P&G business units (e.g., Dermatology, Beauty, or geographic expansion) are greenfield opportunities and prioritize outreach",
+          "Agree that CSM leads engagement and Account Executive supports expansion conversation"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Schedule business review or brief working session with [VP Finance] and [VP Category Management] to discuss P&G's AI modernization priorities",
+          "Open with analyst coverage and competitive context; position Account Intelligence Analytics Suite as proven demand, pricing, and market-share engine for their roadmap",
+          "Listen for new business unit or geography gaps where Analytics can expand coverage"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10-21",
+        "tasks": [
+          "Co-develop a 90-day analytics expansion plan with P&G (e.g., onboard Dermatology team to demand forecasting or add EMEA pricing analytics)",
+          "Prepare use-case demo and ROI narrative tailored to their category and finance team workflows",
+          "Agree on pilot scope, success metrics, and rollout timeline"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion deal (product, business unit, timeline) in CRM and schedule monthly check-ins to track adoption and uncover next-wave opportunities",
+          "Share P&G AI/analytics strategy insights back to Product team to inform roadmap priorities",
+          "Report net-dollar expansion and category coverage growth to leadership"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Aligning on P&G's AI & Analytics Strategy—Next Opportunity for Analytics Suite",
+      "body": "Hi [VP Finance],\n\nPiper Sandler and Citi recently highlighted P&G's AI and advanced analytics investment as a key competitive driver. We wanted to touch base and explore how our Analytics Suite (demand forecasting, pricing analytics, market-share modeling) can accelerate insights for your category and finance teams.\n\nWe've seen strong traction with your Platform and Analytics users. Would you be open to a brief working session to discuss your AI roadmap priorities and whether emerging business units or geographies could benefit from advanced analytics coverage?\n\nLooking forward to partnering on this.\n\nBest,\n[Your Name]"
+    },
+    "slack": "P&G signal: Analyst coverage highlights their AI/analytics strategy as competitive advantage. Opportunity to expand Analytics Suite into new business units (Dermatology, Beauty, geographies). CSM to lead engagement with [VP Finance] and [VP Category Management] on 90-day analytics expansion plan. AE supports deal scoping. High-confidence expansion play for Q1 2027.",
+    "crmTask": {
+      "title": "P&G Analytics Suite Expansion – AI Modernization Strategy Alignment",
+      "due": "In 5 days",
+      "notes": "Analyst signal (Piper Sandler, Citi): P&G accelerating AI/analytics investment as competitive advantage. Current coverage: Core Platform and Analytics Suite across brand teams. Whitespace: Workflow Automation and Analytics expansion to Dermatology, Beauty, and new geographies. Engagement focus: position Account Intelligence as partner for their public AI/analytics modernization roadmap. Success metric: land analytics pilot with new business unit and define 2027 roadmap."
+    },
+    "doneWhen": "P&G commits to and kicks off a 90-day Analytics Suite expansion pilot with a new business unit or geography, with defined success metrics and rollout timeline.",
+    "generatedAt": "2026-12-16T21:34:29.262Z"
+  },
+  "a_5h17gp": {
+    "signalId": "a_5h17gp",
+    "account": "Procter & Gamble",
+    "signalTitle": "Drmtlgy acquisition",
+    "play": "onboard_expand",
+    "goal": "Confirm Drmtlgy data onboarding plan and secure integration roadmap for P&G Beauty's newest DTC brand acquisition.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Digital/Strategy, P&G Beauty",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Drmtlgy acquisition scope (DTC channels, geographies, customer/order data volumes) and integration urgency with [VP Digital/Strategy]'s team.",
+          "Map current P&G platform coverage (brands, business units, connectors in use) and identify integration gaps for DTC fulfillment and e-commerce POS.",
+          "Check renewal timing and expansion budget availability for integration services."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales and Customer Ops on acquisition scope and integration complexity (new POS, fulfillment, customer data sources).",
+          "Confirm CSM + AE will co-lead engagement; assign Data Integrations specialist to build connector roadmap.",
+          "Alert Product to track DTC and beauty-segment feature feedback from onboarding."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Digital/Strategy] with quick integration roadmap and resource plan tailored to Drmtlgy's data sources and onboarding timeline.",
+          "Propose a 30-min working session with [VP Digital/Strategy], [Data/Analytics Lead], and acquisition integration lead to scope connectors and dependencies."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 4–14",
+        "tasks": [
+          "Deliver detailed integration roadmap: connector sequencing (POS → fulfillment → customer data), resource allocation, and go-live timeline.",
+          "Co-create pilot onboarding plan for Drmtlgy's e-commerce and fulfillment data (Q1 2027 or inline with P&G's acquisition integration plan).",
+          "Confirm expanded Data Integrations contract scope and pricing for new connectors."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log acquisition milestone, integration scope, and connector roadmap in CRM with go-live date.",
+          "Track connector adoption and data onboarding success metrics (data freshness, volume, team adoption).",
+          "Schedule 60-day check-in to assess early ROI and identify adjacent expansion (workflow automation for SKU/channel alerts)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Drmtlgy acquisition: quick integration roadmap for your Beauty DTC data",
+      "body": "Hi [VP Digital/Strategy],\n\nCongratulations on the Drmtlgy acquisition. We're excited to help integrate their e-commerce, fulfillment, and customer data into Account Intelligence so your Beauty team can see the full picture alongside your core brands.\n\nWe've scoped a quick roadmap for POS, fulfillment, and customer-data connectors tailored to Drmtlgy's channels and your acquisition timeline. I'd like to walk through it with you and your integration lead—just 30 minutes to confirm connector sequencing and your onboarding target (this quarter or next).\n\nWould Tuesday or Wednesday work for a brief working session? Happy to flex around your schedule.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G Beauty acquired Drmtlgy DTC dermatology brand; likely need to onboard e-commerce, fulfillment, and customer data to Account Intelligence. CSM + AE will co-lead engagement with [VP Digital/Strategy] to scope integration roadmap and confirm onboarding timeline. Need Data Integrations specialist to build connector roadmap by Day 2. This is expansion revenue play + product feedback on DTC and beauty workflows.",
+    "crmTask": {
+      "title": "P&G Beauty – Drmtlgy Acquisition: Data Integration Roadmap",
+      "due": "In 3 days",
+      "notes": "Signal: P&G Beauty acquired Drmtlgy DTC dermatology brand (12/16/2026). Likely trigger for new data integrations (e-commerce POS, fulfillment, customer data). Current products: Platform, Analytics, Data Integrations. Whitespace: Workflow Automation for retailer alerts. Play: onboard_expand. Contact [VP Digital/Strategy] to confirm integration scope and go-live timeline. Deliverable: connector roadmap and resource plan."
+    },
+    "doneWhen": "P&G Beauty confirms onboarding timeline for Drmtlgy e-commerce and fulfillment data connectors, and integration roadmap is accepted by [VP Digital/Strategy] and acquisition lead.",
+    "generatedAt": "2026-12-16T21:34:29.749Z"
+  },
+  "a_7et4de": {
+    "signalId": "a_7et4de",
+    "account": "Coca-Cola",
+    "signalTitle": "Indian Ocean region expansion",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to centralize supply-chain alerting and cross-bottler coordination across the Indian Ocean expansion, reducing manual handoffs and improving demand sync in new markets.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Coca-Cola's Indian Ocean expansion scope: markets, bottler partners, timeline, and supply-chain governance model.",
+          "Audit current platform/analytics coverage by region and bottler to identify gaps in the new markets.",
+          "Check renewal status and existing automation use-cases to frame Workflow Automation as a natural expansion, not a new line."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on expansion opportunity and estimated automation SKU scope (number of bottler nodes, alerting rules, playbooks).",
+          "Sync with Support/Ops on deployment readiness for bottler-network integrations and cross-tenant playbook design.",
+          "Confirm CSM/Acct Mgr. leads; loop in Account Executive for expansion deal structure if needed."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Supply Chain Operations] with congrats on expansion, brief reference to cross-bottler coordination complexity, and invitation to 20-min call on demand-sync playbooks.",
+          "On call, map new markets/bottlers, listen for pain points (manual alerts, delayed demand sync, visibility gaps), and position Workflow Automation as a scalable solution."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10-14",
+        "tasks": [
+          "Propose a 60-day Workflow Automation pilot: 2–3 high-priority bottler pairs in new markets, one demand-sync playbook, alerting rules for inventory/demand exceptions.",
+          "Co-design playbook scope with [VP Supply Chain Operations] and IT/integration lead; set success metrics (alert accuracy, playbook trigger rate, manual escalations avoided)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot launch in CRM with bottler list, playbook definitions, and go-live date.",
+          "Track adoption (playbook runs, alerts resolved, user feedback) every 2 weeks; share results with [VP Supply Chain Operations] and finance stakeholder.",
+          "At Day 60, present pilot ROI (time saved, demand-sync accuracy, bottler feedback) and proposal to scale to remaining Indian Ocean bottlers or other regions."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting Coca-Cola's Indian Ocean Growth: Cross-Bottler Coordination at Scale",
+      "body": "Hi [VP Supply Chain Operations],\n\nCongratulations on Coca-Cola's $126M Indian Ocean expansion—an exciting step into new markets and bottler partnerships. \n\nManaging demand sync and alerts across a growing bottler network is complex. We've seen that manual coordination delays inventory and demand decisions. With the analytics foundation you already have in place, adding Workflow Automation for cross-bottler alerting and demand playbooks can centralize visibility and speed up decision-making across your new markets.\n\nI'd love to understand your expansion scope and explore a focused pilot. Are you free for a brief call this week?\n\nBest regards,  \n[Your name]"
+    },
+    "slack": "🚀 Coca-Cola Indian Ocean expansion (+$126M investment) = supply-chain complexity at scale. VP Supply Chain Operations is the right contact; they'll own demand-sync and cross-bottler coordination across new island/coastal markets. We're proposing a Workflow Automation pilot (2–3 bottler pairs, one demand-sync playbook) to reduce manual handoffs and improve alert accuracy. CSM/Acct Mgr. leads; AE on standby for deal structure. First call this week; target pilot launch Day 10–14.",
+    "crmTask": {
+      "title": "Coca-Cola Indian Ocean Expansion – Workflow Automation Pilot (Cross-Bottler Alerting & Demand Sync)",
+      "due": "In 2 weeks",
+      "notes": "Signal: $126M investment in Indian Ocean region expansion. Scope: distribution, production, bottler-partner networks across multiple island and coastal markets. Opportunity: Workflow Automation pilot for demand-sync playbooks and cross-bottler alerting in new markets. Currently own Core Platform (category reporting) and Analytics Suite (strategy/finance). Expand to automation to centralize supply-chain coordination. Contact: [VP Supply Chain Operations]. Next step: validate market list and bottler partners; schedule discovery call Day 3–5."
+    },
+    "doneWhen": "Workflow Automation pilot launched with 2–3 bottler pairs in Indian Ocean markets, one active demand-sync playbook, and baseline metrics for alert accuracy and manual escalation reduction.",
+    "generatedAt": "2026-12-16T21:34:30.188Z"
+  },
+  "a_14drtws": {
+    "signalId": "a_14drtws",
+    "account": "PepsiCo",
+    "signalTitle": "Leadership distraction and governance risk",
+    "play": "protect_renewal",
+    "goal": "Understand how leadership transition affects 2027 priorities and budget for platform and automation renewal and expansion.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Supply Chain Officer or VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review PepsiCo's FY2027 budget cycle status and renewal timeline; confirm current champion stability in Supply Chain and Automation team.",
+          "Flag the leadership transition news in account context (CEO succession pressure). Note any recent changes in decision authority or project delays.",
+          "Check if any pending initiatives (demand alerts, supply automation workflows) are on hold pending budget or leadership clarity."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive and Sales: clarify if any expansion or upsell conversations are scheduled for Q1 2027; flag leadership distraction risk.",
+          "Briefly brief Support/Ops: confirm SLA and incident history during last 90 days to baseline account health before engagement.",
+          "Agree with AE: CSM leads check-in call focused on operational continuity and priorities, not expansion; AE on-call if budget/authority questions arise.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Call [Chief Supply Chain Officer]: Lead with empathy—acknowledge the broader transition and focus on protecting their operational roadmap. Ask: How is the leadership transition affecting supply chain and automation priorities for 2027?",
+          "Confirm renewal timing, budget cycle, and any critical initiatives at risk of delay. Position as partner helping them stay focused on what matters operationally.",
+          "If needed, loop in [VP Strategy] to understand how pricing/share analytics whitespace fits into 2027 strategic planning."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If leadership distraction is real, offer a lightweight operational review: walk through platform usage, alert effectiveness, and 2027 roadmap alignment. Keep it operational, not sales.",
+          "If renewal or expansion is at risk, propose a brief summit with [CFO's Office] + [Chief Supply Chain Officer] to lock 2027 budget and priorities before final C-suite changes.",
+          "If champion changes, proactively introduce yourself to any new decision-maker and re-baseline their priorities and use cases.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21+",
+        "tasks": [
+          "Log renewal status and 2027 budget confirmation in CRM. Document any leadership changes and new decision authority.",
+          "Set calendar reminder to check in monthly through Q1 2027 to monitor leadership transition impact and ensure no silent churn.",
+          "If analytics expansion opportunity surfaces, brief Product on pricing/share use case interest and competitive pressure from leadership distraction.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick sync: 2027 priorities and supply chain roadmap",
+      "body": "Hi [Chief Supply Chain Officer],\n\nI wanted to reach out briefly to understand how you're thinking about supply chain and automation priorities for 2027. With the broader leadership transitions happening, I want to make sure we're aligned on what matters most to your team—and how our platform and alerts support your roadmap.\n\nWould you have 20 minutes next week for a quick call? Happy to walk through how we're tracking against your goals and talk through any upcoming initiatives.\n\nThanks,\n[Your name]"
+    },
+    "slack": "🚨 PepsiCo: CEO succession pressure + leadership distraction signals renewal/expansion risk. Our primary contact likely distracted or authority unclear. Quick engagement play: CSM leads a \"2027 priorities & roadmap\" check-in with [Chief Supply Chain Officer] to validate renewal timing, budget, and champion stability before Q1. AE on-call if budget authority shifts. No expansion push; focus on protecting relationship and operational continuity.",
+    "crmTask": {
+      "title": "PepsiCo: Leadership transition—2027 roadmap and renewal alignment",
+      "due": "In 7 days",
+      "notes": "Signal: CEO succession under pressure from activist shareholders; internal friction reported. Risk: leadership distraction, delayed decisions, champion turnover. Play: Protective check-in to understand how transition affects 2027 budget, renewal timing, and automation priorities. Outcomes: confirm renewal status, validate champion, detect any C-suite changes affecting decision authority. Whitespace: analytics for pricing/share expansion interest (secondary)."
+    },
+    "doneWhen": "Call completed with [Chief Supply Chain Officer], 2027 renewal timing and budget cycle confirmed, any champion changes or new decision-maker identified.",
+    "generatedAt": "2026-12-16T21:34:30.480Z"
+  },
+  "a_p5kd65": {
+    "signalId": "a_p5kd65",
+    "account": "Costco",
+    "signalTitle": "Real Estate Consolidation",
+    "play": "onboard_expand",
+    "goal": "Understand Costco's organizational growth in Issaquah and map new teams to Core Platform seat expansion and data integration opportunities.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Real Estate or VP Supply Chain and Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current seat count and organizational coverage on Core Platform (platform coverage audit)",
+          "Review Costco's public announcements and internal intel on Issaquah building purpose: new hires, team relocations, or capability centers",
+          "Flag any planned international expansion (Mexico, Canada, Japan) that would require new data sources or business unit onboarding"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive on expansion revenue potential (seat growth + integrations bundle)",
+          "Brief Product on new business unit data requirements (e.g., localized POS, supply chain systems for international rollout)",
+          "Confirm CSM/Acct Mgr. leads, with AE support for commercial discussion"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Supply Chain and Merchandising] or [VP International Operations] with brief check-in: congrats on expansion, any new analytics or operational teams joining Issaquah that we should know about?",
+          "Position as: we support Costco's current platform users across buying, merchandising, and supply chain—this is a natural time to revisit coverage as teams scale"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "If new teams confirmed: propose Core Platform onboarding session for new seats (buying teams, international category managers, supply chain planners)",
+          "If international expansion confirmed: scope data integration needs (local retailer POS, supplier systems) and prepare integrations roadmap",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log seat expansion conversations in CRM and track new team onboarding status",
+          "Measure: at least one conversation with new team lead and preliminary seat count or integration scope by Day 21"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Costco's Issaquah expansion—new teams we can support",
+      "body": "Hi [VP Supply Chain and Merchandising],\n\nCongrats on Costco's expansion in Issaquah. We saw the news and wanted to check in. If new analytics, supply chain, or international operations teams are landing in those buildings, they're exactly the kind of stakeholders who benefit most from the Core Platform—especially if you're scaling into new markets or categories.\n\nNo pitch needed yet. Just curious: are there new teams joining Issaquah that we should know about? We'd love to make sure they're set up to succeed.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Costco acquired Microsoft buildings in Issaquah—likely signals new team hires or capability expansion (data analytics, supply chain, international ops). CSM/Acct Mgr. leading outreach to [VP Supply Chain] to confirm organizational growth and map to seat expansion + data integration opportunities. AE on standby for commercial conversation. First touch: Day 3-5.",
+    "crmTask": {
+      "title": "Costco Issaquah Expansion—Organizational Growth & Core Platform Seat Opportunity",
+      "due": "In 3 days",
+      "notes": "Signal: Real estate consolidation. Costco acquired two Microsoft office buildings in Issaquah near headquarters (Dec 2026). Analyst suggests new team growth (data analytics, supply chain, merchandising, international expansion) may drive seat expansion and integration needs. Current state: Core Platform only; whitespace is Analytics Suite and Data Integrations for international rollouts. Confirm whether new teams will require platform seat growth or new data source onboarding. Escalate if international expansion teams identified."
+    },
+    "doneWhen": "At least one conversation with [VP Supply Chain] or [VP International Operations] confirming new team presence in Issaquah and preliminary seat count or data integration scope established by Day 21.",
+    "generatedAt": "2026-12-16T21:34:42.409Z"
   }
 }

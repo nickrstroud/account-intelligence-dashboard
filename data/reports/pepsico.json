@@ -2212,5 +2212,24 @@
         "publishedAt": "2026-12-12T23:34:52.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-16T21:34:12.731Z",
+    "source": "daily",
+    "headline": "CEO succession uncertainty and internal governance friction amid stock pressure and activist involvement",
+    "signals": [
+      {
+        "category": "Leadership distraction and governance risk",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": -1,
+        "summary": "PepsiCo CEO succession is under pressure from activist shareholders and stock underperformance, with reported internal friction over the CEO's wife attending executive meetings. This signals potential leadership instability and distracted executive attention at a critical juncture.",
+        "suggestedAction": "Schedule a brief check-in with your primary contact (likely Chief Supply Chain, Strategy, or CFO's office) to understand how the leadership transition may affect project priorities and budget cycles for 2027; clarify timing of any C-suite transitions that could affect your champions or decision authority.",
+        "sourceName": "Fortune",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTy0tMHdOMG1lUFdMcjJHWEFnVmVqNW40TlczbzZ2elVZRVA2MlE0dmdXd3FOYW5TalNIT1ZNdnRWSS1iam5LYnhVN19hTGNsOWZtY0N4VUNJaGd4b3hETTNRSTJ4SzhMeFh6bkhmZjN3cVYzclhlOXJDOXZXNkJ2VFpTOExnSFlpcEhR?oc=5",
+        "publishedAt": "2026-12-16T08:00:00.000Z"
+      }
+    ]
   }
 ]

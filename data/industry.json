@@ -1,5 +1,186 @@
 [
   {
+    "id": "bmRWVmFaa3hMTFc1Mz9vYz01",
+    "title": "Sam’s Club debuts new in-store ad displays, Facebook targeting",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjVIb3czcnd3d1pzTWJFSXI2UGMzc3RGZXdCVTB0LUs4TDF5X0I5S2FhNWxwd0JOdUpCTXhVbXVDR3BIdS1xMjhwNFdSLWJDbG52Q0VXalFmY3M4U2JwZXNFaE1HVURFYUd1ZTVkNUNVcllBYzhSbFlLcHRGRFoyWjNndVVaZkxLLW53?oc=5",
+    "sourceName": "Chain Store Age",
+    "publishedAt": "2026-12-16T19:20:22.000Z",
+    "analyzedAt": "2026-12-16T21:35:06.152Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Sam's Club debuts new in-store ad displays and Facebook targeting capabilities, expanding its retail media footprint. This signals continued maturation of retail media networks as a revenue driver for large retailers.",
+    "angle": "Costco and other warehouse retailers are racing to monetize media networks. Our customers need to understand how retail media affects promotional spend allocation, pricing strategy, and consumer data insights—positioning analytics and integrations as critical for media ROI measurement.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "kalFscENVbU0xWWxFP29jPTU",
+    "title": "Consumer tariff refund lawsuits against Target moved to Minnesota",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXgxcWRfTnJaRFRkVGN0Z25hMFVVYjhTaE90dkkyankxQV9tWWwxeURsTzBiWlRrSkRWVndBOEo3V0VJX250N3FPZ2V0LXZtTW9RZHRUSG9SZmFyMmtFd1FjSlhZbnJ0a2J6OVc5UGtiSGFsS3daX3dWUy1naFVrTDdjQlpCUmM1YlE?oc=5",
+    "sourceName": "Star Tribune",
+    "publishedAt": "2026-12-16T18:38:31.000Z",
+    "analyzedAt": "2026-12-16T21:35:00.464Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "Consumer tariff refund class-action lawsuits against Target have been moved to Minnesota federal court, continuing litigation over tariff-related pricing.",
+    "angle": "Target faces mounting tariff-related legal exposure, which may require deeper pricing and cost analytics to defend margin decisions and anticipate future tariff impacts on product categories.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Target"
+    ]
+  },
+  {
+    "id": "a1ZuT0UxVlNHVk9kQT9vYz01",
+    "title": "DRMTLGY to Join P&G Beauty Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQ2k1RHRIMThndjhTTy1saktGZjRUNTNiSDRyQlpTSXF1WTBLaU9JbGd2ZWhSSmhJUG5fdm55aU5sYmFlbUpSeGx2c0tKdU5KMTF5dEhIQUhBcXU3RVFjSDdSbkVnOE1VSGVOdA?oc=5",
+    "sourceName": "Procter & Gamble",
+    "publishedAt": "2026-12-16T18:02:59.000Z",
+    "analyzedAt": "2026-12-16T21:35:00.464Z",
+    "updateType": "ma",
+    "relevance": 1,
+    "summary": "Procter & Gamble acquired DRMTLGY, a dermatology-focused beauty brand, adding to its beauty portfolio.",
+    "angle": "P&G's continued portfolio consolidation and M&A activity signals ongoing organizational and data integration demands as it incorporates new brands into its operating model.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Procter & Gamble"
+    ]
+  },
+  {
+    "id": "vZGVscy0yMDI2Lzg4NjAyNi8",
+    "title": "Walmart completes over 25 rapid store remodels",
+    "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-16T16:37:00.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart completes over 25 rapid Neighborhood Market remodels featuring LED lighting and expanded aisles, scaling a pilot first announced in March.",
+    "angle": "Walmart's rapid store remodel rollout signals network modernization and category expansion; existing Account Intelligence customers can expand platform coverage to track remodeled-store performance and optimize space allocation and assortment.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "dC1yZXNlYXJjaC84ODYwMjQv",
+    "title": "SNAP spending set to drop by $10B in 2026",
+    "link": "https://www.grocerydive.com/news/snap-spending-drop-10B-2026-coresight-research/886024/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-16T15:52:00.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "market",
+    "relevance": 3,
+    "summary": "SNAP spending to drop $10B in 2026 due to benefit cuts, declining enrollment, and eligibility changes. Snack, soda, and candy categories most affected.",
+    "angle": "Major CPG and retail customers depend on SNAP-funded demand; this $10B shift requires immediate analytics on category mix, pricing elasticity, and consumer trade-down patterns to adjust merchandising and promotion strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bGlnaWJpbGl0eS84ODU5NTEv",
+    "title": "NGA urges USDA to reconsider proposed change to SNAP eligibility",
+    "link": "https://www.grocerydive.com/news/nga-urges-usda-to-reconsider-proposed-change-to-snap-eligibility/885951/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-16T15:00:00.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "NGA urging USDA to reconsider SNAP eligibility changes that could reduce annual SNAP-related grocery sales by ~$18B. Reflects industry concern over regulatory impact on consumer spending.",
+    "angle": "SNAP policy changes directly threaten demand forecasting and category planning for CPG and retail customers; analytics on consumer elasticity and geographic impact is critical to protect sales and margin.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bC1nYXRvcmFkZS84ODU5NDQv",
+    "title": "Why PepsiCo sees power in hydration powders",
+    "link": "https://www.fooddive.com/news/pepsico-hydration-powder-propel-gatorade/885944/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-16T14:37:00.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "PepsiCo sees sales growth in hydration powders (Gatorade Zero, Propel) driven by consumer demand for convenience, portability, and functional benefits.",
+    "angle": "PepsiCo's portfolio shift toward functional hydration signals category momentum; existing customers need analytics to track this competitor move and assess pricing, promotion, and shelf placement strategies in adjacent categories.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
+    "id": "jb3N0YS1yaWNhLzg4NjAxNS8",
+    "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
+    "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-16T14:26:22.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Del Monte closing 11 farms in Costa Rica and cutting 3,000 jobs as production expenses far exceed retail prices for bananas, signaling margin pressure in fresh produce.",
+    "angle": "Fresh-produce supply contraction and pricing dynamics affect CPG and retail customers sourcing or selling bananas; analytics on category margin, pricing elasticity, and competitive positioning becomes critical.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "c1UWFrOVNZa2cxZHc_b2M9NQ",
+    "title": "Popular bread brands are being recalled across 12 states after metal fragments were found in loaves",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTJkSm1VU0RGeGJPek5HNnhxNDNMcjBCTzQ3VEV6Ym1EeG5uUTBSa2lIQm92MFczU2JYMGNKUWM2TEh6OFh4Sk1waUxOQ2prN1lHZzdwRUV3VlZ2MFF3Y1ZYaVltcUMyOEZIM2JxdjZyeVBZX21ObWttT0t6c1RlTXZ4TU40cm5OLWE5NEQ3UkdGdW5Qak9SYkg1dw?oc=5",
+    "sourceName": "Fast Company",
+    "publishedAt": "2026-12-16T13:16:51.000Z",
+    "analyzedAt": "2026-12-16T21:35:06.152Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "Popular bread brands are being recalled across 12 states after metal fragments were found in loaves. This is a multi-state food safety incident affecting CPG manufacturers and retailers.",
+    "angle": "Major food safety recall creates urgent need for supply-chain visibility and automated alerting. Customers need to track affected SKUs, coordinate with retailers, and manage recall logistics—core use cases for workflow automation and platform analytics.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "jdXJiLWNvc3RzLzg4NTkzMy8",
+    "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+    "link": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-16T12:10:00.000Z",
+    "analyzedAt": "2026-12-16T21:34:56.895Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Hormel renegotiates freight rates and taps productivity improvements to manage costs, with Q1 facing greatest risk from higher logistics costs.",
+    "angle": "CPG manufacturers facing freight volatility need real-time supply-chain visibility and cost automation; workflow automation and integrations help Hormel and similar customers monitor and respond to logistics shocks.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "MVNWRzg0TVVWYVNqTT9vYz01",
     "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOC1TWnd0aDlHeE94ZC1nRFVxZlJoNmtJcWtGRU92aGFmZXJRTWMwelFoaGpDZm90eld3eTUwa3R6OUx2aDZhbjhSQXprc1I2emVqeHlMUFlKUmVhUy1QRUZ4OXZYNThKdi1USS04V1pFTVZZLUkzTW9aUFZrWHRCTVBHclVZWlNsYjl0NUxfejF4YXQyREIzdnF4NTgyZy1SVG84MUVaSjM?oc=5",
@@ -88,6 +269,23 @@
     "mentionedAccounts": [
       "Walmart"
     ]
+  },
+  {
+    "id": "aTFFUlhoT09UZG9lQT9vYz01",
+    "title": "Big changes could be coming to SNAP benefits in 2027.\nA new farm bill approved by the House could change how states administer the program and impact millions of Americans who rely on food assistance.\nWhat could these changes mean for your benefits? Here’s what you need to know!\n#SNAP #FoodAssistance #FarmBill #ConsumerNews #SashaOnYourSide",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLW5Ka0VNSGVzbGh5U1ZzaUxndTE3TllBR2xBV0hDV0tCellGVldkclpNOWxzb19YNGltX2RQVWk0ZHRWWV95MHlnZkRmMGNjekZKRFRDMjE4ZlNsc1E3TTAzVzVCZmI2ai1iS3JOc1dna3hsMjU2aE1nenZ4Tm0zVG9EZUpGeFR3eTRPNzAwUGFlZktsOWhpNGZKYXdwWlFUdDJaQjRFWFBCaldtQV9ZbHpKbkZpeTQxeGM0bmo2QS1yMG9CX1ZwaVNuVllvTV9sRGlrR0J1ai1ERXhOOTdoeA?oc=5",
+    "sourceName": "Facebook",
+    "publishedAt": "2026-12-15T21:19:28.000Z",
+    "analyzedAt": "2026-12-16T21:35:06.152Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "A new farm bill approved by the House could bring significant changes to SNAP administration and benefits in 2027, affecting millions of food-assistance recipients and CPG demand patterns.",
+    "angle": "SNAP policy changes directly impact consumer demand and basket composition for CPG and grocery customers. Analytics suite critical for modeling demand shifts under new benefit structures and tracking impacts by geography and category.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "hBMmRYcEJablpOU1E_b2M9NQ",

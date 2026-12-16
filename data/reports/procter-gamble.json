@@ -1774,5 +1774,35 @@
         "publishedAt": "2026-12-14T18:35:31.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-16T21:34:15.659Z",
+    "source": "daily",
+    "headline": "P&G acquires Drmtlgy; analyst upgrades AI strategy — material M&A adds new brand to platform and integration workload",
+    "signals": [
+      {
+        "category": "Drmtlgy acquisition",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "P&G Beauty announced acquisition of Drmtlgy, a direct-to-consumer dermatology brand. For a company of P&G's scale, a new brand acquisition is a material event that triggers onboarding of new data sources, e-commerce channels, and potential customer/order data from the acquired entity into the platform.",
+        "suggestedAction": "Contact P&G Beauty's VP of Digital/Strategy this week to confirm: (1) whether Drmtlgy's e-commerce, customer, and fulfillment data will be onboarded to Account Intelligence this quarter or next, and (2) what integration connectors (e-commerce POS, fulfillment, customer data) will be needed. Offer a quick integration roadmap and resource plan for the acquisition team.",
+        "sourceName": "Procter & Gamble",
+        "sourceLink": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQ2k1RHRIMThndjhTTy1saktGZjRUNTNiSDRyQlpTSXF1WTBLaU9JbGd2ZWhSSmhJUG5fdm55aU5sYmFlbUpSeGx2c0tKdU5KMTF5dEhIQUhBcXU3RVFjSDdSbkVnOE1VSGVOdA?oc=5",
+        "publishedAt": "2026-12-16T18:02:59.000Z"
+      },
+      {
+        "category": "AI and analytics initiatives",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Piper Sandler and Citi analysts highlight P&G's AI and advanced analytics strategy as a key investment thesis and competitive advantage. Signals confidence in continued data/analytics modernization spending and willingness to adopt AI-driven demand, pricing, and market-share tools.",
+        "suggestedAction": "Use analyst commentary in the next business review to discuss P&G's AI roadmap and how Account Intelligence's Analytics Suite (demand forecasting, pricing analytics, market-share modeling) can accelerate AI-driven insights for category and finance teams. Explore whether new business units (e.g., Drmtlgy) or geographies need advanced analytics coverage.",
+        "sourceName": "CNBC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0VGb1ctcWpwWjB5MXFGaFVyeHRiWnloYW4tZTNEdkFFQUZhaDJ2RWNOTzlKUEZNczQ1WDZWdnJDc3ZXSWQyc3FkTjJGQTRFTHpXOU5NaUlBMThiVUZPWTBOLWRXUWc0ODlZcnBNdUE0TXZzLVMtNllfeUV4TE92MkZ1VUd4dw?oc=5",
+        "publishedAt": "2026-12-16T11:49:06.000Z"
+      }
+    ]
   }
 ]

@@ -1293,5 +1293,24 @@
         "publishedAt": "2026-12-10T23:31:38.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-16T06:22:53.959Z",
+    "source": "daily",
+    "headline": "Target holiday gift expansion positions Q4 sales growth; merchandising execution opportunity",
+    "signals": [
+      {
+        "category": "Holiday product expansion",
+        "updateType": "expansion",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target is launching 8,000+ new holiday gift SKUs for Q4 2026, expanding its seasonal assortment significantly. This represents material merchandising and inventory planning activity for a retailer of Target's scale.",
+        "suggestedAction": "Reach out to the merchandising and inventory planning teams to understand the new SKU mix, demand forecasting approach, and any analytics needs for category and pricing optimization across the expanded holiday assortment. Position Analytics Suite's demand-forecasting capabilities to support rapid sell-through analysis and markdown decisions.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTDNJellucW94bW5wN2NDbnNZNVRMMUw4ZmJkZW5fRlNwZTAxOTBESm5seTdPd3pGeFRpMzV5WTQxRlBhWkNQVVBDMjJvQ25Sd2xaWDR4V2NoOHpmTk42Ylk0M2lKOTluTHJGLTlaVjhUZE1TR1dqVVZZMW5HWktvS0dPZjZ1X2dRSjNUZUYyRXkwaFRpXzNBeXNmLVBGck5CakM0SF9zTGtfTTh3X05YMEJB?oc=5",
+        "publishedAt": "2026-12-14T13:23:00.000Z"
+      }
+    ]
   }
 ]

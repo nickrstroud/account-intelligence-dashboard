@@ -1778,5 +1778,35 @@
         "publishedAt": "2026-12-02T01:11:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-16T06:22:54.569Z",
+    "source": "daily",
+    "headline": "Keurig Dr Pepper plans major portfolio restructuring: divesting Chobani, planning coffee-beverage split",
+    "signals": [
+      {
+        "category": "Chobani divestiture and facility sale",
+        "updateType": "ma",
+        "play": "retention",
+        "score": -2,
+        "summary": "KDP is divesting its majority stake in Chobani ($800M) and selling an associated facility ($125M). This represents a material reduction in portfolio scope and data surface area on the platform, with risk of lost seats and reduced data volumes as the business unit exits.",
+        "suggestedAction": "Contact the CFO/Controller immediately to understand which business units and teams are leaving with Chobani, which data sources and integrations will be deactivated, and confirm that core platform coverage for remaining Dr Pepper and Keurig operations is unaffected. Assess seat and data-volume impact on renewal.",
+        "sourceName": "scanx.trade",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbW9zZndQQkRFQTUzcE5hV2ZWWEhxRDFhWERidWVNUlozUnRLaWg5U212aE5sT2NNeUhoN1lQcVlXMGprckRralV4UXdSM0pFVWxiVDcxU2xzODF4UWtrSHNVU1oyeGk2a0hEY0NMQy1VQms2ajBjSlh2bnExVTI4ZWFxdmhObVBlMWV2c3RkTDdOaVlfNmZMXzhQM2xxR1hiUVhwQW9xQzR5OGNMMm1QRVRB?oc=5",
+        "publishedAt": "2026-12-15T04:24:16.000Z"
+      },
+      {
+        "category": "Coffee-beverage business split",
+        "updateType": "restructuring",
+        "play": "integrations",
+        "score": -1,
+        "summary": "KDP is planning a major split of its coffee and beverage businesses into separate entities. This restructuring will likely require new data models, separate platform instances or significant reconfiguration, and new integration needs for the spun-out entities—both a near-term disruption risk and a medium-term cross-sell opportunity for Data Integrations.",
+        "suggestedAction": "Schedule a planning call with KDP's Chief Strategy Officer and IT leads to map the split timeline, organizational structure post-separation, and data/platform requirements for each entity. Propose a phased integration strategy and explore whether the coffee business (Keurig) or beverage business (Dr Pepper) will need separate Account Intelligence instances or enhanced integrations with their respective ERP and supply-chain systems.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnNIaFVsM3NudlRwNGZZQmpXVEUxZ3FmdlpUcHo5T2FkbnRVYkhYa2FGVUpOVkVyVWJieDJBaElDUG9jZW41QzFuNEE3Z0hpZWpjTTJhWnJ4X2M3Z3FtRUkyMHBvX1Q3LXhfOFNwaGRMOElNTjNlWDhNRTcyT1JmaGloLUNfVERzZlFYenFWQkRHcUlLVHFUMw?oc=5",
+        "publishedAt": "2026-12-13T03:20:00.000Z"
+      }
+    ]
   }
 ]

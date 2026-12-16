@@ -2190,5 +2190,46 @@
         "publishedAt": "2026-12-08T20:26:57.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-16T06:22:57.188Z",
+    "source": "daily",
+    "headline": "Kroger faces regulatory headwinds and restructuring headcount amid Giant Eagle merger uncertainty",
+    "signals": [
+      {
+        "category": "DOL compliance investigation",
+        "updateType": "regulatory",
+        "play": "none",
+        "score": 0,
+        "summary": "Department of Labor opened investigation into Kroger's hiring practices citing 'grave concerns.' Regulatory distraction but no direct platform impact.",
+        "suggestedAction": "Monitor for any broad HR/payroll system changes that might affect data quality or scope coverage; flag for Account Intelligence if Kroger initiates HR platform audit or compliance integration needs.",
+        "sourceName": "Cleveland.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThhT09fajE0YzdXcWFEVDlWUm51NXFEOUVmcnZjckQtWEJ4NjdaYXkzZWQ5cVdOdEd2X3BNaTY2TjVlcnA0a19LbUxUNW1vdl9qc2dUZUs4eVlWb2FuNEdBVXJseTA5UXlQMDVoWTZQMjNTVWhQRzdZVDR5aUNSdFVtZzVSVEN6NC1uVG0zcHhvbTc5dnE2el9sdEs1NTJJYTJFLV9NWWtEcFVyVmdQaE1LMkhGc1lUajBxYmJMUUN4ZTjSAdcBQVVfeXFMTUNRckVyS182dXc3YWxzUEo3Z2wxY2tYUERvTlVMYWVzVzJ5NU9IbVBFckEtaHVidXlKNEw1X2h5bUFMMkg4a2NjNnVQNEo2T1B2LXdnRVA1SFdnazZrQnROV09TZVBOVDBEVG4tbnBsTlNRckl6czVvUjVabE05czlsaEFyRHVmbG1XVVZJdW9pT2pJY1JzZzNSNVNfbEpZVTI5SmhFWnlrRXdNSXlVNVJzV2FCREFxWTZsRzFudTFnZTdjbE5tWlVIb0lZd3Y2VjdXbnV3NVU?oc=5",
+        "publishedAt": "2026-12-14T18:13:00.000Z"
+      },
+      {
+        "category": "Giant Eagle merger regulatory risk",
+        "updateType": "ma",
+        "play": "retention",
+        "score": -1,
+        "summary": "Consumer advocacy groups and regulators are actively attempting to block the Kroger–Giant Eagle merger. Uncertainty around deal completion threatens planned banner integration and expansion.",
+        "suggestedAction": "Reach out to the M&A integration lead to understand timeline and contingency plans. If deal fails, clarify whether Account Intelligence roadmap (data integrations for Giant Eagle banners) remains valid or shifts. Lock in renewal terms early to avoid post-deal distraction.",
+        "sourceName": "Supermarket News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzJHemJiQW92SU9iU2J1WEZpTWhCVWVMLU1FT3VMc19UM25NNUYtNjZoampMYUdsSV9OYTNnc0Qzbk5NaG94TjgtZjMxal9fNzFMZ3YtdlJYb3NvQ1drTnJsaXNSRHk5N0pVWUEteXFWdXVOOWNET0RwT3c2Qzd1QkdKRXRmek5QNVZZb2VCTWN2dzVtczRidlBNU0ZZdmh4NnlQOHg1Yw?oc=5",
+        "publishedAt": "2026-12-14T18:31:06.000Z"
+      },
+      {
+        "category": "Restructuring and offshoring",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger laying off ~900 Nashville workers and shifting roles to India. Signals cost-cutting and potential headcount reduction across backend operations, which may limit near-term expansion appetite.",
+        "suggestedAction": "Check in with sponsor on budget outlook and hiring freeze impact. Confirm whether cost optimization is affecting team growth plans for platform/automation expansion; position Account Intelligence as a cost-mitigation tool (automation reducing manual work, not replacing headcount).",
+        "sourceName": "WZTV",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnJZdUNKd2EwUWhwNkg1M1NFVUJrZks4S3JtZndvNlMzX1JBc0hPTlExZy1ER21DZW9oZWlNYXdLREI2VVhpdlBoa0J4QUs4OEJ4d0FmWXY3eXdVOUhpYmNaeU9PcnRweXpwb2F3UE1GanA1RExpZkF0d0UzR1NndEtpWlp4ZkF0Vy1idUhrM3I5WUJzbnQ2bk15SHQyVi1FaFlIdG5WUjVlVDZPVFAzeWh4eVJQUQ?oc=5",
+        "publishedAt": "2026-12-16T01:48:59.000Z"
+      }
+    ]
   }
 ]

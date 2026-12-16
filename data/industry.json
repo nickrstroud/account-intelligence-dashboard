@@ -1,5 +1,321 @@
 [
   {
+    "id": "MVNWRzg0TVVWYVNqTT9vYz01",
+    "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOC1TWnd0aDlHeE94ZC1nRFVxZlJoNmtJcWtGRU92aGFmZXJRTWMwelFoaGpDZm90eld3eTUwa3R6OUx2aDZhbjhSQXprc1I2emVqeHlMUFlKUmVhUy1QRUZ4OXZYNThKdi1USS04V1pFTVZZLUkzTW9aUFZrWHRCTVBHclVZWlNsYjl0NUxfejF4YXQyREIzdnF4NTgyZy1SVG84MUVaSjM?oc=5",
+    "sourceName": "Georgia Tech News Center",
+    "publishedAt": "2026-12-16T01:57:28.000Z",
+    "analyzedAt": "2026-12-16T06:23:44.914Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Holiday shopping is being shaped by AI adoption, rising prices, and intensified competition for consumer dollars. Retailers and CPG brands are leveraging AI and data to optimize pricing and promotional strategy.",
+    "angle": "Market signal that AI and data-driven optimization are table stakes in retail; reinforces the value of Account Intelligence's analytics and automation for pricing, demand forecasting, and promotional effectiveness.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ppYTFRNFJWbHRNa1U_b2M9NQ",
+    "title": "SNAP Update: Congress Looks to Block Major Changes Requiring States to Pay",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaW5lRk9jeFNzc3VHcDVCRVFxQUJETlUyUjZUcUNkWVI3V3N1UTVTUXhodkxwZTFRY1FqUFpzN3hsTTJwY093a1liZ1VFbk5YODVKVjl2ZEVrcnhtTTFEQjBqVGNpWGJlTFVzYVhRSmYyUzAtdVF0QURMX2VnMzc4SXByT01fQV9NOTdBZGtIQVYxV1V3eU5ZT1ZKdUU3OXBuMWZia1Q4RVltMkU?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-15T23:03:00.000Z",
+    "analyzedAt": "2026-12-16T06:24:05.357Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Congress is working to block major changes that would require states to pay for SNAP administration, signaling potential federal policy shifts affecting the program.",
+    "angle": "SNAP policy changes impact demand patterns and promotional strategies for CPG and retail customers; understanding eligibility and benefit trends is critical for forecasting and pricing analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "d1NXRndhV3RITFRkMT9vYz01",
+    "title": "Cyber Threats to Cold Chain Put Produce Departments on High Alert",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUR6eDBJbGxvMHJyS1NaSlZfQ0Z6S1AxM1I1cU42S0d1V1hhUFpiSGRLOW5IOWs2QmtyUUtES2RBSzRkVXdjNzIzSERqY1djQ2RwaGJ2TjA3bVRlQWNES3VyQ3VuZ1hiVE1rRXBOTjRhano5eDhRVWx3bjhpNExaTDdLRjlJZUFyRXkwSWFwaWtHLTd1?oc=5",
+    "sourceName": "The Packer",
+    "publishedAt": "2026-12-15T22:56:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Cyber threats to cold-chain infrastructure are putting produce departments on alert, raising operational resilience and data-integrity concerns for perishable supply chains.",
+    "angle": "Cold-chain and produce operations face cyber and operational risk—creates urgency for real-time supply-chain visibility and automated alerting to protect fresh inventory and avoid recalls.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "HeG9SVzVvUldKeGJBP29jPTU",
+    "title": "Program giving SNAP shoppers more money for produce expands to 5 more OKC metro grocery stores",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0RDV0dqUEU3b0NfbGEzVEhsV1BtclhPVnYwd29YSjBoZlk2WnpCLU1KVFFkQ2ZTNmNNUENGT1RoY1pkdjBpaXpGZVUtdDhFbnVuaHNUSFpYb2dpclhvaU9Icmp3WEtQamg2M3VfTlZIbElEWV94bG1jU0toSzE4T2JsUGxoRW5oRWJxbA?oc=5",
+    "sourceName": "KOCO",
+    "publishedAt": "2026-12-15T22:33:00.000Z",
+    "analyzedAt": "2026-12-16T06:24:01.884Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "SNAP benefit expansion program for produce purchases expands to five more Oklahoma grocery stores. Local program expansion signals continued consumer benefit growth.",
+    "angle": "SNAP growth and produce-focused incentives may shift category mix and traffic patterns at grocers, affecting demand forecasting and category performance analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RE5yYzBveGVHRk1ZZz9vYz01",
+    "title": "Walmart’s $2.9 billion tariff refund subject of customer lawsuit - The Arkansas Democrat-Gazette",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2FyakdCOHhmSmJ6bjBKOURVbDl0VzdjN0RBQVJTUktibkhhdkFPcW9ERXFkUU52RGw1bWJVbU9LYVhJeHU3aXBBeEJGSDZnYi1TZFBVTkpFSURKaDNoUlJUZE5qRWM4ZUttQ1pvVTlBdmdmR01hOU5PSThFSHAweU1HZ3Q3QUtHV2NEY0RKUDNrc0oxeGFMYg?oc=5",
+    "sourceName": "The Arkansas Democrat-Gazette",
+    "publishedAt": "2026-12-15T22:22:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "Walmart faces a customer lawsuit over its $2.9 billion tariff refund, raising questions about tariff policy compliance and potential cost recovery across retail operations.",
+    "angle": "Walmart customers managing tariff exposure and cost recovery—a direct conversation starter about tariff impact modeling and scenario planning in Account Intelligence.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "hBMmRYcEJablpOU1E_b2M9NQ",
+    "title": "Massive recall impacts multiple bread brands - WBAL-TV",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1VPVVJQYWltbGNiVXE4dUlJTldRWUxsZFp2QXAyMzVHZk80ZXlrMUZBSXRWeENZWm9sdU1SV0llRDdQVVdhbjNPSklRdEFvQVBXOHVkX0RJS19NTDYtLVc4aVUwU2lIT1cyWjc4ZkZrSzV6TUN1akVwbHhKSklvZEJYdTg0R1ZsbWJ3aF96U1h1bXA2dXpBZnZNSQ?oc=5",
+    "sourceName": "WBAL-TV",
+    "publishedAt": "2026-12-15T19:35:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "A massive recall impacting multiple bread brands signals broad supply-chain or manufacturing contamination, requiring rapid cross-brand and cross-retailer coordination.",
+    "angle": "Multi-brand recalls demand rapid, coordinated visibility and response across supply-chain, procurement, and retail partners—workflow automation and shared platform visibility are critical to minimize impact.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rZXMtZWZmZWN0Lzg3NzM3Mi8",
+    "title": "NYC’s surveillance pricing ban takes effect",
+    "link": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-15T17:19:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:38.991Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "New York City's surveillance pricing ban took effect, allowing the city to investigate and fine suspected violators while carving out exceptions for genuine discounts and loyalty programs.",
+    "angle": "Compliance and transparency around dynamic pricing and promotional discounting is becoming a regulatory risk; retailers and CPG companies need audit trails and pricing governance to demonstrate legitimate discounting vs. surveillance pricing.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VMmJGTXpiV2huWHpZP29jPTU",
+    "title": "News | Value retail is winning as shoppers choose lower prices",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb18xbnByVFlnNzFFQ2VZV0paSjBQazh2N0Y4UUxzc1BxZUd1S0FKb28zbGNtaG9VXzZfYXhFajNCLVgzaWF1aUFaMThtY3k4X2ZiQzN5R1BRaXhlSGxEUlFlVnctT0ZtQy1EeTFlVEZ1eFNKc3pTQmVrdFVRR0Q3VW5TbEFYeGJIeHhVemE3TEh1eFU2bFMzbWhnXzY?oc=5",
+    "sourceName": "CoStar",
+    "publishedAt": "2026-12-15T15:56:59.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Value retail is gaining share as consumers shift toward lower-priced options, putting margin pressure on traditional and premium retail formats.",
+    "angle": "Retailers and CPGs facing share pressure from value competitors—critical context for pricing, promotion, and share analytics to defend volume and margin.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WeVpVWkdSblZGZVhjP29jPTU",
+    "title": "Texas company’s frozen biscuit recall gets FDA’s highest risk rating",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTJQaEVRd29JUU45OTZQM0VscVJGbEthcGpmcl8wQ2RZNElHMEVKa3pORy1GdDlnNG9kNEZiUngwLXNFcWNKUFVLWjdjVEhlcHFadzlJeklZaU80MFVWRmNBZWdLSUw5VUppeUxrakczcG4wX08xRFdNR2gySTJpQmxxbmdFa2ViM0NUaDBNQUlsa3dBQ2gtVVJjeE4xV2dfY2l2RjVyZUZGRnVFeXc?oc=5",
+    "sourceName": "Houston Chronicle",
+    "publishedAt": "2026-12-15T15:21:50.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "A Texas frozen biscuit manufacturer's product recall received the FDA's highest risk rating (Class I), indicating serious food-safety compliance and supply-chain traceability risk.",
+    "angle": "Major recalls and food-safety enforcement drive urgent need for traceability, compliance automation, and cross-functional visibility—essential for CPGs and retailers managing liability and consumer trust.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZGVyLW91dGNyeS84NzcyMjAv",
+    "title": "CBP eases upcoming import rule changes after stakeholder outcry",
+    "link": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-15T15:13:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:38.991Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "CBP has eased upcoming import rule changes taking effect Jan. 5, allowing foreign importers wider broker flexibility during transition.",
+    "angle": "New import compliance rules create friction in supply chain data flows and broker relationships; companies managing cross-border inventory and procurement need integration tools to adapt rapidly to changing customs and logistics requirements.",
+    "play": "integrations",
+    "products": [
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "F3YXlzLTIwMjYvODc3MTQyLw",
+    "title": "Pardon the Disruption: 6 takeaways from a rough-and-tumble 2026 for grocers",
+    "link": "https://www.grocerydive.com/news/pardon-the-disruption-grocery-industry-takeaways-2026/877142/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:38.991Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "2026 was a rough year for grocers with unit sale declines, SNAP disruption, and rapid growth of discount competitors pressuring traditional retailers.",
+    "angle": "Traditional grocery chains facing margin and volume pressure need better visibility into pricing elasticity, promotional effectiveness, and category mix shifts—a direct use case for analytics and automation to respond faster to competitive threats.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tZXhwYW5zaW9uLzg3NzMwNi8",
+    "title": "Amazon brings rapid delivery to hundreds of more markets",
+    "link": "https://www.grocerydive.com/news/amazon-now-rapid-30-minute-delivery-expansion/877306/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:38.991Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Amazon's 30-minute delivery service now reaches over 300 cities and towns, accelerating e-grocery market share gains.",
+    "angle": "Amazon's rapid-delivery expansion is reshaping the competitive landscape for Walmart, Kroger, Costco, and Target; customers need real-time demand and competitive pricing analytics to respond to channel and geography-specific pressure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pb24tcmVwZWFsLzg3NzM0NC8",
+    "title": "USDA looks to roll back cultivated meat regulations",
+    "link": "https://www.fooddive.com/news/cultivated-meat-lab-grown-usda-regulation-repeal/877344/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-15T14:40:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:44.914Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA is rolling back cultivated meat regulations, with the Secretary encouraging states to ban lab-grown meat sales in grocery stores. This regulatory shift creates uncertainty around future product categories and shelf-space allocation for CPG and retail customers.",
+    "angle": "CPG and retail customers need to track regulatory shifts on emerging food categories and plan product portfolio and shelf-allocation strategies accordingly; a timely conversation about data and analytics to monitor category trends and regulatory impacts.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dG5hbS1pbmRpYS84NzcyMzUv",
+    "title": "US concludes tariff agreement talks with Vietnam, India",
+    "link": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-15T12:31:00.000Z",
+    "analyzedAt": "2026-12-16T06:23:38.991Z",
+    "updateType": "trade",
+    "relevance": 1,
+    "summary": "The U.S. concluded tariff agreement talks with Vietnam and India but did not disclose how these pacts interact with current Trump administration tariffs.",
+    "angle": "Trade uncertainty creates cost volatility for CPG and retail supply chains; companies need scenario modeling and cost-impact analytics to forecast tariff exposure and optimize sourcing by region and product category.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0WTBoeVQwZzROVlJCP29jPTU",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFlxVG1aWWlfNzFiRzM1eDNUd2JyYnNjWGpDQWY4MFRiVUFTV2VmUGt1aVdIMTk3T25jNVk5bDd1b1VFVlpRc0pJcjl2aVEyS3N2eHdTWWpZbjFKYldmTFhZQUpIRE5vbUJNbElQcEx3RWtBc05pazlfbkFSMDR1X2VKVV93aTU4Z3RxV1oyMkJtY0hyT0g4NVRB?oc=5",
+    "sourceName": "NPR",
+    "publishedAt": "2026-12-15T09:30:15.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "A cyberattack on Woolworths in Australia caused shelf-stocking failures and halted e-commerce, highlighting supply-chain and retail operations cyber risk.",
+    "angle": "Retail operators must model supply-chain resilience and visibility—underscores the value of real-time data integration and automation to surface and respond to critical disruptions.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0MWNXWldlRVprWjBFP29jPTU",
+    "title": "Port security workers ratify new labour agreement at Los Angeles and Long Beach",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2xkeVQwaU0tYlBTZElSSFRZQnFMVFQ0Wm1YS2RMZ241cXp4dVRNVkNjNlhyVEp5bWtnaVFHQ2U2d09qOW9ueDcyZXRDUnJmZUd4LWdMa29XRmdoN25jOTRWVV9oNEM1MnljY1QzeE5Qa1VyZnZCWW1FaGZJNGR5VUt1cWZWeEZkZ0E?oc=5",
+    "sourceName": "Kuehne+Nagel",
+    "publishedAt": "2026-12-15T08:52:00.000Z",
+    "analyzedAt": "2026-12-16T06:24:05.357Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Port security workers at Los Angeles and Long Beach ports have ratified a new labor agreement, affecting a major U.S. distribution gateway for CPG and retail imports.",
+    "angle": "Port labor agreements impact container flow and shipping costs for large retailers and CPG manufacturers; workflow automation can help track and alert on supply-chain ripple effects.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "tOVVieTFKUWw5T1p3P29jPTU",
+    "title": "Nearly 3,000 Jars of Applesauce Recalled Over Potentially Harmful Toxin",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfVU81UDBwNTFsMWt2U1VuUTdtZVZKZkJyOExuQWVtNEhlZjl2VzRHQUFGVV85TXVUT2JSYU5VZVdMNVp5LUo5ZWpOZ1pUeUhDcFlhdHpsUXdQVUxlaVNfel9jamdIbXhXNm9Uby1JQl9OZw?oc=5",
+    "sourceName": "The Healthy",
+    "publishedAt": "2026-12-15T02:13:03.000Z",
+    "analyzedAt": "2026-12-16T06:24:01.884Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Nearly 3,000 jars of applesauce recalled due to potentially harmful toxin. This is a product safety incident affecting CPG manufacturers and their quality assurance operations.",
+    "angle": "Recalls require rapid cross-functional coordination to track affected batches, notify customers, and report to regulators. Workflow automation can help route alerts and approvals to supply chain and quality teams in real time.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "zRTBkMmx1TFhkRWVnP29jPTU",
+    "title": "Retail media networks are expanding beyond ecommerce to connect advertising across channels",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjkxOFgzN29qSjBqbXZ4aWRKZTd2NjRqc1pUNERqRHF6YV9pRjRrZ19OM1I1OUJMVG9NWGstaS1weXFyR0k2aTAzS3M2Uml6cENsOFZRQ2JwMnpWbE9CQ0p1ZldYYWlid2gxLTA4UGF5RlJnMzhxd0VqZW02ZkZKcjhhckFMVEhKWGxWV3FVdU1UZi1xNGJVOFZ1VGw2N0RvWS1qTjVsb3E0d2luLXdEeg?oc=5",
+    "sourceName": "150sec",
+    "publishedAt": "2026-12-14T23:28:57.000Z",
+    "analyzedAt": "2026-12-16T06:24:01.884Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Retail media networks are expanding beyond e-commerce to connect advertising across physical and digital channels. This signals growing retail media sophistication and data requirements.",
+    "angle": "Major retailers are building omnichannel media capabilities that require deep customer and transaction data. Account Intelligence customers need robust data integration and analytics to compete in retail media and understand cross-channel performance.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "Utc2hvcHBlcnMvODc3MjE5Lw",
     "title": "Holiday spending is up, thanks to lower-income shoppers",
     "link": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
@@ -10,6 +326,23 @@
     "relevance": 1,
     "summary": "Lower-income shoppers and Gen Z are driving holiday sales growth, but average transaction sizes remain under pressure.",
     "angle": "Understanding demand shifts by customer cohort and sensitivity to discounting is a key talking point for retail and CPG customers managing volume and margin.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZzBUbk5OVG0xaU9XTT9vYz01",
+    "title": "Fed Finds Tariff Fears Take a Toll on Retail Sales",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkl6eGwtd1lfal9sUmRGWW1HX0ptd2JQeVMxUTRialkyVDl1YTUwWDY4b3o3RGNUblFHQi1UNTU0M0h4c1NXLVRPRkhNWmNXVG1KZTZxeXRZOU96SVc1TC0zZkltcENlUVduSnpLcDJUaHhYRlg3aDlGemZ2dnpycmo0b2pDVXZXSlZGOXIyUWNUWUNhdFg0TnNNTm1iOWM?oc=5",
+    "sourceName": "PYMNTS.com",
+    "publishedAt": "2026-12-14T17:01:51.000Z",
+    "analyzedAt": "2026-12-16T06:23:44.914Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Federal Reserve research finds that tariff concerns are dampening retail sales as consumers and retailers respond to uncertainty about tariff policy. This signals near-term pressure on retail traffic and category demand.",
+    "angle": "Tariff uncertainty is directly impacting consumer behavior and retail sales; customers need real-time visibility into demand patterns and pricing elasticity to adjust merchandising, promotions, and supply-chain decisions.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -170,6 +503,23 @@
     "play": "platform",
     "products": [
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "BNMFJvYlZkdFQxbHY_b2M9NQ",
+    "title": "Brazil passes 5% levy on big tech ads as Woolworths hack halts retail media",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzRJc1huRXFEOXhTeHRScW1YbERhdEpkRWxUX3BaSTZ1QlpPYm4yTnV4eDZSWXRweVhKZzFMSDJoWnlnQnh5dW9XWDdMaEEwNDJET3d3bHR4VXlJZS1YWklZcFlncS1YcGxsTFZ2NmZvUkNzNWhhd2o3dkk5TlBVWXRKVUtUQXlFSU5aS2NPM0RobVdtT1lv?oc=5",
+    "sourceName": "PPC Land",
+    "publishedAt": "2026-12-14T06:17:08.000Z",
+    "analyzedAt": "2026-12-16T06:24:01.884Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Brazil passes 5% levy on big tech ads; Woolworths security breach halts retail media operations. This signals regulatory pressure on digital advertising and operational risk in retail media platforms.",
+    "angle": "New tax rules and security breaches create cost and compliance complexity for CPG brands operating in multiple markets. Customers need visibility into media spend and ROI by region and channel to model impact.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -493,6 +843,24 @@
     "mentionedAccounts": [
       "Kroger"
     ]
+  },
+  {
+    "id": "GUkNUazh0TTE5Zk1nP29jPTU",
+    "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZE9aMktKWGZQWE1oRUFSOXk1YV9oNEZ5N2RHcFh2YVBTeFJUSy1JejlUUjM2N3ZjeGlhNXN5RmlpSC1LWHhUUHVxQ1FVM3E4OU44ZUgtT0ozdTJMVlE2NnJ2RmdwVl8tclBBV1M3azlvY3QyR2RnVzRLZERMWGhmS0M3M1pNWUhUUFQtbGVhcjJDSW9BR1ZVaV9QNy0wSTZYbjA4U1ZpTFRCTk8tM19fMg?oc=5",
+    "sourceName": "Packaging Dive",
+    "publishedAt": "2026-12-11T15:30:20.000Z",
+    "analyzedAt": "2026-12-16T06:23:55.235Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Non-food CPGs are restructuring supply chains to absorb rising costs, signaling broad operational pressure across the manufacturing base.",
+    "angle": "CPG manufacturers managing cost inflation and supply-chain optimization—a key driver for workflow automation and cost-impact analytics to surface savings opportunities.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "VMVEoxVUhRMGVuRko_b2M9NQ",

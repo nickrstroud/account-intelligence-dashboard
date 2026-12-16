@@ -70916,5 +70916,444 @@
     },
     "doneWhen": "Analytics Suite pilot kicks off with signed scope document and data-mapping plan in place.",
     "generatedAt": "2026-12-15T10:39:02.841Z"
+  },
+  "a_1apljgc": {
+    "signalId": "a_1apljgc",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Coffee-beverage business split",
+    "play": "reestablish",
+    "goal": "Map KDP's post-split data and platform needs across both entities to protect current platform usage and identify integrations expansion for each spun-out business.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Chief Strategy Officer, VP IT/Infrastructure",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm KDP split timeline, go-live date, and whether both entities remain Account Intelligence customers post-separation",
+          "Review current platform instance(s), data model, and business units covered to map overlap/disruption risk",
+          "Identify which team (Strategy, IT, Finance) owns platform/data decisions for each entity"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on integration whitespace: ERP/supply-chain connectors needed for both spun entities (Keurig and Dr Pepper brands)",
+          "Align with Ops/Support on potential customer service continuity risk during transition; flag data migration and dual-instance planning",
+          "Sync with Product on multi-entity architecture patterns and integration roadmap priority",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Keurig Dr Pepper right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Email [Chief Strategy Officer] and [VP IT/Infrastructure] with structure of a 60-min planning session: split timeline, organizational structure, platform/data requirements per entity",
+          "Propose agenda: current state, post-split operating model, integration needs, phased migration or dual-instance approach"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-21",
+        "tasks": [
+          "Conduct joint planning call; document platform ownership, data governance, and go-live sequencing for each entity",
+          "Develop phased architecture recommendation (single vs. dual instances, integrations priority) and integration scoping deck for Sales hand-off"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log planning call notes, decisions, and action items; CRM flag for renewal risk/mitigation and integration upsell opportunity",
+          "Schedule 30-day follow-up to confirm platform assignments and begin data migration/integration planning with both entities",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Planning for Account Intelligence post-split: Keurig and Dr Pepper data needs",
+      "body": "Hi [Chief Strategy Officer] and [VP IT/Infrastructure],\n\nWe're following the upcoming separation and want to ensure Account Intelligence is set up to support both entities seamlessly. The restructuring will likely create new data-integration needs—ERP, supply-chain, and retail POS connections for each business.\n\nWe'd like to schedule a 60-minute planning call to map the split timeline, organizational structure, platform ownership, and integration requirements for Keurig and Dr Pepper post-separation. This conversation will help us recommend the right architecture (platform instances, integrations, data governance) and avoid any disruption during transition.\n\nAre you available next week?\n\nBest,\n[Your name]"
+    },
+    "slack": "🔄 Signal: KDP is splitting coffee and beverage businesses into two separate entities—a material restructuring creating near-term disruption risk (renewal/platform continuity) and medium-term expansion (integrations for each spin-out). CSM/AE to lead planning call with Strategy and IT; agenda: split timeline, platform/data ownership per entity, integration scoping. Sales to follow with integrations upsell. High priority: confirm both entities stay as customers and secure early architecture input.",
+    "crmTask": {
+      "title": "KDP Coffee-Beverage Split: Platform & Integration Planning",
+      "due": "In 5 days",
+      "notes": "KDP planning major split of coffee (Keurig) and beverage (Dr Pepper) businesses. Risk: platform continuity, data model/instance reconfiguration during separation. Opportunity: integrations expansion (ERP, supply-chain, POS) for both post-split entities. Next step: confirm split timeline, organizational structure, platform ownership per entity; propose phased architecture and integration strategy."
+    },
+    "doneWhen": "Planning call completed, post-split platform ownership and integration requirements documented, architecture recommendation (single vs. dual instances) delivered to Sales for integration scoping.",
+    "generatedAt": "2026-12-16T06:23:10.342Z"
+  },
+  "a_61t4m": {
+    "signalId": "a_61t4m",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI Search & Brand OS Initiative",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption to support P&G's Brand OS AI initiative and secure cross-brand analytics coverage for marketing and AI-ready data infrastructure.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Marketing Technology or Chief Data Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm P&G's Brand OS and AI Search timeline, scope (brands/markets), and analytics requirements.",
+          "Review current Analytics Suite usage across existing brand teams and identify deployment gaps.",
+          "Check renewal status and cross-brand expansion opportunities; flag any support or integration blockers."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product on Brand OS initiative—what it means for P&G's data strategy and our expansion play.",
+          "Confirm CSM leads engagement; AE supports expansion positioning and closes deal scope.",
+          "Align on value pitch: AI-ready data foundation, cross-brand analytics orchestration, and competitive advantage in AI-driven marketing."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Marketing Technology] or [Chief Data Officer] with insight on Brand OS and invite a 30-min conversation on analytics infrastructure.",
+          "Lead with their news: acknowledge Brand OS strategy and frame Account Intelligence as a natural hub for brand data, analytics, and AI readiness.",
+          "No pitch—focus on understanding their Brand OS requirements and how our platform scales analytics across brands."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call; map Brand OS data flows, analytics needs, and gaps in current platform coverage.",
+          "Propose Analytics Suite expansion: brand-level analytics, forecasting, and AI-ready data preparation capabilities aligned to Brand OS.",
+          "Agree on pilot scope (1-2 strategic brands) or phased rollout and timeline for Brand OS launch."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM deal: expansion opportunity, estimated ARR lift, Brand OS linkage, and decision timeline.",
+          "Establish monthly check-ins to track Brand OS progress and analytics adoption across brands.",
+          "Bring product feedback (AI, brand data modeling, integrations) to Account Intelligence Product team."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Brand OS + AI Search: Aligning analytics infrastructure for P&G's next phase",
+      "body": "Hi [VP Marketing Technology],\n\nCongratulations on P&G's Brand OS and AI Search initiative—a smart move to organize brand data for the AI era.\n\nWe've been thinking about how Account Intelligence's Analytics Suite can support this. Our platform has scaled analytics and forecasting across your brand teams already. Brand OS likely needs a unified foundation for brand data, analytics, and AI readiness across your entire portfolio—that's exactly where we can help.\n\nWould you have 30 minutes in the next week to walk through your Brand OS strategy and explore how our analytics capabilities fit into the broader architecture?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is building a Brand OS for AI search—major signal for analytics and data infrastructure expansion. CSM leads engagement with [VP Marketing Technology] or [Chief Data Officer] to scope Analytics Suite adoption across brands. AE supports deal. Play: onboard_expand. Goal: secure cross-brand analytics coverage and AI-ready data infrastructure for Brand OS. High-value expansion opportunity given existing Core Platform footprint. Need discovery call by Day 5.",
+    "crmTask": {
+      "title": "P&G Brand OS: Analytics Suite expansion for AI-ready brand data infrastructure",
+      "due": "In 5 days",
+      "notes": "Signal: P&G is investing in Brand OS for AI search, signaling strategic focus on AI-driven capabilities and brand data organization. Current products: Core Platform, Analytics Suite, Data Integrations. Whitespace: Workflow Automation and cross-brand Analytics expansion. Opportunity: position Account Intelligence Analytics Suite as the unified analytics and AI-readiness hub for Brand OS. Scope: 1-2 strategic brands pilot, phased rollout. Next step: discovery call with [VP Marketing Technology] or [Chief Data Officer] to map Brand OS requirements and analytics gaps."
+    },
+    "doneWhen": "Initial discovery call scheduled and Brand OS analytics requirements documented; Analytics Suite expansion deal scope agreed or pilot initiated.",
+    "generatedAt": "2026-12-16T06:23:10.608Z"
+  },
+  "a_oz1i2s": {
+    "signalId": "a_oz1i2s",
+    "account": "Target",
+    "signalTitle": "Holiday product expansion",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption into Target's holiday assortment planning to capture demand forecasting and markdown optimization across 8,000+ new SKUs.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Merchandising Planning",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check Target's current Analytics Suite usage depth (which categories, forecast models, SKU coverage) and holiday planning cycle timeline.",
+          "Confirm merchandising and inventory planning org structure; identify who owns the 8K holiday SKU demand and pricing strategy.",
+          "Assess if markdown/sell-through analytics are in use today or if this is a new need for the holiday expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales/Account Executive on potential expansion revenue (new SKU volume, forecast model, pricing analytics modules).",
+          "Sync with Product: confirm demand-forecasting SLA and markdown optimization capabilities for high-volume seasonal assortments.",
+          "Agree CSM leads engagement with merchandising; Sales rides along for expansion scope."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [Director of Merchandising Planning] with a holiday-specific insight: how other retailers use demand forecasting to optimize sell-through across expanded seasonal assortments.",
+          "Propose a brief working session to map the 8K SKU demand planning and markdown timeline, and explore how Analytics Suite demand forecasts could reduce markdown risk."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Co-create a holiday assortment forecast model: identify the 2–3 highest-risk / highest-value product categories from the 8K expansion and prototype demand forecast + pricing scenario analysis.",
+          "Scope any data integration work needed (e.g., historical holiday sales, external demand signals) to feed the forecast.",
+          "Build an expansion proposal: new Analytics modules, SKU coverage, and go-live date aligned with Target's Q4 planning freeze.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and proposal in CRM; track close date for expansion deal.",
+          "Post-close: document demand forecast accuracy and markdown lift in first 4 weeks of holiday selling.",
+          "Debrief with Product on holiday assortment forecasting feature gaps or roadmap requests."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Holiday Demand Planning: How to Forecast Sell-Through on 8K New SKUs",
+      "body": "Hi [Director of Merchandising Planning],\n\nWe heard about Target's exciting 8K holiday SKU expansion for Q4. With that scale of seasonal assortment, demand forecasting and markdown optimization become critical.\n\nWe'd like to explore how our Analytics Suite demand-forecasting models could help you forecast sell-through and reduce markdown risk across your highest-value holiday categories—especially in the first 2-4 weeks when velocity signals are clearest.\n\nWould you have time for a 20-min working session next week to walk through your forecast approach and see where analytics could make an impact?\n\nBest,  \n[Your name]"
+    },
+    "slack": "🎯 **Target holiday SKU expansion signal:** Target is launching 8K+ new holiday gift SKUs in Q4 2026. This is a material merchandising and demand-planning motion. CSM to engage merchandising planning to understand demand-forecasting and markdown optimization needs on the expanded assortment. Sales to scope expansion revenue opportunity (new analytics modules, SKU coverage). Play: onboard_expand. DRI: CSM/Acct Mgr.",
+    "crmTask": {
+      "title": "Target Q4 2026 Holiday Assortment Expansion – Analytics Suite Demand Forecasting",
+      "due": "In 7 days",
+      "notes": "Signal date: 2026-12-14. Target launching 8,000+ new holiday SKUs for Q4 2026. Current products: Core Platform, Analytics Suite (merchandising use). Whitespace: workflow automation and integrations. Play focus: expand Analytics Suite into holiday demand forecasting and markdown optimization across expanded assortment. First touch: Director of Merchandising Planning. Success measure: demand forecast model scoped and expansion proposal in flight by [date]."
+    },
+    "doneWhen": "Analytics Suite expansion deal closed for holiday assortment demand forecasting and markdown optimization, or forecast prototype completed and expansion roadmap agreed.",
+    "generatedAt": "2026-12-16T06:23:11.287Z"
+  },
+  "a_ewwknr": {
+    "signalId": "a_ewwknr",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Chobani divestiture and facility sale",
+    "play": "protect_renewal",
+    "goal": "Confirm which teams and data integrations are leaving KDP with Chobani divestiture, isolate impact to core platform coverage, and secure renewal continuity for remaining Dr Pepper and Keurig operations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "CFO/Controller",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm divestiture timeline and which business units/teams (Chobani supply chain, finance, analytics) have platform access",
+          "Map current platform coverage by business unit and identify which data sources (integrations, POS, ERP) connect to Chobani operations",
+          "Review renewal contract terms: seat count, data-volume commitments, and any materiality thresholds"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on seat/volume impact and opportunity to expand analytics or integrations on Dr Pepper or Keurig as Chobani separation creates data clarity",
+          "Align with Ops/Support on deactivation plan for Chobani integrations and confirm no disruption to remaining business unit data flows",
+          "Brief Product on data-volume and integration churn; confirm learnings from spin-off for multi-unit customer playbook",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Keurig Dr Pepper right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Call [CFO/Controller] to understand separation logistics and confirm platform data continuity for Dr Pepper and Keurig",
+          "Position as proactive partner: offer to help map platform dependencies and support clean technical separation during transition"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Develop integration deactivation and data-cleanup plan with [CFO/Controller] and Ops; document seat/volume changes",
+          "Propose renewal amendment reflecting accurate Dr Pepper/Keurig coverage and explore expansion (integrations for retained Dr Pepper supply chain, analytics for category performance)",
+          "Confirm timeline and owner for Chobani data cutover; set integration sunset date"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log renewal amendment and seat/volume changes in CRM; flag for renewal close",
+          "Track integration deactivation and data-volume reconciliation through divestiture close",
+          "Confirm no unplanned churn post-separation; plan check-in 30 days post-close",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting KDP through Chobani Separation: Platform Continuity & Integration Roadmap",
+      "body": "Hi [CFO/Controller],\n\nWe've seen the news on the Chobani divestiture and wanted to reach out as a proactive partner. We know portfolio changes create complexity on the data side—especially around which integrations, teams, and systems move with the spin-off.\n\nWe'd like to understand your separation plan for the platform so we can help ensure clean technical handoff for Chobani teams and confirm zero disruption to Dr Pepper and Keurig operations. This also gives us a chance to discuss whether there are expansion opportunities as you consolidate coverage on your core business.\n\nWould you have 30 minutes this week to walk through the logistics?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚨 KDP divesting Chobani ($800M) + facility sale ($125M). Risk: Chobani teams leaving platform, data-volume drop, seat churn. Play: Protect renewal by mapping separation logistics w/ CFO/Controller, isolate impact to Dr Pepper/Keurig coverage, and explore expansion. CSM leads outreach Day 2-3; Sales + Ops to align on integration deactivation and amendment. Measure: renewal continuity confirmed + amendment signed before close.",
+    "crmTask": {
+      "title": "Protect Renewal: KDP Chobani Divestiture – Map Platform Impact & Secure Continuity",
+      "due": "In 2 days",
+      "notes": "KDP announced divestiture of majority Chobani stake ($800M) + facility sale ($125M) on 2026-12-15. Signal: material reduction in portfolio scope and data surface area; risk of seat/volume churn as Chobani teams and data integrations depart. Action: CSM to contact CFO/Controller immediately to map which business units/integrations/teams leave with Chobani, confirm Dr Pepper/Keurig coverage unaffected, and assess renewal amendment needs. Opportunity: expand analytics or integrations on retained core business as separation brings data clarity. Renewal impact TBD pending divestiture timeline."
+    },
+    "doneWhen": "CFO/Controller confirms platform continuity plan for Dr Pepper/Keurig, identifies Chobani data cutover date and affected integrations, and CSM/Acct Mgr. develops renewal amendment reflecting accurate coverage and pricing.",
+    "generatedAt": "2026-12-16T06:23:12.133Z"
+  },
+  "a_xipfr8": {
+    "signalId": "a_xipfr8",
+    "account": "Kroger",
+    "signalTitle": "Restructuring and offshoring",
+    "play": "protect_renewal",
+    "goal": "Understand cost optimization strategy and demonstrate how Account Intelligence automation reduces manual work and headcount pressure, protecting renewal and near-term expansion appetite.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Operations or Chief Procurement Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review Kroger's cost-cutting announcement and check for public guidance on backend operations and IT headcount impact.",
+          "Confirm current platform and automation adoption metrics: active users, workflows deployed, alert volume, manual process time saved to date.",
+          "Scan internal notes for any prior budget or hiring-freeze signals in this account; check renewal date and contract terms."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive and Customer Success Ops on expansion risk: flag this account for potential budget constraint on new products (analytics, integrations).",
+          "Brief Product on the cost-mitigation angle: Kroger may prioritize automation workflow depth (reducing manual work in supply chain, merchandising, store ops) over new platform modules.",
+          "Agree internally: CSM leads the outreach with a focus on operational efficiency wins, not new product upsell; AE on standby for any expansion conversation that emerges.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach out to [VP Operations] with a brief note: 'We've seen the recent restructuring news and wanted to check in. Our automation workflows have helped peers reduce manual work by ~X%; wondering if there are new bottlenecks in your supply chain or store alerting we can help you optimize now.'",
+          "Schedule a 30-min working session to map current workflows and identify manual processes that automation could eliminate, reducing pressure on your team."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-build a 90-day automation quick-win plan: pick 1–2 high-friction workflows (e.g., supply chain alerts, store operations), measure current manual effort, and deploy automation playbooks to route insights and approvals.",
+          "Quantify labor savings (FTE hours freed up per week) and present to [VP Operations] as a cost-mitigation win that strengthens the case for platform renewal and future expansion."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and automation quick-win progress in CRM; track workflow adoption metrics and manual-work reduction monthly.",
+          "Flag account for quarterly business reviews: use cost savings and efficiency gains as renewal and expansion anchors in a constrained budget environment.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Optimizing Kroger workflows in a leaner environment",
+      "body": "Hi [VP Operations],\n\nWe saw the recent restructuring news and wanted to check in. We know cost optimization is a priority across your operations right now.\n\nWe've worked with peers in retail and CPG to use our workflow automation to cut manual work—routing alerts and approvals faster, reducing the need for manual review and rework. Given your team changes, there may be new bottlenecks in supply chain or store alerting we can help you smooth.\n\nHappy to spend 30 minutes mapping your current workflows and identifying quick wins. Let me know if that's helpful.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚨 Kroger restructuring: laying off ~900 Nashville ops roles, shifting to India. Cost-cutting and potential headcount pressure on backend teams. Risk: near-term expansion freeze. Play: position automation as labor-reduction tool, not headcount replacement. CSM leads outreach to [VP Operations] with a 90-day quick-win plan (1–2 automation workflows, labor savings quantified). Goal: protect renewal and demonstrate operational value in a constrained budget.",
+    "crmTask": {
+      "title": "Kroger cost optimization: automation efficiency play",
+      "due": "In 5 days",
+      "notes": "Account signal: restructuring and offshoring. Kroger laying off ~900 Nashville workers, shifting roles to India. Impact: cost-cutting may freeze hiring and near-term expansion appetite. Opportunity: position Account Intelligence automation (workflow, alerting, approvals) as a way to reduce manual work and free up FTE capacity without headcount replacement. Recommend 90-day quick-win plan on high-friction workflows (supply chain alerts, store ops) with labor-savings quantification to anchor renewal conversation and future expansion in budget-constrained environment. Renewal date and contract terms: TBD from validation stage."
+    },
+    "doneWhen": "Completed 90-day automation quick-win plan with [VP Operations]; baseline and projected labor savings (FTE hours/week) logged in CRM and presented in first working session.",
+    "generatedAt": "2026-12-16T06:23:26.036Z"
+  },
+  "a_1ctj2pd": {
+    "signalId": "a_1ctj2pd",
+    "account": "Kroger",
+    "signalTitle": "Giant Eagle merger regulatory risk",
+    "play": "protect_renewal",
+    "goal": "Secure renewal before deal uncertainty escalates, clarify integration roadmap under multiple deal scenarios, and establish continuity of platform value regardless of M&A outcome.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP M&A Integration or Chief Integration Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current renewal date and renewal cycle stage; flag if renewal is due or approaching during peak deal uncertainty.",
+          "Map current Account Intelligence usage across Kroger core (store alerts, supply-chain automation) and document which workflows depend on Giant Eagle integration timeline.",
+          "Pull account health signals: active users, platform adoption, automation ROI metrics to establish baseline of value independent of merger outcome."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on deal risk and renewal urgency; agree to joint outreach if expansion opportunity exists (integrations for other banners).",
+          "Alert Ops/Support: flag for proactive SLA monitoring and response prioritization if deal slows customer decision-making or shifts IT priorities.",
+          "Sync with Product: document which integrations (Giant Eagle, other banners) are on roadmap and which can be deferred or repositioned if deal fails.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-4",
+        "tasks": [
+          "Email [VP M&A Integration] referencing the regulatory uncertainty and your role supporting integration planning—offer to walk Account Intelligence roadmap under both deal-completion and contingency scenarios.",
+          "Request a brief call to understand: (1) timeline decision point, (2) which integrations are critical vs. nice-to-have, (3) how Account Intelligence can reduce risk or cost in either outcome.",
+          "Acknowledge M&A distraction; position Account Intelligence as a stabilizing platform that reduces banner-integration complexity."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "During call, map two roadmaps: (1) Giant Eagle integration if deal closes; (2) alternative integration sequence (other banners, divestitures, organic growth) if deal stalls or fails.",
+          "Propose renewal terms that lock in platform seat and automation feature value now, with integration scope appendix that flexes based on deal status (no penalty for delay if deal dies).",
+          "If deal timeline extends >6 months, offer a 12-month renewal at favorable terms to anchor confidence and simplify customer cash flow during uncertainty."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log renewal progress and deal-outcome dependencies in CRM; set monthly check-ins to track regulatory and deal timeline updates.",
+          "If deal advances or resolves, trigger integrations expansion play with updated Giant Eagle roadmap and resource plan.",
+          "If deal fails or delays, confirm core platform and automation value is unaffected; reposition roadmap and confirm renewal terms remain unchanged.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Account Intelligence roadmap: working through the M&A timeline with you",
+      "body": "Hi [VP M&A Integration],\n\nWe've been following the regulatory developments around the Giant Eagle integration and wanted to get ahead of this together. We know M&A timelines create planning uncertainty, so we're thinking through what Account Intelligence can do to reduce that friction—whether the deal closes, stalls, or shifts.\n\nCan we schedule a brief call to walk your integration priorities and how our platform roadmap (data connectors, store alerts, automation) can flex with your scenario planning? We want to make sure your renewal and expansion plans stay on track regardless of outcome.\n\nLet me know your availability this week.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚨 Kroger M&A signal: Giant Eagle merger facing regulatory headwind; renewal and integration roadmap now contingent on deal status. CSM to reach [VP M&A Integration] with dual-scenario roadmap (deal closes vs. contingency) and propose flexible renewal terms that lock platform value now. AE to support if expansion scope shifts. Need Product input on integration deferral options if deal dies.",
+    "crmTask": {
+      "title": "M&A Risk: Giant Eagle Integration – Renewal & Roadmap Planning",
+      "due": "In 4 days",
+      "notes": "Signal: Regulatory groups blocking Kroger–Giant Eagle merger; deal completion and integration timeline now uncertain. Kroger currently runs Core Platform + Workflow Automation. Planned expansion (integrations for Giant Eagle banners) now at risk if deal fails. Action: Engage [VP M&A Integration] with dual roadmap scenarios and flexible renewal terms to protect revenue and maintain relationship through uncertainty. Lock platform value early; defer integrations appendix to post-deal clarity."
+    },
+    "doneWhen": "Renewal signed or extended with contingency clause tied to deal status; dual-scenario roadmap documented in writing with [VP M&A Integration].",
+    "generatedAt": "2026-12-16T06:23:26.471Z"
   }
 }

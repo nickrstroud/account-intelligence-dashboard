@@ -1755,5 +1755,24 @@
         "publishedAt": "2026-12-09T02:00:38.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-16T06:22:51.255Z",
+    "source": "daily",
+    "headline": "P&G advancing AI and search capabilities; legal matter unrelated to business operations",
+    "signals": [
+      {
+        "category": "AI Search & Brand OS Initiative",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G is building a Brand OS for AI search, signaling investment in AI-driven capabilities and brand data organization. This reflects strategic focus on data-driven marketing and positioning for the AI era.",
+        "suggestedAction": "Schedule a call with their Chief Data Officer or VP of Marketing Technology to discuss how Account Intelligence's Analytics Suite can support AI-ready data infrastructure and advanced analytics across their brand portfolio.",
+        "sourceName": "Inc.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTlyS01nM3oxcEJiSjVQY043SUhYbGRGWEx3WjZ0ZnJUc2hacnoyZWZJWEFlN1lSTUd4RGNXY3Zsb3JPeC1RLTRJaHd3TUV4dUhzMzU1NkdsRUgxZno3azZTUWgwS0JPOFNhcGJJLVJUcXk4UUlRRVpHQl9SUXFrYjFVTGQ1VDZVbEtTbGJhUUdzVEE?oc=5",
+        "publishedAt": "2026-12-14T18:35:31.000Z"
+      }
+    ]
   }
 ]

@@ -1816,5 +1816,24 @@
         "publishedAt": "2026-12-14T23:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-17T18:14:04.877Z",
+    "source": "daily",
+    "headline": "Coca-Cola exploring bottling-partner consolidation in Denmark and Finland; no direct impact on platform roadmap",
+    "signals": [
+      {
+        "category": "Bottling-partner consolidation",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Coca-Cola and CCEP in early-stage discussions to adjust bottling rights in Denmark and Finland. Potential for new bottler data-integration requirements if partnerships shift.",
+        "suggestedAction": "Monitor for formal announcement of bottling-partner changes in Nordic region. If deal closes, clarify whether new or modified bottlers will need POS/ERP integrations to Coca-Cola's core platform for category visibility.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ1ZQRV94XzE4TjNRSm5zTkJzUUhOOVVXWWlnVXZmQzJONWNUZmphRWpkSWRwRE5zUXkxMldmRmIxd3hsUXdDMnIwT25BYS02MjZubGZRdlZrbHF1LU9jRmtwVkdwZTFrNWRLVUZJZ0JZakNqZmxVSzF4QkRYenpXeU52WjlUNmk5dzZ5Vl94TDhyVUdNRi1JaFRTVFFMUWFfWUVIMlZIejVQRVg4Ujd2a1d0TTdPWVB4N3NuaWNfMjctZw?oc=5",
+        "publishedAt": "2026-12-17T10:59:47.000Z"
+      }
+    ]
   }
 ]

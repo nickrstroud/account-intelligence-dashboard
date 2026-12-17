@@ -71718,5 +71718,75 @@
     },
     "doneWhen": "At least one conversation with [VP Supply Chain] or [VP International Operations] confirming new team presence in Issaquah and preliminary seat count or data integration scope established by Day 21.",
     "generatedAt": "2026-12-16T21:34:42.409Z"
+  },
+  "a_1w69kkh": {
+    "signalId": "a_1w69kkh",
+    "account": "Coca-Cola",
+    "signalTitle": "Bottling-partner consolidation",
+    "play": "onboard_expand",
+    "goal": "Understand bottling-partner changes in Nordic region and position data integrations as a strategic enabler for new bottler onboarding and visibility.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm timing and scope of bottling-partner changes in Denmark/Finland through [VP Supply Chain Operations] or category lead.",
+          "Review current platform coverage: which bottlers/data sources feed category reporting today, and which are in-scope for consolidation.",
+          "Check current renewal and expansion roadmap to understand capacity and stakeholder availability."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Sync with Account Executive and Sales Ops: potential for new integrations expansion deal if bottler transitions require data connectivity.",
+          "Brief Product/Integrations team on bottler consolidation scope (which bottlers, regions, data types) to assess integration lift and positioning.",
+          "Agree who leads outreach: CSM owns the relationship and coordination; AE supports expansion conversation if deal scope is clear."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Reach out to [VP Supply Chain Operations] with a brief check-in: acknowledge the Nordic bottling changes and offer early-stage support on data integration planning.",
+          "Share a 1-pager: how Account Intelligence data integrations streamline bottler onboarding and reduce time-to-visibility for new partners."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If deal formalizes, schedule a working session with [VP Supply Chain Operations], [Category Director], and IT/data to map new bottler data requirements and integration roadmap.",
+          "Develop a scoped Statement of Work or integration plan (POS, ERP, shipment data) for new/modified bottlers, tied to their onboarding timeline."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log deal progress and integration scope in CRM; flag for renewal risk if bottler transition delays platform adoption.",
+          "Success measure: integration plan accepted and new bottler data flowing into platform within 60 days of bottler transition close date."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting your Nordic bottler transition—data integration readiness",
+      "body": "Hi [VP Supply Chain Operations],\n\nWe heard there may be changes to bottling partnerships in Denmark and Finland. As you work through those transitions, ensuring new partners can connect their data seamlessly—POS, shipments, ERP—will be critical to maintaining category visibility across your bottler network.\n\nWe've supported similar consolidations with other enterprise customers. Happy to do a quick working session to map out what data sources your new bottler structure will need and how we can accelerate their onboarding to the platform.\n\nWould early January work for a brief sync?\n\nBest,\n[Your name]"
+    },
+    "slack": "Coca-Cola signal: bottling-partner consolidation in Nordic region (Denmark/Finland). Early-stage M&A/partnership adjustment—may require new bottler data integrations. CSM to validate scope and timeline with [VP Supply Chain Operations]; if deal formalizes, AE to support expansion play around integrations. Flag for renewal risk if transition delays platform adoption.",
+    "crmTask": {
+      "title": "Coca-Cola Nordic bottler consolidation—data integration planning",
+      "due": "In 7 days",
+      "notes": "Early-stage bottling-partner changes in Denmark/Finland (Coca-Cola/CCEP). Potential new data integration requirements if partnerships shift. CSM to reach out to [VP Supply Chain Operations] on integration readiness and support. If deal closes, scope POS/ERP integrations for new/modified bottlers. Tie to renewal risk mitigation and platform expansion."
+    },
+    "doneWhen": "New bottler data integrations are planned and scoped (Statement of Work accepted) within 21 days of bottler transition announcement.",
+    "generatedAt": "2026-12-17T18:14:17.689Z"
   }
 }

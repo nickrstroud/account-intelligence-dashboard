@@ -1,5 +1,240 @@
 [
   {
+    "id": "5LXBhY2thZ2VzLzg4NjE2NC8",
+    "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+    "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-17T17:13:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:33.568Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Senator Edward Markey sent letters to retailers including Walmart and Target, urging them to keep tariff refunds out of executive compensation packages.",
+    "angle": "Ongoing tariff refund scrutiny and regulatory pressure on major accounts may drive internal cost and margin analysis; timely analytics on tariff exposure and rebate tracking becomes a retention and expansion conversation.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Target"
+    ]
+  },
+  {
+    "id": "RyaXBzLTIwMjYvODg2MTI0Lw",
+    "title": "Costco added nearly 80M trips over the past year",
+    "link": "https://www.grocerydive.com/news/costco-adding-grocery-trips-2026/886124/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-17T15:44:10.000Z",
+    "analyzedAt": "2026-12-17T18:14:33.568Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Costco added nearly 80M trips and 4M+ new households over the past 52 weeks, intensifying competitive pressure on other grocers.",
+    "angle": "Costco's accelerating traffic and household growth signals a structural shift in grocery market share that affects pricing power and merchandising strategy for competing retailers in your customer base.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "9jZXJ5LTIwMjYvODg1OTMwLw",
+    "title": "Top grocery M&A deals of 2026",
+    "link": "https://www.grocerydive.com/news/top-merger-acquisition-grocery-2026/885930/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-17T15:38:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:33.568Z",
+    "updateType": "ma",
+    "relevance": 3,
+    "summary": "Major grocery M&A deals announced in 2026 include Kroger's acquisition of Giant Eagle, Giunta acquiring King Kullen, and Food Lion purchasing Winn-Dixie stores.",
+    "angle": "Kroger's Giant Eagle acquisition and other announced deals signal active portfolio consolidation; customers managing multi-banner operations need updated data models, integrations, and footprint analytics to track these new operating units.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Kroger"
+    ]
+  },
+  {
+    "id": "tZEhjV3cyUTIxelh3P29jPTU",
+    "title": "Walmart weds creator network, Connect to turn social content into ads",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGlnSWtjRGhlcVBicFU5QjdRMmZKcGVCanFmVFllUUFQc1pMMDVoV2t4dDZFdm1BLVZHRUVMS0c2MGJyQkoyYkZEUWx1dnh6c0tadHVxcnFRSjF5Mk5EVFk1a1JHamREdHN4Yl9PWHE2UWlSLXU4T0xPS0xxU0VRbXZYOURCMEpwR21meEpFeUhlVnpfTUZGYXJpQmhiSktIeFcxX2lSSmdHcWw2Q21zXw?oc=5",
+    "sourceName": "Marketing Dive",
+    "publishedAt": "2026-12-17T15:38:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:46.192Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Walmart is integrating its creator network with Connect (its retail media platform) to convert social content into advertisements, expanding its retail media capabilities.",
+    "angle": "Walmart is deepening its retail media and e-commerce play—a key growth vector for large retailers. Account Intelligence customers should understand this trend to advise on data strategy and audience analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "cmFkZS1jaGllZi84NzczNTcv",
+    "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+    "link": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-17T14:41:41.000Z",
+    "analyzedAt": "2026-12-17T18:14:33.568Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "KPMG's trade chief indicates tariffs will likely persist as a revenue source for governments and won't be eliminated soon.",
+    "angle": "Sustained tariff environment requires CPG and retail customers to build permanent tariff, cost-of-goods, and margin-impact modeling into their planning; a core analytics and automation use case.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "vbmFsLWp1aWNlLzg4NjE0Ny8",
+    "title": "Coca-Cola’s Simply debuts immune-boosting juices",
+    "link": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-17T14:31:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:33.568Z",
+    "updateType": "brand",
+    "relevance": 1,
+    "summary": "Coca-Cola's Simply brand launched immune-boosting juices to position itself as a benefit-led brand amid growing consumer interest in functional beverages.",
+    "angle": "Functional beverage trend and product innovation at Coca-Cola reflects shifting consumer demand that CPG manufacturers and retailers must track in category and demand forecasting.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Coca-Cola"
+    ]
+  },
+  {
+    "id": "VoeVZVWmtRelZaUVE_b2M9NQ",
+    "title": "Retailers look beyond basics to grow private label",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFMxdVB1b2trUzV0RFNEQ3d3bldfSm9aMXFtdXpFLXZabHlTLW0xTTRrTXFZXzNtbkJ0M1MyLWQ3LXI1WnZKX1lwQU9wMnhQZXN6U0pNZVRrTGttUU54eEdYZVo2SEh2LUg2ZjJWT29telluVkZoZVVKRnN2bmNnMmwtaFF0UlQ0TVh0eG1Xcjk2a2xpRmVoTF9tUUhyVUZkQzVZQQ?oc=5",
+    "sourceName": "Supermarket Perimeter",
+    "publishedAt": "2026-12-17T14:16:26.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Major retailers are expanding private-label strategies beyond basics into higher-margin categories and premium tiers.",
+    "angle": "Private-label growth is a structural shift in retail competition; customers need visibility into brand share, pricing dynamics, and category performance to respond competitively and optimize shelf allocation.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "FUY214alJGWmxOa1U_b2M9NQ",
+    "title": "Walmart is tapping creators to help it get a bigger slice of ad budgets",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVlQOXp0ZzgyeW9YX244eWlRX3FmMWNyVThyMFZOQ0piRDVaYTlkNnNxZG10Q0lWRU9YN1lyOHYwbTBVV1JGeDBRQXRSS19lR3dsX3lhbW1fMW9pZ1hNMnZiUi1FMjRaNlVTbnBrU2poQ1pOZ2dqVC1mNGs5Yms1Njc3NnVWY09YSU1lSDV3cWJvTTA4SXZweVpMREcyeDVOTi1TcmxjRFZlNkU?oc=5",
+    "sourceName": "Business Insider",
+    "publishedAt": "2026-12-17T13:00:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:52.599Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Walmart is expanding its retail media network by partnering with content creators to capture a larger share of advertiser budgets. This reflects accelerating adoption of retail media and first-party data platforms among major retailers.",
+    "angle": "Retail media growth is driving demand for analytics and audience insights; this is a key conversation starter with retailers on how to structure and measure creator-driven campaigns and retail media ROI.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "oaFRtOVBObmc0Y1RBP29jPTU",
+    "title": "Driving Private Label Trends in 2027",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tZWdoNDMxUl9pOExENTVBUWdPR3d4dlQwRm5laHVuVnJoVVYzQ2MwN2dOZDJWeUhVV2ZCaVNoQmphMl9RdTExVzFVWTNKZDNSQmgzbHptenE0bGdwampmVUNnU1FJdlhhTm9PNng4cTA?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-17T12:40:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "competitive",
+    "relevance": 1,
+    "summary": "Private-label trends for 2027 are shaping retailer and CPG strategies as a response to consumer price sensitivity.",
+    "angle": "Background context on the competitive pressure and margin dynamics influencing retailer and CPG planning for the year.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ETkdOWGR3UkRsUFFRP29jPTU",
+    "title": "How TCS and Mondra are Tackling Grocery Provenance Data",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOG9MWEVPMXp2dERtYkUxT0FUSGQwSENpRW5sODFFdkNvZi1PQ09SbWNpd2JPdzNlYVFmUlFQZlBpbklXWF9hejRhT2xka1BSSVE1RXhlZ1BUaDR1ZWFOUHpTOXhtS21USGtEbU13Wlc2UFBDbmNvSEJZMWxMbi04aUZQUzBUU3lRQk5fcWV5NjFxS2NleXhPcVZWOThnN29MVXlYWTZuMjZjRnFIamdpYlZFWWdFYUZ0RDNGNXdwRDlPQQ?oc=5",
+    "sourceName": "Supply Chain Digital",
+    "publishedAt": "2026-12-17T10:43:30.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "TCS and Mondra are collaborating on grocery provenance data solutions to track product origin and supply-chain transparency.",
+    "angle": "Provenance and supply-chain transparency are becoming competitive and regulatory requirements; this is a signal to discuss how customers can operationalize data integrations and automation to meet traceability mandates.",
+    "play": "integrations",
+    "products": [
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "emRGUXlTRmhwYVdOQj9vYz01",
+    "title": "SNAP Benefits January 2027: When Will You Get Paid?",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaX0Q0WFJ2TGd4SXRWZ2dmOFplT2ZTd1BDSUtxVjBIM1gyUWZ6ZGZQSXJzdWUtUmIyUjg0RjNENTNXUUQzYktRektpMXhWNWh4YTZHTmRsNzFVa292bHFoMEYxckQyWU1EZEJGZW1rZEFzdFQySFhpaWNB?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-17T09:54:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:52.599Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Newsweek article on SNAP benefit payment timing for January 2027. General consumer-facing informational content about benefit schedules.",
+    "angle": "SNAP timing and payment cadence directly influences foot traffic and basket size at grocers and mass retail; customers should track benefit calendars in demand forecasting models.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0WmQxTkRNV1ppYVdzP29jPTU",
+    "title": "SNAP Cuts Could Have Economic Consequences for Chaffee County",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEg2TmJRWUpSVERLY1NER2xpN2QtYjQ1UHZkUktDV2F3dnFXMjNIbFBUMGZUS09UbmU2MUpIWE1aQXpEanEwUnhmbWZrS0RtVUxQWjhzdFl2LThiRTA4WUFVQ25vOW5RdTVBYTE4TlhlZXdfa0xORGJ3dC1SeTd5NF85X0NjZTRhbmtZd1NDMWZiaWs?oc=5",
+    "sourceName": "Ark Valley Voice",
+    "publishedAt": "2026-12-17T00:08:18.000Z",
+    "analyzedAt": "2026-12-17T18:14:52.599Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Regional reporting on potential economic impacts of SNAP benefit reductions. Part of ongoing policy uncertainty around federal nutrition assistance.",
+    "angle": "SNAP policy changes affect consumer demand and basket composition; CPG and retail customers should be modeling demand elasticity and channel mix shifts under different benefit scenarios.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dGxVVVl0U2s5WlNqQT9vYz01",
+    "title": "New tariff payments have cost Texas importers $47 billion",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUsxNVZ2c3J6TjRwcU5pY2Q3bTFEMmFlZG1FS0UycnNQSHBMUThEdjdRVV9NUDNuU3ZXcTVQRHJObTljNzFCMlZuT3U2WEl0OHVEaDltV2RvMkFiTk1MTFpkWC00eFc3VnRab3ZmUUh6dE5xZG5Xa2NjYnF0VHNjdWVFV2J2MGpNRlQ4TlBNQVRuWE9ZZ0tlUUYtSk9ZSjA?oc=5",
+    "sourceName": "Marketplace.org",
+    "publishedAt": "2026-12-16T21:30:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Texas importers have incurred $47 billion in new tariff payments, reflecting broader tariff impact on supply chains and input costs.",
+    "angle": "Tariff exposure is material for CPG and retail customers sourcing goods; use this to discuss supply-chain cost visibility, supplier risk modeling, and the need for real-time trade and tariff analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "bmRWVmFaa3hMTFc1Mz9vYz01",
     "title": "Sam’s Club debuts new in-store ad displays, Facebook targeting",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjVIb3czcnd3d1pzTWJFSXI2UGMzc3RGZXdCVTB0LUs4TDF5X0I5S2FhNWxwd0JOdUpCTXhVbXVDR3BIdS1xMjhwNFdSLWJDbG52Q0VXalFmY3M4U2JwZXNFaE1HVURFYUd1ZTVkNUNVcllBYzhSbFlLcHRGRFoyWjNndVVaZkxLLW53?oc=5",
@@ -56,6 +291,26 @@
     ]
   },
   {
+    "id": "h5U1dOdE9EbDNUbGs_b2M9NQ",
+    "title": "Walmart, Food Lion Canned Peach Recall Gets FDA Class II Warning",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNU9Wa0NlSkZiajBKWlJvZU1ZNXNQU21FM2hLeF9NazlmSHduTzBpUTVrbnlpbzlMWWRvZVpMT2stNnFUcEx5MTgxZXNTYVk5N21hOW1CU241TF9hS3g5cko0SE9GVGRxbDVQTmtDNzRVY0lhY2ZZWFRFaDBIbDFJUHhhaC1OX2FvS2tTV1c3cEl4Q2tJTmVEZFZGMDhucWhIWF8ySWNtODl3Tlk?oc=5",
+    "sourceName": "People.com",
+    "publishedAt": "2026-12-16T17:44:10.000Z",
+    "analyzedAt": "2026-12-17T18:14:46.192Z",
+    "updateType": "legal",
+    "relevance": 2,
+    "summary": "FDA issued a Class II recall warning for canned peaches sold at Walmart and Food Lion due to contamination concerns, requiring urgent product removal from shelves.",
+    "angle": "Walmart faces an immediate supply-chain and compliance challenge; this is a data and automation use case—flagging recalls, managing affected SKUs across locations, and routing alerts to merchandising and supply-chain teams.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "vZGVscy0yMDI2Lzg4NjAyNi8",
     "title": "Walmart completes over 25 rapid store remodels",
     "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
@@ -88,6 +343,25 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pJeWJEaHNVMnhqWnc_b2M9NQ",
+    "title": "The Natural List: CPG innovation, AI poised for growth in 2027",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0dTcnBfSHN3SENxY05vUkZEb01jYldhUTBkTy1ZUDNkVlE2NEE4TmVjbzdibXh0T1JlbWF3eXRiU1FEOEZnakdJSHBZa1NISlFqMlFmVGxRNWIzck50bmI4dzRnYzFkdVZTQUxaMkU0SWc5elM1TDdKWjd6TENZd2Y4NVh5UlhFUjIybDhsU2xjZw?oc=5",
+    "sourceName": "New Hope Network",
+    "publishedAt": "2026-12-16T15:02:19.000Z",
+    "analyzedAt": "2026-12-17T18:14:52.599Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Natural products industry outlook flags CPG innovation and AI adoption as key growth drivers for 2027. Signals accelerating data and AI technology investment across the CPG sector.",
+    "angle": "CPG companies are prioritizing AI and advanced analytics; this is a strong signal to engage customers on analytics, automation, and platform expansion to capture this wave of tech investment.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation",
+      "platform"
     ],
     "mentionedAccounts": []
   },
@@ -178,6 +452,21 @@
       "automation",
       "integrations"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "kM1JqSkpVVXRYT1djP29jPTU",
+    "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFBUUk1ualZYN2lRNnNiRlZsZjhNOWlqWDFXNjVOdjNUcmJFN1hrakl4Vy1YNUlKbUowUERHSnZDR3g2Mnh3LWt2UnluNnpjWTJfWHFJQ2FtbEg2bFNGT0MwVHo4eWxUSnF6YVBySi14VENOU2syYjBiMlAxbmRudUlMOHNaOXN4Y1Q5d2laTjVsYXRPM0k5QnVmX1B1T3dFOEhsRGd3RjJJUUtXOWc?oc=5",
+    "sourceName": "Georgia Institute of Technology",
+    "publishedAt": "2026-12-16T02:46:06.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Holiday shopping is shaped by AI adoption, rising prices, and intensified retailer competition for consumer dollars.",
+    "angle": "Background on the competitive and technology environment retailers face during peak season; signals the importance of data and AI-driven decision-making.",
+    "play": "none",
+    "products": [],
     "mentionedAccounts": []
   },
   {
@@ -403,6 +692,23 @@
     "relevance": 2,
     "summary": "Amazon's 30-minute delivery service now reaches over 300 cities and towns, accelerating e-grocery market share gains.",
     "angle": "Amazon's rapid-delivery expansion is reshaping the competitive landscape for Walmart, Kroger, Costco, and Target; customers need real-time demand and competitive pricing analytics to respond to channel and geography-specific pressure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "cmljZXMtc29hci84NzcyODMv",
+    "title": "Grocery inflation spikes as tomato prices soar",
+    "link": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-15T14:48:00.000Z",
+    "analyzedAt": "2026-12-17T18:14:42.144Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Food-at-home prices rose 3.1% annually in November 2026, the highest rate since mid-2023, driven by commodity shocks including elevated tomato prices.",
+    "angle": "Inflation and commodity volatility are reshaping customer pricing and category strategies; use this as a prompt to discuss how customers are using demand, pricing, and market-share analytics to navigate cost pressures and maintain margins.",
     "play": "analytics",
     "products": [
       "analytics"

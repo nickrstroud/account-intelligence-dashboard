@@ -2231,5 +2231,24 @@
         "publishedAt": "2026-12-16T01:48:59.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-18T17:59:41.074Z",
+    "source": "daily",
+    "headline": "DOL investigation into Kroger labor practices creates near-term distraction; no material impact to platform or expansion roadmap",
+    "signals": [
+      {
+        "category": "Labor compliance investigation",
+        "updateType": "regulatory",
+        "play": "none",
+        "score": 0,
+        "summary": "U.S. Department of Labor launched an investigation into Kroger's labor and foreign labor program practices. While regulatory scrutiny, this does not directly impact Kroger's IT roadmap, data platform, or need for account intelligence tools.",
+        "suggestedAction": "Monitor for any public updates; no proactive outreach needed at this time. If Kroger initiates HR/compliance analytics initiatives in response, Workflow Automation could support attestation and reporting workflows.",
+        "sourceName": "Spectrum News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXp3cXNicHU4S2pjT0gtTklCNXpkUkE1MEtjNWJYc1RsWFRxNl9Rc05lVDJoUnQ0UzlQNXI1S1ZzWXNyYWlfWGNLN2NXTTU1dXdhMHpEZHk2RmhxVWE0QjlMaGVvTWtYVDA4RDZWYWsyclJFQUMzV3lHVzllZTNHQzVGc2tnenZUNWZKVG9rVE00WHcwZk1aWnBfSDVIcW92WEk4X01fZFJmZmRIUWNPRFFKWG9tS1lD?oc=5",
+        "publishedAt": "2026-12-16T15:50:00.000Z"
+      }
+    ]
   }
 ]

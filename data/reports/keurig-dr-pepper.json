@@ -1808,5 +1808,35 @@
         "publishedAt": "2026-12-13T03:20:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-18T17:59:37.994Z",
+    "source": "daily",
+    "headline": "KDP receiving positive analyst coverage and insider confidence; market positioning for portfolio value unlock with ready-to-drink coffee momentum",
+    "signals": [
+      {
+        "category": "Analyst upgrade & market sentiment",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "BTIG assigned bull rating focused on beverage portfolio value-unlock potential, signaling market confidence in KDP's strategic positioning and category performance.",
+        "suggestedAction": "Reach out to KDP's finance and category strategy leads to discuss Analytics Suite capability for measuring portfolio performance, margin mix, and demand elasticity across their beverage segments—particularly relevant as they execute value-unlock strategy.",
+        "sourceName": "Seeking Alpha",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGc3QmhWZXZnbWZ5dHF0NW8zVkptb1ZMd21oamo5WUZkV3VXOXRydm96WnZFQWlfSkZockVHOWlXckxUMGtSZ2x6TlZCeEJMY2FnRFIzWVV6UFV3eXc2NGo1LWxMd1JwUUs5NGlyTV9SQ1Y5UTVDSVUtMWtPeW9xLUF0djk3el9GZGcyaHlOSExha3puUjA3WElmbTNIczdUWUxjN19Tdko5T2s5NDlXRGlrWmJfWjA2SXpr?oc=5",
+        "publishedAt": "2026-12-18T12:14:28.000Z"
+      },
+      {
+        "category": "Ready-to-drink coffee segment growth",
+        "updateType": "expansion",
+        "play": "analytics",
+        "score": 1,
+        "summary": "KDP highlighting strong momentum in ready-to-drink coffee category, a growth vector within their portfolio.",
+        "suggestedAction": "Ask KDP's category management team whether RTD coffee forecasting and pricing analytics are currently part of their platform workflow, and offer a demo of Analytics Suite demand and market-share models tailored to fast-growing segments.",
+        "sourceName": "Keurig Dr Pepper",
+        "sourceLink": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NTkRYVG1lVF9yeXR0YWd3cGxZeDBHOUdlYi1OTUtzN1RaMXBjUGd0c0RJM1c3RGQwZ0FRVVh0eGd4Ui04VG1TM3FYcU1pT0Zsa1NCb0NYcHg3VEdFZWRvSFNrMG1sdmNJZW9LT1JUMlE?oc=5",
+        "publishedAt": "2026-12-18T15:04:19.000Z"
+      }
+    ]
   }
 ]

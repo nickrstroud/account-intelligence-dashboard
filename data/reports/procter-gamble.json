@@ -1804,5 +1804,35 @@
         "publishedAt": "2026-12-16T11:49:06.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-18T17:59:38.610Z",
+    "source": "daily",
+    "headline": "P&G acquires Drmtlgy skincare brand; tests new retail advertising model with Walmart",
+    "signals": [
+      {
+        "category": "Drmtlgy skincare acquisition",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "P&G acquires Drmtlgy, a skincare brand, to expand and regain ground in the high-growth skincare category. New brand onboarding represents data, systems, and team expansion.",
+        "suggestedAction": "Contact P&G Beauty Category VP to confirm Drmtlgy's data integration roadmap. Offer an expedited onboarding plan for the brand's sales, inventory, and pricing data into Account Intelligence platform; identify other acquired brands in the Beauty portfolio that may lack full data coverage.",
+        "sourceName": "Beauty Independent",
+        "sourceLink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QOEJqNUZFUnhIekZGVWFOYTZpNlJfQnMzVlg1S0s4YnNqZkpEOVNSY3JFWGVheDdWNlM5ZEtTeEg3QzhFVldjUVNmenhfUE1qOF9DaFVjR2twUkdhbTlqN010S1prVTRqN3Fn?oc=5",
+        "publishedAt": "2026-12-16T21:29:30.000Z"
+      },
+      {
+        "category": "Walmart creator advertising pilot",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G and Walmart are testing a new creator-driven advertising tool, signaling deeper retail media and shopper marketing initiatives requiring data, attribution, and performance insights.",
+        "suggestedAction": "Ask P&G's Retail Marketing or E-Commerce analytics lead whether this Walmart pilot will generate new reporting and performance-tracking needs; offer Analytics Suite models for creator campaign attribution and ROI measurement across their retail partners.",
+        "sourceName": "Progressive Grocer",
+        "sourceLink": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnbmxWcU1GNzQybW1EOWYyT0J1Q1k2NWpQMU5EQld3QjVYYzRJandraHNRXzhFcmJ3MlBWNFY0YVZQNVRoVlJHLXQ3VExlZ2toOUxMc0I5SGR6UGR2eTVhXzZEMDl6Zk94cnhnMjAxSDRoX0ItNmVEM3Vfcw?oc=5",
+        "publishedAt": "2026-12-17T19:40:09.000Z"
+      }
+    ]
   }
 ]

@@ -71788,5 +71788,503 @@
     },
     "doneWhen": "New bottler data integrations are planned and scoped (Statement of Work accepted) within 21 days of bottler transition announcement.",
     "generatedAt": "2026-12-17T18:14:17.689Z"
+  },
+  "a_1dzwe7v": {
+    "signalId": "a_1dzwe7v",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Analyst upgrade & market sentiment",
+    "play": "onboard_expand",
+    "goal": "Expand analytics capability to help KDP's finance and strategy teams measure portfolio value and optimize margin mix across beverage segments during their value-unlock execution.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance + VP Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm current platform coverage: which business units and data volumes are live; identify data gaps in category performance or margin reporting.",
+          "Check renewal status and any open expansion conversations with [VP Finance] or [VP Category Strategy].",
+          "Internal note: analyst upgrade suggests investor/stakeholder scrutiny on portfolio choices—timing is ripe for analytics conversation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on analytics expansion opportunity tied to value-unlock narrative; confirm sequencing with current platform momentum.",
+          "Align with Product on use cases: demand elasticity, margin mix, and segment performance measurement most relevant to public beverage company portfolio strategy."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Finance] and [VP Category Strategy] referencing analyst upgrade; offer a brief conversation on how analytics peers in CPG measure portfolio performance during transformation.",
+          "If interest, schedule 20-min call with one lead to explore current reporting gaps and appetite for deeper category insights."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Co-develop a portfolio analytics pilot: 1–2 high-value segments (e.g., coffee, premium beverages) with margin and demand elasticity reporting.",
+          "Outline Analytics Suite value: how it integrates with their existing platform data to surface competitive pricing and category trends."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot scope, timeline, and stakeholder alignment in CRM; set 30-day check-in to review early results and expansion roadmap.",
+          "Capture product feedback: what segment-level metrics matter most to their finance/strategy workflow?"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Analytics for portfolio performance during value-unlock",
+      "body": "Hi [VP Finance] and [VP Category Strategy],\n\nWe saw the analyst upgrade on KDP's portfolio value-unlock strategy and wanted to reach out at the right moment. As your platform scales across beverage segments, we're seeing finance and strategy teams use advanced analytics to measure margin mix, demand elasticity, and category performance—especially during transformations like yours.\n\nWe'd like to explore whether deeper analytics on your portfolio could help inform decisions as you execute. Would you have 20 minutes in the next week to chat about what your current reporting looks like and where gaps might exist?\n\nBest,\n[Your name]"
+    },
+    "slack": "🎯 **Signal: KDP analyst upgrade (BTIG bull rating)** — Market upside on portfolio value-unlock; timing is ripe to introduce Analytics Suite to finance and strategy teams. CSM/Acct Mgr. + AE to explore portfolio analytics pilot (margin mix, demand elasticity, segment performance). Goal: soft-land analytics conversation tied to their strategic moment, not our roadmap. Leads: [VP Finance], [VP Category Strategy].",
+    "crmTask": {
+      "title": "Expand to Analytics Suite: portfolio performance during value-unlock",
+      "due": "In 7 days",
+      "notes": "BTIG analyst upgrade (2026-12-18) signals market confidence in KDP's portfolio strategy. Finance and strategy teams likely under pressure to quantify value and optimize mix. Analytics Suite pilot proposal targeting margin analysis, demand elasticity, and category performance. If successful, could unlock integrations expansion for future acquired/separated units."
+    },
+    "doneWhen": "Analytics Suite pilot agreed in writing with defined scope (segments, metrics, timeline) and stakeholder sign-off from [VP Finance] or [VP Category Strategy].",
+    "generatedAt": "2026-12-18T17:59:56.069Z"
+  },
+  "a_ayz1nd": {
+    "signalId": "a_ayz1nd",
+    "account": "Procter & Gamble",
+    "signalTitle": "Drmtlgy skincare acquisition",
+    "play": "onboard_expand",
+    "goal": "Accelerate Drmtlgy data integration and uncover whitespace across P&G Beauty's acquired brands portfolio to expand platform coverage and analytics depth.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Beauty Category",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Drmtlgy acquisition scope: brands acquired, regions, and data systems (ERP, POS, e-commerce platforms)",
+          "Review P&G Beauty's current Account Intelligence footprint: which brands/teams are live, which lack full data coverage",
+          "Check for open support or integration blockers with existing Beauty deployments"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive and Product on expedited integration timeline for Drmtlgy sales, inventory, and pricing data",
+          "Brief Ops/Support on new data connectors and volume growth; confirm capacity and prioritization",
+          "Identify other acquired brands in Beauty portfolio for coverage audit and expansion roadmap"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Email [VP Beauty Category] with tailored onboarding plan for Drmtlgy, referencing the acquisition as catalyst for data consolidation",
+          "Request 15-min call to map Drmtlgy's data sources and discuss coverage across Beauty's broader acquired portfolio"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Execute expedited Drmtlgy data integration plan; prioritize sales and pricing data feeds",
+          "Present Beauty category expansion roadmap: acquired brands, missing connectors, and analytics use cases (demand forecasting, pricing optimization)"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log Drmtlgy integration milestones and go-live date in CRM; track attachment of pricing and inventory data",
+          "Confirm expansion deal scope: new brands added, connectors deployed, analytics modules activated"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Drmtlgy onboarding: fast-track data integration for P&G Beauty",
+      "body": "Hi [VP Beauty Category],\n\nCongrats on the Drmtlgy acquisition—a smart move in skincare. We're excited to accelerate the brand's data integration into Account Intelligence so your Beauty teams can run unified analytics, pricing, and demand forecasts across the full portfolio.\n\nWe've mapped a streamlined onboarding path for Drmtlgy's sales, inventory, and pricing data. I'd also like to audit coverage across your other acquired brands and identify quick wins to close any data gaps.\n\nCan we grab 15 minutes this week to map Drmtlgy's sources and talk portfolio expansion?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚀 P&G Beauty: Drmtlgy acquisition onboarding play initiated. Signal: new high-growth skincare brand acquisition = data, teams, and systems expansion. Plan: expedited integration for Drmtlgy (sales, inventory, pricing) + portfolio audit for other acquired brands to uncover whitespace. CSM leading; AE to support expansion conversation. First touch: email to [VP Beauty Category] with tailored onboarding timeline. Measure: Drmtlgy go-live + new connectors and analytics modules activated.",
+    "crmTask": {
+      "title": "Drmtlgy acquisition: fast-track data integration + Beauty portfolio expansion audit",
+      "due": "In 3 days",
+      "notes": "P&G acquired Drmtlgy, a high-growth skincare brand, triggering data, systems, and team expansion. Signal date: 2026-12-16. Play: onboard_expand. Contact [VP Beauty Category] with expedited Drmtlgy integration plan (sales, inventory, pricing) and portfolio audit of other acquired brands in Beauty. Whitespace opportunity: workflow automation for retailer-specific alerts and broader data connectors. Owners: CSM/Acct Mgr. + AE."
+    },
+    "doneWhen": "Drmtlgy data integration plan agreed and started, plus Beauty portfolio expansion roadmap delivered to customer and internally mapped.",
+    "generatedAt": "2026-12-18T17:59:56.453Z"
+  },
+  "a_1jng447": {
+    "signalId": "a_1jng447",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Ready-to-drink coffee segment growth",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption into KDP's ready-to-drink coffee category to deepen insight and planning as the segment grows.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Category Management, RTD Coffee",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check current platform usage: confirm Core Platform covers RTD coffee forecasting and pricing today, or if manual tools are still in use.",
+          "Review renewal date and contract value; confirm no open support issues or expansion blockers.",
+          "Pull analytics adoption snapshot from other categories at KDP—identify if [Director of Category Management, RTD Coffee] has used Analytics Suite elsewhere or if this would be a new product line."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales/Account Executive on RTD coffee momentum and whitespace opportunity (Analytics Suite + potential integrations for new business units).",
+          "Confirm CSM/Acct Mgr. leads outreach; Sales supports expansion conversation if needed.",
+          "Sync Product on demand: RTD coffee forecasting and pricing models, segment-specific setup."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Email [Director of Category Management, RTD Coffee] with RTD coffee news hook, ask about current forecasting workflow, and suggest a brief Analytics Suite demo tailored to fast-growth segments.",
+          "Offer a 20-minute call to walk through demand and market-share models on RTD coffee data."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct Analytics Suite demo: show demand forecasting and pricing elasticity models using KDP RTD coffee market context.",
+          "Discuss setup scope: data refresh cadence, team access (category management, finance), integration with existing Platform workflow.",
+          "Propose pilot: 90-day Analytics engagement on RTD coffee with success metrics (forecast accuracy, pricing decision support)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity, proposal, and pilot start date; add reminder for 30-day check-in.",
+          "Track adoption: analytics engagement, forecast accuracy, and cross-category expansion interest.",
+          "Close loop: document learnings (product fit, segment needs) back to Product for RTD coffee use-case refinement."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "RTD Coffee Growth: Demand & Pricing Analytics Tailored for Your Segment",
+      "body": "Hi [Director of Category Management, RTD Coffee],\n\nCongratulations on the strong momentum in ready-to-drink coffee—it's a segment with real growth ahead.\n\nWe're seeing a lot of category teams leaning on advanced demand forecasting and pricing analytics to stay ahead in fast-moving segments like yours. I wanted to check: are you currently forecasting RTD coffee demand and pricing scenarios within the platform, or are you still using manual tools? \n\nI'd love to show you how our Analytics Suite demand and market-share models are built for high-velocity categories. 20 minutes, your data, tailored to RTD coffee. Would early next week work?\n\nLooking forward to it.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 RTD Coffee expansion at KDP: strong segment momentum presents Analytics Suite opportunity. Outreach to [Director of Category Management, RTD Coffee] to understand current forecasting workflow and demo demand/pricing analytics. CSM/Acct Mgr. leading; Sales supports if expansion conversation widens. Target: pilot proposal within 2 weeks.",
+    "crmTask": {
+      "title": "KDP RTD Coffee: Analytics Suite Demo & Pilot Proposal",
+      "due": "In 14 days",
+      "notes": "Signal: KDP highlighting RTD coffee category growth. Whitespace: Analytics Suite for RTD coffee forecasting and pricing (category mgmt workflow). Current state: Core Platform only. Suggested play: validate current forecasting tools, propose Analytics pilot on RTD coffee with demand + market-share models. Cross-sell opportunity: integrations if RTD or related business unit acquisition occurs."
+    },
+    "doneWhen": "Analytics Suite pilot proposal delivered and scheduled demo completed with [Director of Category Management, RTD Coffee].",
+    "generatedAt": "2026-12-18T17:59:56.757Z"
+  },
+  "a_ykguvn": {
+    "signalId": "a_ykguvn",
+    "account": "Procter & Gamble",
+    "signalTitle": "Walmart creator advertising pilot",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite into retail media and creator campaign measurement, turning Walmart pilot momentum into a new analytics workstream and product expansion.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Retail Marketing or Director E-Commerce Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm P&G is live or ramping the Walmart creator advertising pilot; check internal coverage map for which teams own this initiative (Walmart account team vs. brand merchandising).",
+          "Review current Analytics Suite usage: which brands/categories are active, what KPIs are tracked, and whether creator/retail-media analytics exist.",
+          "Identify open expansion budget or category: does the Walmart pilot report to an existing P&G cost center or represent new retail media investment?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive: confirm Walmart is a co-sell opportunity and whether Sales has existing retail-media or shopper-marketing plays.",
+          "Brief Product on retail-media analytics gap: creator campaign attribution, ROI measurement across retailer channels, and integration with P&G's existing POS/e-commerce data.",
+          "Agree: CSM leads customer conversation; AE joins for scope and expansion positioning."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Retail Marketing] referencing the Walmart creator pilot; ask what new reporting, attribution, or performance-tracking needs it creates.",
+          "Offer a 30-min working session: walk through Analytics Suite models for creator campaign ROI, channel mix attribution, and integration with their existing Walmart/e-commerce data.",
+          "Position as expansion of existing platform: leverage their data integrations and analytics to measure creator performance in real-time across retail partners."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Co-build a phased analytics roadmap: start with Walmart creator campaign metrics (impressions, conversions, ROAS by creator/category), then expand to other retail partners.",
+          "Demo Analytics Suite retail-media models; scope integrations needed (Walmart DSP, affiliate data, POS uplift).",
+          "Agree on pilot: 1-2 categories/creators on Analytics Suite for 60-90 days; success metric is daily dashboard adoption and Walmart campaign optimization."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion project in CRM: Analytics Suite for retail media; link to Walmart pilot initiative; set renewal/expansion revenue target.",
+          "Monthly check-in on pilot KPIs: creator campaign ROI, dashboard usage, and integration stability.",
+          "Gather feedback for Product: retail-media attribution models, Walmart DSP connector roadmap, and cross-retailer benchmarking features."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Creator campaign measurement opportunity: P&G + Walmart pilot",
+      "body": "Hi [VP Retail Marketing],\n\nCongrats on the Walmart creator advertising pilot—it's an exciting signal for how retail media is evolving. As you scale creator partnerships across Walmart and other retail channels, measuring ROI and attribution in real-time becomes critical.\n\nWe've been thinking about how your Analytics Suite can support this: real-time creator campaign dashboards, ROI by creator/category, and cross-retailer performance benchmarking—all integrated with your existing Walmart and e-commerce data.\n\nWould you be open to a quick working session? We'd walk through what the measurement framework could look like and explore a phased approach starting with the Walmart pilot.\n\nHappy to work around your schedule.\n\nBest,\n[Your Name]"
+    },
+    "slack": "P&G Walmart creator advertising pilot signals new retail-media analytics needs. Analytics Suite expansion opportunity: real-time attribution and ROI measurement for creator campaigns across Walmart and other retail partners. CSM leads customer conversation; AE joins for scope and expansion positioning. Need: quick confirmation of pilot timeline and reporting requirements, then co-build phased analytics roadmap.",
+    "crmTask": {
+      "title": "Analytics Suite expansion: Retail media & creator campaign measurement (Walmart pilot)",
+      "due": "In 7 days",
+      "notes": "Signal: P&G and Walmart testing creator-driven advertising tool. Opportunity to expand Analytics Suite into retail media and shopper marketing analytics. Whitespace: real-time creator campaign ROI, attribution models, and cross-retailer benchmarking. Contact: [VP Retail Marketing] or [Director E-Commerce Analytics]. Initial ask: 30-min working session to scope analytics needs and phased pilot approach."
+    },
+    "doneWhen": "P&G commits to a phased Analytics Suite pilot for the Walmart creator campaign, with a signed scope, timeline, and success metric (dashboard adoption, ROI reporting) within 30 days.",
+    "generatedAt": "2026-12-18T17:59:58.425Z"
+  },
+  "a_v5hyzt": {
+    "signalId": "a_v5hyzt",
+    "account": "Walmart",
+    "signalTitle": "Neighborhood Market Remodel",
+    "play": "onboard_expand",
+    "goal": "Confirm new POS and operational data from remodeled Neighborhood Markets and position Workflow Automation to support store operations changes.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Store Operations / Director of Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Neighborhood Market remodel scope: confirm 25-store pilot, timeline, and which POS/systems will be deployed",
+          "Audit current Account Intelligence coverage: map existing integrations (POS, e-commerce) and data flow for Neighborhood Markets vs. main Walmart business units",
+          "Check renewal status and any open feature requests from merchandising or store ops teams"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Sales/Expansion on whitespace: Workflow Automation and pricing/demand analytics potential for store operations use case",
+          "Brief Integrations/Ops: confirm feasibility of connecting new POS endpoints from remodeled stores and expected data volume",
+          "Internal alignment on positioning: data-driven decision-making for store-level merchandising vs. corporate push"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Outreach to [VP Store Operations] with brief note on remodel news and offer to map new data sources into Account Intelligence",
+          "Schedule 30-min discovery call: understand store ops pain points (inventory visibility, promotional execution, local assortment changes) that automation could address"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Co-develop integration roadmap: new POS feeds, timing, and data model updates for Neighborhood Market stores",
+          "Build business case for Workflow Automation: show how alerts and playbooks reduce manual merchant handoffs and accelerate remodel rollout decisions"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement in CRM and track POS integration milestone dates",
+          "Establish monthly check-in with [Director of Merchandising] through Q1 2027 to monitor remodel data quality and expansion adoption"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Neighborhood Market Remodel—New Data Opportunity",
+      "body": "Hi [VP Store Operations],\n\nI saw the news about the Neighborhood Market remodel rollout and wanted to reach out. As you bring new systems and processes online in those 25 stores, Account Intelligence can help you see real-time POS and operational data as soon as it's flowing.\n\nI'd like to explore two things with you: (1) how to connect the new POS to our platform, and (2) whether workflow automation—alerts and playbooks for merchandising changes—could speed up store execution during the transition.\n\nWould you have 30 minutes next week to map this out? Happy to bring our integrations team if that's helpful.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 Walmart Neighborhood Market remodel signal (25 stores, rapid rollout). Play: expand integrations + position automation for store ops. CSM leads discovery on new POS scope and store-level workflow pain points. Need Integrations team aligned on feasibility and timeline by end of week.",
+    "crmTask": {
+      "title": "Neighborhood Market Remodel—Integration & Automation Expansion",
+      "due": "In 5 days",
+      "notes": "Signal: 25-store Neighborhood Market remodel with operational changes. Validation needed on new POS data flow and store-level workflow automation fit. Whitespace: Analytics (pricing/demand) and Automation (merchandising playbooks). Renewal status: healthy. Expansion opportunity: data integrations + automation module. Next step: customer discovery call to map integration roadmap and use case prioritization."
+    },
+    "doneWhen": "Customer confirms new POS endpoints from remodeled stores will connect to Account Intelligence platform and agrees to 30-day pilot of Workflow Automation for one merchandising workflow.",
+    "generatedAt": "2026-12-18T18:00:08.702Z"
+  },
+  "a_xbglx2": {
+    "signalId": "a_xbglx2",
+    "account": "Target",
+    "signalTitle": "AI-driven retail growth initiative",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite footprint by positioning advanced forecasting as a core AI capability for Target's 2027 retail transformation initiative.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Chief Strategy Officer or VP Data & Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review current Analytics Suite usage: which teams, which merchandising use cases, adoption rate and ROI metrics",
+          "Check renewal date, contract terms, and any open support or feature requests from merchandising stakeholders",
+          "Confirm Target's 2027 AI strategy scope: which business units, which decisions (demand, pricing, inventory, store ops)"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: Analytics Suite demand forecasting and pricing analysis as AI foundation for store-level optimization",
+          "Loop in Product/Strategy on Target's AI direction to gather product roadmap alignment (AI-enhanced forecasting, predictive pricing capabilities)",
+          "Agree: AE leads expansion conversation with C-suite; CSM leads technical enablement and use-case workshop"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send warm outreach from Account Executive to [Chief Strategy Officer] referencing Target's AI retail growth initiative and opportunity to deepen forecasting and pricing analytics",
+          "Propose a 1-hour workshop in early January: 'AI-Enhanced Retail Analytics: Demand, Pricing & Store Optimization' with our product and strategy team"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Conduct workshop: demo Analytics Suite demand forecasting and pricing capabilities aligned to Target's 2027 priorities; share best practices from peers",
+          "Co-create a 90-day expansion plan: identify 2-3 high-impact use cases (e.g., grocery category pricing, store-level demand forecasting) and resource required",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log workshop attendees, outcomes, and next steps in CRM; set renewal check-in for 60 days post-workshop",
+          "Track expansion use-case adoption and forecast incremental ARR from new analytics modules or business unit coverage"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Target's AI-driven retail growth: how advanced analytics can accelerate your 2027 strategy",
+      "body": "Hi [Chief Strategy Officer],\n\nWe've been following Target's strategic bets on AI-driven retail growth for 2027—impressive direction. We wanted to reach out because our Analytics Suite is already powering demand forecasting and pricing optimization for your merchandising team, and we see a real opportunity to deepen that work as your AI initiatives scale.\n\nWe'd love to host a brief workshop in early January with our product and strategy team: \"AI-Enhanced Retail Analytics—Demand, Pricing & Store Optimization.\" We can walk through how forecasting and pricing analytics fit into your 2027 roadmap and share what we're seeing work for peers in grocery and store transformation.\n\nWould [VP Data & Analytics] or your team be open to 60 minutes in early January?\n\nBest,\n[Your name]"
+    },
+    "slack": "🎯 **Target: AI retail growth expansion play** | Signal: Target, alongside Walmart and Costco, is investing in AI-driven retail transformation for 2027. We own Core Platform + Analytics Suite for merchandising; this is a clear expansion opportunity into demand forecasting and pricing analytics as AI foundation. | Play: Expand Analytics Suite footprint via executive workshop on AI-enhanced analytics for store optimization and 2027 roadmap alignment. | Lead: AE owns C-suite conversation, CSM owns workshop and technical enablement. | Ask: Confirm current Analytics adoption metrics, renewal status, and what 2027 AI use cases matter most to strategy/data team.",
+    "crmTask": {
+      "title": "Target: Expand Analytics Suite for AI-driven 2027 retail strategy",
+      "due": "In 7 days",
+      "notes": "Signal: Target announced AI-driven retail growth initiative (Dec 2026) alongside Walmart and Costco. Currently own Core Platform + Analytics Suite for merchandising team. Whitespace: workflow automation and integrations for supply-chain and store ops. Play: position advanced forecasting (demand, pricing, store-level) as core AI capability for 2027 transformation. Workshop + 90-day expansion plan with 2-3 high-impact use cases. First milestone: CSM and AE alignment (Day 1-2), outreach to Chief Strategy Officer (Day 3-5)."
+    },
+    "doneWhen": "Workshop completed with 3+ Target strategy/data/merchandising leaders in attendance, and signed SOW for 90-day AI-analytics expansion pilot covering 2-3 use cases.",
+    "generatedAt": "2026-12-18T18:00:11.599Z"
+  },
+  "a_1t0dbv4": {
+    "signalId": "a_1t0dbv4",
+    "account": "Target",
+    "signalTitle": "Store transformation and grocery operations expansion",
+    "play": "onboard_expand",
+    "goal": "Expand Core Platform coverage to grocery category and store operations teams by embedding new data and users into the transformation initiative.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's investor communications and store transformation roadmap to confirm grocery expansion scope and timeline.",
+          "Audit current Core Platform footprint: which merchandising teams and business units are active, and how much whitespace exists in grocery and store ops.",
+          "Check renewal date, support tickets, and product adoption metrics to identify any active issues that could block expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and CSM team: Target is scaling grocery with new data and teams; expansion play is Core Platform coverage + future integrations/automation for supply chain.",
+          "Loop in Product on grocery data model requirements (SKU-level, store-level performance, inventory) to scope what platform enhancements may be needed.",
+          "Confirm CSM leads outreach; identify which internal stakeholder (ops or product) should join the first conversation if Target has technical integration questions."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Merchandising] to congratulate on grocery transformation and reference how category and store ops teams are using Core Platform for merchandise decisions—position conversation as helping scale the initiative.",
+          "Propose a brief discovery call to map new grocery teams, data needs (SKU performance, store-level trends, supply-chain visibility), and platform expansion timeline."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "In discovery call, map Target's grocery data architecture, store-ops coverage needs, and merchandising team structure to identify Core Platform expansion scope (new users, data sources, business units).",
+          "Develop and present a phased onboarding plan for grocery teams (merchandising, store ops, supply chain); identify quick wins (e.g., store-level performance dashboards) and integration dependencies.",
+          "Discuss workflow automation and integrations as forward roadmap to centralize supply-chain and store-ops alerts on the platform post-Core Platform expansion.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion scope, new user count, and data integration requirements in CRM; set target go-live date for grocery teams on Core Platform.",
+          "Schedule 30-day check-in post-onboarding to validate adoption, identify blockers, and confirm timing for integrations/automation phase.",
+          "Track this as expansion revenue opportunity; relay grocery data model learnings and store-ops pain points to Product for roadmap feedback."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Target's Grocery Transformation: Scaling [Company] for New Teams and Data",
+      "body": "Hi [VP Merchandising],\n\nCongratulations on Target's grocery transformation—a major step in category expansion and store operations.\n\nAs your merchandising and store-ops teams scale, they'll need visibility into grocery SKU performance, store-level trends, and supply-chain data to execute faster. We're seeing customers in similar positions build that muscle on the Core Platform alongside your existing teams.\n\nWould you have 20 minutes next week to walk through your grocery data architecture and team structure? We can map how to bring new teams and data sources onto the platform without disruption.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 Target grocery expansion signal: VP Merchandising leading store transformation and category growth. Opportunity: expand Core Platform coverage to grocery merchandising and store-ops teams (new users, SKUs, store-level data). CSM to reach out for discovery on data needs and onboarding timeline. Flag integrations/automation as phase-two expansion once Core Platform scope is locked. Product feedback: grocery data model and store-ops pain points—loop in if call surfaces new requirements.",
+    "crmTask": {
+      "title": "Target: Grocery Transformation – Core Platform Expansion (Merchandising + Store Ops)",
+      "due": "In 5 days",
+      "notes": "Signal: Target expanding grocery departments and store operations as part of sweeping store transformation. New product lines and store-level data will drive Core Platform coverage needs. Whitespace: workflow automation and integrations for supply chain. Play: onboard_expand. Discovery goal: map grocery team structure, data needs (SKU, store-level, supply chain), and onboarding timeline. Expansion scope: estimate new user count and data sources. Next: proposal and phased onboarding plan."
+    },
+    "doneWhen": "Discovery call completed, grocery team and data expansion scope documented in CRM, and phased onboarding plan accepted by [VP Merchandising].",
+    "generatedAt": "2026-12-18T18:00:11.781Z"
   }
 }

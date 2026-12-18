@@ -2231,5 +2231,24 @@
         "publishedAt": "2026-12-16T08:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-18T17:59:36.610Z",
+    "source": "daily",
+    "headline": "PepsiCo CEO succession in play amid activist investor pressure; board reviewing leadership",
+    "signals": [
+      {
+        "category": "CEO departure / succession",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": 0,
+        "summary": "Elliott Management ramping up activist pressure on PepsiCo; board considering CEO replacement. Active leadership transition creates uncertainty and may trigger vendor review cycles.",
+        "suggestedAction": "Schedule check-in with current platform owner (likely Chief Supply Chain or Chief Strategy) to confirm continuity of Account Intelligence deployment and sponsorship post-transition. Flag for proactive relationship stewardship and ensure new leadership understands existing platform value and roadmap.",
+        "sourceName": "WSJ",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGpkeE5BZmVQMV81QWJtZUxDT2NOQkxBRjJaY2JpTWtvLXRTdFI3SXliZ0dzS25ZTzlKNFhQMlEwVkNQc3A5MjhGNjBwaTRNdW5SUHVOZ3ZsdjhKdmZsYnlpNmdjM3NZTkY5a2V0V1A4eUhDR21MNG9ScU9ZTHBnZ21qaldlWUNSVWs5UGlpZWZrRC0tbjNpall5c2xBaVJM?oc=5",
+        "publishedAt": "2026-12-17T20:47:00.000Z"
+      }
+    ]
   }
 ]

@@ -1471,5 +1471,24 @@
         "publishedAt": "2026-12-14T12:31:32.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-18T17:59:37.869Z",
+    "source": "daily",
+    "headline": "Walmart remodeling 25 Neighborhood Markets; unrelated sports investment and product recalls",
+    "signals": [
+      {
+        "category": "Neighborhood Market Remodel",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart is conducting a 'rapid' remodel of 25 Neighborhood Markets, suggesting operational changes and potential data/workflow updates to those locations.",
+        "suggestedAction": "Confirm whether the 25 remodeled Neighborhood Markets will generate new POS and operational data flowing into the Account Intelligence platform, and discuss whether Workflow Automation for merchandising/store operations changes would support the rollout.",
+        "sourceName": "Chain Store Age",
+        "sourceLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczBRbWZoNVpPaWxiRVZfaHpucGlQcUl5eVQ5czVETHpkZU9tYmxqd1VlZW1IYWU5NU5FUE9LaEFkQlVnQUVjZmQzRGQwT05fWmdtY3ZsMXpZLXlsZVh2TGdPV3c0QVhEQ2pGNmhGRzl1Z3hQM3ZDbUQyVkpwSTRFYnp1MFlndFY1SFZyLWZyLXhOdw?oc=5",
+        "publishedAt": "2026-12-15T21:00:27.000Z"
+      }
+    ]
   }
 ]

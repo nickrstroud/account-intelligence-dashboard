@@ -1312,5 +1312,35 @@
         "publishedAt": "2026-12-14T13:23:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-18T17:59:43.427Z",
+    "source": "daily",
+    "headline": "Target accelerating store transformation and AI-driven retail initiatives—expansion signals on grocery operations and data-driven decision-making",
+    "signals": [
+      {
+        "category": "Store transformation and grocery operations expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Target is revamping grocery departments as part of a sweeping store transformation. This represents material category expansion and operational complexity—new product lines and store-level changes drive platform coverage needs as merchandising and category teams onboard new data and teams.",
+        "suggestedAction": "Contact Target's VP of Merchandising to understand scope and timeline of the grocery transformation. Ask whether grocery SKUs, store-level performance, and supply-chain data are being centralized on the platform, and offer to expand Core Platform coverage to grocery category teams and store ops.",
+        "sourceName": "Supermarket Perimeter",
+        "sourceLink": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hEMW1xQ1hMTHFMOE5IdHVCZHdTRXE4Z0VQWjNiVklkSGdyVS1QNGk0Q0M0eUdsdnVraS1DWnhjOUdsTjdkWk1IcUtKVjh1SFdnblpHMk50RktvNVA3cTU4VS1ENjBOdVZPcjV1bEM4WVpxS3k2a2lrMURUejhJUW1xUDhlUzhuNFhkMDBFT00ybUhhaGtBeUhiM05XNm9NQWJNNlI0aU5DU084TDdneFU5bGIwZlRpVDNSQXBPM1F6cFI5SFE?oc=5",
+        "publishedAt": "2026-12-18T11:00:00.000Z"
+      },
+      {
+        "category": "AI-driven retail growth initiative",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target, alongside Walmart and Costco, is betting on AI to drive retail growth in 2027. This signals active investment in data-driven and AI-enhanced decision-making, aligning with Analytics Suite and advanced forecasting use cases (demand, pricing, store-level optimization).",
+        "suggestedAction": "Reach out to Target's Chief Strategy or Data Officer to discuss how Analytics Suite (demand forecasting, pricing analysis, store-level market share) can support their AI retail initiatives in 2027. Offer a workshop on AI-enhanced analytics for the grocery expansion and broader store transformation.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdW9BdTk5VmZYSVJrVG81SFpxdjJZQXBsbEhKYzVRbXkxOFVYY1NNVG9XY3BVMHBmSUlCTWlXbE1PSUxGMWlLOWdwUG1DTm9rU2RKOXJ2ejdZSVRXbF9Tb2RjN1M2X2dKMXRnd1I0aTB2VXc0Mld1RDM1ZExUZ25PUkh3czRJQzVpWTN0dEJNZkU2OUZvYTNRQ1JwRFd3RDVyNEVrc0w3bkJkei1HbzRHYjg2NEdsUzVCMV96Q3NYdw?oc=5",
+        "publishedAt": "2026-12-18T13:04:00.000Z"
+      }
+    ]
   }
 ]

@@ -1,5 +1,177 @@
 [
   {
+    "id": "5OM0ZGTlZsR2RXNVI_b2M9NQ",
+    "title": "Fish Recalled in 30 States as FDA Sets Most Serious Risk Level",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2EzLTV0dG1MTnBCUklNSzdHMDBqRXpLZW80SHFjMTh5VHJmYW5LYzhlYlRUdUJGcEFFR2VKSUtqVHlCeTItOWF2Z2JpQVF5R3lWbjRYTFV0S0pDazRLZlZqcUdTSFctcUN1X2VxVHo4TDl5MlFWeElHNnhpNThGSXBpRlVNN3FFNVlGdW5R?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-18T16:03:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:33.460Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA recalls fish across 30 states at the most serious risk level due to contamination.",
+    "angle": "Major food safety recalls at the highest FDA risk level drive urgent need for supply-chain visibility and automated alerting to coordinate recalls across multiple distribution channels and retail partners.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rZXMtZWZmZWN0Lzg4NjI5OS8",
+    "title": "NYC’s surveillance pricing ban takes effect",
+    "link": "https://www.grocerydive.com/news/nycs-surveillance-pricing-ban-takes-effect/886299/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-18T15:46:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:21.508Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New York City's surveillance pricing ban takes effect, allowing investigations and fines for suspected violators while carving out exceptions for real discounts and loyalty programs.",
+    "angle": "Retailers need clarity on compliant pricing strategies and real-time visibility into pricing across locations. Analytics and automation capabilities help ensure pricing transparency and regulatory compliance at scale.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "BseS1zaG9ja3MvODg2MDIzLw",
+    "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+    "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-18T15:41:33.000Z",
+    "analyzedAt": "2026-12-18T18:00:21.508Z",
+    "updateType": "trade",
+    "relevance": 3,
+    "summary": "Core producer prices rise 4.9%, driven by tariffs and AI supply shocks, with Federal Reserve signaling persistent inflation risks tilted to the upside.",
+    "angle": "Tariff and cost-of-goods pressures are intensifying for CPG and retail customers. Analytics on pricing, demand, and cost impacts are critical to margin management and category strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "yLXNob3J0YWdlLzg4NjExMi8",
+    "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+    "link": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-18T12:35:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:21.508Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Campbell's reports freight and transportation costs exceeded double-digit increases in Q1 due to truck driver shortage, pressuring supply chain economics.",
+    "angle": "Supply chain cost shocks are hitting food makers hard. Workflow automation and visibility tools help route cost pressures and contingency planning to procurement and operations teams.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "c5WFltbHVTV1ZZZEE_b2M9NQ",
+    "title": "‘It’s a five-alarm fire’: Truckers suffer as diesel soars 56% since Iran war began. Expect fallout at the grocery store",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVdXTWN0R25vanVQVEVxRzAxWW9ScXhvVFhDWVZMeXBvcW9CZnJwalRFMFoxTFQ1aXZpMnhIWUU5M1d2WFc0M21WaW56WDlyZkh1eFh1OTJjNW12QzBsemtnaVlPTV9MaXg1LWdnZU0xWG55U0NLSW9XYmluSWVYdA?oc=5",
+    "sourceName": "AOL.com",
+    "publishedAt": "2026-12-18T11:15:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:26.900Z",
+    "updateType": "supply_chain",
+    "relevance": 3,
+    "summary": "Diesel prices have surged 56% since Iran conflict began, creating significant cost pressure on trucking and logistics. Retailers and CPG suppliers expect direct fallout on grocery supply chains and pricing.",
+    "angle": "Major supply-chain cost shock affecting freight and delivery for all CPG and retail customers; immediate need to re-forecast logistics costs, margin impact, and pricing strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "welJsUlBWRmhDVHpBP29jPTU",
+    "title": "Double-Bagged: Governor Signs Second Piece Of Grocery Worker Retention Law",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWxDSUo4U3FXdUhZNnNqcG5wSWZrdG1BMDFqTUNaSF9KN1FORHBtR1hEN2M5MTFVa3YzQjkwZjdaMExBNEJDc2hGOVJBWVFkbjdXQi1UMXdwd2dfdFlWcTNTUmVQZ01rN1YzN2d1V3ZqaloydDB4amVTeVJKVGljQzlZUjRsQlZpWEVBR3ZqcmVUcS00Z2JhMnVVbllBdk5TUkJaZ2hidW52akpLUDlobU9mUnprbVZtNlN2YkxESkN4MHNqUmF0MHhLbUhMY0NxOGpzRlRPVFhCTzA?oc=5",
+    "sourceName": "Legal 500",
+    "publishedAt": "2026-12-17T22:58:38.000Z",
+    "analyzedAt": "2026-12-18T18:00:35.729Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "A governor has signed a second piece of grocery worker retention legislation, signaling ongoing regulatory focus on labor practices in the grocery sector.",
+    "angle": "Grocery retailers face evolving labor regulations that affect workforce costs and operational planning. This creates visibility into labor-driven cost pressures that drive pricing decisions and merit discussion around analytics and planning tools.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1aWFIwWm00MVJGTjQ_b2M9NQ",
+    "title": "Sam’s Club looks to use membership data to give its retail media network an edge",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXA4M0R4Tm1RcU9PcmJkV296ZmN0X3pSYkdmU3k2U3FtTV8yZ0FuU2puSFhsc0FqbHBXUy1PT2V0bndUcXB0Q3V5V2VnQmYtdFM4VU42el9LOFkwV2NxSWhyOTVrWGFLbUg3dXlCWGsyeVh6M25LNDVOTkNFcmZaVU5YZGF1ZGxhSzdvYUdfblVtQlZubnRMZXR0Zm41RFN4?oc=5",
+    "sourceName": "eMarketer",
+    "publishedAt": "2026-12-17T20:55:38.000Z",
+    "analyzedAt": "2026-12-18T18:00:33.460Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Sam's Club plans to leverage membership data to strengthen its retail media network competitive positioning.",
+    "angle": "Retail media networks powered by first-party membership and transaction data are a growth vector for large retailers; CPG suppliers need visibility into these channels and their performance metrics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RGEybHZPRzVzWmxOQj9vYz01",
+    "title": "EXCLUSIVE: Here’s how shoppers respond to rising prices",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjVXa042Y3k5dG1OODRlRWVCbXcxam5DNnI5ZjlBVWtqR2xfbU9YNGZmZjZBcnc0WFJrUDJEVFZCM2lIZ3NnOFVjTnl0ZGZJX2kzRk5VRlEyQ012MnRpMm1BUnpTTFg0X2VWSlFCdzZsQWdtcm1XbFRDa2lvOG5sZlNB?oc=5",
+    "sourceName": "Chain Store Age",
+    "publishedAt": "2026-12-17T19:51:54.000Z",
+    "analyzedAt": "2026-12-18T18:00:26.900Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "New research on how shoppers respond to rising prices reveals consumer behavior shift and retailer vulnerability. Signals margin pressure and need for agile pricing and promotion strategy.",
+    "angle": "Price elasticity and consumer response data is critical input for retail and CPG pricing, promotional mix, and markdown optimization decisions.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wSXRObVZFTTNWZmN3P29jPTU",
+    "title": "Walmart Tests Creator Advertising Tool With P&G",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnbmxWcU1GNzQybW1EOWYyT0J1Q1k2NWpQMU5EQld3QjVYYzRJandraHNRXzhFcmJ3MlBWNFY0YVZQNVRoVlJHLXQ3VExlZ2toOUxMc0I5SGR6UGR2eTVhXzZEMDl6Zk94cnhnMjAxSDRoX0ItNmVEM3Vfcw?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-17T19:40:09.000Z",
+    "analyzedAt": "2026-12-18T18:00:33.460Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Walmart is testing a creator advertising tool in partnership with P&G, expanding e-commerce and influencer marketing capabilities.",
+    "angle": "Walmart's expansion into creator/influencer advertising signals a shift in how CPG brands allocate marketing spend and measure performance; P&G and competitors need to track and optimize ROI across these new channels.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "BeGIwcGhabkJ1YkhjP29jPTU",
+    "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzVaUXJaVS1KTmh1cmRfUUVaWlhCZnk3SnczZEU3d0lRUExEOURxV19DMnJXb2E2NHdLMndYM2hEY2VUUGpTTGl0TDR2el9tZ0p0a3RHajZyakVUc2xEZEwxcVRiM29RWjItMWo3TTFLZGlROUF0c3NtQVRXNXIxRzAxb0phZnBubHc?oc=5",
+    "sourceName": "NBC News",
+    "publishedAt": "2026-12-17T18:25:54.000Z",
+    "analyzedAt": "2026-12-18T18:00:33.460Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Dave's Killer Bread, Nature's Own, and other brands recalled over possible metal pieces in bread products.",
+    "angle": "Food safety recalls require rapid visibility across supply chains and retail partners; this affects CPG manufacturers and grocers managing product recalls and customer communication at scale.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "5LXBhY2thZ2VzLzg4NjE2NC8",
     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
     "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
@@ -18,6 +190,24 @@
       "Walmart",
       "Target"
     ]
+  },
+  {
+    "id": "xWbW90Y1hCeWRUWmE_b2M9NQ",
+    "title": "Hormel Foods Looks to AI, Priority Brands, Supply Chain Upgrades in Retail Revamp",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmYzb0dzeXNrYnNHMXZaMUt4eE9vcFNYeXlRLTdDUno2czVSNXc5OUxSSUJ5UWh5cHN0OTYzcGdnTC1hcFZJb3NoN0tiN3dEdXF1U2xoQ2plNElDZ2c1MnY0ZDlCdWt1U2VsRTg2VnJid3oxY3hzNjRMN0FTY1lCaU1zdkhBVmpWUmF6OUdvUy12eXo1UVdLVmotcXBydTZa?oc=5",
+    "sourceName": "Consumer Goods Technology",
+    "publishedAt": "2026-12-17T16:46:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:33.460Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Hormel Foods is investing in AI, priority brand portfolio, and supply chain upgrades as part of a retail revamp strategy.",
+    "angle": "CPG manufacturers are actively adopting AI and upgrading supply-chain infrastructure to compete; this signals growing demand for data-driven decision-making and operational automation in the category.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "automation"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "RyaXBzLTIwMjYvODg2MTI0Lw",
@@ -781,6 +971,24 @@
     "play": "automation",
     "products": [
       "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aWldsQllVbXhyYWpRP29jPTU",
+    "title": "CPG & Retail: US Deals 2027 outlook : M&A Trends",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXhsUnV0aUtEOU52aVlOakRxLWp5dnV4c0NEdUNFT1ZQcmF0eTJ3a3JkT3ZMZGRueWM3MFZuWXNhREo1U0VzOFpHNE5zaUg1VkFqLTgxUHRyNnFJOGJiV0JqLXpFZmNMMjBPQnNZMmxhOGRPSnZhT2x3Z09iV3p2a1EtYmFnVDNqc2ZZWlBYUmxrajQ?oc=5",
+    "sourceName": "PwC",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "analyzedAt": "2026-12-18T18:00:26.900Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "PwC forecasts M&A trends and deal outlook for US CPG and retail sector in 2027. Signals active consolidation and portfolio reshaping ahead.",
+    "angle": "Consolidation cycle ahead means portfolio changes, new business units, and integration complexity at key accounts—creates expansion and integrations opportunity.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
     ],
     "mentionedAccounts": []
   },

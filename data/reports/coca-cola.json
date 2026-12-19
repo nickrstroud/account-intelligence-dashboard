@@ -1835,5 +1835,24 @@
         "publishedAt": "2026-12-17T10:59:47.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-19T17:28:50.461Z",
+    "source": "daily",
+    "headline": "Coca-Cola restructuring Denmark and Finland franchises; material expansion opportunity for platform and automation coverage",
+    "signals": [
+      {
+        "category": "Franchise restructuring - Denmark and Finland",
+        "updateType": "expansion",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Coca-Cola and Coca-Cola Europacific Partners announced a nonbinding letter of intent to transition Denmark and Finland franchise operations. This represents a material change in bottling partner structure in two key markets, requiring data and operational integration work.",
+        "suggestedAction": "Contact the VP of Supply Chain / Bottler Operations to understand the transition timeline and new partner data requirements. Propose a phased onboarding plan for Data Integrations to connect the new bottler partner systems (ERP, POS, logistics) to the platform, ensuring continuity of category reporting and visibility across the restructured markets.",
+        "sourceName": "Nasdaq",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGtWVHZYNWQwN3NSTzFROFJkdEVnVUtZU2c1bGtGTmlIRXpZSUFSdnFVck9uY29MYmtLZVUwQUtEZ3FDa0UzYlAzRGNON1FDY2ZfMlFBVVluS2tTMTROeEZaYWdaX0ZBLUxsYnVIN0VmSEVKYUJQSHNuS21NRFNIbm1wTWhiTFB5NzhBekVlbVBPLWhhUWppRnpZSjdLeFJ1bUhGbVN1WDBaTzItUnJCaXhmdzVZYloyeWc?oc=5",
+        "publishedAt": "2026-12-17T12:38:00.000Z"
+      }
+    ]
   }
 ]

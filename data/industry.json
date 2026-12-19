@@ -1,5 +1,37 @@
 [
   {
+    "id": "FyeS1ndWlkZWxpbmVzLWZvcg",
+    "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+    "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+    "sourceName": "Federal Register (Proposed Rule)",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "analyzedAt": "2026-12-19T17:29:29.347Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "USDA extends public comment period on proposed rule aligning child nutrition programs with 2025-2030 Dietary Guidelines for Americans, pushing deadline to February 2, 2027.",
+    "angle": "Changes to child nutrition standards affect product formulation, labeling, and procurement strategies for CPG manufacturers and retailers participating in USDA-reimbursed programs like SNAP and school lunch.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WRmFuQmhXSEJyYzFFP29jPTU",
+    "title": "Dollar General Expands Retail Media to Off-Site Advertising",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1NNUTlMRG5GWm1TT0VQdW96ckpCNldNVC1LVko0MGNtaWRJNDFrck9Qbzd6WFAxQldabGVXMXQtbk9HQ1VBRzFUX09XY0JUaVJiZzhfU0xna3RIR3FFS2lLdk5aYUFJeGEtcnNtNS1PeWlTUkxRTm5RZzAzVkR3eFVFanBhWHBrc1E?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-18T19:42:40.000Z",
+    "analyzedAt": "2026-12-19T17:29:27.369Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Dollar General expands its retail media network to include off-site advertising (DOOH and other formats). Reflects continued growth of retail media as a revenue and data-capture channel.",
+    "angle": "Retail media expansion by a major competitor signals that large retailers are building first-party data and advertising platforms—a topic for CPG and retail customers investing in e-commerce and direct-to-consumer strategies.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "5OM0ZGTlZsR2RXNVI_b2M9NQ",
     "title": "Fish Recalled in 30 States as FDA Sets Most Serious Risk Level",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2EzLTV0dG1MTnBCUklNSzdHMDBqRXpLZW80SHFjMTh5VHJmYW5LYzhlYlRUdUJGcEFFR2VKSUtqVHlCeTItOWF2Z2JpQVF5R3lWbjRYTFV0S0pDazRLZlZqcUdTSFctcUN1X2VxVHo4TDl5MlFWeElHNnhpNThGSXBpRlVNN3FFNVlGdW5R?oc=5",
@@ -78,6 +110,23 @@
     "relevance": 3,
     "summary": "Diesel prices have surged 56% since Iran conflict began, creating significant cost pressure on trucking and logistics. Retailers and CPG suppliers expect direct fallout on grocery supply chains and pricing.",
     "angle": "Major supply-chain cost shock affecting freight and delivery for all CPG and retail customers; immediate need to re-forecast logistics costs, margin impact, and pricing strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rRTVhM294U201MGVnP29jPTU",
+    "title": "Supermarkets slash Christmas veg to record-low 1p",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEFZWGZRRTVCYkM2SF94bjJlM2pVUTF5SE9oX3I4Y1ZXUl9QYUpLVl9iRTN2ejJNcGpNRGQ2eWxnenR2b2JTdmp6d2w0R0NqTEJ1bFgycDZvMDhWM1ZKTXotQkFVWW1PR1lHYnM2dTZFRFQtclJZaThRRk05Sm0yaWRESHhKTl9HUDVJM2dDdlFPSTBCaFdSWG02cDZ0UVFpekpQYk5MNkE5a3oxSm50eg?oc=5",
+    "sourceName": "Fruitnet",
+    "publishedAt": "2026-12-18T11:09:52.000Z",
+    "analyzedAt": "2026-12-19T17:29:20.534Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "UK supermarkets are slashing Christmas vegetable prices to record lows (1p), creating intense price competition in fresh produce ahead of the holiday season.",
+    "angle": "Price wars on staple fresh categories signal margin pressure and category deflation. Grocers need advanced analytics to understand profitability and pricing elasticity in promotional periods.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -425,6 +474,26 @@
     "mentionedAccounts": []
   },
   {
+    "id": "BNa05WU1RSMGJVVnI_b2M9NQ",
+    "title": "Nearly 20,000 cans of peaches sold at Walmart, Food Lion recalled due to potential lead contamination",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzdPQnU3RmRNR2Nvc0tXTFVqaXg0Wjc0N3lLUDVUMjB5UlMwNzBFd0thV244al9fd0JDTk1aRmxzNk00U0ZhUjBxVWc1cTZHZ0ZWMWw4dHVPZGlxV002d0g4cVo1TS1RU2JQRmFPVU1hY3p1MnJ2V0J3dDdTczlBeFM5VUs2N0lQUnZrTlltb1JIY1cyUGppUldMb3FTbC1OcHV0REtWdEhqYXRhNWg1Sm1iN3lic3FiUDB2d2l0M2RVdDJmdXp3Ym5EY29rcVkzNUtMVHZ0MkNVSTR0bUVr?oc=5",
+    "sourceName": "WFAA",
+    "publishedAt": "2026-12-16T20:20:28.000Z",
+    "analyzedAt": "2026-12-19T17:29:27.369Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Nearly 20,000 cans of peaches sold at Walmart and Food Lion recalled due to potential lead contamination. Food safety recall affecting major retail partners.",
+    "angle": "Major food recall at a named account (Walmart) requires rapid visibility into affected SKUs, distribution, and remediation—a workflow automation and alerting use case. CSM should check on recall management and supply-chain response workflows.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "bmRWVmFaa3hMTFc1Mz9vYz01",
     "title": "Sam’s Club debuts new in-store ad displays, Facebook targeting",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjVIb3czcnd3d1pzTWJFSXI2UGMzc3RGZXdCVTB0LUs4TDF5X0I5S2FhNWxwd0JOdUpCTXhVbXVDR3BIdS1xMjhwNFdSLWJDbG52Q0VXalFmY3M4U2JwZXNFaE1HVURFYUd1ZTVkNUNVcllBYzhSbFlLcHRGRFoyWjNndVVaZkxLLW53?oc=5",
@@ -520,6 +589,23 @@
     ]
   },
   {
+    "id": "RSVzVzVVV4U2JFaFo_b2M9NQ",
+    "title": "Nebraska SNAP Junk Food Ban",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LQWZybV9jTkk2VlBuajItT1VvQm5ic2JRNFg4WGJZZWpzNzcxNVpFT2FtRmtEcXdWVlY2RWZoVVZvSlMwZ1hrNkZUTzhfcXFEZ2ktYzVuYkRrTFJfZjdkYXhWa2ZRTGhjNTV4RW5sUUxSbEhZ?oc=5",
+    "sourceName": "Propel",
+    "publishedAt": "2026-12-16T16:34:28.000Z",
+    "analyzedAt": "2026-12-19T17:29:27.369Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Nebraska proposes SNAP junk food ban, restricting categories of food eligible for purchase with SNAP benefits. Reflects state-level regulatory trend affecting CPG product eligibility and consumer purchasing.",
+    "angle": "SNAP policy changes reshape demand for certain categories and require CPG/retail customers to model impact on volume, mix, and pricing—an analytics and demand-forecasting conversation.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "dC1yZXNlYXJjaC84ODYwMjQv",
     "title": "SNAP spending set to drop by $10B in 2026",
     "link": "https://www.grocerydive.com/news/snap-spending-drop-10B-2026-coresight-research/886024/",
@@ -530,6 +616,23 @@
     "relevance": 3,
     "summary": "SNAP spending to drop $10B in 2026 due to benefit cuts, declining enrollment, and eligibility changes. Snack, soda, and candy categories most affected.",
     "angle": "Major CPG and retail customers depend on SNAP-funded demand; this $10B shift requires immediate analytics on category mix, pricing elasticity, and consumer trade-down patterns to adjust merchandising and promotion strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aEtaMGRtYVdodWVYTT9vYz01",
+    "title": "NGA urges USDA to reconsider proposed change to SNAP eligibility",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF94YWZBUEFGaVVNOGI4SkFsSVhWai1XSGxINzUzYXJnRU1OZVFyQTQxQjJHVExXd3J4SnpXaHdWNG8zczBGMHlRWG1qd3dCNUlIQWU0clc4QVJpTmNSb1RXYU5nTTMydnY2elhxS3drQzAzNWk0Rmljd3BFeFU3OXljSUJhZEhKeEdxTkFQSGtGQ2Y1bzFuRkdpYmdYOVhKZ0dmaWhueXM?oc=5",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-16T15:26:42.000Z",
+    "analyzedAt": "2026-12-19T17:29:27.369Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "National Grocers Association urges USDA to reconsider proposed change to SNAP eligibility. Signals ongoing policy debate around benefit program scope and impact on retailer and CPG volumes.",
+    "angle": "SNAP eligibility changes create demand-forecasting risk and opportunity for CPG and retail customers; analytics and scenario modeling help quantify impact on category volumes and consumer segments.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -1215,6 +1318,23 @@
     "play": "platform",
     "products": [
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "I1R2JEZERkVEZzZHc_b2M9NQ",
+    "title": "The U.S.-Canadian trade war could raise household costs for Americans. These rewards credit cards can help stretch your budget",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGE1Z2JwVlFiR3hUZ1Npb3hXbURuMnJva1hYT2ZBR1F3eHRQMmN0Nm0xaXRES0ZuREZOMEE3bktkUlAzWGswbmE0VDJZeEV1VTRWNzdSampaUnl1UHhEUlE5dGlWY2xkOVlJcVZUejNFQ2dtRlFrUEsxbUJIRkFBZ25MeWQwODktaHhmX9IBkgFBVV95cUxOMGVqVXlsVVRERXQ2N2s0Y2VfcHRLUnpoOGRzZWVGUWlMRVBSWURMYzFOU1owdTRaNTlET0FTblhuQ3NqeXdzbEUwSTJBSWI2RTV2VmVRa280OWNxY1FnSXVxUjg5V002NTNHeVFsOU92dWJSMkJuSzY3YVpsd21qUldnYURqNW1sc25GbDdDdTFsdw?oc=5",
+    "sourceName": "CNBC",
+    "publishedAt": "2026-12-14T08:00:00.000Z",
+    "analyzedAt": "2026-12-19T17:29:20.534Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "U.S.-Canadian trade tensions and potential tariffs are expected to raise household costs for American consumers in the near term.",
+    "angle": "Tariff exposure will force CPG and retail leaders to model cost-of-goods and pricing scenarios. Customers need real-time scenario modeling and supply-chain visibility to navigate trade uncertainty.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

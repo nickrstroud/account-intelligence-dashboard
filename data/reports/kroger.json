@@ -2250,5 +2250,35 @@
         "publishedAt": "2026-12-16T15:50:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-19T17:28:54.840Z",
+    "source": "daily",
+    "headline": "Kroger hires ex-Walmart pricing executive amid Labor Department investigation; pricing and demand analytics opportunity emerges",
+    "signals": [
+      {
+        "category": "New Pricing Executive",
+        "updateType": "leadership",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger hired a former Walmart executive to lead product selection and pricing strategy. This signals intensified focus on competitive pricing and demand optimization—core functions of Account Intelligence's Analytics Suite.",
+        "suggestedAction": "Contact the new executive or their finance/strategy counterpart to understand priorities for the first 90 days. Position Analytics Suite as the tool to model competitive pricing scenarios, demand elasticity, and category mix optimization across Kroger's banners.",
+        "sourceName": "WSJ",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
+        "publishedAt": "2026-12-18T23:27:00.000Z"
+      },
+      {
+        "category": "Labor Department Investigation",
+        "updateType": "regulatory",
+        "play": "automation",
+        "score": -1,
+        "summary": "Kroger is under Labor Department investigation, creating operational and reputational risk. While not a direct platform threat, this may divert budget and leadership attention from expansion initiatives.",
+        "suggestedAction": "Monitor for escalation. If labor practices or wage/scheduling compliance becomes a material issue, offer Workflow Automation for HR-to-operations alerting and audit trails. For now, maintain normal cadence but flag as a retention watch.",
+        "sourceName": "Grocery Dive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTTNmU2R1TXJiM2VRZGpLUnFaSGh5bWpzN1hESU5KSmtlSkk5R3JTUkFoVGI0aGU4SUVtcGJib0FPN2ZoMzR3aUR1Z0txcFp6anpTWnNuMUdlZ1ZtWFdqVzB5TV9Zc2FWbG11MXVxUEJMbnJWRjFRNWhYT0ZLUEFLUUUzbjR5SXN2VGhKc0dvbnFOakctSGZweEVKZjA?oc=5",
+        "publishedAt": "2026-12-14T16:47:51.000Z"
+      }
+    ]
   }
 ]

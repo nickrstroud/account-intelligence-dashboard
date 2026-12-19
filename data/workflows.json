@@ -72286,5 +72286,297 @@
     },
     "doneWhen": "Discovery call completed, grocery team and data expansion scope documented in CRM, and phased onboarding plan accepted by [VP Merchandising].",
     "generatedAt": "2026-12-18T18:00:11.781Z"
+  },
+  "a_hjd3zg": {
+    "signalId": "a_hjd3zg",
+    "account": "Coca-Cola",
+    "signalTitle": "Franchise restructuring - Denmark and Finland",
+    "play": "onboard_expand",
+    "goal": "Secure new data integrations and workflow automation to onboard Denmark and Finland's new bottling partner systems, maintaining category reporting continuity and expanding supply-chain visibility across the restructured markets.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain / Bottler Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm restructuring timeline, effective date, and new bottler partner names; check for existing data connectors to the new partner(s)",
+          "Map current Denmark/Finland data flows (ERP, POS, logistics) and identify gaps in new partner systems coverage",
+          "Review renewal timing and confirm this represents expansion opportunity vs. risk mitigation"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on integration scope and new bottler partner tech stack; align on expansion positioning",
+          "Notify Integrations/Support team of potential connector build or configuration work for new partner systems",
+          "Flag to Product: bottler network restructuring patterns and supply-chain automation demand across customer base"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-4",
+        "tasks": [
+          "Reach [VP Supply Chain / Bottler Operations] with specific insight: Denmark/Finland transition requires new data plumbing to maintain category visibility and add supply-chain alerting across the new bottler",
+          "Propose a 30-min discovery call to map integration needs, transition timeline, and pilot supply-chain automation use case"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-21",
+        "tasks": [
+          "Co-create phased integration plan: scope new ERP/POS/logistics connectors, prioritize go-live date aligned with bottler transition",
+          "Design pilot supply-chain alerting playbook for one high-priority scenario (e.g., inventory or demand anomaly), tied to new partner operations",
+          "Prepare SOW or expansion addendum covering Data Integrations + Workflow Automation for the two markets"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log integration project milestones (connector builds, UAT, go-live) in CRM; track new bottler ARR as it activates",
+          "Confirm category reporting continuity post-transition; measure supply-chain alerting adoption among [VP Supply Chain / Bottler Operations] team",
+          "Close opportunity when first supply-chain alert fires or new connector is live and reporting data"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Denmark & Finland transition: keeping category visibility and supply-chain real-time",
+      "body": "Hi [VP Supply Chain / Bottler Operations],\n\nCongrats on the Denmark and Finland franchise transition—a significant move for those key markets. We wanted to reach out because your category reporting and supply-chain visibility depend on clean data flow from your bottlers' ERP and POS systems.\n\nThis is a natural moment to map your new partner tech stack and lock in data connectors before go-live. We also see an opportunity to layer supply-chain alerting on top—so your team gets real-time anomalies (inventory, demand swings) across the bottler network.\n\nWould you have 30 minutes next week to walk through the transition timeline and integration needs? We can outline a phased plan that keeps reporting seamless and adds visibility where you need it most.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚀 Coca-Cola: Denmark/Finland bottler restructuring flagged as expansion play. New bottling partners = new ERP/POS/logistics connectors + supply-chain automation upside. CSM leads discovery to map integration scope and timeline; AE supports expansion pitch. Scope: Data Integrations + Workflow Automation. Next: confirm partner tech stack and transition date.",
+    "crmTask": {
+      "title": "Coca-Cola: Denmark/Finland Bottler Transition – Data Integration & Supply-Chain Automation Expansion",
+      "due": "In 4 days",
+      "notes": "Signal: Coca-Cola + Coca-Cola Europacific Partners LOI to transition Denmark/Finland franchise operations. Impact: requires new bottler partner data connectors (ERP, POS, logistics) to maintain category reporting continuity. Expansion opportunity: supply-chain alerting and workflow automation for new bottler network. Action: validate transition timeline and new partner tech stack; align with AE and Integrations team; propose phased integration plan + pilot supply-chain automation use case."
+    },
+    "doneWhen": "First supply-chain alert fires or new bottler partner connector is live and reporting data to platform.",
+    "generatedAt": "2026-12-19T17:29:08.567Z"
+  },
+  "a_akmrlj": {
+    "signalId": "a_akmrlj",
+    "account": "PepsiCo",
+    "signalTitle": "Margin pressure and cost-cutting",
+    "play": "advise",
+    "goal": "Help PepsiCo model pricing and demand elasticity across snacks and beverage portfolios to defend margins and optimize price-mix during cost pressures.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance or VP Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm current platform/automation use cases (demand alerts, supply chain playbooks) and scope across Frito-Lay vs. Pepsi beverage units.",
+          "Check renewal timeline and any open support or feature requests from finance or category teams.",
+          "Review recent category performance data (margin trends, pricing actions) in existing platform deployments."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics) on margin pressure signal and pricing/share analysis whitespace opportunity.",
+          "Confirm CSM leads outreach; align on positioning (margin defense, not cost-cutting tool) and what analytics demo/use case would resonate most."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance or Category Strategy] with insight on margin compression and pricing-mix optimization as a priority for category teams during restructuring.",
+          "Suggest a brief call to discuss how leading CPG/retail peers are using demand, pricing, and share analytics to protect margins in competitive environments."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call: map current pricing and demand modeling workflows (Excel, ERP, home-grown tools) and gaps in visibility across snacks/beverage portfolios.",
+          "Co-develop a 30-day pilot proposal: 1-2 high-priority pricing scenarios (e.g., Frito-Lay chip elasticity, Pepsi promotional response) using Analytics Suite on existing platform data.",
+          "Identify pilot sponsor and define success metric (time to insight, pricing recommendation confidence, or margin impact model).",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery findings, and pilot scope in CRM; set renewal/expansion review date.",
+          "Weekly check-in with CSM and Account Executive on pilot progress and finance team engagement.",
+          "Measure: pricing scenarios modeled, stakeholders trained on Analytics Suite, and clear path to production license expansion."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Pricing and Margin Modeling During Category Restructuring",
+      "body": "Hi [VP Finance or Category Strategy],\n\nI wanted to reach out as I've seen recent news about PepsiCo's restructuring and margin pressures across snacks and beverage. Many of our peer CPG companies are using advanced pricing and demand analytics to protect margins during times like these—modeling elasticity, competitive response, and price-mix optimization across portfolios.\n\nYou already have demand and supply data flowing through our platform. I'd like to explore how we might help you analyze pricing and market-share dynamics across Frito-Lay and Pepsi brands to inform your category strategy in real time.\n\nWould you be open to a brief call in the next week to discuss?\n\nBest regards,\n[CSM/Acct Mgr. name]"
+    },
+    "slack": "PepsiCo facing margin compression and restructuring (Bloomberg report, 2026-12-18). Whitespace: Analytics Suite for pricing, demand, and share modeling across snacks/beverage portfolios to defend margins. Advise play: CSM + AE to position analytics as margin-defense tool, not cost-cutting; validate current scope, align internally, and pitch 30-day pilot on 1-2 pricing scenarios. Lead: CSM/Acct Mgr. Ask: Product to advise on pricing/elasticity use case demo.",
+    "crmTask": {
+      "title": "PepsiCo Analytics Expansion: Pricing & Margin Defense",
+      "due": "In 7 days",
+      "notes": "Signal: Bloomberg report on margin pressure and cost-cutting restructuring across Frito-Lay and Pepsi. Play: Advise on Analytics Suite for pricing/demand elasticity and price-mix optimization during category strategy reset. Outreach: [VP Finance or Category Strategy] with discovery and 30-day pilot (Frito-Lay chip elasticity or Pepsi promo response scenario). Success metric: pricing scenarios modeled and clear expansion path post-pilot. Contact roles: Finance, Category Strategy. Products: Analytics Suite expansion (demand, pricing, share analysis). Renewal context: check renewal timeline; existing Platform + Automation in use."
+    },
+    "doneWhen": "[VP Finance or Category Strategy] agrees to 30-day Analytics Suite pilot on 1-2 pricing scenarios, with defined success metric and pilot sponsor named.",
+    "generatedAt": "2026-12-19T17:29:09.847Z"
+  },
+  "a_1kvufnc": {
+    "signalId": "a_1kvufnc",
+    "account": "Kroger",
+    "signalTitle": "Labor Department Investigation",
+    "play": "protect_renewal",
+    "goal": "Protect renewal and demonstrate value of existing automation products through operational resilience during a period of heightened compliance scrutiny.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Operations, VP Compliance/HR",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Kroger's current platform and automation usage: check which store/supply alerts are active and what operational workflows are logged in the system.",
+          "Flag the investigation in account risk system with renewal date and relevant budget cycles (note: may impact H1 2027 capex decisions).",
+          "Pull internal product usage data to identify unused automation capabilities that could strengthen their compliance/audit posture."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales and Account Executive on this as a *retention watch*, not an expansion moment; align on a steady, supportive cadence.",
+          "Sync with Ops/Support: confirm no open support tickets related to compliance logging or audit trails in their current automation setup.",
+          "Alert Product: surface Kroger's potential need for HR-to-operations alerting and compliance audit-trail features if investigation escalates; flag as validation opportunity.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Reach out to [VP Operations] with a brief check-in on how they're using automation for store/supply alerts; frame as 'staying close' during a busy time.",
+          "Mention that we've seen peers use automation to strengthen audit trails and compliance visibility—position as a way to reduce operational risk.",
+          "Offer a low-key review of their workflow setup: are there gaps in HR-to-operations alerting or compliance logging they'd like to explore?"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "If [VP Operations] or [VP Compliance/HR] express interest, schedule a brief consultation to map scheduling/wage-compliance workflows they could automate.",
+          "Prepare a simple one-pager on automation use cases for HR-operations compliance (e.g., alert escalation on wage/scheduling exceptions).",
+          "If no interest, maintain normal QBR cadence and monitor for signs of escalation; plan to revisit in Q1 2027 renewal conversation."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all outreach and responses in CRM under 'retention watch' tag with investigation monitoring flag.",
+          "Track whether Kroger deepens automation usage or requests new compliance features; flag for Product.",
+          "Measure success as: engagement maintained (responses to outreach) + no churn signals + willingness to explore compliance automation by end of Q1 2027.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Staying close—how our automation can help during busy times",
+      "body": "Hi [VP Operations],\n\nWe wanted to check in and make sure you're getting the most out of our platform and automation tools right now. We know you're managing a lot operationally, and we've seen peers use workflow automation to strengthen audit trails and compliance visibility—turning alerts into documented actions that reduce risk.\n\nWould you be open to a brief conversation about how you're using our automation today, and whether there are gaps in HR-to-operations or compliance logging we could help close? No pressure—just want to be a steady partner during this period.\n\nHappy to talk on your schedule.\n\nBest,\n[CSM/Account Manager]"
+    },
+    "slack": "🚨 Kroger (KR) is under Labor Department investigation—reputational and budget impact expected. Not an immediate churn risk, but a retention watch. Play: steady engagement + position automation for compliance/audit trails if escalation occurs. CSM leads outreach to [VP Operations] this week to validate current usage and surface compliance automation as a risk-mitigation tool. Flag to Product as validation opportunity for HR-operations workflows.",
+    "crmTask": {
+      "title": "Retention Watch: Labor Investigation + Compliance Automation Opportunity",
+      "due": "In 7 days",
+      "notes": "Kroger under Labor Dept investigation (12/14/2026). Current products: Platform + Workflow Automation for store/supply alerts. Whitespace: Analytics + Integrations. Risk: budget/leadership distraction during renewal cycle. Play: Monitor for escalation. Offer compliance automation (HR-to-ops alerting, audit trails) if investigation becomes material issue. Normal cadence unless signals shift. Renewal watch through Q1 2027."
+    },
+    "doneWhen": "CSM completes outreach to [VP Operations], receives response, and determines engagement level (interest in compliance automation review vs. maintain status quo). Success = no churn signals + willingness to explore by Q1 2027 renewal.",
+    "generatedAt": "2026-12-19T17:29:10.005Z"
+  },
+  "a_1evfipf": {
+    "signalId": "a_1evfipf",
+    "account": "Kroger",
+    "signalTitle": "New Pricing Executive",
+    "play": "onboard_expand",
+    "goal": "Establish a champion relationship with the new Pricing Executive and pilot Analytics Suite for competitive pricing and demand elasticity analysis across Kroger's banners.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm new Pricing Executive's appointment, mandate, and 90-day priorities through Kroger's investor relations, internal contact, or LinkedIn.",
+          "Review current platform and automation adoption: which banners use alerts, which supply-chain workflows are active, and what pricing/analytics work is currently manual.",
+          "Check renewal status and date; map any open product issues or feature requests that tie to pricing optimization."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive on expansion play: confirm Analytics Suite fit and pricing-scenario capability; agree on positioning (not technology, but competitive speed and accuracy).",
+          "Brief Finance/Ops: confirm we have clean data on Kroger's banner diversity, category performance, and current pricing decision workflow to frame Analytics as a multiplier.",
+          "Assign CSM and AE as co-leads; define who owns the pilot proposal and success criteria."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "CSM reaches [VP Pricing Strategy] with brief, warm note: congratulate on role, reference our partnership on store/supply alerts, and offer a brief conversation on how category and demand analytics help new pricing leaders compress the learning curve.",
+          "If interested, CSM or AE schedules 20-min call to listen: What categories or banners are top priority? What pricing decisions are time-critical or hardest to model today?",
+          "Share a one-pager (deck or brief) on Analytics Suite capability tied to competitive positioning—not a product pitch, but a vision for how to model scenarios faster than manual methods."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10-21",
+        "tasks": [
+          "Co-develop a pilot scope with [VP Pricing Strategy] and their analytics or finance team: 1-2 high-value categories, 2-3 banners, 30-60 day pilot to model demand elasticity and competitive scenarios.",
+          "Provide sample use case or existing customer reference (similar retailer) showing time and accuracy wins in pricing optimization.",
+          "Present a brief pilot proposal (scope, success metric, timeline, support commitment) for [VP Pricing Strategy] sign-off."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot kickoff, scope, and success metric in CRM (e.g., 'Analytics Suite pilot: 2 categories, 3 banners, demand elasticity model by [date]').",
+          "Schedule monthly check-in with [VP Pricing Strategy] and pilot team to track adoption, model quality, and decision velocity.",
+          "Collect feedback on feature gaps, data needs, or integration requirements (e.g., new POS or pricing-feed connectors) for Product roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Welcome to Kroger—let's build your competitive pricing edge",
+      "body": "Hi [VP Pricing Strategy],\n\nWelcome to Kroger—great to have you leading pricing and category strategy. We've been a trusted partner on store and supply-chain alerts across your operations, and I wanted to reach out with a quick thought on your first 90 days.\n\nCompetitive pricing and demand modeling are precision sports. If you're prioritizing faster decision-making and tighter margin optimization, our Analytics Suite was built exactly for this: modeling demand elasticity, competitive scenarios, and category mix across your banners—in days instead of weeks.\n\nWould you be open to a brief 20-min conversation? I'd love to understand your immediate priorities and show you how other retailers are compressing the planning cycle.\n\nBest,\n[Your Name]"
+    },
+    "slack": "New Pricing Executive joined Kroger (ex-Walmart): signals major focus on competitive pricing and demand optimization—core Analytics Suite use case. CSM + AE to co-lead expansion play: validate current adoption, engage new executive on 90-day priorities, pilot Analytics on 1-2 high-value categories and 2-3 banners. CSM leads outreach; ask AE to prep reference case and pilot scope. Target pilot sign-off by Day 21, success metric = demand elasticity model accuracy and time-to-decision.",
+    "crmTask": {
+      "title": "Analytics Suite expansion: Pricing Executive pilot (2 categories, 3 banners, 90 days)",
+      "due": "In 21 days",
+      "notes": "New Pricing Executive (ex-Walmart) hired to lead product selection and pricing. Signal: intensified competitive pricing and demand optimization focus. Play: establish champion relationship + pilot Analytics Suite. Pilot scope: 1-2 high-value categories, 2-3 banners, demand elasticity and competitive scenario modeling. Success metric: pilot signed, model deployed, decision velocity improved. CSM + AE co-lead; CSM owns engagement; AE owns reference and proposal. Monthly check-ins; collect Product feedback on integrations and feature gaps (e.g., new POS connectors for acquired banners)."
+    },
+    "doneWhen": "Analytics Suite pilot officially launched with [VP Pricing Strategy], scope and success metrics signed, initial data loaded, and first scenario model in-flight.",
+    "generatedAt": "2026-12-19T17:29:11.991Z"
   }
 }

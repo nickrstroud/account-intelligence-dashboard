@@ -2250,5 +2250,24 @@
         "publishedAt": "2026-12-17T20:47:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-19T17:28:52.405Z",
+    "source": "daily",
+    "headline": "PepsiCo faces significant operational and market challenges; margin pressure and cost-cutting initiatives create near-term headwinds, but supply-chain and pricing complexity present workflow and analytics expansion opportunities",
+    "signals": [
+      {
+        "category": "Margin pressure and cost-cutting",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Bloomberg report suggests PepsiCo facing operational challenges and profitability pressures across its snacks and beverage portfolios. Margin compression and restructuring efforts indicate internal cost management focus.",
+        "suggestedAction": "Reach out to PepsiCo's VP of Finance or Category Strategy to understand pricing and demand dynamics they're modeling across Frito-Lay and Pepsi brands. Position Analytics Suite (demand, pricing, and share analysis) as a tool to defend margins and optimize price-mix across categories amid competitive or cost pressures.",
+        "sourceName": "Bloomberg",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWZpRkVmQnZNM1V5R0wzZlo4WHRnNmdab3NCSzlUY083bmp0TC1fTXZacC1wTzdpOHFhUWp1QzNCd0IyT2VaLWQ2THRjX0JwamdiWjdUa19SanpUSElPNWlsNnZPcm9LNmdUeFNuZmJFWmNsOTJ2SXVRYWdybzg5bEp1bi1vbVd0U3h1alBtN1prUzZCSzE4YnJMVGd1NzIyclYxM1h2X01sWmdpNFFBLU0zbGlPeFZOandn?oc=5",
+        "publishedAt": "2026-12-18T10:00:10.000Z"
+      }
+    ]
   }
 ]

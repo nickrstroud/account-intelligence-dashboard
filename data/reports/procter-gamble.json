@@ -1834,5 +1834,24 @@
         "publishedAt": "2026-12-17T19:40:09.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-20T17:38:07.024Z",
+    "source": "daily",
+    "headline": "P&G CFO signals strategic shift toward premium/high-income consumers; $15B opportunity signals growth in higher-margin categories",
+    "signals": [
+      {
+        "category": "Strategic pricing & portfolio shift",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G CFO's public statement about shifting strategy from low-income to premium consumer segments suggests repositioning of brand portfolio and pricing strategy. This strategic move likely involves changes to demand forecasting, pricing elasticity analysis, and category mix—all core Analytics Suite use cases.",
+        "suggestedAction": "Reach out to P&G's Finance and Category Strategy teams to discuss how the premium-segment shift is affecting their pricing and demand models. Explore whether they need deeper Analytics Suite capabilities (pricing optimization, demand forecasting by income segment, margin analysis) to support this portfolio rebalancing.",
+        "sourceName": "24/7 Wall St.",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnRsQlRtQ2h5Z3FKTEc1VlJTVE9YWF80T25HNUYzOVlFNVZMNGFHSWJTdHlZbzJORGhtYkJ4d1dRdWpQcUFZOWFhNUh2S0JWUjlPdVJ3amZFYm8xdlNTNWNaTWlGU1JXNE9JN3hZUk91VjFrWldXcmJ2TlF0TVg5VFd1alAxYXdrQXBMRHVfanBRSHN6UGR6cUlQMjNLOVlzQ3FqNE8xYkQydld2cEZ1TEFYUllCLURVbEgyWEI4UjRfZlNCOHdHZjB3Yl9ieFJrSEtFNWxzdEgyOTdZMGdXbmE1dDNMN1JSN3BxcDhqWldGSUM5YVE?oc=5",
+        "publishedAt": "2026-12-19T16:50:00.000Z"
+      }
+    ]
   }
 ]

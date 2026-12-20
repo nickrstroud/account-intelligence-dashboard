@@ -1854,5 +1854,24 @@
         "publishedAt": "2026-12-17T12:38:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-20T17:38:06.750Z",
+    "source": "daily",
+    "headline": "Coca-Cola Nordic bottling realignment creates near-term platform and supply-chain coverage questions; no immediate expansion signals",
+    "signals": [
+      {
+        "category": "Nordic Bottling Realignment",
+        "updateType": "expansion",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Coca-Cola undergoing bottling partner restructuring in Nordic region, which may involve onboarding new bottler entities or consolidating existing bottler networks onto the platform.",
+        "suggestedAction": "Reach out to the VP of Supply Chain Strategy to clarify scope: are new bottler entities being added to the platform for Nordic coverage, or are existing bottler integrations being consolidated? This will determine whether we need to provision new Data Integrations connectors or expand platform seat allocation for the realignment.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDRWaHppb1RXMEE3UkZKb083MFlndjBuMHlEcldMdVh0QldvaVR4QVBkTWxpa1c1ZTlmNGdsWnlPNERxUlhTNjYtM05iVnZueEJqX2FCcFZfbFFyeFdDWUkyRng5cEQyalZjOUxhRTFLYXRtenIzZmdYZEdDN2sxd1dRZHQwR1psQ2ZSUDRn?oc=5",
+        "publishedAt": "2026-12-19T21:07:06.000Z"
+      }
+    ]
   }
 ]

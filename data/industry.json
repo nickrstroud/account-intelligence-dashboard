@@ -15,6 +15,94 @@
     "mentionedAccounts": []
   },
   {
+    "id": "xSkdPSEJEV1hwT2JRP29jPTU",
+    "title": "As SNAP benefits shrank, a grocer in Las Vegas named Mario Berlanga covered for customers and employees who could no longer afford their items. Now he’s falling behind too. https://nyti.ms/3VDucaf",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUFhPZTVqaldWQlN6QWlZYXFOQ25Uc2psNERsS3RGbVcxb29OeTYxN3k5N2JZUmtOSjFSUUt3ZFdPRjZTQUFjcjNwZXhfX0ZnRWFFa0hiclhRVGdTMl9vTlZLa2ZsVTB2ZFJwbEYtRGRlZVVqU0p4QWZWT3JXRFVYcU83bzAyZ29UMmtwTWxLVHRQTnR0S0pZRWc0NndodGc3RUl0SDN3SkFQTmZVdUo2dFpObkUyNWs1VHpsOXd5Sk50OXVJVzJ0THh0S1JGOHBDWXpObQ?oc=5",
+    "sourceName": "Facebook",
+    "publishedAt": "2026-12-20T16:50:01.000Z",
+    "analyzedAt": "2026-12-20T17:38:51.120Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "SNAP benefits cuts are creating affordability pressure on consumers and independent grocers, forcing retailers to absorb customer payment gaps. This signals weakening consumer purchasing power in the low-income segment.",
+    "angle": "Major CPG and retail customers need demand and consumer-behavior analytics to understand how SNAP cuts are reshaping basket composition, traffic, and pricing elasticity across store formats and geographies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NjMGVEY3pVWGxGWnc_b2M9NQ",
+    "title": "Food recalls in 2026 led to deaths, hospitalizations and more recalls",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcnhZWGlWZ21iNDZvVkF1TUFRMVZlUmd6NHVBMV9BR29zVEpKUThKOFBrQkxBc19MNTdCUDE5bVEwQVVtXzZQWERPeFRKVkRsbEpINUZ3d0U5LVEtbWRneDV2Rk5UUnV5bWI5dk9QMG1mc1ppMmJBT2wzYWkxb1ZjMXg4S01pQWZHbUFCTE5jeUt4TDFzLU9GOVBaMVViZ3lmN1ZnYjFmRUx1clpFTTM1d1ppeUpmS3c0eDczUXlFZw?oc=5",
+    "sourceName": "Houston Chronicle",
+    "publishedAt": "2026-12-20T12:17:35.000Z",
+    "analyzedAt": "2026-12-20T17:38:48.828Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "2026 food recalls led to deaths, hospitalizations, and cascading recalls across the industry, highlighting food-safety risk and recall management.",
+    "angle": "Major recalls require rapid cross-functional visibility and playbook automation. Use this to discuss workflow automation for alert routing and compliance tracking across supply chain and quality teams.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xVbEpJWDE5cmNUbFo_b2M9NQ",
+    "title": "Tariff headache - Northwest Arkansas Democrat-Gazette",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1alp1M1pIak1Qd1dfbDhKRVJQa3ItalBJS0FETkFCV0Y5RnBSN0lVa1NVdXUxdTVsRjNnZWFJOE15NEpuVmZSMXVvNUlNTmNtMWpYZ01fWTVfV1dIZFFIbUtlUlJIX19rcTlZ?oc=5",
+    "sourceName": "Northwest Arkansas Democrat-Gazette",
+    "publishedAt": "2026-12-20T07:49:00.000Z",
+    "analyzedAt": "2026-12-20T17:38:48.828Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Tariff pressures are creating headwinds for US retailers and suppliers heading into 2027.",
+    "angle": "Tariff uncertainty is driving need for robust scenario planning and cost modeling. Retailers and CPG firms should be stress-testing supply and pricing strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "uVVhNNWIxOTJlRXc0P29jPTU",
+    "title": "The return of unlawfully collected tariffs is widening the gap between large and small US retailers",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazV6MFBWR2FqSjJXXy1nME9uNUpObnlPblZ2VnpXWDdrSmIyVzh4NWpJd3Blb05XNWIyQ0xQaV9FLUlINUhpVXF3YmZqMld1Tmw3a0hDekdndGhpY0txY19BREhLdnpIV1MxT3lPaXdPTy1oOU1WeG5SX2x3SG5ROTR1aTJOOEt0SEYyWW5NQWIxSHF3bnZyY19FalFHYnFNVEcwQlp1RmE3ZHI3S3pBMENsbFdTU0NBa21WYjBnUXM5b192eEw4?oc=5",
+    "sourceName": "Tomorrow's Affairs",
+    "publishedAt": "2026-12-19T19:23:57.000Z",
+    "analyzedAt": "2026-12-20T17:38:48.828Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Unlawfully collected tariffs are being returned, but the impact is widening the gap between large and small US retailers—large retailers have better leverage to absorb and manage the repayments.",
+    "angle": "Tariff exposure and working-capital management is a material issue for large retailers and CPG suppliers. Use this to discuss cost-of-goods and supply-chain visibility tooling, especially around tariff impact modeling.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "VaVFJtVUZGV01FcFY_b2M9NQ",
+    "title": "Bread Sold at Walmart, Aldi, and Other Major Retailers Recalled for Possible 'Aluminum Fragments'",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2OE9wNklmVURGMmJaQ3dHOTZkYy1fX3NrVnFFM09fOUY1eGU4dnMxZHNaTGNNS1paWEtZZmFrWS1KRHVUdFNkTHE3ZlM2THAyRHFVQmFVd2NjLUlzSzBRNGY5ZTRmUFFWMEpV?oc=5",
+    "sourceName": "The Healthy",
+    "publishedAt": "2026-12-18T22:44:22.000Z",
+    "analyzedAt": "2026-12-20T17:38:48.828Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "A large bread recall for possible aluminum fragments affected multiple major retailers including Walmart and Aldi, requiring rapid communication and inventory management.",
+    "angle": "Recalls demand fast, coordinated action across procurement, quality, and merchandising. This is a conversation starter for automation and integration tooling to speed recall response and prevent future SKU impacts.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "WRmFuQmhXSEJyYzFFP29jPTU",
     "title": "Dollar General Expands Retail Media to Off-Site Advertising",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1NNUTlMRG5GWm1TT0VQdW96ckpCNldNVC1LVko0MGNtaWRJNDFrck9Qbzd6WFAxQldabGVXMXQtbk9HQ1VBRzFUX09XY0JUaVJiZzhfU0xna3RIR3FFS2lLdk5aYUFJeGEtcnNtNS1PeWlTUkxRTm5RZzAzVkR3eFVFanBhWHBrc1E?oc=5",
@@ -1126,6 +1214,23 @@
     "play": "integrations",
     "products": [
       "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wWWNXZEhRMDlTY0RnP29jPTU",
+    "title": "Grocery inflation spikes as tomato prices soar",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQamNxMnlQM0NOcW85LWpMYWdTWUoycUJYeGRDb3YwakgwRkgzWVJYTGtiVVptT3pXUlVKOHFVRHRXbXNnVkh3Tm1iQXU5UWtCTmhaYkRRYmNQa2MySjFZRk9FZ3JwWjFnTnhjRmZuVllORHhuQ2JjelZZSXZmdDBpeFdrV21KS2hyQ3pYcWdHQ09ScDg?oc=5",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-14T19:07:51.000Z",
+    "analyzedAt": "2026-12-20T17:38:48.828Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Grocery inflation is spiking driven by sharply higher tomato prices, affecting pricing and category performance across retail.",
+    "angle": "CPG and retail customers need to track commodity and pricing volatility in real time. This is a prompt to discuss demand forecasting and pricing analytics to help manage margin pressure.",
+    "play": "analytics",
+    "products": [
       "analytics"
     ],
     "mentionedAccounts": []

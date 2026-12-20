@@ -1490,5 +1490,35 @@
         "publishedAt": "2026-12-15T21:00:27.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-20T17:38:09.152Z",
+    "source": "daily",
+    "headline": "Walmart expanding restaurant-delivery platform with QSR partners; brand perception shift creates advocacy opportunity",
+    "signals": [
+      {
+        "category": "Restaurant delivery expansion",
+        "updateType": "expansion",
+        "play": "integrations",
+        "score": 1,
+        "summary": "Walmart launched a restaurant-delivery offering and signed Burger King as the first QSR partner, expanding beyond core retail and e-commerce into food delivery. This new channel represents a material business unit with distinct data flows (restaurant orders, delivery logistics, partner integrations).",
+        "suggestedAction": "Confirm whether the restaurant-delivery channel will run on the core platform and require new POS/ordering-system integrations. Offer a scoped integration plan for Burger King and future QSR partners' transaction data to feed existing Walmart analytics.",
+        "sourceName": "QSR Magazine",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1hBRElSQ1BsYWktU3FweFJBRVQ4SDFHdHRqWXR5M2NpM1ZxM3NZRU9YdjVBLUR1a0h2MExfUC1oMFlsUkxRNzg2d08tbC1wR2o5MnUwaVBpaUctRGtKTHV1blJZbWs0cTNSbUR2UHE4Zmh2ejRiR0ttRWJBUmJEOWU2enJqdHhOYWN0SWlxcEtSdWtnb2psQWFmdWl1WDl6bzBTVnVYeHMwVGRnM3ZNd0lvcjA4T01S?oc=5",
+        "publishedAt": "2026-12-16T14:30:15.000Z"
+      },
+      {
+        "category": "Brand perception lift",
+        "updateType": "brand",
+        "play": "advocacy",
+        "score": 1,
+        "summary": "CNN reports a broad cultural shift in American sentiment toward Walmart, moving away from decades of negative perception. Positive brand momentum and cultural relevance create an opening for case-study or thought-leadership content.",
+        "suggestedAction": "Reach out to Walmart marketing/communications leadership to explore a co-authored case study or executive byline on how data-driven insights powered the company's brand and business transformation.",
+        "sourceName": "CNN",
+        "sourceLink": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
+        "publishedAt": "2026-12-19T10:00:23.000Z"
+      }
+    ]
   }
 ]

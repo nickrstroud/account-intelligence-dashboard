@@ -72578,5 +72578,360 @@
     },
     "doneWhen": "Analytics Suite pilot officially launched with [VP Pricing Strategy], scope and success metrics signed, initial data loaded, and first scenario model in-flight.",
     "generatedAt": "2026-12-19T17:29:11.991Z"
+  },
+  "a_1edl15m": {
+    "signalId": "a_1edl15m",
+    "account": "Coca-Cola",
+    "signalTitle": "Nordic Bottling Realignment",
+    "play": "onboard_expand",
+    "goal": "Understand the Nordic bottling restructuring scope and position Data Integrations and workflow automation to support new bottler onboarding or consolidation.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Nordic bottler network org chart and current platform coverage (which bottler entities are live today, seat allocation, data connector status)",
+          "Check renewal timeline and any open support issues tied to bottler integrations or supply-chain workflows",
+          "Confirm whether restructuring is net-new bottler adds, consolidation, or both"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales Account Executive and Integrations team on bottler scope and expansion potential (new connectors, seat expansion, automation workflows)",
+          "Align CSM and Account Executive on messaging: position Account Intelligence as Nordic supply-chain backbone, not just reporting system"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Supply Chain Strategy] with brief check-in on Nordic restructuring: what entities, timeline, and how Coca-Cola plans to unify bottler visibility"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "If net-new bottler entities: scope Data Integrations connectors for new bottler ERPs and POS feeds; propose workflow automation for cross-bottler alerting (demand, compliance, inventory)",
+          "If consolidation: plan platform seat expansion and existing connector optimization to unify legacy bottler workspaces"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log bottler scope and expansion plan in CRM (entities added, connectors provisioned, automation workflows proposed); measure success by on-time bottler onboarding and workflow adoption"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check: Nordic bottler restructuring + unified supply-chain visibility",
+      "body": "Hi [VP Supply Chain Strategy],\n\nWe caught wind of the Nordic bottling partner realignment and wanted to check in. As you bring new entities on or consolidate networks, there's an opportunity to standardize supply-chain visibility and alerting across the region—something workflow automation is built for.\n\nBefore we scope anything, I'd like to understand the restructuring scope: are you adding new bottler entities to the platform, consolidating existing ones, or both? That shapes what we can do on integrations and automation.\n\nWould you have 20 minutes next week for a quick conversation?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Coca-Cola undergoing Nordic bottling partner restructuring (net-new bottler onboarding or consolidation). CSM reach [VP Supply Chain Strategy] to clarify scope and opportunity for Data Integrations expansion and workflow automation for cross-bottler alerting. This is expansion play (seats + connectors + automation). Lead: CSM/Acct Mgr. + Account Executive alignment needed on upsell messaging.",
+    "crmTask": {
+      "title": "Nordic Bottling Realignment: Expansion opportunity (integrations, automation, seats)",
+      "due": "In 5 days",
+      "notes": "Signal: Nordic bottler restructuring. Scope clarification needed: net-new entities vs. consolidation. Expansion potential: Data Integrations connectors for new bottler ERPs/POS + workflow automation for cross-bottler supply-chain alerting. Align with Sales Account Executive and Integrations team before customer engagement."
+    },
+    "doneWhen": "Customer confirms bottling restructuring scope (net-new entities, timeline, and integration plan) and Account Intelligence provides technical roadmap for Data Integrations and automation workflows.",
+    "generatedAt": "2026-12-20T17:38:21.815Z"
+  },
+  "a_1gqso56": {
+    "signalId": "a_1gqso56",
+    "account": "Walmart",
+    "signalTitle": "Restaurant delivery expansion",
+    "play": "onboard_expand",
+    "goal": "Enable Walmart's restaurant-delivery business unit to ingest and analyze transaction data from Burger King and future QSR partners on the core platform.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP of Ecommerce & Delivery Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm restaurant-delivery channel architecture: will transactions flow through core platform or separate system?",
+          "Map current POS/e-commerce integration footprint; identify gaps for QSR data (restaurant ordering, delivery logistics, partner KPIs).",
+          "Review Burger King integration scope: order volume, data latency needs, and planned QSR partner roadmap."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with integrations lead and Account Executive on scope, timeline, and resource plan for QSR integration.",
+          "Brief Product on new data model requirements (restaurant orders, delivery logistics, partner performance) for future analytics builds."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Call [VP of Ecommerce & Delivery Operations] to congratulate on Burger King launch and explore data-integration needs for the new channel.",
+          "Share a scoped 60-day integration plan: Burger King ordering + delivery logistics connectors, testing, and go-live window."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-design Burger King integration: data schema, API specs, testing requirements, and rollout plan with [Director of Technology] and [VP of Ecommerce & Delivery Operations].",
+          "Propose roadmap for future QSR partners; discuss analytics use cases (delivery-partner margins, restaurant performance, demand forecasting) post-integration."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log integration kickoff, milestones, and blockers in CRM; track against 60-day plan.",
+          "Measure success: Burger King transaction data live on platform; analytics adoption by [VP of Ecommerce & Delivery Operations] team within 90 days."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Walmart's restaurant-delivery expansion: data-integration roadmap for Burger King",
+      "body": "Hi [VP of Ecommerce & Delivery Operations],\n\nCongratulations on the Burger King launch—a smart move into restaurant delivery. As you scale QSR partnerships, your analytics and operations teams will need clean, timely transaction and logistics data flowing into your decision layer.\n\nWe've built similar integration pipelines for your e-commerce and POS channels. I'd like to walk through a scoped plan to bring Burger King's ordering and delivery data into the platform in the next 60 days, and talk through how to ready the roadmap for future partners.\n\nWould [date/time] work for a quick call?\n\nBest,\n[Your name]"
+    },
+    "slack": "Walmart just launched restaurant delivery with Burger King—first QSR partner into a new business unit. Likely needs POS/ordering-system integrations and data-model work. CSM to validate architecture and scope a Burger King integration plan; align with integrations and Product on QSR roadmap. Lead: CSM/Acct Mgr. Expansion play.",
+    "crmTask": {
+      "title": "Walmart Restaurant Delivery: Burger King Integration & QSR Roadmap",
+      "due": "In 5 days",
+      "notes": "Signal: Walmart launched restaurant-delivery channel with Burger King as anchor QSR partner. New business unit with distinct data flows (restaurant orders, delivery logistics, partner integrations). Whitespace: integrations for QSR transaction data; analytics for delivery-partner margins and restaurant performance. Play: Validate platform/integration fit, propose 60-day Burger King integration plan, roadmap future QSR partners and analytics builds."
+    },
+    "doneWhen": "Burger King transaction data (orders, delivery logistics, partner KPIs) confirmed live on the core platform; analytics adoption by Ecommerce & Delivery Operations team.",
+    "generatedAt": "2026-12-20T17:38:22.567Z"
+  },
+  "a_r4rxsc": {
+    "signalId": "a_r4rxsc",
+    "account": "Walmart",
+    "signalTitle": "Brand perception lift",
+    "play": "advocacy",
+    "goal": "Position Walmart as a thought leader on data-driven retail transformation and deepen strategic relationship with marketing and communications leadership.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Marketing or Chief Marketing Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Walmart's platform and integration usage patterns—which data sources and insights are most critical to their retail and e-commerce strategy?",
+          "Check renewal status and expansion roadmap; flag any active conversations with analytics or automation products.",
+          "Review recent wins or milestones (brand perception, e-commerce growth, operational efficiency) tied to data insights."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief the Account Executive and CSM on the cultural momentum signal and brand lift narrative.",
+          "Confirm internal sponsorship: who owns the customer advocacy strategy? (Account Executive lead on external proposal, CSM owns relationship continuity.)",
+          "Align on the hook: position this as a thought leadership opportunity for Walmart's marketing and comms teams, not a product pitch."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "CSM/Acct Mgr. reaches [VP Marketing or CMO] with a warm, timely message acknowledging Walmart's brand momentum and media attention.",
+          "Propose a collaborative byline or case study exploring how data-driven decision-making strengthened their retail and e-commerce brand positioning.",
+          "Suggest a low-pressure exploratory call to scope the opportunity."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-author 1-2 thought leadership pieces: (1) executive byline on data-driven retail transformation; (2) supporting case study on integrations powering omnichannel agility.",
+          "Identify publication targets (HBR, McKinsey, Retail dive, internal Walmart channels) aligned with their audience and tone.",
+          "Confirm Walmart's approval process and timeline; ensure Account Intelligence brand and product references align with their comms guidelines."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21+",
+        "tasks": [
+          "Log publication dates, reach, and engagement metrics in CRM.",
+          "Debrief with marketing and comms teams on ROI and appetite for additional co-authored content or speaking opportunities.",
+          "Use published content in Account Intelligence marketing and sales enablement; flag thought leadership wins for the Product team."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Walmart's brand momentum: a thought leadership opportunity",
+      "body": "Hi [VP Marketing or CMO],\n\nThe recent cultural shift around Walmart's brand is striking—and your teams are clearly driving real impact. We've been thinking: your data-driven retail transformation is a compelling story that resonates far beyond your company.\n\nWould you be interested in co-authoring a piece on how integrated data insights powered your omnichannel agility and brand positioning? We'd handle the heavy lifting—your team simply shapes the narrative.\n\nHappy to explore this over a quick call if it's interesting.\n\nBest,\n[Your name]"
+    },
+    "slack": "🎯 **Walmart brand momentum → advocacy play.** CNN reports major cultural shift in Walmart perception. This is a moment to position them as retail-transformation thought leaders and deepen comms leadership relationships. CSM/Acct Mgr. + AE co-own. First move: warm outreach to [VP Marketing/CMO] on co-authored byline or case study exploring data-driven brand agility. No hard pitch—pure thought leadership. **Ask: Confirm Walmart's brand/comms priorities and publication targets by EOW.**",
+    "crmTask": {
+      "title": "Advocacy Play: Walmart Co-Authored Thought Leadership on Data-Driven Retail Transformation",
+      "due": "In 5 days",
+      "notes": "Signal: CNN reports positive cultural shift in Walmart brand perception. Opportunity to position Walmart as thought leader on data-driven retail and omnichannel agility. Whitespace: analytics and automation not yet in use. Outreach hook: co-authored executive byline or case study. Target: VP Marketing/CMO and comms leadership. Play cascades from advocacy → potential expansion conversations on analytics and automation later."
+    },
+    "doneWhen": "Co-authored byline or case study published in a tier-1 business or retail publication, with Walmart's approval and Account Intelligence attribution confirmed in CRM.",
+    "generatedAt": "2026-12-20T17:38:23.802Z"
+  },
+  "a_24m6m1": {
+    "signalId": "a_24m6m1",
+    "account": "Procter & Gamble",
+    "signalTitle": "Strategic pricing & portfolio shift",
+    "play": "onboard_expand",
+    "goal": "Help P&G's Finance and Category Strategy teams model and optimize pricing and demand for their strategic shift to premium consumer segments using deeper Analytics Suite capabilities.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance and VP Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current Analytics Suite footprint across brand teams and gaps in pricing/demand forecasting by income segment.",
+          "Check renewal timeline and Q1 budget cycles across Finance and Category functions.",
+          "Review prior pricing analysis projects and identify which teams own premium-segment strategy."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product team on P&G's portfolio shift and position Analytics Suite as a strategic lever for premium pricing optimization.",
+          "Align internally on which Analytics Suite modules (demand forecasting, pricing elasticity, margin analysis) map to their strategic initiative.",
+          "Confirm CSM/Acct Mgr. leads outreach; Account Executive supports expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance] and [VP Category Strategy] with a warm observation about their strategic shift and a specific question about how their current demand and pricing models are handling the premium-segment repositioning.",
+          "Offer a brief exploratory call to understand modeling gaps and discuss how Analytics Suite can support margin and volume trade-offs across segments."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call with Finance and Category Strategy leads; document current state of pricing and demand forecasting by segment and income tier.",
+          "Propose a focused Analytics Suite expansion (e.g., pricing elasticity module, demand forecasting by income segment, margin attribution) with a pilot scope and timeline.",
+          "If interest, schedule a technical walkthrough with Analytics product team and their data/analytics leads."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery outcomes, and expansion proposal in CRM; set next review for Q1 budget cycle.",
+          "Track whether P&G commits to Analytics Suite pilot for premium-segment pricing and demand optimization.",
+          "Collect feedback from Finance and Category Strategy teams on use cases and competitive positioning of our pricing/demand modules."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Premium-Segment Pricing & Demand Models: How Account Intelligence Can Help",
+      "body": "Hi [VP Finance] and [VP Category Strategy],\n\nWe've been following P&G's strategic focus on premium consumer segments—a smart positioning move in today's market. We know that shift touches pricing, demand forecasting, and margin analysis across your brand portfolio.\n\nOur customers managing similar portfolio transitions tell us their biggest modeling challenge is running accurate demand and elasticity analysis *by income segment and product tier*. We'd love to explore whether our Analytics Suite can help you and your teams make faster, more confident pricing decisions as you rebalance the mix.\n\nWould you have 30 minutes in the next week to chat about your current forecasting approach and where you're seeing the biggest data gaps?\n\nBest regards,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "P&G CFO's strategic pivot to premium segments (12/19 signal) opens expansion into pricing optimization and income-segment demand forecasting. Finance and Category Strategy teams likely need deeper Analytics Suite capabilities to model premium mix and margin trade-offs. CSM/Acct Mgr. leads discovery + Account Executive supports expansion conversation. Win condition: discovery call + pilot proposal for Analytics pricing/demand module within 14 days.",
+    "crmTask": {
+      "title": "P&G Premium-Segment Strategy: Analytics Suite Expansion Opportunity",
+      "due": "In 14 days",
+      "notes": "Signal: P&G CFO announced strategic shift from low-income to premium consumer segments (12/19/2026). Opportunity: Finance and Category Strategy teams need advanced pricing elasticity, demand forecasting by segment/income tier, and margin analysis to support portfolio rebalancing. Current products: Platform, Analytics Suite, Data Integrations. Whitespace: Workflow Automation (retailer alerts) also relevant for future expansion. Next step: Outreach to [VP Finance] and [VP Category Strategy] with discovery call to map modeling gaps and propose Analytics Suite pilot."
+    },
+    "doneWhen": "P&G Finance or Category Strategy team commits to a focused Analytics Suite pilot for premium-segment pricing and demand forecasting, or we document the modeling gaps and competitive landscape for Product feedback.",
+    "generatedAt": "2026-12-20T17:38:23.872Z"
+  },
+  "a_1c4kn34": {
+    "signalId": "a_1c4kn34",
+    "account": "Kroger",
+    "signalTitle": "Giant Eagle merger regulatory risk",
+    "play": "protect_renewal",
+    "goal": "Understand Giant Eagle integration data and system needs to protect platform renewal and identify post-close expansion opportunities.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP IT/Digital Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Kroger renewal timeline and contract terms; confirm current platform and automation adoption across store and supply teams.",
+          "Check recent internal notes: any mentions of Giant Eagle integration planning, data consolidation scope, or system migration dependencies on Account Intelligence?",
+          "Alert CSM/Acct Mgr. if renewal is within 180 days or if any risk flags (adoption slowdown, budget freeze) exist."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive on deal timeline and customer appetite for expansion post-close; confirm VP IT/Digital Strategy is the right first contact.",
+          "Brief Product on potential integrations: Giant Eagle banner data consolidation, acquired retailer POS/ERP connectors, and system migration dependencies.",
+          "Agree: CSM leads initial outreach; AE joins if expansion opportunity surfaces.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP IT/Digital Strategy] with warm, support-first message: acknowledge merger complexity, offer to map platform/automation readiness for multi-banner consolidation.",
+          "Listen for: integration timeline, data sources (POS, ERP, e-commerce), system migration milestones, and any platform/automation redeployment needs across Giant Eagle stores."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 4–10",
+        "tasks": [
+          "Schedule planning call: walk through current Kroger data model and automation workflows; identify Giant Eagle data gaps and integration candidates (ERP, POS, e-commerce).",
+          "Outline post-close roadmap: platform expansion to Giant Eagle banners, analytics for pricing/demand across combined footprint, integrations for acquired systems.",
+          "If deal stalls, confirm contingency: no changes to Kroger workflow automation; analytics/integrations deferred pending merger clarity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call notes and integration scope in CRM; update renewal risk status based on merger timeline and [VP IT/Digital Strategy] confidence.",
+          "Monthly check-in: tracker for deal milestones, integration planning, and expansion readiness; escalate if regulatory delays push integration past Q2 2027.",
+          "Success measure: signed SOW for Giant Eagle platform/integrations OR renewed Kroger contract with merger contingency plan in place by [renewal date].",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Giant Eagle integration: how we support your consolidation",
+      "body": "Hi [VP IT/Digital Strategy],\n\nI know the regulatory path for Giant Eagle is complex right now. When the time is right for data and system planning, our platform and integrations can simplify multi-banner consolidation—particularly for POS, ERP, and e-commerce data flow.\n\nI'd like to understand your integration timeline and data priorities so we can map how Account Intelligence fits into your roadmap. No pressure on timing; happy to work around the merger cadence.\n\nWould a brief planning call work for you this week or next?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🛡️ **Kroger – Giant Eagle Merger Risk.** Regulatory uncertainty on KR–GE deal; potential platform disruption if integration stalls. CSM reaching out to [VP IT/Digital Strategy] this week to confirm data consolidation and integration needs post-close (or contingency if deal delays). AE on standby for expansion. **Goal:** protect renewal + map post-close platform/integrations opportunity. DM CSM/Acct Mgr. if renewal within 180 days.",
+    "crmTask": {
+      "title": "Kroger – Giant Eagle Integration Planning (Merger Risk)",
+      "due": "In 3 days",
+      "notes": "Signal: Giant Eagle merger regulatory scrutiny. Action: Reach [VP IT/Digital Strategy] to confirm integration timeline, data sources (POS, ERP, e-commerce), and platform/automation redeployment needs. Identify expansion candidates (analytics for pricing/demand, integrations for acquired banners) and contingency if deal stalls. Renewal protection + post-close growth opportunity."
+    },
+    "doneWhen": "Call completed with [VP IT/Digital Strategy]; integration scope and post-close roadmap documented in CRM; renewal and merger risk status updated.",
+    "generatedAt": "2026-12-20T17:38:36.380Z"
   }
 }

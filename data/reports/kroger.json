@@ -2280,5 +2280,24 @@
         "publishedAt": "2026-12-14T16:47:51.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-20T17:38:10.055Z",
+    "source": "daily",
+    "headline": "Kroger faces regulatory scrutiny over Giant Eagle merger and hiring practices; potential deal risk",
+    "signals": [
+      {
+        "category": "Giant Eagle merger regulatory risk",
+        "updateType": "regulatory",
+        "play": "retention",
+        "score": -1,
+        "summary": "Kroger is facing regulatory scrutiny over its proposed Giant Eagle merger, raising uncertainty about whether the deal will close and how the combined entity will be integrated. Merger uncertainty creates potential for platform disruption if the transaction stalls or is restructured.",
+        "suggestedAction": "Contact Kroger's VP of IT/Digital Strategy this week to understand the status and timeline of the Giant Eagle integration. Confirm whether data consolidation and system migration planning are still on track, and identify any integrations needed post-close (or contingency plans if the deal delays).",
+        "sourceName": "Ohio Capital Journal",
+        "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0tMTVVQYmNPV0VjbjdQc2VIVlpKcXIxU292c2JIOFR3dG05Q3RKVVg5YUktWkFqckRhSjJTVXhYUnBMOVllNzRnbURObmI4X3RfTHZWeFd4cmMxQlFEalJQeW9idjFYeHp0SWN5VUZtUnpTYTE0N2FkSmJlalhCNUdjOEJLTVVlVGt1UW9WU1NJWk90b2QwOUNDSGU4eTlqVnhiU0ZHRVlZcGZBR1Vjc193?oc=5",
+        "publishedAt": "2026-12-15T08:57:40.000Z"
+      }
+    ]
   }
 ]

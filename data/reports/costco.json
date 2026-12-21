@@ -1513,5 +1513,35 @@
         "publishedAt": "2026-12-15T02:53:36.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-21T21:30:57.433Z",
+    "source": "daily",
+    "headline": "Costco expanding U.S. warehouse footprint and membership benefits in 2027; material growth opportunity for Core Platform and cross-sell candidates",
+    "signals": [
+      {
+        "category": "New warehouse locations and expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Costco is opening multiple new warehouses across the U.S. in 2027, including new locations in metro Phoenix and other markets. For a 574-warehouse chain, incremental new stores drive incremental data volume and team coverage on the platform.",
+        "suggestedAction": "Confirm with the VP of Real Estate or Finance the number and timing of 2027 openings; discuss how new warehouse openings will be onboarded to the platform (data model, reporting, team structure) and whether new regional/market teams will need platform seats.",
+        "sourceName": "Inc.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZXdzV1Bzd2dNbjNjS2h6MkxOOFN6eWhGUUk5VVFLR1lVWFdWZFVUODFNeWItOVVWbnVYampQR0lwN1Q4UnVFdnZIeFRmRzFUNkM0c2tBeVFJT0xxeGVfREI4ZjAzSVhYbWFyWlU4YW83bUtocGZQNWRqbkNFTXBqbWx0VGFRSlFoMlUweVVBLVpRNjJlU3lYQlFLN0lVeUU?oc=5",
+        "publishedAt": "2026-12-21T14:50:41.000Z"
+      },
+      {
+        "category": "Membership value and competitive positioning",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco is enhancing membership benefits in response to Walmart's $120 membership tier, signaling renewed focus on membership value and retention strategy. This requires deep member behavioral and category-level analytics to inform the value proposition and pricing strategy.",
+        "suggestedAction": "Reach out to the VP of Membership or Chief Strategist to discuss how Account Intelligence's Analytics Suite could deepen member cohort analysis, lifetime value modeling, and category affinity insights to support the competitive membership strategy.",
+        "sourceName": "TheStreet",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmQ4d3ZQQUx0LU85alBVbjEyaUk3eTFaSEJ4SmpDOE90Mmp6WGcxWElMZ01IQXFvS1RHYUl0eHNQd1UtODRYdllvdFVPTU95ZFR3WktDU0dGdU5XNEl5X0ZHWjJabFkyeUZmYnZqQkhKRmFfVjRJcGpWcDNIT1Rab1h5czBNc0ttR3RjUHhLNkJNM1NQSl9QRC1B?oc=5",
+        "publishedAt": "2026-12-15T21:27:37.000Z"
+      }
+    ]
   }
 ]

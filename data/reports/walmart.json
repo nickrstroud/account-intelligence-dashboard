@@ -1520,5 +1520,24 @@
         "publishedAt": "2026-12-19T10:00:23.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-21T21:30:55.379Z",
+    "source": "daily",
+    "headline": "Delivery speed competition intensifies; Walmart's logistics evolution creates analytics and automation opportunity",
+    "signals": [
+      {
+        "category": "Competitive delivery pressure",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Walmart is locked in a high-stakes delivery-speed race with Amazon, a material competitive pressure in e-commerce that directly impacts category margin and customer retention across Walmart's retail-media and fulfillment network.",
+        "suggestedAction": "Schedule a call with Walmart's Chief Merchant or VP of Pricing to discuss how Account Intelligence Analytics Suite can help model demand, pricing elasticity, and delivery-cost tradeoffs in real time—especially for time-sensitive categories where Amazon's speed is a margin threat.",
+        "sourceName": "BBC",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCNHRzQWhHNGNhRi1XYlNmMG8tSlowZ01IbGoxVmpELVQwcmhGMDVpYk9BT3VjLXpYU2VRdldZeHozOUJudVhhMXdnVHZKS0pvVEpDbmhiVk9MUDg?oc=5",
+        "publishedAt": "2026-12-18T00:02:50.000Z"
+      }
+    ]
   }
 ]

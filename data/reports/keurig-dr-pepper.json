@@ -1838,5 +1838,24 @@
         "publishedAt": "2026-12-18T15:04:19.000Z"
       }
     ]
+  },
+  {
+    "company": "Keurig Dr Pepper",
+    "runAt": "2026-12-21T21:30:54.876Z",
+    "source": "daily",
+    "headline": "BTIG bull rating signals confidence in KDP's portfolio value-unlock strategy; potential M&A or spin-off activity ahead",
+    "signals": [
+      {
+        "category": "Portfolio value unlock / M&A potential",
+        "updateType": "market",
+        "play": "none",
+        "score": 1,
+        "summary": "BTIG's bull rating on KDP emphasizes 'beverage value unlock potential,' suggesting analyst confidence in portfolio optimization—likely signaling market expectations of M&A, divestitures, or spin-off activity. KDP has a history of portfolio changes (Dr Pepper acquisition, Snapple deals); analyst validation may accelerate internal strategy reviews and capital allocation.",
+        "suggestedAction": "Schedule a brief check-in with KDP's CFO or strategy lead to understand their 2027 portfolio roadmap. If any brands are being divested, acquired, or spun off, confirm whether new legal entities or business units will need separate platform instances or data integrations—use this as a wedge to propose Data Integrations and Analytics Suite expansion.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnpiUFIyZ0F3YmJDR19WcVozcjA3RTFzX0FEaFZNY0oxaEFybnpjYWJtYnBYS0NaUXBYZzFvOHV1RWZHdnh6TlBTN0FFc2dYVGl0Zm9tQTExMlZtUVJqRzhlNG51QmRBVWpoSnpmSHN6ME5sblJhVzNZMUFrNU5ranBJVm45OXp4Smxrbk1ESVU4RjVjdmcxTlpieXZCRTlmaGN4VHJoZWdtX0lxMlRlOVVSU3dkcmMtY3p2NE01OWVPLURwNlotWDRHbDltQjBfYXdZUlJONEc2eXlJ?oc=5",
+        "publishedAt": "2026-12-18T12:14:28.000Z"
+      }
+    ]
   }
 ]

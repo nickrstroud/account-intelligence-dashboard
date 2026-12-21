@@ -1342,5 +1342,24 @@
         "publishedAt": "2026-12-18T13:04:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-21T21:30:58.420Z",
+    "source": "daily",
+    "headline": "Target stock pressure and Q4 2026 margin outlook; Roundel advertising business showing growth trajectory for 2027",
+    "signals": [
+      {
+        "category": "Market performance & guidance",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Target stock falling, but Roundel (owned advertising platform) showing strong growth expected to drive margin expansion in 2027. Signals confidence in first-party data and monetization strategy.",
+        "suggestedAction": "Schedule check-in with their Chief Strategy or Merchandising lead to understand Roundel's data infrastructure needs. If their advertising platform uses Account Intelligence Analytics for audience segmentation, pricing elasticity, or category-level ROI measurement, this growth creates expansion opportunity into deeper analytics coverage of owned-brand and advertising analytics.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2N6TlplRDY1ckhDMzc5UXRNaGFqT2E1aUxwdFdDY3ZOekxoTDdHSnY4SkZGTXdLVDFZeVpiOTFnRXJVRHpaUzh2SW5Bd2h5MjhXZ1daZnNpZjdDY1ZydDVELXo1OGM5NXBhUFBGVGgxSnlxSE1oYzc0Ym9UMU8zOFI5Q2pXTDlQRl9BdzNKUVNHRkluMDFldzluc1VRMk04QVFkdElEVElrREdhbW9wYnNVQzZ3S3RHekhqQnZIS3hUczQ?oc=5",
+        "publishedAt": "2026-12-21T14:54:00.000Z"
+      }
+    ]
   }
 ]

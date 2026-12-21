@@ -72933,5 +72933,439 @@
     },
     "doneWhen": "Call completed with [VP IT/Digital Strategy]; integration scope and post-close roadmap documented in CRM; renewal and merger risk status updated.",
     "generatedAt": "2026-12-20T17:38:36.380Z"
+  },
+  "a_1aw6a3h": {
+    "signalId": "a_1aw6a3h",
+    "account": "Costco",
+    "signalTitle": "New warehouse locations and expansion",
+    "play": "onboard_expand",
+    "goal": "Confirm 2027 warehouse expansion timeline and secure platform expansion seats to cover new locations and regional teams.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Real Estate or VP Finance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Costco's 2027 real estate roadmap; confirm warehouse count and metro markets (Phoenix, etc.)",
+          "Check current platform footprint: how many warehouses and regional teams are live; identify coverage gaps",
+          "Confirm renewal timeline and any open support issues to frame expansion in context of partnership momentum"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: incremental seats, integrations for regional rollout, analytics for new-market performance",
+          "Align with Ops/Support on platform onboarding workflow for new warehouse locations and data model scaling",
+          "Agree that CSM/Acct Mgr. leads expansion sizing and finance discussion; AE supports commercial terms"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach out to [VP Real Estate or VP Finance] with a note congratulating expansion and offering a planning session on platform readiness",
+          "Schedule 30-min call to walk through: new warehouse data intake timeline, regional team structure for 2027, and platform seat requirements"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-create platform onboarding plan with [VP Real Estate or VP Finance]: warehouse phasing, data model updates, team access structure",
+          "Develop expansion proposal with Account Executive: incremental seats, timeline, and integration plan for new markets (e.g., Phoenix data, POS feeds)",
+          "Walk through ROI: new warehouse visibility, regional performance tracking, and category insights for Kirkland Signature across new locations",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion deal in CRM: projected seat count, go-live dates aligned to warehouse openings, and renewal upsell attached",
+          "Schedule monthly check-in to track 2027 rollout milestones and confirm regional team adoption",
+          "Close feedback loop: bring warehouse expansion insights to Product for data model and scaling learnings"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Costco's 2027 Expansion: Platform Readiness & New Warehouse Onboarding",
+      "body": "Hi [VP Real Estate or VP Finance],\n\nCongrats on the new warehouse expansion across metro Phoenix and other markets in 2027. This growth is exciting—and it's the perfect moment to plan how the platform scales with you.\n\nWith incremental locations comes incremental data: new POS feeds, regional teams, and category performance to track. We'd like to set up a quick planning session to walk through platform onboarding for each wave of openings, confirm your team structure, and make sure you have the right seat and reporting setup to deliver insights on day one.\n\nWould you have 30 minutes next week? We can outline the technical side and explore how new regional teams get access and visibility.\n\nBest,  \n[Your name]"
+    },
+    "slack": "🎉 Costco expansion signal: opening multiple new warehouses in 2027 (Phoenix + others) on a 574-store base. Opportunity to expand platform seats and add integrations for new-market rollout. CSM/Acct Mgr. to lead expansion sizing conversation with VP Real Estate or VP Finance; AE to follow on commercial terms. Goal: confirm warehouse count + timing, design onboarding workflow, and size incremental deal. First touch: Day 3-5.",
+    "crmTask": {
+      "title": "Costco 2027 Warehouse Expansion – Platform Scaling & New Seat Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal received 2026-12-21: Costco expanding warehouse footprint in 2027 (metro Phoenix + additional markets). Opportunity to expand platform coverage to new locations and regional teams. Whitespace: analytics for new-market member/category insight; integrations for POS and regional data feeds. Next step: validate warehouse count and timing with [VP Real Estate or VP Finance]; design onboarding and expansion proposal. Renewal context: confirm current renewal date and health."
+    },
+    "doneWhen": "Signed expansion agreement covering new warehouse locations and regional team seats, with onboarding plan aligned to 2027 store-opening schedule.",
+    "generatedAt": "2026-12-21T21:31:12.603Z"
+  },
+  "a_14wl2y8": {
+    "signalId": "a_14wl2y8",
+    "account": "PepsiCo",
+    "signalTitle": "Activist investor pressure",
+    "play": "protect_renewal",
+    "goal": "Confirm PepsiCo's tech budget and vendor priorities amid activist pressure, and position Account Intelligence as a cost-efficiency and transparency enabler that supports Elliott's operational scrutiny mandate.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain / VP Demand Planning (primary); CFO's office (budget/strategy)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review PepsiCo's current contract terms, renewal date, and expansion opportunities (platform + automation coverage by business unit: Frito-Lay, Quaker, Pepsi).",
+          "Scan for any recent changes in finance leadership, budget cycle timing, or procurement directives tied to the Elliott campaign.",
+          "Confirm primary contact's awareness of activist pressure and whether it has triggered internal vendor/tech reviews."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Finance/Sales Ops on Elliott's specific critiques (cost structure, operational transparency) and map to Account Intelligence value: ROI on platform consolidation, automation efficiency gains, and data-driven cost avoidance.",
+          "Agree: CSM leads customer conversation; AE joins if expansion or budget reset surfaces.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach [VP Supply Chain / Demand Planning] with a brief check-in: acknowledge Elliott's focus on operational efficiency and ask whether they are reviewing vendor stack or tech spending priorities.",
+          "Position the conversation around cost transparency and speed-to-insight—not renewal pitch."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "If budget review is live: share a 1-pager on Account Intelligence's ROI (time savings on demand forecasting, alert automation reducing manual triage, avoided supply disruptions) and cost-per-user benchmarks vs. comparable platforms.",
+          "If consolidation risk surfaces: explore Analytics Suite expansion (pricing/share analysis for Frito-Lay and Pepsi portfolios) as incremental value-add with minimal incremental cost—demonstrating our efficiency thesis.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all budget and strategic review insights in CRM; flag any signs of vendor consolidation or platform replacement discussions.",
+          "Schedule 30-day check-in to track Elliott campaign impact on tech spending and renewal confidence.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in: how the Elliott focus is reshaping your tech priorities",
+      "body": "Hi [VP Supply Chain / Demand Planning],\n\nI saw the recent Elliott news and wanted to check in. Organizations like PepsiCo often face renewed scrutiny on vendor ROI and operational efficiency in moments like this—and I suspect your team may be fielding questions on tech spend and vendor consolidation.\n\nOur platform has proven strong ROI for you in demand planning and automation. I'd love a quick conversation about whether Elliott's focus is reshaping budget or vendor priorities, and how we can better articulate the cost-efficiency and transparency value we're already delivering.\n\nWould you have 20 minutes next week?\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 Elliott Management has renewed activist pressure on PepsiCo, citing operational efficiency and cost structure. This signals potential tech vendor and budget review. We own Core Platform + Automation (demand/supply). Play: protect_renewal. CSM to reach [VP Supply Chain / Demand Planning] and CFO's office to confirm budget status and position Account Intelligence as cost-efficiency enabler. AE to standby for expansion or budget reset conversation. Measure: renewal confidence and budget clarity within 10 days.",
+    "crmTask": {
+      "title": "Activist Investor Pressure (Elliott): Tech Budget & Renewal Confidence Check",
+      "due": "In 5 days",
+      "notes": "Elliott Management renewed activist campaign on PepsiCo (12/17/26), citing underperformance and strategic concerns. Risk: vendor consolidation, cost-cutting, tech budget review. Opportunity: position Account Intelligence as cost-efficiency and operational transparency partner aligned with Elliott's scrutiny. Products owned: Core Platform, Workflow Automation. Whitespace: Analytics Suite (pricing/share for snacks and beverage portfolios). Action: CSM to validate contract/renewal status, engage primary contact and CFO's office to understand budget review scope, and share ROI/benchmarking if consolidation risk emerges."
+    },
+    "doneWhen": "CSM has spoken with [VP Supply Chain / Demand Planning] and confirmed PepsiCo's tech budget and renewal status; no signs of consolidation risk or renewal threat documented in CRM.",
+    "generatedAt": "2026-12-21T21:31:13.835Z"
+  },
+  "a_bddft8": {
+    "signalId": "a_bddft8",
+    "account": "Walmart",
+    "signalTitle": "Competitive delivery pressure",
+    "play": "advise",
+    "goal": "Position Account Intelligence Analytics Suite as a tool to model demand, pricing, and delivery-cost tradeoffs in real time, helping Walmart win margin against Amazon's speed advantage in time-sensitive categories.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP of Pricing or Chief Merchant",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Walmart's current coverage: confirm Core Platform and Data Integrations footprint; identify which business units (retail-media, fulfillment, e-commerce) own delivery and pricing decisions.",
+          "Check renewal status and open support issues; flag any recent product feedback or feature requests tied to pricing elasticity or delivery-cost modeling.",
+          "Pull Q3–Q4 e-commerce and retail-media performance trends to ground the competitive context."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive: confirm Analytics Suite positioning for pricing elasticity and demand forecasting; agree on call objectives and competitive framing.",
+          "Brief Product on the signal: Walmart faces real-time delivery-cost and margin tradeoff modeling needs; gather product roadmap on demand-forecasting accuracy and pricing simulation features.",
+          "Identify the [VP of Pricing] or [Chief Merchant] office structure and best point of entry (likely through existing [VP of Integrations] or category finance sponsor)."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Outreach: CSM or AE sends a warm email to [VP of Pricing] or [Chief Merchant], pegged to Walmart's known e-commerce and delivery-margin challenges; offer a brief exploratory call with a customer example from a comparable time-sensitive category.",
+          "If warm, schedule a 30-min call for Day 7–10 with CSM, AE, and [contact]; bring one competitor or category benchmark (e.g., fast-moving health/beauty or seasonal apparel) to illustrate the problem."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10–21",
+        "tasks": [
+          "During call: listen for Walmart's current pricing and demand-modeling workflow; understand delivery-cost sensitivity and margin-pressure points by category and channel (e-commerce vs. retail-media).",
+          "If interested: scope a proof-of-concept or pilot with Analytics Suite on 1–2 high-margin, time-sensitive categories; include demand forecast accuracy and price-elasticity simulation for delivery-cost scenarios.",
+          "Co-create success metrics: e.g., 'reduce pricing-decision cycle time by X%' or 'identify Y basis-point margin recovery opportunity in [category].' Link to renewal and expansion conversation."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call outcomes and next steps in CRM; document Walmart's interest in Analytics Suite and any product gaps or feature requests surfaced.",
+          "Schedule follow-up with [VP of Pricing] or [Chief Merchant] office within 2 weeks; confirm pilot scope and success metrics.",
+          "Report back to Product and Account Strategy with competitive intelligence: Walmart's delivery-margin modeling needs and Analytics Suite fit."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling delivery-cost and pricing tradeoffs in real time—for time-sensitive categories",
+      "body": "Hi [VP of Pricing / Chief Merchant],\n\nWe've been following Walmart's e-commerce momentum and the delivery-speed race with Amazon. We know that margin pressure in time-sensitive categories (fast-moving health/beauty, seasonal apparel, etc.) is a material challenge—especially as fulfillment and pricing decisions need to move faster than ever.\n\nOur Analytics Suite is built to help teams like yours model demand, pricing elasticity, and delivery-cost tradeoffs in real time. A few of your peers in retail are using it to simulate pricing scenarios and forecast demand across fulfillment options—so they can win margin while staying competitive on speed.\n\nWould you be open to a brief exploratory call next week? We'd share how this plays out in practice and listen to what's top of mind for your team.\n\nBest,\n[CSM / AE name]"
+    },
+    "slack": "🚨 Competitive signal: Walmart faces high-stakes delivery-speed pressure from Amazon in e-commerce—a margin and retention threat in time-sensitive categories. We're advising with Analytics Suite as a tool for real-time demand, pricing, and delivery-cost modeling. CSM/AE leading; need to reach [VP of Pricing] or [Chief Merchant] within 3–5 days with a warm intro and pilot scope conversation. Product: flag demand-forecasting accuracy and pricing-simulation roadmap for feedback loop.",
+    "crmTask": {
+      "title": "Advise: Analytics Suite for delivery-cost and pricing-elasticity modeling (competitive response)",
+      "due": "In 7 days",
+      "notes": "Signal: Walmart locked in high-stakes delivery-speed race with Amazon; material margin pressure in time-sensitive categories and retail-media. Play: position Analytics Suite to model demand, pricing elasticity, and delivery-cost tradeoffs in real time. Contacts: [VP of Pricing] or [Chief Merchant]. Next step: exploratory call Day 7–10; pilot scope and success metrics if warm."
+    },
+    "doneWhen": "Call scheduled with [VP of Pricing] or [Chief Merchant] and pilot scope agreed (or decision to pass documented).",
+    "generatedAt": "2026-12-21T21:31:15.117Z"
+  },
+  "a_uq4s1": {
+    "signalId": "a_uq4s1",
+    "account": "Keurig Dr Pepper",
+    "signalTitle": "Portfolio value unlock / M&A potential",
+    "play": "onboard_expand",
+    "goal": "Understand KDP's 2027 portfolio roadmap and secure data integrations and analytics contracts for any new business units resulting from M&A, divestitures, or spin-offs.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy or Chief Financial Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review KDP's current platform footprint (teams, business units, data volume) and confirm coverage gaps across beverage and coffee segments.",
+          "Check CRM for prior M&A, divestiture, or spin-off conversations; flag any open renewal items or platform expansion blockers.",
+          "Scan investor relations or earnings call transcripts (2026) for CFO/strategy commentary on portfolio optimization plans."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Product (Integrations lead) on the BTIG bull case and analyst signal; agree on CFO outreach message and expansion scope.",
+          "Confirm whether Integrations and Analytics Suite teams are resourced for a potential multi-unit deal; flag competitive risk if KDP shops for point solutions.",
+          "Agree on CSM/Acct Mgr. as lead for relationship discovery; AE owns expansion conversation and deal structure."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach out to [VP Strategy] or [CFO] referencing the BTIG analyst note as credible third-party validation of portfolio value-unlock opportunity; express support for capital allocation strategy.",
+          "Position the brief as a 'readiness check': confirm whether any portfolio moves (acquisitions, divestitures, spin-offs) will require separate legal entities or new data sources on the platform.",
+          "Request a 20-min call to listen and share what we've seen work for peer companies navigating similar portfolio transitions."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "If portfolio change is confirmed: gather scope (brands, geographies, data sources, teams affected); hand to Integrations and Analytics teams to build a phased onboarding and expansion roadmap.",
+          "If portfolio change is uncertain: position as a strategic planning resource; offer a no-cost 'separation or M&A readiness' workshop for KDP's data and finance teams.",
+          "Prepare a data integrations and analytics proposal tailored to the specific portfolio scenario (e.g., new brand integration with POS, e-commerce, ERP connectors; demand forecasting for acquired category)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log all portfolio roadmap details and timeline in CRM; tag Integrations and Analytics opportunities by expected go-live.",
+          "Schedule quarterly check-ins with [VP Strategy] to track execution and adjust platform scope as portfolio moves are announced or delayed.",
+          "Measure success: signed Data Integrations or Analytics Suite contract tied to a named portfolio event (acquisition, divestiture, or spin-off) by 2027 Q2."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "KDP's portfolio value unlock: a readiness check",
+      "body": "Hi [VP Strategy / CFO],\n\nWe've seen investor enthusiasm around KDP's portfolio optimization potential—BTIG's recent bull case highlights the value-unlock opportunity. As you evaluate 2027 strategic moves, we wanted to offer a quick readiness check.\n\nIf portfolio changes are on the horizon (new acquisitions, divestitures, or spin-offs), our data integrations and analytics suite can help new business units or brands move fast—connecting POS, ERP, e-commerce, and third-party sources from day one, without slowing down.\n\nWe've supported peers through similar transitions. Would a brief 20-min call make sense to share what we're seeing and understand your roadmap?\n\nBest,\n[Your name]"
+    },
+    "slack": "🎯 **KDP Portfolio Unlock Signal**: BTIG bull case signals analyst confidence in M&A/divestiture activity. We're reaching out to [VP Strategy / CFO] to uncover 2027 portfolio roadmap and scope Data Integrations + Analytics expansion for any new business units. CSM/Acct Mgr. leads discovery; AE joins for expansion conversation. Win condition: signed Integrations or Analytics contract tied to portfolio event by Q2 2027.",
+    "crmTask": {
+      "title": "KDP 2027 Portfolio Readiness & Data Integrations Expansion",
+      "due": "In 5 days",
+      "notes": "Signal: BTIG bull rating (2026-12-18) flags portfolio value-unlock potential. Analyst suggests M&A, divestitures, or spin-off activity likely. KDP has history of portfolio changes (Dr Pepper acquisition, Snapple deals). Play: Schedule CFO/strategy check-in to understand 2027 roadmap; scope Data Integrations and Analytics Suite for new legal entities or business units. Whitespace: integrations for acquired/separated brands; analytics for category performance. Renewal: core platform in force; no known at-risk items."
+    },
+    "doneWhen": "CFO or strategy contact confirms portfolio roadmap timeline and agrees to explore Data Integrations and Analytics Suite expansion in next 30 days, OR a named portfolio event (acquisition, divestiture, spin-off) is announced with platform scope discussion scheduled.",
+    "generatedAt": "2026-12-21T21:31:15.169Z"
+  },
+  "a_11hb04h": {
+    "signalId": "a_11hb04h",
+    "account": "Costco",
+    "signalTitle": "Membership value and competitive positioning",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption to support Costco's membership value and pricing strategy in response to competitive pressure from Walmart.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Membership or Chief Strategist",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Costco's membership refresh timeline and strategy priorities with [VP Membership]; check current platform usage (member cohorts, category analysis depth).",
+          "Align with Product on Analytics Suite capabilities for member lifetime value, cohort behavior, and category affinity modeling—and typical ROI for membership optimization.",
+          "Flag renewal date and expansion risk/opportunity in CRM."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Account Executive on membership competitive landscape and Costco's strategic need; confirm capacity for expansion deal.",
+          "Huddle with Product to frame Analytics Suite as a member insight engine—not a generic analytics tool.",
+          "Identify if [VP Membership] reports to Chief Strategist or CFO; clarify budget owner for category/membership analytics."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send warm outreach email to [VP Membership] anchored on membership competitive response and category insight need.",
+          "Propose a 1-hour 'member cohort and category deep dive' call: walk through Analytics Suite member lifetime value and affinity models using anonymized competitor/industry benchmarks.",
+          "Mention Kirkland Signature opportunity: analytics to optimize private-label attach rates by cohort."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Co-facilitate discovery call: map Costco's membership tiers, cohort questions (e.g., churn risk, high-LTV segments), and category strategy priorities.",
+          "Develop a 3-6 month Analytics Suite pilot plan tied to membership refresh roadmap: member segmentation, LTV modeling, and category affinity analysis.",
+          "Prepare expansion proposal with scoping, timeline, and pricing anchored to membership strategy business case.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log pilot kickoff and success metrics in CRM (e.g., member cohorts defined, LTV models in production, category insights delivered to strategy team).",
+          "Schedule 2-week and 6-week check-ins; track adoption by membership and finance teams.",
+          "Close loop: document membership insights generated and feed product feedback to Account Intelligence Product team."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Deepening Member Insights for Costco's Membership Strategy",
+      "body": "Hi [VP Membership],\n\nWe've been following Costco's membership refresh and wanted to share a thought. As membership value and retention become more competitive, we see leading retailers turning to member-level analytics—cohort lifetime value, churn signals, category affinity—to sharpen pricing and benefit strategy.\n\nOur Analytics Suite integrates with your platform data to model member behavior and category performance by segment. We'd love to explore how this could support your membership refresh roadmap, especially around Kirkland Signature positioning.\n\nWould you have 1 hour next week for a focused conversation on member insights and competitive benchmarking?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Costco signaling renewed membership focus (Walmart $120 tier competitive pressure). They own only core platform; huge whitespace in Analytics Suite for member LTV, cohort, and category affinity insight. CSM to lead discovery with [VP Membership] on membership refresh roadmap and pilot proposal. AE to support expansion deal. Quick win: tie to Kirkland Signature strategy and category attach rates.",
+    "crmTask": {
+      "title": "Analytics Suite Expansion: Member Cohort & LTV Modeling for Membership Refresh",
+      "due": "In 3 days",
+      "notes": "Signal: Costco enhancing membership benefits in response to Walmart $120 tier. Opportunity: Analytics Suite adoption for member behavioral analysis, lifetime value modeling, and category affinity to inform competitive membership pricing and value proposition. Product owned: Platform only. Whitespace: Analytics + Integrations. Pilot scope: Member cohorts, LTV models, category strategy insights. Tie to Kirkland Signature private-label strategy for added business case."
+    },
+    "doneWhen": "Analytics Suite pilot agreed and scoped with [VP Membership] and finance/strategy team; signed SOW and kickoff date confirmed.",
+    "generatedAt": "2026-12-21T21:31:27.331Z"
+  },
+  "a_y0jv48": {
+    "signalId": "a_y0jv48",
+    "account": "Target",
+    "signalTitle": "Market performance & guidance",
+    "play": "onboard_expand",
+    "goal": "Understand Roundel's data and analytics requirements to identify expansion opportunity in advertising analytics and category-level ROI measurement.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Strategy Officer or VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Target's investor deck and Roundel announcements to confirm advertising platform growth narrative and data infrastructure priorities.",
+          "Audit current Account Intelligence footprint: confirm platform + analytics coverage in merchandising, identify any existing Roundel or advertising team users.",
+          "Check renewal date, contract coverage (owned brands, store-level data), and any open support or expansion discussions."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales (Account Executive) and Product on Roundel growth signal; align on expansion hypothesis: pricing elasticity, audience segmentation, or category ROI analytics for owned brands.",
+          "Confirm CSM + Account Executive co-lead the account check-in; identify if Ops/Support has any flagged issues to address in the conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [Chief Strategy Officer / VP Merchandising] to request 20-min check-in about Roundel data strategy; reference recent growth guidance and position conversation as learning their infrastructure roadmap.",
+          "If warm response, send calendar invite and prep 1-page brief on how other retailers use analytics for first-party data monetization and owned-brand ROI."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct check-in: listen for Roundel's data needs (audience segmentation, pricing, category ROI, attribution); map to Account Intelligence Analytics use cases.",
+          "If fit identified, propose analytics expansion scope and pilot (e.g., owned-brand or advertising cohort analysis on existing platform data).",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outcomes in CRM: Roundel's data strategy, expansion opportunity scope, next steps, and timeline.",
+          "If expansion proposed, track pilot engagement and Target's owned-brand / advertising analytics adoption."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Roundel growth: data strategy check-in",
+      "body": "Hi [Chief Strategy Officer / VP Merchandising],\n\nCongrats on Roundel's strong momentum—the market clearly sees the first-party data opportunity. We've been impressed by how Target is using our analytics for merchandising and category insights, and we're curious how Roundel's data strategy is evolving.\n\nWe'd love a brief 20-minute call to hear about your infrastructure roadmap and how owned-brand and pricing analytics fit into the growth plan. No pitch—just learning what matters most to you.\n\nAre you open to a quick sync in the next week or two?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🎯 **Target | Roundel growth → expansion signal**\n\nTarget stock down but Roundel (owned ads platform) seeing strong growth; investor guidance signals confidence in first-party data and monetization. Play: check in with [Chief Strategy Officer / VP Merchandising] on Roundel's data infrastructure roadmap to map analytics expansion (audience segmentation, pricing elasticity, owned-brand ROI). CSM + AE co-lead.\n\n**Ask:** Confirm current coverage (Roundel users?), validate expansion hypothesis with Product, and schedule check-in by Day 5.",
+    "crmTask": {
+      "title": "Target | Roundel growth: explore advertising analytics expansion",
+      "due": "In 7 days",
+      "notes": "Signal: Target Roundel (owned advertising platform) expected strong growth in 2027; investor guidance signals confidence in first-party data and monetization strategy. Opportunity: expand Account Intelligence Analytics into Roundel's data infrastructure (audience segmentation, pricing elasticity, category-level ROI for owned brands and advertising). Hypothesis: Roundel's growth creates expansion window for deeper analytics coverage and owned-brand analytics suite. Next step: validate Roundel's current data team structure and analytics priorities; propose analytics pilot if fit confirmed."
+    },
+    "doneWhen": "Completed check-in with [Chief Strategy Officer / VP Merchandising]; identified Roundel's data infrastructure priorities and confirmed fit for Account Intelligence Analytics expansion (or confirmed no expansion opportunity).",
+    "generatedAt": "2026-12-21T21:31:27.803Z"
   }
 }

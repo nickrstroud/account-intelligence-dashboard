@@ -2269,5 +2269,35 @@
         "publishedAt": "2026-12-18T10:00:10.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-21T21:30:55.662Z",
+    "source": "daily",
+    "headline": "Elliott activist pressure and CEO uncertainty signal strategic review and potential leadership transition at PepsiCo",
+    "signals": [
+      {
+        "category": "Activist investor pressure",
+        "updateType": "market",
+        "play": "retention",
+        "score": -1,
+        "summary": "Elliott Management has renewed pressure on PepsiCo, calling the company an 'underperformer' and citing strategic concerns. This activist campaign signals potential operational scrutiny, cost-cutting mandates, and strategic portfolio reviews that could impact discretionary tech spending or trigger vendor consolidation.",
+        "suggestedAction": "Reach out to your primary contact and their CFO's office to understand whether the activist campaign is triggering a broader vendor or technology budget review. Reinforce the value of your platform in supporting the cost-efficiency and operational transparency initiatives Elliott likely advocates for.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTlUcjRJSENWa3JqcnJyS1dacUpnRFdRQS0wYXZUQlA1VUVmRlFabGlQMXFaZ21uMkl3a3lSX2Z4NFI0T2xZdEtSSmVIQVhmbUNOR3RqX2s3cnJmSks1NDZlOEFIZnlaR3MxeWZQOGRmYk9tRXltSUFWVGVER3hySV9UWVB2N2ZDOHExVU1mUUpMbVNjbHJDLUUtMFZILV80Nld1akxmMVhZTVFZR2s0NEgtMUJmZGNMbzlWeUdycmJKZw?oc=5",
+        "publishedAt": "2026-12-17T21:58:41.000Z"
+      },
+      {
+        "category": "CEO departure speculation",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": 0,
+        "summary": "Market reporting suggests uncertainty around PepsiCo's CEO tenure amid activist pressure. Leadership transitions can prompt vendor reviews and shifts in strategic priorities, requiring stakeholder re-engagement.",
+        "suggestedAction": "Monitor for formal CEO announcement. If a transition occurs, schedule an introduction meeting with the incoming CEO's office and the Chief Strategy Officer to re-establish relationship and confirm technology priorities align with new leadership.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSDd4TkNwMHM1M0dSckxyb2llLW5kYzFBT25iNUNxQ0JubDlGTVJBSWZqQWZWcnR2VTVvTEJKNlFZellNdGwwT3FzT21hMlhmaVA1MGVwcHQ4dm1Gc1g3NEVnWFI2MGVIQ3JSZUVXcV9wWmV1RG5xMzlwaXZ6cE1nOGVNbEw5ZFJmLUR6UVR3SFRfY0hEbHY4?oc=5",
+        "publishedAt": "2026-12-17T20:30:00.000Z"
+      }
+    ]
   }
 ]

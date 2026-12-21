@@ -1,5 +1,152 @@
 [
   {
+    "id": "ZNdFMyRTBkR3BCUVE_b2M9NQ",
+    "title": "Walmart Connect to extend ad capabilities to Sam’s Club, international",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORWc4ek5Hc2Ftc29GZDEyWXdodlFUM01TdXd1ZWVlekQ3RFNTLW4tY2E5VzNIcEdHaXA2Vjd1QWQwcWVfWHJ6Q1hyT3JZRW9WdHMyUmNPYUZKVWNtNUgtTkZ3eDk2SDZWWlN3cVlHU2t1dUk4dHQwR1owXzFueWFYQTJ5Q3RqQnFJLVMtS2E0dGpBQQ?oc=5",
+    "sourceName": "Chain Store Age",
+    "publishedAt": "2026-12-21T20:20:45.000Z",
+    "analyzedAt": "2026-12-21T21:31:51.936Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart Connect is extending its retail media capabilities to Sam's Club and international markets, expanding advertising opportunities across the company's portfolio.",
+    "angle": "Walmart's retail media expansion signals growing investment in first-party data and advertising monetization—a key growth lever for CPG suppliers managing promotional effectiveness and market access.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "rUkNSekprZDJoWlVRP29jPTU",
+    "title": "Supply chain uncertainty set to continue in 2027 as retailers face rising costs and disruption risks",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2dMSWhENEZNS0FBVlJBdmxWSXFHbURPVGVZNXJ0SURBSVZFZnMyTmRlMUpHX1U0NFVuQ3kzZzhVbXI2MHVnYWFEQzl6MHVIQTlVdnR2cUNqbGFQS3BEQXBXQmtlYkhsdWo1Nk80TEt1eWRPd1JwSUQ1NnFyRnJWNEVCTGYxUWR5S2dvWFhZNnZ5TTVON1FFaEI1TXJTZVNJcjhoVFA3Sl9fV3liVGI4Z0FScmZhSFZ5VTZZWGl4M0JmZDdDVVRGOVBFTFVMd1VXTnNqSU8zbTVzLUpFZkRCRzJkd2hZUQ?oc=5",
+    "sourceName": "Retail Insider",
+    "publishedAt": "2026-12-21T17:00:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:46.006Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Retail Insider forecasts continued supply chain uncertainty in 2027 with rising costs and ongoing disruption risks.",
+    "angle": "Persistent supply-chain volatility will require real-time monitoring, alerting, and workflow automation to respond quickly to cost and availability shocks. A key conversation for customers on automation and platform capabilities.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Blcm1hcmtldHMvODg2NDU2Lw",
+    "title": "Kroger names 2 C-suite executives as it continues to reshape its leadership ranks",
+    "link": "https://www.grocerydive.com/news/kroger-executive-changes-chief-merchandising-officer-chief-commercial-officer-grocery-supermarkets/886456/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-21T16:59:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:39.036Z",
+    "updateType": "leadership",
+    "relevance": 2,
+    "summary": "Kroger names Andrea Albright, former Walmart international operations executive, to C-suite role in January as part of ongoing leadership restructuring.",
+    "angle": "Leadership moves at key accounts signal strategic shifts and new priorities; understanding exec backgrounds helps CSMs anticipate operational changes and new analytical or automation needs.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "Kroger",
+      "Walmart"
+    ]
+  },
+  {
+    "id": "LWV4ZWMtcm9sZS84NzczNTgv",
+    "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+    "link": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-21T16:05:20.000Z",
+    "analyzedAt": "2026-12-21T21:31:39.036Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Chipotle deployed an AI-powered ingredient forecast tool and created an AI executive role to drive predictive demand planning.",
+    "angle": "Competitive adoption of AI-driven demand forecasting and workflow automation by fast-casual chains sets expectation for CPG/retail partners; signals urgency for similar automation and analytics capabilities.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "LWFuYWx5dGljcy84ODYxODUv",
+    "title": "Produce sales rise even as shoppers buy less",
+    "link": "https://www.grocerydive.com/news/produce-sales-november-2026-circana-210-analytics/886185/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-21T15:51:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:39.036Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "November saw higher dollar sales but lower unit volume for produce, driven by price increases rather than consumption growth.",
+    "angle": "Price-driven revenue growth masks volume decline—a critical indicator for CPG and retail customers managing margin pressure and demand forecasting; direct input for pricing and market-share analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "FZDNlSFU0Vm1zMk5RP29jPTU",
+    "title": "Costco Cuts Prices After Receiving $489 Million in Tariff Refunds",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdkRsdVpOWWdfOFBZb0dUa1BRT2Z1Ylpva0ZQS3RUQTJvc1Z1TDVqUVoyZ3dCYk5Ec0hqbjJNdnA2LUVQaTJVZHRCZGRweE9LQ1FCSF9EUUo3SEJ3MVJ3cjlMYlZPcUtUZEYtWUUxclBaaERTS29FUllzTzNEQm94SS1sREd3eHU4Vms2NQ?oc=5",
+    "sourceName": "Law Commentary",
+    "publishedAt": "2026-12-21T15:22:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:46.006Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco received $489 million in tariff refunds and is cutting prices in response, signaling tariff cost relief and competitive pricing moves in retail.",
+    "angle": "Costco's tariff refund windfall and price cuts are a direct competitive signal for Account Intelligence customers in retail and CPG—a moment to discuss cost optimization, competitive pricing dynamics, and working-capital forecasting.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "pbm9pcy1zaXRlLzg4NjM2MS8",
+    "title": "UNFI brings full-case automation online at Illinois site",
+    "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-21T15:15:31.000Z",
+    "analyzedAt": "2026-12-21T21:31:39.036Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "UNFI, a major grocery distributor, deployed full-case automation at an Illinois facility and completed WMS implementation across 11 facilities.",
+    "angle": "Automation and WMS upgrades at major distributors reshape data flows and integration requirements for Account Intelligence customers managing supply-chain operations.",
+    "play": "integrations",
+    "products": [
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ONWJtRlNTV3ROWVVFP29jPTU",
+    "title": "Grocery Industry Issues SNAP Judgments on New Farm Bill",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3h4Xy1HV2g0dnRPek5kRVlhWDBVSldEc1FTSWFMZnFkdHJvWUtYRGtJQ05rTW94ZFVhY3cwcThZR3lxdFpLVU05ZzEzcGFVWDRON3VHeUlqX2wxNzB3XzQzb3J4NVJTNldoNXgwQ1FJS2tCRFRfbXFtVFJJenRRRGN5bmFSSWtNYUE?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-21T12:51:30.000Z",
+    "analyzedAt": "2026-12-21T21:31:51.936Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Grocery industry stakeholders issue guidance on impacts of new Farm Bill provisions affecting SNAP program eligibility and benefit structures.",
+    "angle": "Farm Bill changes to SNAP directly affect low-income consumer purchasing power and basket composition; grocers and CPG suppliers need demand modeling and promotion analytics to adapt to new eligibility rules.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "FyeS1ndWlkZWxpbmVzLWZvcg",
     "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
     "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
@@ -12,6 +159,24 @@
     "angle": "Changes to child nutrition standards affect product formulation, labeling, and procurement strategies for CPG manufacturers and retailers participating in USDA-reimbursed programs like SNAP and school lunch.",
     "play": "none",
     "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NV0ZOUlVITldSa1ZuP29jPTU",
+    "title": "No escape from inflation in 2027 amid corporate America’s price hikes and Trump’s new tariffs",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObF9wR2ljU0xxdG0xcGZ6Mml5NExxZk81Tmc4WGpwMU80elJxU0pIN2NpSEhCbmVVWXVEc3pEd3pHUWNYS29YVUlUUFM3LTdqU1cyQXVRM3NRRzJjbzhEZWJfMXJGUFZHSzBDeXlYaUFVckt1QnMyQy02dDNUNjhILWI3TE1nRmpGYUptT0RONi04ZEZoWW55QzhwU2RRVXl3ZUZPOW9yb2RkcERQTzZhMjNaOVdMWFNRUHNWRkVn?oc=5",
+    "sourceName": "Fortune",
+    "publishedAt": "2026-12-20T23:57:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:46.006Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Fortune reports no escape from inflation in 2027 as corporate price hikes combine with Trump's new tariffs, creating compounding cost pressures across consumer goods.",
+    "angle": "Tariff and inflation headwinds will force customers to model cost scenarios and pricing responses across their supply chain and product portfolios. This is a critical moment to discuss analytics and automation for trade-spend optimization and demand forecasting.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "automation"
+    ],
     "mentionedAccounts": []
   },
   {
@@ -116,6 +281,23 @@
     "play": "platform",
     "products": [
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "FjR3RYY1Y4eGQzcFE_b2M9NQ",
+    "title": "A county-level look at the impacts of SNAP cuts",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQlpsSkpmMy1qUk9aRmhLZ241aGRYLXlBaThNXzlUcWotZVBQU2pjdm55aWVHcjhyaVpXZHkxVUFFU3pUbkFrZ3ZPZGtnX2VFRVBRbThPUVpRWlF0OE1uZDBxTkI0ejJBTDZacGtXcV8xd3pQ?oc=5",
+    "sourceName": "Brookings",
+    "publishedAt": "2026-12-18T19:03:35.000Z",
+    "analyzedAt": "2026-12-21T21:31:51.936Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "New analysis examines county-level impacts of SNAP benefit cuts, showing significant variation in purchasing power and consumer demand across geographies.",
+    "angle": "SNAP reductions reshape baseline demand across retail banners and geographies; CPG and retail customers need category-level demand insights to adjust inventory, promotion, and assortment planning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -562,6 +744,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "pNMkpsYW1wNVRtTTQ_b2M9NQ",
+    "title": "Sam’s Club Connect Adds In-Club Video Showcases, Meta Retargeting For Advertisers",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3pqN2V2MEhTV1lIdmtJOFV3X19FRDl0dzVpcFliMml6VktLSnVTNTlIeGVEQUh4eERWaU8tdGRfUDlHbU1jT20tWGFxdmNqWnpodTFsblNHSEswLWhXWDAwOXRzM0YxZUNoRVRZbHppNXdzTE54cmdrQnY1OEJqSTJjZFNtUm5YV2J3MlVuUmdLbEFYZ21oV3huWDdaRmd5c2FIVnpRMWRaWkZLMUFOU0ZzM2Jlamp5TmM4?oc=5",
+    "sourceName": "The Shelby Report",
+    "publishedAt": "2026-12-16T20:48:56.000Z",
+    "analyzedAt": "2026-12-21T21:31:51.936Z",
+    "updateType": "expansion",
+    "relevance": 1,
+    "summary": "Sam's Club Connect is adding in-club video showcases and Meta retargeting capabilities for advertisers, expanding retail media product features.",
+    "angle": "Sam's Club's enhanced retail media tools create new channels for CPG brands to reach members; customers need to measure and optimize spend across these new ad formats.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "BNa05WU1RSMGJVVnI_b2M9NQ",
     "title": "Nearly 20,000 cans of peaches sold at Walmart, Food Lion recalled due to potential lead contamination",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzdPQnU3RmRNR2Nvc0tXTFVqaXg0Wjc0N3lLUDVUMjB5UlMwNzBFd0thV244al9fd0JDTk1aRmxzNk00U0ZhUjBxVWc1cTZHZ0ZWMWw4dHVPZGlxV002d0g4cVo1TS1RU2JQRmFPVU1hY3p1MnJ2V0J3dDdTczlBeFM5VUs2N0lQUnZrTlltb1JIY1cyUGppUldMb3FTbC1OcHV0REtWdEhqYXRhNWg1Sm1iN3lic3FiUDB2d2l0M2RVdDJmdXp3Ym5EY29rcVkzNUtMVHZ0MkNVSTR0bUVr?oc=5",
@@ -711,6 +910,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "RKZlJqazVTMjFZWXc_b2M9NQ",
+    "title": "Do the Christmas veg price wars devalue and destabilise our food & farming systems?",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2dYYXA0QXdwSWpjSENpSzVnaUlvNHJPMlY1R055MmcyZWEwampsSkd0MUVmN0ExQ052YUcxdEwxVVM1eG9IQzlTQVA0TEFJR0pvYnBrZGdrMVh5OGdRN2xyLUZFWjdHc3JLd2hIT3U2OGxFVlpLYVU3eDRoZmw2YU5IUHRBT0h6RExkTTlTczNkM05JOVB3VkI0azNHS05qbUo4a1BIMjZqYVpLYW5ialM0a1AzUTJfRjk5S21YYw?oc=5",
+    "sourceName": "Wicked Leeks",
+    "publishedAt": "2026-12-16T15:51:51.000Z",
+    "analyzedAt": "2026-12-21T21:31:46.006Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Christmas-season price wars on vegetables are creating margin pressure and raising concerns about food system sustainability and farm profitability.",
+    "angle": "Aggressive promotional pricing on fresh produce is a key pressure point for CPG and retail customers. This is a moment to discuss analytics and automation—how to model pricing elasticity, margin trade-offs, and category performance during high-velocity promotional periods.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "aEtaMGRtYVdodWVYTT9vYz01",
     "title": "NGA urges USDA to reconsider proposed change to SNAP eligibility",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF94YWZBUEFGaVVNOGI4SkFsSVhWai1XSGxINzUzYXJnRU1OZVFyQTQxQjJHVExXd3J4SnpXaHdWNG8zczBGMHlRWG1qd3dCNUlIQWU0clc4QVJpTmNSb1RXYU5nTTMydnY2elhxS3drQzAzNWk0Rmljd3BFeFU3OXljSUJhZEhKeEdxTkFQSGtGQ2Y1bzFuRkdpYmdYOVhKZ0dmaWhueXM?oc=5",
@@ -834,6 +1050,26 @@
       "integrations"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "VkRjVmhsWTNkNFpuYz9vYz01",
+    "title": "Costco ecommerce sales grow 19.6% as it adds delivery options and AI features online",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zSDhnVlhzUHVXOUhNTUI4UmNmekp1WkNvUENnLWh1VU9lRzJLQkxYbHJ6S0NEaHNCQkNnbWNwRHZ4WldxSDB2TlBvU2ZCSEpNQnFfT3UtbUdvejUxREppOWtqTU1YUkdBUWVDTFZVVEQtQUhp0gF6QVVfeXFMTlA3OF9LWmVubURPeUQ3ck1aOUF3X1J6Qnk0VkVkTE54THZQSUF4TmlQVzFWR3JCUTdZcXl2ck9qaUh1WmxrQmdOM0dqZVlmZWZ1T19iOEc2OENBbWdtbVlLaFU2NFNrckdQb1dHeTdDYnVDcVhlY3d4Znc?oc=5",
+    "sourceName": "Digital Commerce 360",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "analyzedAt": "2026-12-21T21:31:54.291Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Costco ecommerce sales grew 19.6% year-over-year, with expansion of delivery options and new AI features integrated into its online platform.",
+    "angle": "Costco is investing heavily in AI and digital capabilities for customer experience and fulfillment—a signal of competitive pressure in retail tech adoption that affects how our retail customers think about data-driven decision-making and platform modernization.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
   },
   {
     "id": "kM1JqSkpVVXRYT1djP29jPTU",

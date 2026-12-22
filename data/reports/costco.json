@@ -1543,5 +1543,35 @@
         "publishedAt": "2026-12-15T21:27:37.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-22T19:50:22.882Z",
+    "source": "daily",
+    "headline": "Costco receives $489M tariff refund windfall and signals Kirkland Signature product changes; pricing and assortment planning opportunity",
+    "signals": [
+      {
+        "category": "Tariff refund windfall",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco received $489M in tariff refunds and is deploying capital to lower prices on high-volume categories (ground beef, toilet paper, Kirkland products). This signals margin compression in key categories and a need for real-time pricing and demand elasticity analysis to defend margins and optimize promotional ROI.",
+        "suggestedAction": "Contact the VP of Pricing or Category Strategy to explore whether they are using analytics to model the impact of these price cuts on volume, margin mix, and member acquisition. Propose an Analytics Suite proof-of-concept on demand elasticity across their top 20 Kirkland SKUs to support pricing decisions as tariff benefits normalize.",
+        "sourceName": "USA Today",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEJMZV96WlBvSmdwN2pIekhRWnJWZlgySDF2SXpKSkpSSWNiSXBDeDZvRmJ1ZzVEck9rVkFXMUNoR3BwaEY4UVNtWXJUeG9Ick5LYzQtY3ZNOWlPZGplblZaV2NnbS1ybElUdXpIYlFJel9sdDhRcmRQaXR5Y0dPbU5QcmkyS01oUXZqenRWWXk3am9zVmM4Nk5udW85S2ZXamtwcUtRQ2Q1TnFVc3pn?oc=5",
+        "publishedAt": "2026-12-20T08:00:00.000Z"
+      },
+      {
+        "category": "Kirkland Signature product changes",
+        "updateType": "brand",
+        "play": "analytics",
+        "score": 1,
+        "summary": "CEO announced upcoming changes to Kirkland Signature product line, suggesting assortment refresh or new SKU launches in Costco's highest-margin private label brand. Requires real-time insight into member demand, category trends, and competitive positioning.",
+        "suggestedAction": "Reach out to the Kirkland Signature or Merchandising leadership to understand the scope and timing of product changes. Offer to present how advanced analytics on member purchase behavior and category trends could inform the new assortment and forecast uptake by membership tier.",
+        "sourceName": "Allrecipes",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmJvdEkyN3M5OGQ0d2NiQ0VvRUI1OS00TXhfeE5XWDRaSVVXUzcxTEswcUJaaWlFQW9xOUNVT21ld1MzQlpFZ18tQUtnTVE5eVNnUjBtWFpLeS1BcnpmYjhvSHZ0cDNabmVCOFZpZ3B6Ti1WVWx6OUp0NkZPbHowMFNzZzE?oc=5",
+        "publishedAt": "2026-12-22T13:00:00.000Z"
+      }
+    ]
   }
 ]

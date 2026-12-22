@@ -2299,5 +2299,57 @@
         "publishedAt": "2026-12-15T08:57:40.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-22T19:50:26.620Z",
+    "source": "daily",
+    "headline": "Kroger navigating operational disruption and regulatory scrutiny; selective expansion activity continues amid merger uncertainty",
+    "signals": [
+      {
+        "category": "Supply-chain incident: ammonia leak at ice cream plant",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Ammonia leak at Springdale ice cream manufacturing plant hospitalized at least 3 workers. This is the type of operational incident where Workflow Automation's alerting and incident-response capabilities add value—routing alerts to supply-chain and operations teams.",
+        "suggestedAction": "Reach out to VP of Supply Chain Operations or Plant Management: frame this as a timely reminder of how automated alerts and incident playbooks (via Workflow Automation) can accelerate response and coordination across facilities in future events. Offer a brief review of their current alert configuration for manufacturing hazards.",
+        "sourceName": "WLWT",
+        "sourceLink": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEVhSFVNTU5EZ0UwaUZKX2E5ZExBQ3ZUcHQ2aXNKbmRzcldRZWExaWhsTlUzZldSNzhDd1FMYW9VY3NWQmpwSnFZd0MyUXJPd0tjaVlsS0pRanVYOUtfNE1yeVRqQUNLSzBRQlZXSnN6Z2NBb0FZQnpXY3VoZE5FUXA4N2g2MFJpRUUwR29RelhXTW8?oc=5",
+        "publishedAt": "2026-12-16T21:24:00.000Z"
+      },
+      {
+        "category": "New store opening (Cold Spring Kroger)",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "New Kroger location opened in Cold Spring. Single-store openings are routine for a 2,700+ store operator, but routine expansion activity confirms continued real-estate and operational growth requiring Core Platform coverage.",
+        "suggestedAction": "No immediate action needed; file as routine expansion activity. Monitor pace of new openings and acquisitions (merger with Giant Eagle pending regulatory review—if approved, significant Data Integrations and Core Platform onboarding play).",
+        "sourceName": "LINK nky",
+        "sourceLink": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RdzBBQlZ3Q0x6ZXZWZ0hkZTVuMDRTdkVkQjh0U0xPWVRjcUJXYzRydUt1M0x6LW5rSmdjSy1HZFR6TE1tbUtDM1JFYmcxakZDcEZXYnc1aTcxR3Q5LXRuRnk4VUlvaUJjbG1qZkFqdTd2Vm9uN0s3Rg?oc=5",
+        "publishedAt": "2026-12-18T17:32:59.000Z"
+      },
+      {
+        "category": "New distribution/format investment ($36M Sears conversion)",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Kroger investing $36M to convert a former Sears location into a retail/grocery format. Capital deployment signals confidence in expansion and new operating models, requiring Core Platform scaling.",
+        "suggestedAction": "Ask Kroger's Real Estate or Store Operations lead about the new format's data requirements and whether it will be onboarded to the platform. If it represents a new store banner or business unit, confirm integration and analytics coverage.",
+        "sourceName": "MLive.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdIZU5pcDVRUjI1OXRaNGFjdVI3SWY4SXR0VlRMb1Roc3F3d3VDMmRxUER1bzJwOUlxQjlfazhFTE1BUDFWY1ZVRmQ0eTNZMWN5UVRSZ0VuZWhkWDdYQjY2VjRBRkFRTC1tdG93YUppZzdhdko5M3ZGb0w3TWMxT0FybEdRMkFhMEd1UDlsejZFalZ2S1p2czBQTkZuR0t2YUFqTXViX1ZCdXVYb2pEWEtfVnNTMElsdDBSU2Q5dUZoNHc?oc=5",
+        "publishedAt": "2026-12-20T13:30:00.000Z"
+      },
+      {
+        "category": "Leadership reshuffling (C-suite appointments)",
+        "updateType": "leadership",
+        "play": "none",
+        "score": 0,
+        "summary": "Kroger announced 2 new C-suite executives as part of ongoing leadership restructuring. New executives may review vendor relationships as part of onboarding; standard awareness signal.",
+        "suggestedAction": "Track the names and portfolios of the new executives (strategy, operations, technology). If either oversees data, analytics, or supply-chain operations, schedule a brief introduction call to reinforce Account Intelligence value and answer questions.",
+        "sourceName": "Grocery Dive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2pTRWhTX3VieXFSYU5HdVJoY1lzSGw2ZVphZks4SXg5bHBhSHg0REVqUi05djdtOUFQWUdUai1WZi1iYm9KckVjUFhlSWJ6dElrV2xqOXdUN3d0emFXMFJJa3cyamVRNlBlVGM5VkFod1czaHpuMzY0LTlYSWhXd0ZxS1FjSkRFaU11cFJjWUltdXRxNXg5Vkk3dWowS0VrVG5uSTNvZ0V6bWtQY0w2OVVIbWZuWFQ2UUtmUV9RcnBxVlJzd0pXeFhfSkJ0dk0tTmNDRG93?oc=5",
+        "publishedAt": "2026-12-21T18:49:34.000Z"
+      }
+    ]
   }
 ]

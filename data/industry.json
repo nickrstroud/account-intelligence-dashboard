@@ -1,5 +1,253 @@
 [
   {
+    "id": "1jdXN0b21lcnMvODg2NTU0Lw",
+    "title": "How c-stores are built to win with GLP-1 customers",
+    "link": "https://www.fooddive.com/news/how-c-stores-are-built-to-win-with-glp-1-customers/886554/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-22T16:24:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:10.736Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Convenience stores are adapting formats to serve GLP-1 customers, who seek indulgent but modified snack options as appetite-suppressant drug use grows.",
+    "angle": "GLP-1 medication adoption is forcing CPG and retail assortment and pricing decisions—a demand-forecasting and category-analytics conversation for customers with c-store and snacking exposure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1kby1iZXR0ZXIvODg2NTIxLw",
+    "title": "General Mills innovation pays off, but company ‘must do better’",
+    "link": "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:10.736Z",
+    "updateType": "earnings",
+    "relevance": 1,
+    "summary": "General Mills reports that new products like Cheerios Protein are performing well, but incoming CEO Dana McNabb says the company must do more to accelerate growth.",
+    "angle": "CPG innovation pressure and category-mix shifts are live—customers benchmarking against General Mills' playbook may need deeper analytics on new-product performance and consumer demand signals.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "JlYWQtYm9hcmQvODg2NTUyLw",
+    "title": "Activist investor pushes for overhaul at Wonder bread maker",
+    "link": "https://www.fooddive.com/news/activist-investor-flowers-foods-wonder-bread-board/886552/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-22T16:00:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:15.506Z",
+    "updateType": "restructuring",
+    "relevance": 1,
+    "summary": "Activist investor Hestia is pushing Flowers Foods to overhaul its board and abandon its 'better-for-you' strategy as shares hit 20-year lows.",
+    "angle": "Market signal on CPG portfolio strategy challenges—relevant to CPG manufacturers evaluating product mix and category performance analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "wWVdGNFlsTkRVVGRIP29jPTU",
+    "title": "Tariff discounts at Costco. What the warehouse retailer is doing",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3ktOFV5SUpYczAyMDR3bkY1WEoxRzlJX0dtNVdFdGZ0UlRhUFljVVBHNjhDT2xqcUF6YVJ0ODNSdTNYSDM0N09zb3lOWVNVb3MxTWRfSHJKSmVsZEZmWmlnTUhScUZrcjVuU082TzRWeFJ5T0pPUzFpdElHWnNIbzhpLVJ2eWFRMVNLMkxpX1phZmJVV3drbS1NaDlQZnhzQXN0YWF4YlNDUTdH?oc=5",
+    "sourceName": "Detroit Free Press",
+    "publishedAt": "2026-12-22T15:57:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:15.506Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco receives tariff refunds and passes savings to customers, signaling active tariff management and price competition in warehouse retail.",
+    "angle": "Costco's tariff-driven pricing moves demonstrate how large retailers are navigating cost pressures; timely for customers modeling competitive scenarios and margin impacts.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "ZXJ5LXRyZW5kcy84ODYyNjMv",
+    "title": "Sizing up 2026: A look back at our top grocery forecasts",
+    "link": "https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-22T15:43:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:10.736Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Grocery Dive reflects on 2026 forecasts about GLP-1 consumption shifts, multicultural cuisine interest, and limited digital innovation in grocery retail.",
+    "angle": "GLP-1 is reshaping food consumption patterns—a critical demand signal for CPG and retail customers to track in their category and pricing strategies.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "ZS1wYXktcGFjay84ODYxOTAv",
+    "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+    "link": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-22T15:20:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:10.736Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Senator Edward Markey sent letters to retailers including Amazon, Walmart, and Target, urging them to keep tariff refunds out of executive compensation packages.",
+    "angle": "Tariff refund allocation is under political scrutiny—Walmart and Target need to track refund flows and ensure transparency in how recovered tariff costs are deployed, an analytics and reporting priority.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Target"
+    ]
+  },
+  {
+    "id": "hbnNhcy1jaXR5Lzg4NjUyNy8",
+    "title": "Hy-Vee to acquire 11 stores from family-owned grocer",
+    "link": "https://www.grocerydive.com/news/hy-vee-expansion-acquisition-mkeevers-price-chopper-kansas-city/886527/",
+    "sourceName": "Grocery Dive",
+    "publishedAt": "2026-12-22T14:43:45.000Z",
+    "analyzedAt": "2026-12-22T19:51:10.736Z",
+    "updateType": "ma",
+    "relevance": 1,
+    "summary": "Hy-Vee is acquiring 11 stores (10 Price Chopper stores and McKeever's Market & Eatery) from family-owned grocer McKeever.",
+    "angle": "Grocery consolidation continues to reshape competitive landscape and data/systems integration needs for retailers managing new store banners and formats.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "elpYSkhRM2MxUTNWTj9vYz01",
+    "title": "How P&G’s new brand operating system scales marketing with agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ozaUphVWpCaUxkWnlnSV9iMEcwSzVvWkNQYU1IWVR1emJRV24wT3d4WUtlX09aMzlUZ0hEbkhsMXQwVWNicUYxSUFESk4wbnVRajE3THV0dklmZVZnX1pIOTlNNmxPUHM0QzVHT3dCVk5lczJteFZqWW1kWW5nWlFieXY0a3hjSFVqVmViWXpsUmZBQUdvckk4MXN5U1FTOEloWU0zZXJHQ3c1Q3VN?oc=5",
+    "sourceName": "Marketing Dive",
+    "publishedAt": "2026-12-22T13:18:18.000Z",
+    "analyzedAt": "2026-12-22T19:51:26.725Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Procter & Gamble announced a new brand operating system powered by agentic AI to scale marketing operations.",
+    "angle": "P&G's adoption of AI-driven marketing automation reflects industry-wide shift toward intelligent workflow tools; relevant context for Account Intelligence customers evaluating automation and analytics capabilities for marketing and supply-chain functions.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "6YUdSUFVsQkxiWEpSP29jPTU",
+    "title": "Walmart Buys Self-Serve CTV Ad Platform 06/23/2026",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1Y4U1VUMGFLUDcxRXl4OGFLRnZGbHNMMDBvcXF0Z1JiLTdWbUpGMGg2ZXhOSm5fTlNQeFFDa3VkRHFzNXIwcXl4WEl2YVdLZFBjT0plWWg4M0pnMkFGY0NXWmtWRkFZdmktSGxXZUdVVE1tT0dnSjZJM2tVV2Y0U1pqdjRUdGNzai04ckY5MUdzaGRPUlBLbXJR?oc=5",
+    "sourceName": "MediaPost",
+    "publishedAt": "2026-12-22T11:23:08.000Z",
+    "analyzedAt": "2026-12-22T19:51:26.725Z",
+    "updateType": "expansion",
+    "relevance": 2,
+    "summary": "Walmart acquired a self-serve connected TV (CTV) ad platform, expanding its retail media and advertising capabilities.",
+    "angle": "Walmart's investment in CTV and retail media signals acceleration of first-party data and advertising tech—a key revenue stream for large retailers that Account Intelligence customers need to track and optimize through advanced analytics and audience segmentation.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "s1MGVra3hSa1JLZGc_b2M9NQ",
+    "title": "The 6 Retail Media Trends That Shaped 2026",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmc2UWJGamdEWVpldTI3M0Vxci1WbFZ4SFZrdnRLVHQ4emhvRk9vSkVSRzRoMTFxOXdaa2ZwYmU2QVJYUnZ0NGpKT3cyTkRqRW1oTkF5azRjUXZGUUFVRWhKSWxxbTRPZV8wbkNWYjgtZm5veW9CUk50ekkxRkRKdg?oc=5",
+    "sourceName": "ADWEEK",
+    "publishedAt": "2026-12-22T11:00:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:21.536Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Overview of retail media trends that shaped 2026, covering advertising and customer engagement strategies.",
+    "angle": "Retail media networks are growing in importance for CPG brands and retailers. Understanding platform capabilities for retail media analytics and insights can support customer expansion into this revenue channel.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "yb2R1Y3RzLWFuZC1mcm96ZW4",
+    "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+    "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
+    "sourceName": "Federal Register (Rule)",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:30.386Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "FDA is revoking 12 obsolete standards for dairy products (milk, cream, cheeses, frozen desserts) to reduce redundant regulatory requirements.",
+    "angle": "Deregulation of dairy standards reduces compliance burden for CPG manufacturers and simplifies product labeling/formulation workflows—a backdrop for customers managing dairy portfolios.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hc3Npc3RhbmNlLXByb2dyYW0",
+    "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+    "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
+    "sourceName": "Federal Register (Proposed Rule)",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:30.386Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA proposes stricter SNAP retailer eligibility rules, enhanced verification at application, increased disqualification periods, and higher penalties for SNAP violations and fraud facilitation.",
+    "angle": "Stronger SNAP compliance rules require retailers and CPG suppliers to audit retailer partnerships and SNAP redemption workflows; this creates urgency around automation and audit controls for affected customers.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WdmJFMTVkakJSYkdVP29jPTU",
+    "title": "Costco is lowering prices on some popular items from tariff refunds",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVFLNUZTYWd6NTFRQkgwNzZmX3ZyYWUyTVcyNDZZOUFfLTdKZUJ4RDEwVUYyWXpIdDFFdjR2eDcxczcxUDd6QU10eE1TRW8zOUdDQ1Q2a1VMSkpzVlo1UHZuYjdFVGc5LXJhdnBrcWlkeXVYM2l6aGhMeHhxN00xdWtwamlGNWJxdHpLY1FJcURQRlVIczh6bnEzODRkV19iaWhQbE1VbXRWbVR2UEJKYndYOGFaaXVvbE15djBRbGU?oc=5",
+    "sourceName": "9News",
+    "publishedAt": "2026-12-21T22:36:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:21.536Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco is passing tariff refunds (nearly $490M) to customers by lowering prices on popular items including ground beef, toilet paper, and coffee.",
+    "angle": "Major retailer using tariff recovery to drive price competitiveness and customer traffic. CPG suppliers need to understand how Costco margin decisions and tariff gains flow to shelf pricing—critical for category and pricing teams.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "RCVGIzbFdOV0pOTXc_b2M9NQ",
+    "title": "Costco gets $489M in tariff refunds. Here's what's cheaper",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ycjh6bVZoOXV5bThkZ1pxWHpocU9NN3RtaXFwanBfMFI4RDR3S1hPYzJsRmZtWDNSZXVCQlNKdHU5NklHRGU3ZjhuaDBlX25QR2ZNdU1MSUxvbFpvd0dGazIyRGFIWDFucGk2UHJEcTBTb3lWNWJNMw?oc=5",
+    "sourceName": "Charlotte Observer",
+    "publishedAt": "2026-12-21T21:59:08.000Z",
+    "analyzedAt": "2026-12-22T19:51:15.506Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco receives $489M in tariff refunds and passes benefits to shoppers, with selective product repricing.",
+    "angle": "Major tariff refund for a named account signals pricing strategy shifts and competitive pressure; relevant for customers tracking pricing power and cost-of-goods changes.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
     "id": "ZNdFMyRTBkR3BCUVE_b2M9NQ",
     "title": "Walmart Connect to extend ad capabilities to Sam’s Club, international",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORWc4ek5Hc2Ftc29GZDEyWXdodlFUM01TdXd1ZWVlekQ3RFNTLW4tY2E5VzNIcEdHaXA2Vjd1QWQwcWVfWHJ6Q1hyT3JZRW9WdHMyUmNPYUZKVWNtNUgtTkZ3eDk2SDZWWlN3cVlHU2t1dUk4dHQwR1owXzFueWFYQTJ5Q3RqQnFJLVMtS2E0dGpBQQ?oc=5",
@@ -143,6 +391,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "BZVUZPUmtOVlRrbEI_b2M9NQ",
+    "title": "Recall roundup: Packaged breads, chocolate bars, salad greens and breakfast bars pulled from shelves - WBAL-TV",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGl4UTV5d2dNbFRvcDBWRVp2WW0wVlN0ZWoxY2dYUUY2WDhlT3FQVnkwaFRYdUxKemZleXZEUWVLTlBXUnNqSWJVS3FsQUo2UHV1anFUTzdCdUF1YUVBVGZBdVh0ajQzQko0aFNqQ2xKRjBJR241M0xmVnZtR0VPZ0R2eXg0YUFORkNVTklB?oc=5",
+    "sourceName": "WBAL-TV",
+    "publishedAt": "2026-12-21T00:05:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:21.536Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Multiple food product recalls reported including packaged breads, chocolate bars, salad greens, and breakfast bars pulled from shelves.",
+    "angle": "Food safety recalls require rapid cross-company coordination—alerting, approval workflows, and visibility into affected SKUs and retail locations. Automation and integration capabilities help CPG and retail teams respond.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
     ],
     "mentionedAccounts": []
   },
@@ -641,6 +907,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "SklRVEJxY3pOb1ZIYz9vYz01",
+    "title": "Food stamp shoppers would keep the right to buy groceries online for good, and states could not charge certain card fees, under the farm bill now in the Senate",
+    "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPM2NDcG1Odnpvc1hrNUJRa3Z5dlFTWngxYS1wWFByWktkYUI0V3g0eHQzMnByMExHMDY0OWtoejNhX1pTel9mMnl2LXIwTzFZOTZzNHUwQ0l3alhYVW1LSjVjdHUzamRWekxDLWM1Mm9XVGJKeUdTaTZOS2pVdDJDdmJPQTNwM2ZKR3dDaTA2TXNodEtNaUd4Yk9nQjJmd2RfcWRYYUdMNmV4S0xCd21NS3JLTlVZWEpvOV8wN0c0VGYtUGw1eUtGcTJtU0xCaVQ4NTh5eEw5LWVuaFZlMVJkYzFGM3dpZUJTVGV4Q1M5a3N2dDN4V1RiTVhEV1JNZTBVa2xKUVNIcndZUkoyeHNiQUVhRGgzN083RWUza2ZfY28yZDRaNXQyaEtlcm1tWm5PQlYzaVpLaXBmak5kMXNPbkJIQTBqczNoVHc?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-17T13:49:44.000Z",
+    "analyzedAt": "2026-12-22T19:51:26.725Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "The Senate farm bill would permanently grant SNAP recipients the right to purchase groceries online and restrict states from charging certain card fees.",
+    "angle": "SNAP online purchasing expansion drives growth in e-commerce grocery channels for large retailers and CPG brands; Account Intelligence customers need to model demand, pricing, and promotion strategy across SNAP-eligible products and channels.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "FUY214alJGWmxOa1U_b2M9NQ",
     "title": "Walmart is tapping creators to help it get a bigger slice of ad budgets",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVlQOXp0ZzgyeW9YX244eWlRX3FmMWNyVThyMFZOQ0piRDVaYTlkNnNxZG10Q0lWRU9YN1lyOHYwbTBVV1JGeDBRQXRSS19lR3dsX3lhbW1fMW9pZ1hNMnZiUi1FMjRaNlVTbnBrU2poQ1pOZ2dqVC1mNGs5Yms1Njc3NnVWY09YSU1lSDV3cWJvTTA4SXZweVpMREcyeDVOTi1TcmxjRFZlNkU?oc=5",
@@ -1030,6 +1313,23 @@
     "products": [
       "automation",
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "WlBWVFJPYzBoQmJsRT9vYz01",
+    "title": "How Proactive Planning, Retail Support and Research Will Help Grocers Navigate Challenges in Banana Industry",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWhFeFVENXRXUXp6V1hDSlNqenJEOTBhOXlWYlI5ZEYzS1NpbWtvcTJDS3k3Zll0XzdJel9VZS1kV29EMEJhZ1NUbW1tcTZ2dGRaNm1VVGlXRFEwTGlFM0JCTEVCNE1iSDFCeEJSaF9sWS1mbjBua09odFl1N01IWU5fdGYzZTRLMGRudGxhaWt6b2dDbkItdkt5WW1jcTg1RHQwbTRSZ1BmY29ob3U1a1RFaE1COVphTjZPVTROc0hBblE?oc=5",
+    "sourceName": "Progressive Grocer",
+    "publishedAt": "2026-12-16T12:40:00.000Z",
+    "analyzedAt": "2026-12-22T19:51:21.536Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Article discusses proactive planning and retail support strategies for grocers navigating challenges in the banana industry.",
+    "angle": "Commodity supply-chain volatility (banana sourcing disruptions) requires dynamic forecasting and cross-functional visibility. Good conversation starter on supply-chain planning capabilities.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },

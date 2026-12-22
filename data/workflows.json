@@ -73367,5 +73367,583 @@
     },
     "doneWhen": "Completed check-in with [Chief Strategy Officer / VP Merchandising]; identified Roundel's data infrastructure priorities and confirmed fit for Account Intelligence Analytics expansion (or confirmed no expansion opportunity).",
     "generatedAt": "2026-12-21T21:31:27.803Z"
+  },
+  "a_yw2mmh": {
+    "signalId": "a_yw2mmh",
+    "account": "Procter & Gamble",
+    "signalTitle": "Agentic AI and brand operating system",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite across P&G brand marketing teams by positioning demand and pricing insights as inputs to their new agentic AI operating system.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "Chief Marketing Officer / VP Brand Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm P&G's agentic AI brand OS timeline and which brand teams (categories) will pilot first.",
+          "Map current Analytics Suite footprint: which brands and teams currently use demand/pricing analytics; identify coverage gaps.",
+          "Check renewal status and any open product feedback or technical debt that could block expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics) on the AI OS use case and confirm Analytics Suite capability for autonomous decision inputs.",
+          "Loop in CSM lead for brand teams already on Analytics Suite to understand current workflows and feed into the pitch.",
+          "Agree: AE leads expansion conversation; CSM leads technical enablement and pilot design."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–7",
+        "tasks": [
+          "Outreach to [Chief Marketing Officer] or [VP Brand Strategy]: short email focusing on their agentic AI launch and how demand/pricing analytics can accelerate autonomous brand decisions.",
+          "Request 30-min discovery call to understand pilot scope, data inputs, and decision workflows."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct discovery: map which brand teams, categories, and decisions (pricing, promotions, assortment) feed the AI OS; clarify data refresh and latency needs.",
+          "Design pilot: scope Analytics Suite modules (demand forecast, price elasticity, market-share) that feed AI OS; define success metrics (decision velocity, forecast accuracy, SKU coverage).",
+          "Proposal: estimated cost per brand team, go-live timeline (60–90 days), and integration with their AI platform/APIs."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21+",
+        "tasks": [
+          "Log pilot contract and go-live date in CRM; assign implementation lead.",
+          "Track: brand teams onboarded, analytics modules deployed, AI OS integration live, forecast accuracy uplift vs. baseline.",
+          "Monthly check-in with [Chief Marketing Officer] on pilot results; plan Phase 2 rollout to remaining brand portfolio."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "P&G's Agentic AI Brand OS: Scaling Demand & Pricing Analytics",
+      "body": "Hi [Chief Marketing Officer],\n\nWe heard about P&G's new agentic AI brand operating system—exciting step toward autonomous marketing decisioning at scale.\n\nWe've been thinking about how demand forecasting and pricing analytics can feed directly into those workflows: better inputs to AI, faster brand-team decisions, stronger decision velocity. Many of your peers in CPG are building similar setups.\n\nWould love a brief conversation about your pilot scope, data inputs, and timeline. Likely a quick fit.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is launching agentic AI brand OS—natural expansion for Analytics Suite (demand, pricing, market-share feeds to autonomous marketing decisions). CSM leads enablement; AE owns expansion conversation with CMO/Brand Strategy. Discovery needed on pilot scope, data cadence, and AI integration. High-fit, high-dollar play.",
+    "crmTask": {
+      "title": "P&G Analytics Suite Expansion: Agentic AI Brand Operating System",
+      "due": "In 7 days",
+      "notes": "Signal: P&G launching agentic AI brand OS for autonomous marketing decisioning. Opportunity to expand Analytics Suite (demand forecast, pricing, market-share) across brand teams as AI inputs. Products owned: Platform, Analytics, Integrations. Whitespace: Workflow Automation for retail alerts. Pilot scope and data integration to be confirmed in discovery."
+    },
+    "doneWhen": "Analytics Suite pilot contract signed with at least 2 brand teams, targeting 60–90 day go-live with AI OS integration defined.",
+    "generatedAt": "2026-12-22T19:50:39.989Z"
+  },
+  "a_1t96hof": {
+    "signalId": "a_1t96hof",
+    "account": "Procter & Gamble",
+    "signalTitle": "Shelf monitoring and inventory optimization",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to operationalize shelf-monitoring alerts and reduce response time to out-of-stock and planogram violations across retail locations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Supply Chain Operations Lead + VP Retail Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm P&G's shelf-monitoring deployment scope (brands, channels, retailers covered) and current alert handling process.",
+          "Review existing Core Platform and Data Integrations usage; identify which teams consume shelf data and what manual steps still exist.",
+          "Check renewal timeline and product expansion headroom in account."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Account Executive and Product on the shelf-monitoring signal; confirm Workflow Automation readiness and retailer-specific alert playbook templates.",
+          "Coordinate with Customer Support to flag any pending integrations or data quality issues that could affect alert routing.",
+          "Agree that CSM/Acct Mgr. leads expansion conversation; AE supports for scope and licensing discussion."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–7",
+        "tasks": [
+          "Send brief intro email to [VP Retail Merchandising] and [Supply Chain Operations Lead] referencing their shelf-monitoring investment and how workflow automation can route real-time alerts to the right teams.",
+          "Propose 20-minute call to map current alert workflow (delays, manual steps, stakeholders) and explore how automation could cut response time."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Conduct workflow discovery call with [VP Retail Merchandising], [Supply Chain Operations Lead], and merchandising/category leads; document alert types, approval chains, and integration needs.",
+          "Develop a 30–60 day pilot scope (1–2 retail banners, alert types: out-of-stock + planogram violations) and playbook template aligned to their processes.",
+          "Present expansion proposal with pilot timeline, success metrics (time-to-alert, remediation rate), and estimated automation savings."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion opportunity in CRM; tag with 'Workflow Automation pilot' and renewal date.",
+          "Schedule 30-day check-in post-pilot to measure alert adoption and plan full rollout.",
+          "Document retailer-specific alert playbooks and P&G approval workflows for Product feedback."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Turning shelf-monitoring data into action: automating real-time alerts for your retail teams",
+      "body": "Hi [VP Retail Merchandising] and [Supply Chain Operations Lead],\n\nWe've heard about P&G's investment in real-time shelf monitoring—a smart move for maintaining product availability. We also know that speed matters: getting out-of-stock and planogram-violation alerts to your merchandising and category teams in time to act is what moves the needle.\n\nWe've built Workflow Automation specifically for this: routing alerts to the right team in real time, with built-in approvals and playbooks that handle the busywork. Would a quick call next week make sense? We'd love to map how you're handling alerts today and explore where automation could save your team time and improve shelf compliance.\n\nLooking forward,\n[Your name]"
+    },
+    "slack": "P&G is deploying real-time shelf monitoring at retail—a natural fit for our Workflow Automation product (currently whitespace in their account). They own Platform, Analytics, and Integrations; automating alert routing and approvals to merchandising and category teams is the play. CSM/Acct Mgr. leading discovery and pilot scope; AE supports expansion licensing. Can we confirm Workflow Automation readiness for retailer playbook templates?",
+    "crmTask": {
+      "title": "P&G Workflow Automation Expansion – Shelf Monitoring Alerts",
+      "due": "In 7 days",
+      "notes": "Signal: P&G deploying real-time shelf-monitoring tech. Whitespace: Workflow Automation for operationalizing out-of-stock and planogram-violation alerts. Contacts: [VP Retail Merchandising], [Supply Chain Operations Lead]. Pilot approach: 1–2 retail banners, 30–60 days. Success metrics: time-to-alert, remediation rate. Tie to renewal cycle and account expansion revenue."
+    },
+    "doneWhen": "Workflow Automation pilot proposal approved by [VP Retail Merchandising] and [Supply Chain Operations Lead]; pilot start date confirmed.",
+    "generatedAt": "2026-12-22T19:50:40.750Z"
+  },
+  "a_1d4qqvv": {
+    "signalId": "a_1d4qqvv",
+    "account": "PepsiCo",
+    "signalTitle": "New product category expansion",
+    "play": "onboard_expand",
+    "goal": "Position Analytics Suite as the analytical backbone for PepsiCo's hydration powder category expansion, unlocking pricing, demand, and competitive share insights.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP of Strategy or Category Management",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review PepsiCo's hydration category timeline, go-to-market phase (pilot, regional, national), and key decision-makers (category, pricing, supply chain).",
+          "Confirm current Analytics Suite gap: check if demand forecasting or pricing analysis are live today or only on platform + automation.",
+          "Scan renewal and account health: flag any open support issues or renewal concerns that could block expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on the expansion window and competitive intensity in hydration; agree on sizing and proposal scope.",
+          "Sync with Product: hydration category pricing/share models + multi-category portfolio analysis as feedback for roadmap.",
+          "CSM to lead engagement; Sales joins proposal phase if expansion involves new SKU or volume commitments."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Email [VP of Strategy or Category Management] with a warm, specific note: hydration powder launch, the analytics gap (pricing elasticity, demand by segment, share tracking), and a brief win from a comparable beverage or snack launch.",
+          "Offer a 30-min call to map category roadmap and explore how Analytics Suite can accelerate go-to-market confidence."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Discovery call: understand hydration category timeline, pricing strategy (premium vs. value tier), competitive set, and demand planning process.",
+          "Build scoped proposal: Analytics Suite modules for price sensitivity, demand forecast templates, and share modeling tailored to hydration + broader beverage portfolio.",
+          "Pilot plan: recommend one market or segment as initial Analytics Suite deployment (e.g., pricing analysis for initial SKU launch or regional demand forecast).",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion opportunity in CRM with category timeline, competitive context, and estimated Analytics Suite contract value.",
+          "Track adoption: pilot completion, go-live readiness, and feedback into Product for multi-category pricing and forecasting.",
+          "Win-back metric: measure if Analytics Suite accelerates pricing and demand confidence for hydration launch; capture as reference case."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Hydration Powders Launch: Analytics-Driven Pricing & Demand Confidence",
+      "body": "Hi [VP of Strategy or Category Management],\n\nCongratulations on PepsiCo's move into hydration powders—a high-growth adjacent category with fierce competitive dynamics. We've been tracking your platform and automation use for demand and supply alerts, and we thought this new launch could be a perfect moment to bring Analytics Suite into your toolkit.\n\nHydration pricing and share are notoriously elastic across segments and geographies. Our analytics team has helped beverage and snack companies model price sensitivity, forecast category demand, and track competitive share in real time—all within the first 90 days of launch.\n\nWould you be open to a 30-minute call to map your go-to-market timeline and explore how Analytics Suite can accelerate your pricing and demand confidence for this category?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "PepsiCo is launching hydration powders—a new beverage category with pricing and share modeling needs. This is a natural fit for Analytics Suite expansion (whitespace). CSM to lead discovery and pilot proposal scoped to hydration pricing and demand forecasting. Sales to support if expansion deal involves contract terms. Expect proposal by Day 21.",
+    "crmTask": {
+      "title": "PepsiCo Hydration Powder Launch – Analytics Suite Expansion Opportunity",
+      "due": "In 21 days",
+      "notes": "Signal: PepsiCo strategic investment in hydration powder category expansion within beverage portfolio. Whitespace: Analytics Suite for pricing elasticity, demand forecasting, and competitive share tracking. Suggested contact: VP of Strategy or Category Management. Go-to-market timeline unknown—confirm in discovery. Competitive intensity high in hydration space; Analytics Suite can accelerate launch confidence. Proposal scope: price sensitivity analysis, demand forecast templates, share modeling for hydration + broader beverage portfolio. Pilot recommendation: one market or segment for pricing and demand analysis."
+    },
+    "doneWhen": "Analytics Suite proposal signed and pilot launch plan scheduled within 90 days of hydration category go-to-market announcement.",
+    "generatedAt": "2026-12-22T19:50:41.292Z"
+  },
+  "a_rk7ju9": {
+    "signalId": "a_rk7ju9",
+    "account": "Costco",
+    "signalTitle": "Tariff refund windfall",
+    "play": "onboard_expand",
+    "goal": "Win Analytics Suite footprint in Pricing and Category Strategy by demonstrating demand elasticity modeling on Kirkland SKUs during tariff-driven repricing cycle.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing and Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Costco's $489M tariff refund deployment timeline and which categories/SKUs are repricing (use financial analyst reports and trading calls).",
+          "Map current platform coverage: who owns pricing and category strategy today, and are they reporting to a CFO or Chief Merchandising Officer?",
+          "Check renewal date, NRR, and whether Analytics Suite has been evaluated or rejected in the past."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Align with Account Executive on expansion strategy: does Pricing have budget authority, or does this go through Procurement/Finance first?",
+          "Brief Product on the use case: demand elasticity modeling during margin compression is a high-value analytics motif; gather 2–3 customer examples or win collateral.",
+          "Identify internal champion: is the current [VP Pricing and Category Strategy] an innovator, or do we need to work through a subordinate or peer first?"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Pricing and Category Strategy] with a personalized note on the tariff windfall repricing cycle and the elasticity question it raises for Kirkland private label.",
+          "Offer a brief 20-min call to discuss how other retailers are modeling volume and margin trade-offs during price reductions—position as peer insight, not product pitch.",
+          "If no response in 5 days, loop in [Chief Merchandising Officer] via Account Executive to validate interest and unlock the conversation."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Co-design a 4-week Analytics Suite proof-of-concept: ingest 12 months of POS and pricing data for top 20 Kirkland SKUs, build elasticity models by category and geography.",
+          "Define success metrics: forecast accuracy on volume lift/margin impact for a 5–10% price reduction on 2–3 pilot SKUs.",
+          "Secure executive sponsor and IT resource allocation (data extract, API validation) before kickoff.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log weekly PoC progress in CRM; track data quality, model iteration, and stakeholder engagement (Pricing, Merchandising, Finance).",
+          "At PoC close, capture win criteria: elasticity insight accuracy, speed-to-insight vs. current process, and appetite for full deployment.",
+          "Close loop with Product on use-case feedback: Kirkland SKU elasticity, private-label repricing scenarios, and cross-category margin trade-off modeling."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling Kirkland elasticity during tariff repricing—4-week PoC",
+      "body": "Hi [VP Pricing and Category Strategy],\n\nCongratulations on Costco's tariff refund. The challenge now: modeling how 5–10% price cuts on ground beef, toilet paper, and Kirkland products will impact volume, margin mix, and member acquisition as the windfall normalizes.\n\nWe work with other high-volume retailers on demand elasticity during repricing cycles. A few have used advanced analytics to stress-test Kirkland price cuts across geographies and member segments—and found unexpected upsides in adjacent categories.\n\nWould a brief conversation on how you're currently modeling this be helpful? Happy to share what we're seeing elsewhere.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Costco tariff refund windfall ($489M) is driving repricing on Kirkland, ground beef, and TP. Signal: strong need for demand elasticity and margin-mix modeling. Outreach play: contact VP Pricing on Analytics Suite PoC (top 20 Kirkland SKUs). CSM leads; AE aligned on budget path and champion validation. First call Day 3–5, PoC kickoff Day 7–14 if warm.",
+    "crmTask": {
+      "title": "Expand: Analytics Suite PoC – Kirkland demand elasticity during tariff repricing",
+      "due": "In 5 days",
+      "notes": "Context: Costco received $489M in tariff refunds and is deploying capital to lower prices on high-volume categories and Kirkland private label. This repricing cycle creates urgency for real-time demand elasticity and margin-mix modeling—a core use case for Analytics Suite. Current platform coverage is Core Platform only; Pricing and Category Strategy have no analytics tooling. Opportunity: 4-week PoC on top 20 Kirkland SKUs to model volume and margin impact of tariff-driven price cuts. If successful, path to full Analytics Suite deployment across Pricing, Merchandising, and Finance. Whitespace validation: integrations for new-market rollouts also relevant post-PoC."
+    },
+    "doneWhen": "Analytics Suite PoC contract signed and data ingestion (12-month POS and pricing data for top 20 Kirkland SKUs) has begun.",
+    "generatedAt": "2026-12-22T19:50:43.418Z"
+  },
+  "a_1p5sq9z": {
+    "signalId": "a_1p5sq9z",
+    "account": "Kroger",
+    "signalTitle": "New store opening (Cold Spring Kroger)",
+    "play": "onboard_expand",
+    "goal": "Confirm new Cold Spring store is live on the platform and position analytics and integrations for future acquired banners post-Giant Eagle approval.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Check Account Intelligence backend: confirm Cold Spring store identifier exists and data is flowing to Core Platform",
+          "Review Kroger's renewal date, platform coverage (store count, business units), and automation deployment scope",
+          "Flag Giant Eagle regulatory timeline in account notes for integration readiness planning"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Slack Product team: new store adds to platform usage; confirm scaling readiness",
+          "Brief Sales: Giant Eagle approval would unlock Data Integrations expansion and significant banner onboarding; request alignment on timeline and champion"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Reach [VP Store Operations] with brief: confirm Cold Spring is live, acknowledge routine growth, preview analytics and integration opportunities when Giant Eagle clears regulatory"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "If Giant Eagle approval imminent: schedule pre-integration planning call (scope, data sources, timeline) with [VP Store Operations] and banner teams",
+          "If regulatory pending: send one-pager on analytics ROI for pricing/demand across merged portfolio to establish readiness"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log new store onboarding in CRM; set renewal check-in for 60 days pre-renewal",
+          "Track Giant Eagle regulatory news; trigger expanded Data Integrations and Core Platform play upon approval"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Cold Spring store live—and a head start on analytics and integrations",
+      "body": "Hi [VP Store Operations],\n\nCongratulations on the Cold Spring opening. We've confirmed the new store is live on our platform and feeding into your store and supply-chain alerts in real time.\n\nAs you continue to grow real estate, we wanted to flag two opportunities ahead: Advanced analytics for pricing and demand across your banners—especially valuable if the Giant Eagle integration moves forward. If that regulatory approval comes through, we can help you onboard those stores and their data seamlessly.\n\nHappy to discuss readiness on either front. Great to see the continued momentum.\n\nBest,\n[Your name]"
+    },
+    "slack": "New Kroger store (Cold Spring) confirms routine expansion; platform data flowing. Giant Eagle regulatory decision pending—if approved, significant Data Integrations + Core Platform onboarding play. CSM/Acct Mgr. leading; Sales to align on merger champion and timeline. Confirm analytics positioning with Product.",
+    "crmTask": {
+      "title": "Kroger Cold Spring store onboarding + Giant Eagle integration planning",
+      "due": "In 3 days",
+      "notes": "New store signals continued real-estate growth. Cold Spring confirmed live on platform with active store/supply alerts. Giant Eagle merger pending regulatory review—approval would unlock significant Data Integrations and Core Platform expansion play (multiple banner onboarding, ERP connectors, POS integrations). Set calendar reminder for regulatory timeline and Sales alignment on merger champion. Next step: position analytics ROI to [VP Store Operations] and pre-integration planning if approval imminent."
+    },
+    "doneWhen": "Cold Spring store confirmed active on platform; Giant Eagle regulatory timeline documented; either analytics positioning sent or pre-integration planning call scheduled.",
+    "generatedAt": "2026-12-22T19:50:53.125Z"
+  },
+  "a_9hkzue": {
+    "signalId": "a_9hkzue",
+    "account": "Costco",
+    "signalTitle": "Kirkland Signature product changes",
+    "play": "onboard_expand",
+    "goal": "Expand from core platform to Analytics Suite by positioning member demand and category insight to support Kirkland Signature product refresh strategy.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Merchandising, Kirkland Signature Brand",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm scope and timeline of Kirkland Signature product refresh with [VP Merchandising, Kirkland Signature Brand] via brief call or message.",
+          "Review Costco account: current platform footprint (which business units, data volume, renewal date), gaps in analytics and integrations.",
+          "Flag any open support or escalation issues that might affect receptiveness."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on scope (new SKU launches, assortment refresh, timeline) and competitive positioning risk.",
+          "Align CSM and Account Executive on expansion scope: Analytics Suite for member demand + category trends, potential integrations for new market rollouts.",
+          "Confirm CSM leads the initial outreach; Account Executive joins proposal if analytics scope expands."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Merchandising, Kirkland Signature Brand] with brief win story: how member purchase behavior analytics inform assortment and forecast uptake by tier.",
+          "Offer a 30-min working session to review 1–2 member cohorts + category trends relevant to the refresh."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5–14",
+        "tasks": [
+          "Conduct analytics workshop: present member demand by tier, category penetration, and competitive trends for 2–3 refresh categories.",
+          "Build lightweight scope and pricing for Analytics Suite add-on (or pilot for Kirkland-specific cohorts).",
+          "If timeline is tight, offer fast-track implementation or phased rollout tied to product launch milestones.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity, proposal, and decision date; set renewal context for analytics adoption.",
+          "Confirm launch date and analytics go-live plan; establish success metric (e.g., assortment forecast accuracy, member uptake by tier).",
+          "Brief Product on member insight use case and competitive gap (category, pricing, assortment forecasting)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Member Insight for Your Kirkland Signature Refresh",
+      "body": "Hi [VP Merchandising, Kirkland Signature Brand],\n\nWe've been following the news around Kirkland Signature assortment changes—exciting momentum. We work with your core platform data daily and thought it might be useful to share what we're seeing in member purchase behavior and category trends as you plan the refresh.\n\nOver the next few weeks, we'd love to show you how demand analytics by membership tier, category penetration, and competitive positioning could help forecast uptake and de-risk assortment decisions. \n\nWould a 30-min working session in the next week work? Happy to focus on 1–2 categories that matter most to your timeline.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🎯 Kirkland Signature refresh signal at Costco—potential Analytics Suite expansion. CEO announced product changes; we have an opening to position member demand + category insight as decision support. CSM leads outreach to [VP Merchandising, Kirkland Signature Brand]; Account Executive brief and join if expansion scope is confirmed. Ask: validate timeline, build analytics workshop, land pilot or add-on before product launch.",
+    "crmTask": {
+      "title": "Kirkland Signature Product Refresh – Analytics Expansion Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal: CEO announced Kirkland Signature assortment refresh / SKU launches. Whitespace: Analytics Suite (member demand, category insight, uptake forecasting by tier) and integrations (new market rollouts). Recommended play: position member purchase behavior analytics and category trends as decision support for assortment planning. Contact: [VP Merchandising, Kirkland Signature Brand]. Timeline: validate scope and launch date in validate stage; offer fast-track implementation if window is tight. Success metric: analytics adoption tied to product launch, forecast accuracy, member uptake by tier."
+    },
+    "doneWhen": "Analytics Suite proposal signed or pilot project scoped with go-live date tied to product launch timeline.",
+    "generatedAt": "2026-12-22T19:50:54.105Z"
+  },
+  "a_1e0srtv": {
+    "signalId": "a_1e0srtv",
+    "account": "Kroger",
+    "signalTitle": "Supply-chain incident: ammonia leak at ice cream plant",
+    "play": "protect_renewal",
+    "goal": "Deepen Workflow Automation adoption at manufacturing operations by positioning automated alerts and incident playbooks as risk-mitigation tools for supply-chain safety.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Kroger's current Workflow Automation coverage: which facilities and alert types are configured today (store, supply-chain, manufacturing).",
+          "Review renewal timeline and account health; flag any open issues with automation team performance or adoption.",
+          "Check whether manufacturing operations or plant safety teams are currently on the platform."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and CSM on the incident and the play: position this as a protection move (not expansion) to deepen automation value where they already own it.",
+          "Align with Product on current capabilities: automated manufacturing alerts, incident-response playbooks, and cross-facility routing—and any gaps.",
+          "Confirm [VP Supply Chain Operations] is the right entry point, or identify Plant Safety / Ops lead if manufacturing incident response sits elsewhere.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Supply Chain Operations] with a warm, support-first note: acknowledge the incident, offer perspective on how automated alerts and playbooks help coordinate response across facilities, and propose a brief (30-min) alert-configuration review.",
+          "If manufacturing operations or safety team is not yet on platform, offer to facilitate an introduction and quick onboarding session."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct alert-configuration review with [VP Supply Chain Operations] and operations/safety stakeholders: assess coverage of manufacturing hazards (temperature, chemical, facility alerts) and playbook routing.",
+          "If gaps exist, propose a scope to add manufacturing incident types and cross-facility notification workflows; outline resource and timeline.",
+          "Document recommendations in a brief memo: alert types, teams involved, playbook logic, and expected response-time improvement."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log alert-configuration review and recommendations in CRM; track adoption of any new manufacturing alert types.",
+          "Schedule 60-day check-in to validate that new alerts are live and generating value.",
+          "If new playbooks or facility coverage is added, track as expansion revenue and expansion metric.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting Kroger's response: automated alerts for manufacturing safety",
+      "body": "Hi [VP Supply Chain Operations],\n\nWe were sorry to hear about the incident at Springdale. We hope your team and the affected workers are okay.\n\nThis is exactly the kind of event where Workflow Automation's incident alerts and playbooks make a difference—fast routing of notifications to supply-chain and operations teams, and coordinated response playbooks across facilities can shorten response time and reduce downstream impact.\n\nWe'd like to offer a quick (30-min) review of your current alert configuration for manufacturing hazards—to make sure you're capturing the risks that matter most and routing them to the right teams. If there are gaps, we can help you close them.\n\nWould [VP Supply Chain Operations] have time in the next week?\n\nThanks,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Ammonia leak at Kroger's Springdale ice cream plant (3 workers hospitalized). This is a protect_renewal play: Workflow Automation already owns store + supply alerts, but manufacturing operations may not be fully configured for facility hazards. We're proposing a brief alert-configuration review to deepen adoption and position automation as a safety + risk-mitigation tool. CSM/Acct Mgr. leads outreach to VP Supply Chain Operations. Goal: document gaps, propose new manufacturing alert types and cross-facility playbooks, and track as expansion if adopted.",
+    "crmTask": {
+      "title": "Workflow Automation: manufacturing hazard alerts + incident-response playbooks review (Springdale incident follow-up)",
+      "due": "In 5 days",
+      "notes": "Signal: ammonia leak at Springdale plant, 3+ hospitalizations. Opportunity to deepen Workflow Automation adoption at manufacturing operations by positioning automated alerts and playbooks as risk-mitigation and safety tools. Alert configuration review to assess coverage of manufacturing hazards (temperature, chemical, facility alerts) and cross-facility playbook routing. If gaps exist, propose scope to add new alert types and incident-response workflows. Track as expansion if new facility coverage or alert types are adopted."
+    },
+    "doneWhen": "Alert-configuration review completed with [VP Supply Chain Operations] and operations stakeholders; recommendations documented (new alert types, playbook logic, expected response-time improvements).",
+    "generatedAt": "2026-12-22T19:50:55.616Z"
+  },
+  "a_jyp0hk": {
+    "signalId": "a_jyp0hk",
+    "account": "Kroger",
+    "signalTitle": "New distribution/format investment ($36M Sears conversion)",
+    "play": "onboard_expand",
+    "goal": "Confirm Kroger's data and platform requirements for the new Sears conversion retail format, and map expansion coverage across store banner, analytics, and integrations.",
+    "owner": "CSM/Acct Mgr. + Store Operations lead",
+    "contactRole": "VP Real Estate or Director of Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Sears conversion project scope, timeline, and store count",
+          "Review current platform coverage (store banners, business units, data volume) and identify any gaps for the new format",
+          "Check renewal date, contract terms, and pricing model to understand capacity headroom"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on expansion opportunity: new banner/format = platform seat growth + potential analytics and integrations upsell",
+          "Sync with Support/Ops on onboarding readiness for new store format and any POS/data integration needs",
+          "Confirm CSM leads outreach; loop in Account Executive if expansion scope is material (>$50K)"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Call [VP Real Estate or Director of Store Operations] with specific questions: format rollout timeline, store count, data sources (POS, inventory, promotions) needed for real-time visibility",
+          "Position as partnership: we scale the platform with you, and can add analytics or integrations once you confirm format requirements"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Document data and system requirements for new format; map to platform scaling, analytics, and integrations roadmap",
+          "Prepare onboarding plan (phased rollout, POS connectors, alerting rules for new store banner)",
+          "Scope expansion proposal: platform tier/seats, any new products (analytics for pricing optimization, integrations for acquired banner data)"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion scope, timeline, and product coverage in CRM; track Sears conversion milestones",
+          "Confirm signed addendum or expansion amendment before stores go live",
+          "Win/loss review: measure platform adoption (users, data volume, store coverage) post-launch"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "New Sears conversion format: data and platform planning",
+      "body": "Hi [VP Real Estate or Director of Store Operations],\n\nCongratulations on the Sears conversion project—a significant move into new retail formats. As you scale these stores, the data infrastructure will be critical to real-time visibility and decision-making.\n\nI'd like to understand your data requirements for the new format: Which systems (POS, inventory, e-commerce) will feed insights? How many stores are planned, and what's the rollout timeline? This will help us ensure the platform scales seamlessly and we map any new analytics or integrations you'll need.\n\nHappy to sync next week. Looking forward to supporting this growth.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚀 Kroger signal: $36M Sears conversion into retail/grocery format. Platform scaling play—new store banner likely = seat and data volume growth. Need to confirm POS/integrations for new format and assess analytics/pricing optimization fit. CSM leads outreach to Real Estate/Store Ops; loop in Sales if expansion >$50K. Goal: signed expansion amendment before stores go live.",
+    "crmTask": {
+      "title": "Kroger Sears Conversion – Platform & Product Expansion",
+      "due": "In 5 days",
+      "notes": "Signal: Kroger investing $36M in Sears location conversion to retail/grocery format (reported 2026-12-20). Data requirements and platform coverage TBD. Expansion play: confirm store count, rollout timeline, POS/data sources for new banner, and map analytics (pricing, demand) and integrations (acquired banner connectors) coverage. Renewal and contract terms reviewed; capacity headroom assessed. Account Executive to be looped in if expansion scope is material."
+    },
+    "doneWhen": "Signed expansion addendum covering new store banner, platform seats/tier, and any new product modules (analytics, integrations) before first Sears conversion store goes live.",
+    "generatedAt": "2026-12-22T19:50:57.066Z"
   }
 }

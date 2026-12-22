@@ -2299,5 +2299,24 @@
         "publishedAt": "2026-12-17T20:30:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-22T19:50:17.849Z",
+    "source": "daily",
+    "headline": "PepsiCo expanding into hydration powders—new category requires analytics and integration coverage",
+    "signals": [
+      {
+        "category": "New product category expansion",
+        "updateType": "expansion",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo is strategically investing in hydration powders, a new adjacent category within its beverage portfolio. This category expansion will require pricing analysis, demand forecasting, and competitive share tracking across a new product line.",
+        "suggestedAction": "Reach out to the VP of Strategy or Category Management to understand the go-to-market timeline for hydration powders and discuss how Analytics Suite can support pricing elasticity, demand planning, and market-share modeling for this new category—especially given competitive intensity in the hydration space.",
+        "sourceName": "Food Dive",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVpNZFNhc1dOdHU0QW5DZTJlT1VLZUhySDRxTGY5eGdyS2ptNVZQVnpPSnAwQ29BeTFOQ0szbTM1Y2lraTBEN1NBZlZvbTBwZWJoeE9kX3hHNE04aG9pQ0ViaTQxTG9Kc2FEUl8wSzZFYVhHcmtJd01DRGM0R0hUZGJ6WGI?oc=5",
+        "publishedAt": "2026-12-16T14:56:39.000Z"
+      }
+    ]
   }
 ]

@@ -1873,5 +1873,24 @@
         "publishedAt": "2026-12-19T21:07:06.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2026-12-23T19:29:36.501Z",
+    "source": "daily",
+    "headline": "Coca-Cola labor settlement at Abarta bottler; routine stock commentary and fan event coverage — no material impact to platform relationship",
+    "signals": [
+      {
+        "category": "Labor agreement at bottler partner",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 0,
+        "summary": "Abarta Coca-Cola Teamsters ratified a new labor agreement after a strike. Abarta is a major Coca-Cola bottler, not The Coca-Cola Company itself, but supply-chain labor events at key bottling partners can signal operational stress.",
+        "suggestedAction": "Monitor whether this bottler labor settlement creates supply-chain volatility or demand swings in Q1 2027 that would benefit from workflow automation alerting; check with Coca-Cola's supply-chain lead on visibility needs across their bottler network.",
+        "sourceName": "International Brotherhood of Teamsters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUhnOWUyTkoyVG05a1l4cFo1LW5jSm81eERaZ3NGSEljSFNZWnI1SHh3QTJHZkdBbzFna1FHUE5nbFVpUTFCY3Z5MGJQQy1ua2FGNm9qUEh3YnZBWkIyYndhQkFLUXp3Y0NhUDAxZ25oUGxjREVvUDFQU19lSkV3dGFIekZnaVY0OWRDUmVTZEVrUQ?oc=5",
+        "publishedAt": "2026-12-22T19:37:40.000Z"
+      }
+    ]
   }
 ]

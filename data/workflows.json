@@ -73945,5 +73945,290 @@
     },
     "doneWhen": "Signed expansion addendum covering new store banner, platform seats/tier, and any new product modules (analytics, integrations) before first Sears conversion store goes live.",
     "generatedAt": "2026-12-22T19:50:57.066Z"
+  },
+  "a_1kng67w": {
+    "signalId": "a_1kng67w",
+    "account": "Costco",
+    "signalTitle": "Tariff refund and price action",
+    "play": "onboard_expand",
+    "goal": "Help Costco measure member response and ROI on tariff-driven price cuts by offering real-time basket analysis and demand forecasting through Analytics Suite.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Merchandising or VP Category Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Costco's tariff refund deployment plan and which categories are prioritized for price cuts (steak, coffee, etc.).",
+          "Review current platform usage: which business units and categories are covered today; identify gaps in real-time member basket data.",
+          "Check renewal status and any open feature requests from merchandising or strategy teams."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product: frame Analytics Suite as member-level ROI measurement tool for price-promo strategy, not a new project.",
+          "Align on who leads outreach (CSM owns account relationship; AE supports expansion value prop) and confirm pricing/deal timing."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Merchandising] or [VP Category Strategy] with specific insight: mention tariff refund news, note opportunity to measure member basket lift and loyalty ROI in real time, suggest a brief call to explore."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct discovery call: understand their current process for tracking promo impact (manual reports, legacy BI?), member retention KPIs, and speed-to-insight needs.",
+          "Scope Analytics Suite fit: member-level demand forecasting, cohort retention analysis, category elasticity during promotional windows.",
+          "Develop pilot proposal: 1–2 priority categories (e.g., steak, coffee), 60-day proof-of-concept with weekly dashboards on member uptake and basket growth.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery outcomes, and pilot terms in CRM; set renewal check-in for Q1 2027.",
+          "Weekly sync with Account Executive and Product on pilot progress; capture member retention lift and ROI data for future case study."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Real-time member insights on your tariff-driven pricing strategy",
+      "body": "Hi [VP Merchandising],\n\nCongratulations on the tariff refund—a rare moment to invest in customer value. As you deploy price cuts on fan-favorite items (steak, coffee, etc.), the question is sharp: which members are most responsive, and what's the lifetime loyalty ROI on these moves?\n\nOur Analytics Suite gives you member-level basket analysis and demand forecasting in real time. You'd see exactly how volume lifts by cohort, predict category elasticity, and measure retention impact—so you can prove ROI fast and double down on what works.\n\nWould you have 20 minutes next week to explore how this fits your roadmap?\n\nBest,\n[Your name]"
+    },
+    "slack": "Costco received $489M in tariff refunds and is cutting prices on key categories (steak, coffee). This is our moment to expand from Core Platform into Analytics Suite—help them measure member basket lift, cohort response, and loyalty ROI in real time. CSM leads outreach to [VP Merchandising] or [VP Category Strategy]; AE supports expansion. Goal: discovery call by Day 3, pilot proposal by Day 7.",
+    "crmTask": {
+      "title": "Expand to Analytics Suite: member-level ROI on tariff-driven price cuts",
+      "due": "In 7 days",
+      "notes": "Signal: Costco $489M tariff refund, deploying to cut prices on key categories. Opportunity: Analytics Suite for real-time member basket analysis, demand forecasting, and promo ROI measurement. Currently on Core Platform only. Whitespace: analytics + integrations for future market expansion. Renewal: TBD—validate in align stage."
+    },
+    "doneWhen": "Analytics Suite pilot proposal delivered to [VP Merchandising] or [VP Category Strategy], with 60-day POC scope and member cohort analysis deliverables.",
+    "generatedAt": "2026-12-23T19:29:53.884Z"
+  },
+  "a_1m7i7e9": {
+    "signalId": "a_1m7i7e9",
+    "account": "Procter & Gamble",
+    "signalTitle": "Social commerce and influencer-to-sales analytics",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite footprint by bringing influencer and social-commerce data into P&G's demand and pricing models.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP of Digital Marketing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review P&G's current Analytics Suite deployment: which brands/categories are active, which teams own demand/pricing models today.",
+          "Check for existing social or influencer data connectors; confirm whether social commerce is currently siloed or integrated.",
+          "Confirm renewal status and budget cycle; flag if social commerce analytics is a stated priority in account strategy."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales/Expansion lead on new use case: social-channel elasticity modeling alongside retail/e-commerce.",
+          "Align with Product on analytics capabilities for social data ingestion and influencer-to-conversion attribution; identify any roadmap gaps.",
+          "Schedule brief sync with CSM and Account Executive to confirm lead and define expansion ask (new user seats, Analytics Suite upgrade, or new data integration)."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3",
+        "tasks": [
+          "Send warm outreach to [VP of Digital Marketing] referencing their social commerce initiative; offer a brief conversation on how to bring influencer ROI into their existing demand models.",
+          "Propose a 30-min working session with [VP of Digital Marketing] and their team to map current social data flows and explore integration into Analytics Suite."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery: understand social data sources (platforms, influencer tools), current analytics stack, and desired integration points.",
+          "Develop a simple proposal: scope of work for social data connector, Analytics Suite module expansion, and timeline; align on success metrics (e.g., elasticity model by Q1).",
+          "Identify and involve [Category Finance Lead] or [Strategy Lead] to confirm fit with existing demand-planning workflows and pricing governance."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and discovery findings in CRM with next steps and stakeholder list.",
+          "Define success measure: signed Statement of Work or expansion order for social commerce analytics by end of Q1.",
+          "Schedule monthly check-ins to track integration progress and gather feedback for Product on social data modeling capabilities."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Bringing Influencer ROI Into Your Demand Models",
+      "body": "Hi [VP of Digital Marketing],\n\nWe've been tracking P&G's investment in social commerce analytics and thought you'd find this relevant: a few of your peers are now modeling influencer-driven demand alongside their retail and e-commerce channels inside Account Intelligence.\n\nWe'd like to explore whether this could work for your team—specifically, how to ingest social and influencer metrics into your existing demand and pricing models, so you can measure channel elasticity and ROI in one place.\n\nWould you have 30 minutes to map out your current social data flows and talk through the approach?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is building social commerce and influencer-to-sales analytics; signal: opportunity to expand Analytics Suite into new data sources and use cases. We're proposing a play to integrate social/influencer data into their demand and pricing models. CSM leads outreach to [VP of Digital Marketing]; AE supports expansion sizing. First step: discovery on social data sources and integration fit by Day 7.",
+    "crmTask": {
+      "title": "Expand Analytics Suite: Social Commerce & Influencer ROI Integration",
+      "due": "In 14 days",
+      "notes": "Signal: P&G building influencer-to-sales analytics and social commerce capability. Whitespace: Workflow Automation for retailer alerts (future play). Current products: Core Platform, Analytics Suite, Data Integrations. Discovery focus: existing social data sources, desired integration points, fit with demand/pricing models. Success: signed SOW for social commerce analytics module by end of Q1."
+    },
+    "doneWhen": "P&G and Account Intelligence agree on scope and timeline for integrating social and influencer data into Analytics Suite demand and pricing models.",
+    "generatedAt": "2026-12-23T19:29:54.320Z"
+  },
+  "a_j2f4iy": {
+    "signalId": "a_j2f4iy",
+    "account": "Procter & Gamble",
+    "signalTitle": "Brand acquisition (Drmtlgy)",
+    "play": "onboard_expand",
+    "goal": "Accelerate Drmtlgy onboarding to the platform and secure Data Integrations expansion to unify the new brand's ERP, POS, and e-commerce systems with P&G's existing instance.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "M&A Integration Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Drmtlgy's go-live timeline and integration roadmap by checking P&G's M&A tracker and recent internal comms",
+          "Map Drmtlgy's current tech stack: ERP system, POS platform, e-commerce provider, and any third-party seller channels",
+          "Audit existing Data Integrations coverage at P&G to identify gaps and dependencies for the new brand"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on expansion scope: Data Integrations connectors for new systems (ERP, POS, e-commerce) and platform seats for Drmtlgy brand teams",
+          "Align with Ops/Support on go-live timeline and any constraints from current platform capacity or integration queue",
+          "Confirm CSM + AE will lead; loop in Solutions Architect if multi-connector integration required"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Send brief, warm outreach to [M&A Integration Lead] with specific mention of Drmtlgy acquisition and reference to past successful P&G brand rollouts",
+          "Propose a low-friction 1-hour integration discovery call: review Drmtlgy's systems, timeline, and quick-win connectors to unify data flow with existing P&G instance"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Host integration discovery: document Drmtlgy's ERP, POS, e-commerce, and seller platforms; map to Account Intelligence connectors",
+          "Deliver integration sprint proposal: phased connector rollout (e.g., ERP in week 1, POS in week 2, e-commerce in week 3) with owner, timeline, and go-live date",
+          "Align on platform seat expansion and any workflow automation needs for retailer-specific alerts on Drmtlgy sales"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10–Ongoing",
+        "tasks": [
+          "Log Data Integrations expansion in CRM as new opportunity; link to Drmtlgy acquisition record and M&A Integration Lead as stakeholder",
+          "Define success: Drmtlgy live on platform with ≥2 active Data Integrations connectors by [go-live date]",
+          "Schedule 2-week post-launch check-in with [M&A Integration Lead] and brand team to confirm data quality and identify workflow automation opportunities for next phase"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Drmtlgy Onboarding: Integration Sprint to Unify Your New Brand with P&G's Platform",
+      "body": "Hi [M&A Integration Lead],\n\nCongratulations on the Drmtlgy acquisition. We understand brand integrations move fast, and data unification is critical—especially for a direct-to-consumer business adding new retail channels.\n\nWe've successfully onboarded several P&G brands and are ready to accelerate Drmtlgy's go-live. I'd like to propose a quick integration discovery call: we'll map Drmtlgy's current ERP, POS, and e-commerce systems, then recommend connectors to unify data flow with your existing Account Intelligence instance.\n\nAre you free for a 1-hour call this week? Happy to work around your timeline.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 P&G signal: Drmtlgy acquisition closed. New DTC skincare brand requires platform onboarding + Data Integrations for ERP, POS, and e-commerce systems. CSM + AE will lead integration discovery this week to map tech stack and propose phased connector rollout. Need Solutions Architect input if multi-connector sprint required. Owner: [CSM Name]. Ask: confirm Drmtlgy go-live date and secure Data Integrations expansion opportunity.",
+    "crmTask": {
+      "title": "P&G Drmtlgy Acquisition: Platform Onboarding + Data Integrations Expansion",
+      "due": "In 3 days",
+      "notes": "Drmtlgy DTC skincare brand acquired by P&G (2026-12-17). Requires platform seat expansion and data integration of ERP, POS, and e-commerce systems. Whitespace: workflow automation for retailer-specific alerts. M&A Integration Lead is primary contact. Integration sprint proposed to accelerate go-live and unify brand data with existing P&G instance."
+    },
+    "doneWhen": "Drmtlgy live on the platform with at least 2 active Data Integrations connectors (ERP and POS minimum) by the agreed go-live date.",
+    "generatedAt": "2026-12-23T19:29:54.680Z"
+  },
+  "a_5rusbv": {
+    "signalId": "a_5rusbv",
+    "account": "Procter & Gamble",
+    "signalTitle": "Retail fulfillment and supply-chain tech initiative",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to P&G's supply-chain operations team and secure a proof-of-concept for retailer-specific stock-out alerts and replenishment playbooks.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain or Chief Digital Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm P&G's retail fulfillment initiative scope and timeline through existing contacts (brand, strategy, or ops leadership).",
+          "Review current Account Intelligence deployment: which business units, products, and data sources are active today.",
+          "Check renewal status and any open support or feature requests tied to supply-chain operations."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (Workflow Automation) on the POC opportunity and expected use cases (stock-outs, depletion warnings, retailer-specific routing).",
+          "Confirm CSM + AE will co-lead the discovery and POC scoping; identify internal Workflow Automation expert to support the design."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "CSM reaches out to [VP Supply Chain] or [Chief Digital Officer] with the email above; reference P&G's fulfillment roadmap and the adjacent opportunity.",
+          "Secure a 30-minute discovery call to map their current stock-out detection process, retailer prioritization, and ops workflow."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-21",
+        "tasks": [
+          "Co-facilitate discovery call: document one retailer, one product line, and the target ops team (merchandising, supply chain, or replenishment).",
+          "Design the POC scope: data sources (POS, inventory, demand), alert triggers (stock-out threshold, depletion rate), and playbook recipients.",
+          "Present the POC proposal in writing: 4-week timeline, success metrics (alerts generated, actions triggered, time-to-action reduction), and resource commitment."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21-30 and Ongoing",
+        "tasks": [
+          "Log the POC kickoff and timeline in CRM; set a recurring weekly sync to monitor progress and blockers.",
+          "Measure success: number of alerts generated, % of alerts acted upon by P&G ops, and time-to-action vs. baseline.",
+          "Debrief with P&G and Product at POC end; use learnings to inform expansion to additional retailers and product lines or formal Workflow Automation proposal."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Turning stock data into action: a quick proof-of-concept for [retailer] fulfillment",
+      "body": "Hi [VP Supply Chain],\n\nWe've been following P&G's retail fulfillment roadmap and think there's an opportunity to accelerate it. Right now, your team has rich stock and depletion data flowing through Account Intelligence—but it's not yet routing alerts and actions back to your operations teams.\n\nWe've built exactly this for similar manufacturers: automated playbooks that catch stock-outs early, trigger replenishment workflows, and route alerts to the right retailer-ops owner in real time. Would it make sense to map one retailer and one product line together over the next few weeks? No commitment—just a working prototype you can evaluate against your roadmap.\n\nHappy to introduce you to our Workflow Automation team.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "P&G is investing in retail fulfillment and supply-chain tech. They own platform + analytics, but Workflow Automation (alerts, playbooks, routing) is a perfect adjacent play for stock-outs and retailer-specific ops. Flagged as expansion opportunity. CSM + AE to set a discovery call with [VP Supply Chain] to scope a POC. Goal: map one retailer and validate the use case by mid-January.",
+    "crmTask": {
+      "title": "P&G Workflow Automation POC: Retail Stock-Out Alerts & Replenishment Playbooks",
+      "due": "In 7 days",
+      "notes": "Signal: P&G retail fulfillment tech initiative. Whitespace: Workflow Automation not yet deployed. Strategy: POC focused on one retailer + one product line. Stock-out alerts and replenishment routing to ops teams. Align with their tech roadmap and validate demand before formal proposal."
+    },
+    "doneWhen": "P&G supply-chain team agrees to a 4-week POC timeline and identifies a pilot retailer and product category for testing.",
+    "generatedAt": "2026-12-23T19:29:55.277Z"
   }
 }

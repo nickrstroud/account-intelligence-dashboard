@@ -1,5 +1,184 @@
 [
   {
+    "id": "CVVlWbElhVXQwWlhjP29jPTU",
+    "title": "90+ Bimbo Bakeries workers in East Brunswick could strike Dec 26 (updated)",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUY2NjVSSDM2blJHcUJCa0xQX2VHMUdWSXFtNXVsUHh4SVdQSUp6Njdob0NOUG5xVjBDeURNaWEyTnNJRVYyaGRkS2VXQkpGTTY4cGtsTzVqdUJsYjR4RGlxREpTNW50YW1HdlpreEIzRlktS19ub1hSdnlJMHNWNDBUYVlIaUt0ZXc?oc=5",
+    "sourceName": "NJBIZ",
+    "publishedAt": "2026-12-23T16:52:38.000Z",
+    "analyzedAt": "2026-12-23T19:30:22.096Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "90+ workers at Bimbo Bakeries in East Brunswick, New Jersey were poised to strike on Dec 26, raising labor cost and operational continuity risks for a major U.S. bakery supplier.",
+    "angle": "Labor disruptions at key CPG suppliers create demand volatility and supply-chain planning complexity for customers managing inventory and distribution across retail networks.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "mZi1yZWZ1bmRzLzg4NjYwNy8",
+    "title": "Court paves path for $30B of additional tariff refunds",
+    "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-23T15:29:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:05.105Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "The Court of International Trade ordered CBP to return $30B in unlawful tariff refunds to importers covered under a class-action lawsuit, providing material financial relief to companies affected by prior tariff rules.",
+    "angle": "Major tariff refunds will unlock working capital for importers and shift cost-of-goods assumptions. CPG and retail customers need to recalculate pricing strategies, margin forecasts, and inventory decisions with updated tariff exposure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Z21lbnRhdGlvbi84ODY1NTUv",
+    "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+    "link": "https://www.fooddive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/886555/",
+    "sourceName": "Food Dive",
+    "publishedAt": "2026-12-23T14:41:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:05.105Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Nestlé built an in-house, privacy-safe consumer data hub to unify fragmented marketing data across markets, reducing reliance on external platforms and improving data governance.",
+    "angle": "Data consolidation and in-house platforms are becoming a competitive necessity for CPG giants. This validates the strategic importance of a unified data model and platform for account intelligence customers managing complex, multi-unit data environments.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "dC1pbnRvLWFkcy84ODY0NTQv",
+    "title": "Walmart weds creator network, Connect to turn social content into ads",
+    "link": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/",
+    "sourceName": "Retail Dive",
+    "publishedAt": "2026-12-23T14:00:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:05.105Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Walmart launched Walmart Creator for Advertisers, a retail media offering that converts creator content into ads. Procter & Gamble is a pilot partner, signaling the expansion of retail media and creator economy platforms.",
+    "angle": "Retail media and creator commerce are reshaping CPG marketing and demand signals. This is a key data integration and analytics conversation—how CPG brands monitor, attribute, and forecast sales driven by retail media channels.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Procter & Gamble"
+    ]
+  },
+  {
+    "id": "KaE1HaG9kR1JwYVhNP29jPTU",
+    "title": "SNAP Fraud Crackdown Could Change Which Stores Accept Benefits",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWZMeTZ4RGZ3ZHYyekhEYjNDQ3dkMXVmNjZzYV95Z0daSzNOVUtfS2xPcmEtM3ZkU3M1WEg1QWRndjZYUGlZdWhOMnVmeXhIdTJ2LTV5MmU4Yk8tU1FMOHRJMThxQ0RKd2w0b3l5NlE4S1B6OHVSenktSFhndFhFWXUwbVBDU1ZSOG5zb3Btb2ZobmJhMGhodGRpaXM?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-23T13:42:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:18.226Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "SNAP fraud crackdown could change which stores accept benefits, potentially reshaping eligible retailer networks and benefit redemption patterns. Policy changes may force operational shifts.",
+    "angle": "Walmart, Costco, Kroger, and Target need to model impact on benefit traffic and basket mix if SNAP acceptance rules tighten. Analytics and demand forecasting are critical to plan pricing and assortment.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "bnVmYWN0dXJpbmctc3VydmV5",
+    "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+    "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+    "sourceName": "Federal Register (Proposed Rule)",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:22.096Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA proposed a new mandatory biennial survey of dairy product manufacturing costs and product yields under the Agricultural Act of 2014, requiring dairy manufacturers to report detailed cost and yield data.",
+    "angle": "New USDA reporting mandates create operational compliance requirements for dairy suppliers and increased data-collection burden; customers managing dairy categories and supply contracts need visibility into cost-of-goods drivers.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "NFMxVmxOM0paTjBGQz9vYz01",
+    "title": "How the new farm bill could change what you buy at the grocery store",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYndfeFR2RkJjdTUzTk9JYzA3RHM0SGo2cTNwUmx5SzRqTnJaYmVYTXhIVHlTYi1KNElDVTVFQ3p4enk4SlVaYnFVUzlDVHl5TGNGSHI1czJJR0dJa1NpT3NuaW9kdm9IeE9WQms3QXhtdFJielY5OFRiS2JSSEJJT1g4WFhxNnFNdkhBWmhSZmJnNlM1SWtleU8tbVp4VnBHUXhkU0NMb010LTlid0EwS2I1N0MwVjdBMjBqdV9XcG9xVTFzZEluQklLTUhYOWZoTVM4S1VlN3JZN0FC?oc=5",
+    "sourceName": "KHOU",
+    "publishedAt": "2026-12-22T23:27:59.000Z",
+    "analyzedAt": "2026-12-23T19:30:18.226Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "The new farm bill could change what consumers buy at grocery stores, with implications for commodity costs, labeling, and category assortment. Policy shifts affect supply and demand across categories.",
+    "angle": "CPG and retail customers need updated cost-of-goods and category forecasting tied to new farm bill rules. Pricing and category analytics become essential to navigate commodity and regulatory changes.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "hXVVZOZEV3MGJraG4_b2M9NQ",
+    "title": "Costco said it has discounted prices on numerous items after receiving nearly $500 million in tariff refunds. See link below ⬇️\n\n📸 Dado Ruvic, REUTERS",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGxYVTExSTZhaWZnTlNOc1lVMXYyWUR2bG54eWtFT3ZQU1RQV0p0NFNfOHdUbGE3b3N0Njh1aEQwaFBjU3pNeE1kQVlFRFhJSU45amR4S1hBcElIb0k4UW8wNnhyd3I4cEZNSVdFZktHVlhUaWtZalJNcEhJOWZ1d00tb1ZER2VxNEdRNlhuZXRTMmJ4cXJOajhYMDU3X2hQM0s4dGJzZHZMNzVCal9ZQUdRWVNQZUtLMzdKWkxmdjNlcmxiZ3J5SFV4ZXJHVlBILTNXRF9hWUVNdEw0bkhn?oc=5",
+    "sourceName": "Facebook",
+    "publishedAt": "2026-12-22T22:00:28.000Z",
+    "analyzedAt": "2026-12-23T19:30:10.568Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco received nearly $500 million in tariff refunds and is passing savings to customers by discounting numerous items.",
+    "angle": "Costco's tariff refunds and resulting price reductions create a real-time pricing and margin scenario for Account Intelligence customers to analyze. This is a concrete example of how supply-chain cost changes flow through to shelf pricing and customer demand—key inputs for pricing and demand analytics.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "MHg2U2xGRVp6Tk5kdz9vYz01",
+    "title": "Kelly, Heinrich press FTC over stubbornly high grocery prices despite tariff relief",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1dXaHA1S0o2bTM1cjBlWkhpbnQ2OFpxRGVnQ3B5OWwzUVd2bkNMRTBkenNBMjljdlZlVXRqcXFfanhGQW41Mm9QYXNMUkpScTNZOXZuQU5IeElXaF9XOFNkMWYyVjJSWVIxT2Y1S1NwU0FnX1AwMkFrV19jN1hsM3BPdnF4WFFpVmE5c2RreS1VNmxER2oyZzlBLU1KSHB6b0x6SlFEZzNNdw?oc=5",
+    "sourceName": "The Gila Herald",
+    "publishedAt": "2026-12-22T18:37:13.000Z",
+    "analyzedAt": "2026-12-23T19:30:10.568Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Congressional members pressed the FTC over persistently high grocery prices despite tariff relief, raising questions about whether cost savings are being passed to consumers.",
+    "angle": "Regulatory scrutiny of grocery pricing amid tariff relief creates compliance and pricing transparency risk for large grocers and CPG suppliers. Account Intelligence customers need visibility into pricing actions, SKU-level margin trends, and competitive positioning to address potential FTC inquiries.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "eGxlbWxLVVd0a1VGRT9vYz01",
+    "title": "Will Poppi Acquisition Help PepsiCo Capture the Prebiotic Soda Market?",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaU1RUlZkNkZPVzBKc0Exb2hIWlNMdkhtLXY4Uk52WjVNSTNzUWdBLXh2czNxU0hlQnhSYlRvTnB2LVZnZnJhQmptREc5al9qbGo3VFlOcWdJMkVhSnJTWEg3TzgzaXpObm9JUVlLQjc3Wm5fQ3FiVGZtMkVkenFvdi1uc0M0WDl1YWRNZUxRcDhXOVpWOHZnNnhYdUFFNVJNSGZwWTNLdU5GSFRUOTFUektzc2laam96TDZFVmJhb0FRRzhzckgzelJHVTA0Vm1CaGE2cExlemlKUWtkUFE?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-22T16:43:25.000Z",
+    "analyzedAt": "2026-12-23T19:30:10.568Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "PepsiCo acquired Poppi, a prebiotic soda brand, expanding its portfolio in the functional beverage category.",
+    "angle": "PepsiCo's acquisition of Poppi signals strategic diversification into health-focused beverages. This M&A activity requires PepsiCo to integrate new SKUs, supplier data, and customer segments into their existing analytics and forecasting workflows.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "platform"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
     "id": "1jdXN0b21lcnMvODg2NTU0Lw",
     "title": "How c-stores are built to win with GLP-1 customers",
     "link": "https://www.fooddive.com/news/how-c-stores-are-built-to-win-with-glp-1-customers/886554/",
@@ -266,6 +445,24 @@
     "mentionedAccounts": [
       "Walmart"
     ]
+  },
+  {
+    "id": "aFRTWE5GUkU1QmRWaz9vYz01",
+    "title": "Sam’s Club rolls out new ad options as e-commerce surges",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3JCV09hVDFrdF93MVdjLWNKajB3am1kYVJLMHpoX0RwNzI3WGlVUkQ1U2JPbDB3VHZSc1h4clAtbTgzb3BrM3FIdkVfYkF4U1BXNHZrdmljcTNxd0w3LW9oTWs5MXZuX1FaNXlNSGVYS1lBVTBFX3l2MHA0dzU5aG1fT1RzMHR6OFpobTlsbTQzVk1tSlhTSXNFRE5BdVk?oc=5",
+    "sourceName": "Marketing Dive",
+    "publishedAt": "2026-12-21T19:52:58.000Z",
+    "analyzedAt": "2026-12-23T19:30:18.226Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Sam's Club rolls out new ad options as e-commerce surges, expanding its retail media capabilities. Retailers are embedding advertising and monetization into their digital ecosystems.",
+    "angle": "Costco and other retailers are building retail media operations requiring real-time performance analytics, attribution, and audience segmentation—critical data infrastructure that Account Intelligence's platform and analytics suite enable.",
+    "play": "analytics",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "rUkNSekprZDJoWlVRP29jPTU",
@@ -1058,6 +1255,26 @@
     "products": [
       "automation",
       "platform"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "elF5TTBwNVNWQTVOdz9vYz01",
+    "title": "Nearly 20,000 cans of peaches sold at Walmart, Food Lion recalled due to potential lead contamination",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTUhKR3hsWlpjUVZyd093YU1NS0IyZEFobW1OcVlYUkstVklXczVMNjQzaTFhRE9rSlBmS3dnTy1GTElhNFI0WG1pQVVJSUR3MUZOOGwzZmdaVFdQZGwxWE8xLWl1Q0Rsd0hNQ044Vml6U2dRTXQyaWFPdm1DUUNRNWhGdFdRMTZkWi1lN3RJZktPMkhIeEwxZ0dPUzNhSVYxckRQTnhNQjd6eUt3SnJjWFgwX1ZRb2dmN21DTTJfZnBXOTdTVGphQWxyTGtOV1J6Q1RqNEdDUzQyM0p5SVA5Nw?oc=5",
+    "sourceName": "WUSA9",
+    "publishedAt": "2026-12-16T20:19:00.000Z",
+    "analyzedAt": "2026-12-23T19:30:18.226Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Nearly 20,000 cans of peaches sold at Walmart and Food Lion were recalled due to potential lead contamination. Product recalls require rapid coordination across supply chain, quality, and retail teams.",
+    "angle": "Walmart needs to operationalize recall response—track affected inventory across distribution and stores, alert merchandising and supply chain teams, and audit supplier quality controls. This is a workflow automation and data integration moment.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "integrations"
     ],
     "mentionedAccounts": [
       "Walmart"

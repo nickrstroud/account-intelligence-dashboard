@@ -1573,5 +1573,24 @@
         "publishedAt": "2026-12-22T13:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-23T19:29:37.838Z",
+    "source": "daily",
+    "headline": "Costco receives $489M tariff refund and cuts prices on key items; tactical margin investment with modest expansion signal",
+    "signals": [
+      {
+        "category": "Tariff refund and price action",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco received $489M in tariff refunds and is deploying capital to cut prices on fan-favorite items (steak, coffee, etc.). This signals pricing and margin management discipline, and opportunity to help them understand member-level impact of promotional pricing on category demand and loyalty.",
+        "suggestedAction": "Reach out to their VP of Merchandising or Category Strategy to offer Analytics Suite for real-time member basket analysis and demand forecasting around these price moves—help them quantify lift in volume and member retention ROI on the tariff refund deployment.",
+        "sourceName": "NBC 5 Chicago",
+        "sourceLink": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlB3ZVpueEU5S0hnT0VIbzB2NllqYXhtNzJJUnQ2NGVJMEZJYlhMSlZWeDhmWDNLdE1sUTNzVXFmVkJQYk43ZmxvRmNVTjVPTUpYSFlXVk42b0NKUEVQcFZfUDYxanNNb0EweHBETVl0cU1jaklRM1VMWUh1NDVyQl8zaGo1SXZ0aS1rbWRjTUt2Q1RZSEhveXZ4RzZpYlY1VFNYYkhJVENZUEgzZEtBaXVMdDlGQm42b1RJMnNUQUdVdzlhdThTZGd4RmfSAdQBQVVfeXFMUEJJUXZRWm1tZlN5NnI3WE1HNjNqS0tEcDh2Q2pwMHhJOFR6aERGQW9hTE1kQm1BU0RiVnB4bk5WOGZQMHdvam9qWlUzS3R2RkJFc1lrRWpNcnpBT2doQ19kU0xzVW13ZnQwS3FJWkh3cTB4Q0I0SUloX1VEUF81RC1hdHhPa2xOVGdaZTNxN0ZFSzJsb3JzYjNSTEgyTENtR2Y1UXJzRzdHUGxPaHA2M2d2b1M1aGpBYVJpNnRhTkVOeGlTNEpqcDAyR2NGbDVsNm5ieDY?oc=5",
+        "publishedAt": "2026-12-22T15:52:51.000Z"
+      }
+    ]
   }
 ]

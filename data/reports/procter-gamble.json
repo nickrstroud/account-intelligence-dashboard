@@ -1883,5 +1883,46 @@
         "publishedAt": "2026-12-22T13:18:18.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-23T19:29:40.858Z",
+    "source": "daily",
+    "headline": "P&G acquiring beauty brand, investing in retail tech, and expanding social commerce insights—multi-signal moment for platform expansion and automation opportunity",
+    "signals": [
+      {
+        "category": "Brand acquisition (Drmtlgy)",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "P&G acquired Drmtlgy, a direct-to-consumer skincare brand. New brands require onboarding to the core platform and integration of new sales channels (DTC e-commerce, retail partners). Data flows from new unit's ERP, POS, and third-party seller data will need connectors.",
+        "suggestedAction": "Reach out to P&G's M&A and brand integration lead this week to confirm Drmtlgy's go-live timeline and data architecture. Offer an integration sprint: map Drmtlgy's current systems (ERP, POS, e-commerce) and propose Data Integrations connectors to unify the brand with P&G's existing platform instance.",
+        "sourceName": "FashionNetwork - The World's Fashion Business News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGJ3a2d5YzNXa0lRamZaZjQ2ekxCMUVHd2hhYnJYaUhrTVFGblVQbFpUTGZUQ3hPOHprVW5qQlJwXzN4LURjejRDWkh4WHNxcHk5cHA5OHc5UHpqYnhfa1NtNzBGOUZhNGlrYlMzZEJrMjlGVHdKczJ2cUNKNzgzXzhKRmM5dw?oc=5",
+        "publishedAt": "2026-12-17T04:33:30.000Z"
+      },
+      {
+        "category": "Retail fulfillment and supply-chain tech initiative",
+        "updateType": "technology",
+        "play": "automation",
+        "score": 1,
+        "summary": "P&G is deploying technology to improve stock availability and retailer-specific fulfillment. This signals focus on supply-chain visibility and real-time operational alerts—a gap P&G does not yet fill with Account Intelligence's Workflow Automation.",
+        "suggestedAction": "Contact the VP of Supply Chain or Chief Digital Officer to understand the scope of their retail tech roadmap. Present a Workflow Automation proof-of-concept: automated alerts and playbooks for stock-outs, depletion warnings, and retailer-specific replenishment triggers that route to the right ops team.",
+        "sourceName": "PYMNTS.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmVITlRJSlJyMXNoaHZ6bF83REhrV2JUdzA4eVRLclpMWTV0YmliLVBKZ1NVbzJXaE9QSmxGMjNaLU96TTl0ZzhzTmRLc09CZ3RKVGRUUEEtNE5rWUJMaTRXQmdheUNnUlEycUJ2emI0Q24yX190aGxicVhWam9vZGFYT1RRR0twd01xdDBRaElzSXhZXzZQUUJhaw?oc=5",
+        "publishedAt": "2026-12-22T16:27:28.000Z"
+      },
+      {
+        "category": "Social commerce and influencer-to-sales analytics",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G is building capability to track influencer content performance and correlate it to sales conversion. This is an expansion of their analytics footprint into new data sources (social, influencer metrics) and new use cases (social commerce ROI).",
+        "suggestedAction": "Ask the VP of Digital Marketing or Social Commerce team whether they plan to integrate influencer/social analytics into their demand and pricing models on the platform. If so, discuss how Account Intelligence's Analytics Suite can ingest social data and model social-channel elasticity alongside traditional retail and e-commerce channels.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkpTdGxsLVA0UTJ6Sms2aEtwekhaZXh1VnZyNEd1TDltMXktUzNuX2ZpTzMtRG1DNW10R203RTBqWnZNYlIyb05ncE8tcDYyOWZMOVBkMm4zRjcwLUxnWURjcmNvUndNb3pzNkcxbldWc0JScy16eGt4bWh3R25zSGdqaFdmWmx2b3kzaWJ6QnVkWjBEM01uNzVFZw?oc=5",
+        "publishedAt": "2026-12-20T23:11:00.000Z"
+      }
+    ]
   }
 ]

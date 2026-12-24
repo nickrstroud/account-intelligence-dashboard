@@ -1539,5 +1539,24 @@
         "publishedAt": "2026-12-18T00:02:50.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-24T19:06:14.104Z",
+    "source": "daily",
+    "headline": "Digital pricing infrastructure test signals merchandising and demand-analytics opportunity",
+    "signals": [
+      {
+        "category": "Digital pricing infrastructure",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Walmart is testing digital price tags across stores, indicating investment in real-time pricing capabilities and data-driven merchandising. This signals operational readiness for advanced pricing and demand analytics.",
+        "suggestedAction": "Reach out to Walmart's VP of Pricing or Chief Merchant to discuss how Analytics Suite can complement their digital pricing infrastructure—specifically pricing optimization and demand forecasting to maximize the ROI of their real-time pricing rollout. Position as a natural next step once pricing data infrastructure is live.",
+        "sourceName": "PBS",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHdLTW10SGRqbGRwQ3FWNkY2Ym84b0NJTjVsSXg5TWNEY3Zhc0I4SXdodUJsd29tWXUtR3FtX0pvMUk2N2liZjYxbU5ybktfUHMya2dwMzJsSU1DY1hzajdKaUtkRWhKOUR6TFg2WEZxM2pGR2JxdXM4UWpGbGNEU0w0TGF5b3hhaXRfSy15aWdYTXV6Z2lsUmJiMnF6di1KS21nd2FFWHpXOW5GeGxfOElOYw?oc=5",
+        "publishedAt": "2026-12-23T23:30:32.000Z"
+      }
+    ]
   }
 ]

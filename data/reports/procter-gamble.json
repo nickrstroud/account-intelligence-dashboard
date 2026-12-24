@@ -1924,5 +1924,24 @@
         "publishedAt": "2026-12-20T23:11:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-24T19:06:13.224Z",
+    "source": "daily",
+    "headline": "P&G acquires dermatology-focused skin care brand, signaling category expansion and new integration workload",
+    "signals": [
+      {
+        "category": "Brand Acquisition (DRMTLGY)",
+        "updateType": "ma",
+        "play": "integrations",
+        "score": 2,
+        "summary": "P&G acquired DRMTLGY, a U.S. dermatologist-backed skin care brand. This is a new brand entry into the skin care / dermatology category, requiring new data connectors, POS integrations, and business-unit onboarding to the platform.",
+        "suggestedAction": "Contact P&G's VP of Strategy or M&A integration lead this week to confirm DRMTLGY's go-live timeline on the Core Platform and to map data integration requirements (retail POS, e-commerce, supply chain) for the new brand's first 90 days post-close.",
+        "sourceName": "Premium Beauty News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd2VYdVI4VGxCbWc4QlJiUWFIdTVTWXNWZDdNcW4zczZVTHNKYmRrX2MzWEpiLUtZeHl6a0wyNlhoRUZRX0tpVW9kSWNFdy05R1M0bjE5UlNNb3VrM1lXd0E0ckxGR3E0ZV9yQTRsTzc0c0NoWkRjQkhNQWRjblFocUhB?oc=5",
+        "publishedAt": "2026-12-21T16:06:54.000Z"
+      }
+    ]
   }
 ]

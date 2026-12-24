@@ -74230,5 +74230,221 @@
     },
     "doneWhen": "P&G supply-chain team agrees to a 4-week POC timeline and identifies a pilot retailer and product category for testing.",
     "generatedAt": "2026-12-23T19:29:55.277Z"
+  },
+  "a_16ddv2i": {
+    "signalId": "a_16ddv2i",
+    "account": "PepsiCo",
+    "signalTitle": "Portfolio performance imbalance",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite into portfolio-level pricing and demand analysis to help PepsiCo optimize snacks vs. beverages resource allocation and margin strategy.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm current analytics coverage: which divisions/categories use Analytics Suite today, and which are dark on demand/pricing visibility",
+          "Check renewal timeline and contract terms (expand room, budget cycle)",
+          "Review recent snacks vs. beverages financial performance to ground the conversation (public earnings, analyst notes)"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Product on the opportunity: pricing elasticity and margin modeling across two divergent portfolio segments",
+          "Agree: CSM/Acct Mgr. leads outreach; AE joins discovery call; Product joins demo if needed"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Finance or Chief Strategy Officer] with specific insight: mention portfolio divergence, offer a 20-min walkthrough of how Analytics Suite models pricing and demand by division/region/channel",
+          "If positive response, schedule call with [VP Finance] + [Chief Strategy Officer] if relevant"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Demo: show Analytics Suite modeling snacks margin drivers vs. beverage elasticity; include channel and regional breakdown",
+          "Proposal: Analytics Suite expansion + potential data integration (category-level POS or pricing feeds) scoped to two divisions",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log deal stage and proposal in CRM; set executive check-in cadence (bi-weekly) through close",
+          "Post-close: map Analytics Suite onboarding to Finance and Strategy team calendars; track adoption by division and ROI metric (pricing decision velocity, margin lift)"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Analytics for Snacks vs. Beverages: Portfolio Pricing Strategy",
+      "body": "Hi [VP Finance],\n\nPepsiCo's snacks and beverages divisions are on very different growth trajectories—and your team likely has the data to model why and what to do about it. We've seen our Analytics Suite help similar companies model pricing elasticity, demand forecasting, and margin drivers *by division and channel*, which is exactly what informs portfolio strategy.\n\nWould you have 20 minutes to walk through how this works in your context? I'd love to show you how to model snacks margin drivers vs. beverage elasticity side-by-side.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "PepsiCo snacks division earnings ~2x beverages—big portfolio divergence. Opportunity to expand Analytics Suite into pricing and demand modeling across the two divisions to inform resource allocation and margin strategy. CSM/Acct Mgr. leading outreach to [VP Finance] or Chief Strategy Officer; AE joins discovery. This is an expansion play tied to executive priorities.",
+    "crmTask": {
+      "title": "Expand Analytics Suite: Portfolio Pricing & Demand (Snacks vs. Beverages)",
+      "due": "In 5 days",
+      "notes": "Signal: Snacks division earnings 2x beverages. Portfolio-level performance divergence suggests active pricing, demand, and margin analysis in play. Whitespace: Analytics Suite for elasticity modeling, forecasting, and margin drivers by division, region, and channel. Contact: VP Finance or Chief Strategy Officer. Next: validate analytics coverage today, brief team, outreach by Day 3–5 with portfolio-specific walkthrough. Tie to exec business review if applicable."
+    },
+    "doneWhen": "Analytics Suite proposal signed and scoped for snacks and beverages divisions, or executive decision documented and next steps agreed.",
+    "generatedAt": "2026-12-24T19:06:26.786Z"
+  },
+  "a_1gd6dej": {
+    "signalId": "a_1gd6dej",
+    "account": "Walmart",
+    "signalTitle": "Digital pricing infrastructure",
+    "play": "onboard_expand",
+    "goal": "Position Analytics Suite for pricing optimization as Walmart scales digital price tags—unlock incremental revenue from real-time pricing capability.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP of Pricing or Chief Merchant",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Walmart's digital price tag rollout timeline and scope (store count, categories, go-live date).",
+          "Check internal: current platform/integrations coverage, renewal date, and any open merchandising or pricing requests.",
+          "Review competitive positioning: other analytics vendors or internal BI tools they may already use for pricing."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: Analytics Suite for pricing and demand forecasting; confirm lead and territory.",
+          "Loop in Product on signal: real-time pricing infrastructure trend and feature gaps we should monitor.",
+          "Confirm with [VP of Pricing] or [Chief Merchant]'s office: best time for a brief conversation about pricing analytics roadmap."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Send brief, warm outreach tied to their digital pricing news: position Analytics Suite as the analytical engine to maximize ROI.",
+          "Offer a short 20-min call to understand their pricing optimization priorities (demand forecasting, promotional elasticity, margin protection).",
+          "No demo yet—goal is to listen and diagnose fit before proposing a pilot or POC."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10–21",
+        "tasks": [
+          "If interest confirmed, propose a focused POC: pricing analytics on a category or region to demonstrate lift before broader rollout.",
+          "Align on success metrics: forecast accuracy improvement, promotional ROI lift, or time-to-insight for pricing decisions.",
+          "Confirm data readiness: pricing tags, promotional calendar, and competitor data required for Analytics Suite to deliver value."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach and customer response in CRM; track engagement and any objections.",
+          "If POC starts, monitor weekly: data quality, model performance, and [Chief Merchant]'s or pricing team's confidence in outputs.",
+          "Prepare renewal/expansion summary for annual business review: Analytics Suite adoption roadmap tied to pricing infrastructure investment."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Maximizing ROI from digital price tags: pricing analytics for real-time decisions",
+      "body": "Hi [VP of Pricing / Chief Merchant],\n\nWe've heard great things about Walmart's digital price-tag rollout—a smart move for real-time merchandising. The analytics side is where we see the biggest impact: demand forecasting, promotional elasticity, and pricing optimization that turns real-time data into margin-winning decisions.\n\nWe've built exactly this into our Analytics Suite, and it plugs into the platform and integrations you already rely on. Would you have 20 minutes in the next week to discuss your pricing analytics priorities? No pitch—just want to understand what success looks like for your teams.\n\nBest,\n[Your name]"
+    },
+    "slack": "🔔 Walmart signal: digital price tags rolling out across stores—strong signal they're investing in real-time pricing ops. Analytics Suite (demand forecasting + pricing optimization) is natural upsell to maximize ROI. CSM + AE to reach [VP of Pricing] or [Chief Merchant] this week. Goal: exploratory call, then POC if they bite. Watch for competitive moves from analytics vendors here.",
+    "crmTask": {
+      "title": "Walmart: Analytics Suite expansion—digital pricing infrastructure",
+      "due": "In 5 days",
+      "notes": "Walmart rolling out digital price tags across stores—operational indicator of readiness for advanced pricing analytics. Whitespace: Analytics Suite for pricing optimization and demand forecasting. Contact: [VP of Pricing] or [Chief Merchant]. Next step: validate rollout scope, align internally with AE, send warm outreach, and propose focused POC if interest. Renewal timing and current pricing-stack tools TBD."
+    },
+    "doneWhen": "First conversation scheduled with [VP of Pricing] or pricing/merchandising team lead, and decision made to proceed to POC or close the door.",
+    "generatedAt": "2026-12-24T19:06:27.899Z"
+  },
+  "a_o60q91": {
+    "signalId": "a_o60q91",
+    "account": "Procter & Gamble",
+    "signalTitle": "Brand Acquisition (DRMTLGY)",
+    "play": "onboard_expand",
+    "goal": "Onboard DRMTLGY onto the Core Platform and secure data integration roadmap for the new brand's first 90 days post-close.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy or M&A Integration Lead",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm DRMTLGY acquisition close date and go-live timeline with [VP Strategy/M&A Integration Lead]",
+          "Map current P&G platform coverage (brands, business units, data connectors) to identify integration gaps for new brand",
+          "Review existing data integration roadmap to assess capacity for retail POS and supply chain connectors within 90-day window"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Product (integrations lead) on DRMTLGY onboarding scope and timeline",
+          "Confirm CSM leads integration planning; AE owns expansion revenue conversation if new data connector licensing required",
+          "Agree on internal sponsor (integrations PM or delivery) to map data requirements with P&G's integration team"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach out to [VP Strategy/M&A Integration Lead] with 1-pager: DRMTLGY onboarding timeline, data sources (retail POS, e-commerce, supply chain), and Account Intelligence's role",
+          "Propose brief sync to walk through platform readiness checklist and integration dependencies",
+          "Reference P&G's successful prior integrations to build confidence in execution"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct joint planning call with P&G integration team, [VP Strategy/M&A Integration Lead], and internal integrations PM to map data sources, connectors, and go-live sequence",
+          "Create 90-day data integration plan (Phase 1: core POS and e-comm; Phase 2: supply chain and finance)",
+          "Identify DRMTLGY platform users (merchandising, analytics, finance) and schedule onboarding cohort for Day 30 post-close"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log integration milestones in CRM; track delivery against 90-day plan weekly",
+          "Confirm Platform user adoption (team count, DAU) at Day 30 and Day 60 checkpoints",
+          "Close loop: document new data connector requirements and learnings for Product on category-specific retailer integrations"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "DRMTLGY on Account Intelligence: 90-Day Go-Live Readiness",
+      "body": "Hi [VP Strategy/M&A Integration Lead],\n\nCongrats on the DRMTLGY acquisition. We're excited to support the brand's data setup on our platform. Given the 90-day post-close window, we want to get ahead of it.\n\nWe've built 15+ integrations for P&G teams—retail POS, e-commerce, supply chain—and can fast-track DRMTLGY's connectors alongside your onboarding. \n\nCould we schedule 30 min this week to map your data sources (which retailers, POS systems, channels) and confirm timing? We'll bring our integration lead to scope it cleanly.\n\nBest,\n[Your name]"
+    },
+    "slack": "P&G acquired DRMTLGY (skin care brand), which requires platform onboarding and new data integrations (retail POS, e-comm, supply chain) within 90 days post-close. CSM to lead integration planning and onboarding roadmap; AE to own any expansion licensing conversation. Kick-off call with P&G integration team and [VP Strategy/M&A Integration Lead] this week to map data sources and confirm go-live sequence. This is expansion + retention play.",
+    "crmTask": {
+      "title": "DRMTLGY Acquisition: 90-Day Platform & Data Integration Plan",
+      "due": "In 3 days",
+      "notes": "P&G acquired dermatology-focused skin care brand DRMTLGY (U.S. entry). New business unit requires Core Platform onboarding and data integrations: retail POS, e-commerce, and supply chain. Current products: platform, analytics, integrations. Whitespace: workflow automation. 90-day post-close window for go-live. Contact: [VP Strategy/M&A Integration Lead]. Signal date: 2026-12-21. Next step: validate go-live timeline and integration dependencies; confirm internal lead (integrations PM)."
+    },
+    "doneWhen": "DRMTLGY onboarded to Core Platform with Phase 1 data integrations (retail POS, e-commerce) live by Day 90 post-close, and 3+ brand team users active on platform.",
+    "generatedAt": "2026-12-24T19:06:28.872Z"
   }
 }

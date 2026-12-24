@@ -2318,5 +2318,24 @@
         "publishedAt": "2026-12-16T14:56:39.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-24T19:06:13.145Z",
+    "source": "daily",
+    "headline": "Snacks portfolio disproportionately outperforming drinks; pricing and margin dynamics present cross-sell opportunity for Analytics Suite",
+    "signals": [
+      {
+        "category": "Portfolio performance imbalance",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Snacks division earnings nearly 2x drinks division, signaling material performance divergence across PepsiCo's major business segments. Indicates portfolio-level pricing, demand, and margin analysis in play.",
+        "suggestedAction": "Contact the VP of Finance or Chief Strategy Officer to discuss portfolio analytics: offer a walkthrough of how Analytics Suite can model pricing elasticity, demand forecasting, and margin drivers across snacks vs. beverages—segmented by region and channel—to inform resource allocation and pricing strategy between the two divisions.",
+        "sourceName": "Trefis",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMi0xZmxFUkJGT0tXaGpMU1N4U3dmMWlLeDRHdmNyQTdOcjFWYm9VeFJMR2pQUGw0T2M4VHZxamJfTm55YzJaWlZHSUcxX29sQ3pHNk9kQ2ZkRGphUV9SX2RISXNmS0dzN19NajlqM1lHaTVsRmtQVXVvcUh3QTIxWmJWZTh0ZDd2cGpwQlVjYmFSZXVHZU5wOFl1NDNobW4zSF84RTRpdXBYVnJzdmlPazRZUHAtM3J6Q25LMzZHbk9fdTA2SHY1YXhtTzdWVzAxZ1lVRHJzYw?oc=5",
+        "publishedAt": "2026-12-21T13:13:19.000Z"
+      }
+    ]
   }
 ]

@@ -74446,5 +74446,76 @@
     },
     "doneWhen": "DRMTLGY onboarded to Core Platform with Phase 1 data integrations (retail POS, e-commerce) live by Day 90 post-close, and 3+ brand team users active on platform.",
     "generatedAt": "2026-12-24T19:06:28.872Z"
+  },
+  "a_xhicz5": {
+    "signalId": "a_xhicz5",
+    "account": "Costco",
+    "signalTitle": "Tariff refunds driving price optimization",
+    "play": "onboard_expand",
+    "goal": "Expand from core platform to analytics suite to unlock real-time tariff-impact modeling and pricing optimization across Kirkland portfolio and international markets.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Merchandising / Chief Economist",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Costco's tariff refund deployment across categories (steaks, coffee, baby wipes) and check whether pricing was modeled or tactical.",
+          "Review core platform usage: who owns pricing/merchandising workflows today, and what data feeds are active (POS, inventory, member behavior).",
+          "Map whitespace: do they have demand/pricing analytics now, and are there gaps in category or international market visibility?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on expansion opportunity: analytics for tariff-impact modeling and Kirkland portfolio optimization; scope international rollout.",
+          "Align with Product on use case: real-time tariff-recovery tracking by category/member segment; demand elasticity for high-visibility SKUs.",
+          "Confirm CSM/Acct Mgr. leads; flag for escalation if [VP Merchandising] signals budget or multi-BU scope."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Merchandising] or [Chief Economist]: highlight the tariff refund play, ask how they're measuring impact by category and member segment, and suggest a brief conversation on modeling refund allocation for Kirkland + international.",
+          "If warm, offer a 20-min workshop: how Account Intelligence analytics can model tariff recovery elasticity and optimize pricing across segments/geographies."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Co-develop a proof-of-concept scope: tariff-impact dashboard for Kirkland categories (steaks, coffee, baby wipes) + member segment (member tenure, segment LTV).",
+          "Propose phased onboarding: analytics suite pilot (90 days) on 3–5 high-impact categories; expand to full Kirkland portfolio and international post-pilot.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log engagement and PoC scope in CRM; set renewal/expansion touchpoint for Q2 2027.",
+          "Track analytics suite adoption (DAU, queries, insights generated); report tariff-impact modeling wins to Product for use case library."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Tariff refunds + pricing optimization: modeling Kirkland impact by member segment",
+      "body": "Hi [VP Merchandising],\n\nWe noticed Costco's sharp tariff-refund play on steaks, coffee, and baby wipes—great execution on reinforcing member value. That got us thinking: as refund allocation scales across Kirkland and international markets, how are you tracking impact by category and member segment in real time?\n\nAccount Intelligence analytics can help model tariff recovery elasticity, test refund allocation scenarios, and forecast member lifetime value lift by segment. Curious whether this is a gap today and if a brief conversation on the approach would be useful.\n\nHappy to help.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🎯 **Costco tariff refunds → analytics expansion play.** They're optimizing pricing with tariff recovery (steaks, coffee, baby wipes), signaling active category + trade-policy work. Play: land analytics suite for real-time tariff-impact modeling across Kirkland portfolio + international. CSM/Acct Mgr. leads outreach to VP Merchandising; Sales joins for scope/pilot. Ask: how are they measuring refund ROI by member segment today?",
+    "crmTask": {
+      "title": "Analytics expansion: tariff-impact modeling & pricing optimization (Kirkland + intl)",
+      "due": "In 5 days",
+      "notes": "Signal: Costco deployed tariff refunds strategically (steaks, coffee, baby wipes SKUs) to reinforce member value—active pricing optimization tied to trade policy. Opportunity: expand core platform → analytics suite to model tariff recovery by category/member segment, optimize refund allocation across full Kirkland portfolio and international markets. Whitespace: analytics + integrations for new-market rollouts. Next: validate current pricing/demand analytics capability, engage VP Merchandising or Chief Economist, propose analytics PoC on 3–5 high-impact Kirkland categories."
+    },
+    "doneWhen": "Analytics suite pilot scoped and scheduled (90-day PoC on 3–5 Kirkland categories with tariff-impact dashboard and member-segment modeling).",
+    "generatedAt": "2026-12-24T19:26:29.690Z"
   }
 }

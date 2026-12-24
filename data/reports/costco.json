@@ -1592,5 +1592,24 @@
         "publishedAt": "2026-12-22T15:52:51.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-24T19:26:14.940Z",
+    "source": "daily",
+    "headline": "Costco passes tariff refunds to members through selective price cuts—signals pricing agility and member-value focus amid trade volatility",
+    "signals": [
+      {
+        "category": "Tariff refunds driving price optimization",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco received tariff refunds and deployed them strategically to discount high-visibility SKUs (steaks, coffee, baby wipes) to reinforce member value proposition. This signals active pricing optimization tied to trade policy—a data-driven category and pricing decision.",
+        "suggestedAction": "Ask their VP of Merchandising or Chief Economist whether they are tracking tariff recovery impact by category and member segment in real time, and whether they'd benefit from AI-driven demand and pricing analytics to model refund allocation across the full Kirkland portfolio and international markets.",
+        "sourceName": "The Seattle Times",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUJFbloxRVc3R3ZCb0lMOEtYb0NzUkU5Tm0xcUVyNHJtVFM1WE1KVEdkWTYzZ29rcWlVdEJmRzF5LVdSQkwyU3Rqam1YbUpjN2g4YWZSSDFreUZ4VzlGTlZyWVQyWGZBNE1vN3lxSkhqU2dwTUNjcjVtWGJEOHJlb0NZNFpnOWlOWWp6a3Rtc2pXUF9aa2RveFpGaEt0OWxVZl9GSVNB?oc=5",
+        "publishedAt": "2026-12-23T20:23:37.000Z"
+      }
+    ]
   }
 ]

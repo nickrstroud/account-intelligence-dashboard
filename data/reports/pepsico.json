@@ -2337,5 +2337,35 @@
         "publishedAt": "2026-12-21T13:13:19.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-25T19:13:48.543Z",
+    "source": "daily",
+    "headline": "Elliott Management activism and Poppi acquisition signal strategic pivot and leadership scrutiny; material expansion opportunity in analytics for pricing and demand across new portfolio segments",
+    "signals": [
+      {
+        "category": "Elliott Management activism and board pressure",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": -1,
+        "summary": "Elliott Management disclosed a $4 billion stake and is reportedly approaching board candidates with the CEO's job in question. Leadership instability and activist pressure create near-term uncertainty about vendor priorities and budget allocation.",
+        "suggestedAction": "Schedule a check-in with the CFO or Chief Strategy Officer (not the CEO directly, given the sensitivity) to understand near-term priorities and confirm budget commitments through renewal cycle. Frame as a partnership continuity discussion, not a sales motion.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR01IcW5Td2hkOGk4YTBlSDdWMnVCWHhnQk1hcGlwZmZ6T0ZDWndEWUxlZXhyOHh2VjlhRHMyRDU5dnpWQzN2a2hvano5ZXlKdnRvZEtaY0Fwa2ZlbUJXVnNKU2RVTWlheUVad0M4c00xYWhMb19ISHB2dVdiUHk5d3JRSlBqX0dtOFBndg?oc=5",
+        "publishedAt": "2026-12-23T02:47:00.000Z"
+      },
+      {
+        "category": "Poppi acquisition and prebiotic soda category entry",
+        "updateType": "ma",
+        "play": "analytics",
+        "score": 2,
+        "summary": "PepsiCo acquired Poppi, a prebiotic soda brand, expanding into an adjacent category. This new brand and product line require demand forecasting, pricing analysis, and market-share tracking across the beverage portfolio—a core use case for the Analytics Suite they don't yet own.",
+        "suggestedAction": "Contact the VP of Strategy or Beverages GM within 48 hours to offer a targeted Analytics Suite engagement: position demand forecasting and competitive pricing insights for Poppi's integration into the beverage portfolio, including cannibalization risk modeling across Pepsi, Mountain Dew, and Poppi segments.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNmYzdtQWlYT1NfWVpKcDN5dXliY0tFSXhsZVotbVNGczNHV2w4N2VRdmE5VTNyM2RIVDRQR19Gdi1YdE9aVmd1dFNCWXFycTlQOW1FQXFGU21JYUY3Y2FCcG5wN1R3S0FxMnlKSjl5LWFERkgyNzQ2NnFWai1fdlItbWotazBuTzM2d0RzTWNqRnpuRXVoWkU5MTlWQXhJbUlpc2F3?oc=5",
+        "publishedAt": "2026-12-22T16:38:00.000Z"
+      }
+    ]
   }
 ]

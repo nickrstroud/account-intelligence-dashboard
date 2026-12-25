@@ -2351,5 +2351,35 @@
         "publishedAt": "2026-12-21T18:49:34.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-25T19:13:51.756Z",
+    "source": "daily",
+    "headline": "Kroger store-closure restructuring and staffing rebalance; mixed signals on operational efficiency",
+    "signals": [
+      {
+        "category": "Store closures and restructuring",
+        "updateType": "restructuring",
+        "play": "automation",
+        "score": -1,
+        "summary": "Kroger is closing 60 stores across 18 states while simultaneously creating 6,800 new jobs. This indicates a significant operational restructuring — likely consolidating underperforming locations and reinvesting in higher-potential markets or fulfillment/supply-chain roles.",
+        "suggestedAction": "Contact the VP of Supply Chain or Store Operations to understand the closure footprint and staffing reallocation. Offer to map which stores are being automated vs. maintained on the platform, and discuss how Workflow Automation can help coordinate the closure logistics and alert relevant teams during the transition.",
+        "sourceName": "Men's Journal",
+        "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSjZiRDFmWXc3ZXhtYnd2LWUyNmpCcldaZHdhdHJHS0JBX0NGOTRRU2tKcWFOUjM3bTU3NVdqbVFCSVVfSWZ4aHZJQkFOQjktNHY2WFpsWGV2UUpCR0lrRGg4VFlNVjBMR2VvTy1wSmtoMDJScG1hdXlpdmlybXJHamQyTmw2eTRMTWVaLWR6Y20tN1A4eHFfSG1OcmhMUXk4Y2ZwUUxPeG8xRWVUNW5r?oc=5",
+        "publishedAt": "2026-12-19T05:33:30.000Z"
+      },
+      {
+        "category": "Pricing dispute / customer-trust issue",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 0,
+        "summary": "A Houston Kroger ad campaign alleges overcharging at checkout, suggesting either a localized pricing issue or a third-party challenge. This signals potential pricing-accuracy or demand-forecasting friction in select markets.",
+        "suggestedAction": "Mention this in a check-in with their Finance or Pricing team. If Kroger is not yet using Analytics Suite for dynamic pricing or demand-driven promotions, frame this as a low-risk opportunity to validate pricing consistency across banners and reduce checkout disputes with smarter algorithmic controls.",
+        "sourceName": "Click2Houston",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3hGNjNQOThjSzJ2cjJQMzlHTjl1aEdOcnlqM3h5UjB3WnUxX1lHNTVQaWZHQ1RHUnR1d3V5bXA3Q2VaeEE2VXVJR1E2eDdIN3VJRXhpWS1SOVhJdTJzTWxIblNzVUxKajZnSlBsSTNFYjhaUVZqTWphOXZ2N1BxTnBWd3U3TkhfZ1hObGZJWEM5UTdBRjlSbU5iUVVIRTd0VHpvc0VwbGRNNXVSNWNvek5VRWs?oc=5",
+        "publishedAt": "2026-12-20T14:00:00.000Z"
+      }
+    ]
   }
 ]

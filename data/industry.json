@@ -1,5 +1,25 @@
 [
   {
+    "id": "5TRkV0TjI5MVIzSTI_b2M9NQ",
+    "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
+    "sourceName": "Digiday",
+    "publishedAt": "2026-12-25T09:12:01.000Z",
+    "analyzedAt": "2026-12-25T19:14:33.414Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Walmart is expanding its retail media and ad tech capabilities to compete with Amazon's dominant position in 2027, investing heavily in advertising and transaction data infrastructure.",
+    "angle": "Walmart's push into retail media and AI-driven ad tech creates urgency for data analytics and integration capabilities to unify first-party shopper data, pricing signals, and promotional performance—core to analytics and integrations expansion.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
     "id": "poakxVazROR1JtYXc_b2M9NQ",
     "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers - Traverse City Record-Eagle",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRUNUaUVLZmZrZkpRZ3ExbE1Fd1RMV1k5Z1EyVk1IVndGaHdhamdlMEthSmNmM1JudjNtQVowbUlfNWFLTC1RWXoxQTlKVG5wRVNlVnNwMlk2emVhY3RDUVdQNWFvZk9OZmUwY196Zlk2WXVtV2otcHdFMjBhMHlEN2FESzdjc2NSMWY1TzY4ZmtxdElCVGctaThNakozT1lxYmt2RXJWUk5pNGhwbnl1OHF3OWNwVVNsNlF0UEdBSl9DSHRvWF91Z0tqYlhCNnF3U2oteUJXRUlqUzJjQ1h1UTNvTEpQbnRsbEVqeXEwZTNLem15d3ZXaUtqOWkxdzhjLUk4NGRmaw?oc=5",
@@ -14,6 +34,21 @@
     "products": [
       "analytics"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "RXVEZrZURBMmJrMHc_b2M9NQ",
+    "title": "What Trump’s New Farm Bill Means for Your Grocery, Gas Bills",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUtKY0tuakhHSWkwbXZWb1NlclkxWXhQUS1qcWNmNHBnSFNVbHRwQmZmdmo5TUxFeTE2b25XWVJHOUc1UW83UUp1Ym9HUU96c1FRUExnQ2xOUko2U1pWekVoR2J5WVctZE16UTJLVEluTE1zNU5OYWlUM0YyVE5rVjNLLUtIMEVGRjZsbDdtWTFkeDA2bk0w?oc=5",
+    "sourceName": "Newsweek",
+    "publishedAt": "2026-12-24T15:20:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:27.947Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "Trump's new Farm Bill is expected to affect grocery and gas prices, though specifics are limited in the headline.",
+    "angle": "Agricultural and trade policy shifts under a new Farm Bill can materially impact commodity costs and retail price-setting for large CPG and grocery accounts—useful context for conversations on cost structure and margin modeling.",
+    "play": "none",
+    "products": [],
     "mentionedAccounts": []
   },
   {
@@ -283,6 +318,26 @@
     ]
   },
   {
+    "id": "V1FYaEpiVWxwYzJGMz9vYz01",
+    "title": "Will Poppi Acquisition Help PepsiCo Capture the Prebiotic Soda Market?",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNmYzdtQWlYT1NfWVpKcDN5dXliY0tFSXhsZVotbVNGczNHV2w4N2VRdmE5VTNyM2RIVDRQR19Gdi1YdE9aVmd1dFNCWXFycTlQOW1FQXFGU21JYUY3Y2FCcG5wN1R3S0FxMnlKSjl5LWFERkgyNzQ2NnFWai1fdlItbWotazBuTzM2d0RzTWNqRnpuRXVoWkU5MTlWQXhJbUlpc2F3?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-22T16:38:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:27.947Z",
+    "updateType": "ma",
+    "relevance": 2,
+    "summary": "PepsiCo acquired Poppi, a prebiotic soda brand, expanding its portfolio in the functional beverage category.",
+    "angle": "PepsiCo's acquisition of Poppi signals category diversification and new product line integration—a key opportunity to discuss how Account Intelligence's analytics and integrations help model revenue impact across new SKU portfolios and customer segments.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": [
+      "PepsiCo"
+    ]
+  },
+  {
     "id": "1jdXN0b21lcnMvODg2NTU0Lw",
     "title": "How c-stores are built to win with GLP-1 customers",
     "link": "https://www.fooddive.com/news/how-c-stores-are-built-to-win-with-glp-1-customers/886554/",
@@ -293,6 +348,23 @@
     "relevance": 1,
     "summary": "Convenience stores are adapting formats to serve GLP-1 customers, who seek indulgent but modified snack options as appetite-suppressant drug use grows.",
     "angle": "GLP-1 medication adoption is forcing CPG and retail assortment and pricing decisions—a demand-forecasting and category-analytics conversation for customers with c-store and snacking exposure.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "YZFdkVVEyVmt3d1p3P29jPTU",
+    "title": "DoorDash welcomes major grocery delivery win for SNAP recipients",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTExUdkV4alNEZUMzbk10M2J1ekRIVmZLUHQ3NGEyMGVwcVFRWDZNLU1aTDVBNjBpWXlzLUNBeUhDMXBUSld1d3NBQXNLcE5Cb2ZGa3ZWMXVPaVJtemtSWGxWdUdXaXliWFZxQ2VlVnpqRGJrMFd5eUJCc0pELXhJZUFBd3hrbnM5VVlQd2dXNHNZRHFlOXdWdUQ2VkwwZw?oc=5",
+    "sourceName": "TheStreet",
+    "publishedAt": "2026-12-22T16:17:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:33.414Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "DoorDash expands SNAP-eligible grocery delivery, widening e-commerce access for lower-income consumers and changing where CPG brands and retailers reach SNAP beneficiaries.",
+    "angle": "CPG and retail customers need visibility into emerging SNAP and e-commerce channels to track demand shifts and optimize pricing and promotion strategies by channel and consumer segment.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -512,6 +584,25 @@
     ]
   },
   {
+    "id": "dOb1JUSlRZM2xMUlE_b2M9NQ",
+    "title": "Costco is lowering prices on some popular items from tariff refunds",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmhiNjVURWM2ZEdLa01rVTNPX1lhLXN4YlIwY0tTd0VmSXdKX3lKUE1VUDJEc0lraHlVZXVNNDd4Q05FQUt4QVkwaHA1Z0o4S3BKNXRFQTZRQVEwUERoTmJ5SGJHbGFveExyX2R0NkZaRXhOVVZ5bE9EcF91WmxqbHgyZGI3WWRrU0U5QlVPNU1aQlJVVTYzU3VaLTMzN25KUmtwS1NLNnpFTjhjRWktOS1xUXlmUWNoRTJTY3lLRQ?oc=5",
+    "sourceName": "cbs8.com",
+    "publishedAt": "2026-12-21T22:36:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:27.947Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco is passing $489 million in tariff refunds to customers through price reductions on popular items.",
+    "angle": "Costco's tariff-driven repricing is a live case of competitive margin and pricing strategy in action—worth proactive outreach to Costco and their CPG suppliers to discuss how they're modeling tariff pass-through, margin recovery, and promotional elasticity.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
     "id": "RCVGIzbFdOV0pOTXc_b2M9NQ",
     "title": "Costco gets $489M in tariff refunds. Here's what's cheaper",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ycjh6bVZoOXV5bThkZ1pxWHpocU9NN3RtaXFwanBfMFI4RDR3S1hPYzJsRmZtWDNSZXVCQlNKdHU5NklHRGU3ZjhuaDBlX25QR2ZNdU1MSUxvbFpvd0dGazIyRGFIWDFucGk2UHJEcTBTb3lWNWJNMw?oc=5",
@@ -696,6 +787,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "ODVYMFZrZVZweWRWRT9vYz01",
+    "title": "Congress passes first new farm bill since 2018 with a two-year SNAP delay in America",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1hnM2ZTU0thRkxRWGpHaFpVZkhhLW1vbmNnQmFMZ3VKdlVqWkRIc21mam1KNmU5S1BldklsWXR1RlZzYm5ZOE1CeXJmQ2haSHVkMC05enFGTWdSdjk5N3pCWXBHdFdRS2hGbkszZGxCb3RUR2RVTzQzcTdmTEl4NzdwVVRGWFFMMVNQVE85X0VkeVpydVE?oc=5",
+    "sourceName": "Yahoo",
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:37.405Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Congress passes first new farm bill since 2018, including a two-year delay in SNAP program implementation. This policy change will affect consumer purchasing power and demand patterns for CPG and retail customers.",
+    "angle": "SNAP changes directly impact consumer demand and basket composition for grocers and CPG manufacturers. Use this to discuss how analytics and automation help model demand scenarios and optimize pricing/promotions ahead of benefit changes.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "ONWJtRlNTV3ROWVVFP29jPTU",
     "title": "Grocery Industry Issues SNAP Judgments on New Farm Bill",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3h4Xy1HV2g0dnRPek5kRVlhWDBVSldEc1FTSWFMZnFkdHJvWUtYRGtJQ05rTW94ZFVhY3cwcThZR3lxdFpLVU05ZzEzcGFVWDRON3VHeUlqX2wxNzB3XzQzb3J4NVJTNldoNXgwQ1FJS2tCRFRfbXFtVFJJenRRRGN5bmFSSWtNYUE?oc=5",
@@ -784,6 +892,25 @@
     "mentionedAccounts": []
   },
   {
+    "id": "ZXVmwzZW1wV1NqWlI_b2M9NQ",
+    "title": "Union reaches agreement with Abarta Coca-Cola after more than nine weeks on strike",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeS1QWnE0VjhEQjVHU2tTdW5ZTWZFbm1la1hBdkUyRGxVUlpvZm1ua1htV1hic2tzYzBscUd6QmFmU3lfYmZXNUlPSXdfTnFnOEVnWUhzcVZsZDR4ODgyaVV1Yy1ocDFlVFp4czRwWFE1Y1lYY2VNYVZCV0hyalVDZ0hEMU1DZkJvTEFOcHNGbGJPY1VXZExuQW9jc2hyTjVqbDF4QzFidWpFWVl3empWSjZR?oc=5",
+    "sourceName": "WJAC",
+    "publishedAt": "2026-12-20T22:11:54.000Z",
+    "analyzedAt": "2026-12-25T19:14:37.405Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Union reaches agreement with Abarta Coca-Cola after more than nine weeks on strike. The labor deal resolves operational disruption at a major Coca-Cola bottler.",
+    "angle": "Labor agreements at key bottlers affect supply-chain stability and cost structure for Coca-Cola and downstream CPG/retail operations. This is a checkpoint to discuss how automation and supply-chain visibility help navigate labor volatility.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Coca-Cola"
+    ]
+  },
+  {
     "id": "xSkdPSEJEV1hwT2JRP29jPTU",
     "title": "As SNAP benefits shrank, a grocer in Las Vegas named Mario Berlanga covered for customers and employees who could no longer afford their items. Now he’s falling behind too. https://nyti.ms/3VDucaf",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUFhPZTVqaldWQlN6QWlZYXFOQ25Uc2psNERsS3RGbVcxb29OeTYxN3k5N2JZUmtOSjFSUUt3ZFdPRjZTQUFjcjNwZXhfX0ZnRWFFa0hiclhRVGdTMl9vTlZLa2ZsVTB2ZFJwbEYtRGRlZVVqU0p4QWZWT3JXRFVYcU83bzAyZ29UMmtwTWxLVHRQTnR0S0pZRWc0NndodGc3RUl0SDN3SkFQTmZVdUo2dFpObkUyNWs1VHpsOXd5Sk50OXVJVzJ0THh0S1JGOHBDWXpObQ?oc=5",
@@ -799,6 +926,27 @@
       "analytics"
     ],
     "mentionedAccounts": []
+  },
+  {
+    "id": "TjFNMlZpZEhkMFVUYz9vYz01",
+    "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnlmU1FHLWhJTWMyTHE3RkxaOGxmUkpVN1RFTEZIX1NNTzZ0d3FtYWI3eU9sZGIyUzFCeW1NeTgzVXo2YzkzNFlkYkZaSkdFNWRwVExNSGlwU29DZDBia3RRWEVlZm1mdzI1ejA5Sl9INXI4NEowYnphN19PYTA1VjhZbGw2TGYtUXBpTU5tN2hoWVBEN1pMQWJIU0dTelN1M2VidHd0UTc?oc=5",
+    "sourceName": "TheStreet",
+    "publishedAt": "2026-12-20T16:33:00.000Z",
+    "analyzedAt": "2026-12-25T19:14:33.414Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Major bread maker recalls 36 products sold at Walmart, Costco, and Target, signaling product safety disruption and potential supply-chain coordination challenges during peak holiday season.",
+    "angle": "Customers like Walmart, Costco, and Target must rapidly coordinate recalls across distribution networks and merchandising teams. Automation and workflow tools help route recall alerts and execute rapid inventory and promotional adjustments.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Costco",
+      "Target"
+    ]
   },
   {
     "id": "NjMGVEY3pVWGxGWnc_b2M9NQ",

@@ -1943,5 +1943,24 @@
         "publishedAt": "2026-12-21T16:06:54.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-25T19:13:47.956Z",
+    "source": "daily",
+    "headline": "P&G faces volume headwinds despite pricing power; margin pressure and competitive risk suggest Analytics Suite demand-mix optimization and workflow automation for promotional agility",
+    "signals": [
+      {
+        "category": "Pricing & Volume Pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G's sales growth slowed despite price increases, signaling volume loss to competitors and margin compression in core categories. Classic scenario where competitors are winning on value while P&G holds pricing.",
+        "suggestedAction": "Contact P&G's pricing and category leadership to discuss demand-mix modeling and promotional elasticity in the Analytics Suite—specifically how to optimize pricing and promotion depth by category and retailer to protect volume while maintaining margins.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzJiTE51TEpQZUtDX2NaR2g5TFh6cGQ0TDhVeU9ZSTNXOHhSMDYxcFZ1aWlvSHN1SlZvLTdKbUZBUVk5dmREeDlpZTd3VWVCdlRCOHZ6NW1nVXNSNzVTcWxjTHFDc3lPaUhoYkx3eGFpWEV3ODFzSTVHZnlYak1DdG83UF9SVTFydjBCcUIwOXh6UTNCQ3d3QlBKYk5zLWxiNHhhbWl3?oc=5",
+        "publishedAt": "2026-12-25T15:01:26.000Z"
+      }
+    ]
   }
 ]

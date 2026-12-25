@@ -74517,5 +74517,441 @@
     },
     "doneWhen": "Analytics suite pilot scoped and scheduled (90-day PoC on 3–5 Kirkland categories with tariff-impact dashboard and member-segment modeling).",
     "generatedAt": "2026-12-24T19:26:29.690Z"
+  },
+  "a_1tauxx": {
+    "signalId": "a_1tauxx",
+    "account": "Costco",
+    "signalTitle": "Tariff refunds & price action",
+    "play": "onboard_expand",
+    "goal": "Help Costco model category margin and pricing elasticity across Kirkland private label as tariff and competitive pressure reshape 2027 pricing strategy.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance / VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm Costco's 2027 tariff assumptions and pricing strategy roadmap from recent earnings or investor calls.",
+          "Check current platform adoption: which categories/business units are live, usage trends, and coverage gaps.",
+          "Review prior analytics conversations and whitespace: pricing elasticity, category margin tracking, and Kirkland-specific insights."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive and Sales on expansion scope (Analytics Suite for pricing/margin modeling) and opportunity sizing.",
+          "Brief Product on tariff/pricing volatility use case; flag demand elasticity and private-label margin tracking as feedback.",
+          "Confirm CSM + AE will co-lead engagement and expansion proposal."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Finance / VP Strategy] referencing tariff refund news and 2027 pricing volatility—position Analytics Suite as a way to track category-level margin and member-demand elasticity in real time.",
+          "Request a brief call to understand their modeling needs and pricing decision framework, especially for Kirkland where they control sourcing and retail price."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-deliver a demo of Analytics Suite focused on category margin, pricing elasticity, and private-label performance dashboards.",
+          "Develop a 60-day pilot scope: 3-5 high-volume Kirkland categories, margin tracking, and competitive price benchmarking.",
+          "Align on success metrics: improved pricing decision velocity and margin visibility by Q1 2027.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot dates, category scope, and [VP Finance] engagement in CRM; set renewal/expansion review for Q1 2027.",
+          "Weekly check-in with [VP Finance] on pilot progress and pricing scenarios tested.",
+          "Close loop with Product: tariff volatility and private-label margin modeling patterns for roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Tracking Kirkland Margin & Demand as Tariffs Reshape 2027 Pricing",
+      "body": "Hi [VP Finance / VP Strategy],\n\nSaw the tariff refund news and your pricing actions to members. As you model 2027 margin under tariff and competitive pressure, Analytics Suite can help you track category-level profitability and demand elasticity in real time—especially for Kirkland where you control both sourcing and retail price.\n\nWould love a brief call to understand your pricing and margin forecasting roadmap. Happy to show how other retailers are using advanced analytics to stay ahead of volatility.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Costco tariff refund ($305M) signals 2027 pricing volatility and margin pressure. Expanding Analytics Suite to [VP Finance / VP Strategy] for category-level margin and Kirkland private-label elasticity modeling. CSM + AE co-lead; pilot scope ~60 days on 3-5 Kirkland categories. First call Day 3-5.",
+    "crmTask": {
+      "title": "Expand: Analytics Suite – Tariff & Pricing Volatility (Kirkland Private Label)",
+      "due": "In 14 days",
+      "notes": "Signal: Costco $305M tariff refund + price cuts to members signals margin pressure and 2027 pricing uncertainty. Play: Position Analytics Suite for category margin and demand elasticity tracking, especially for Kirkland private label where Costco controls sourcing and pricing. Whitespace: Analytics Suite + Integrations for new-market rollouts. Contact: VP Finance / VP Strategy. Owner: CSM/Acct Mgr. + AE. Success measure: Pilot signed for 3-5 Kirkland categories, margin tracking + competitive pricing dashboard live by Q1 2027."
+    },
+    "doneWhen": "60-day pilot signed: 3-5 Kirkland categories with category-margin tracking and demand-elasticity reporting live by Q1 2027.",
+    "generatedAt": "2026-12-25T19:14:03.868Z"
+  },
+  "a_1u6jnbz": {
+    "signalId": "a_1u6jnbz",
+    "account": "PepsiCo",
+    "signalTitle": "Elliott Management activism and board pressure",
+    "play": "protect_renewal",
+    "goal": "Confirm PepsiCo's budget and strategic commitment to Account Intelligence through renewal cycle despite leadership transition risk.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Financial Officer or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review renewal timeline and contract terms; confirm current annual commitment and next renewal date.",
+          "Check internal Slack for any recent customer signals, budget freezes, or project pauses tied to leadership changes.",
+          "Confirm PepsiCo's current usage and business impact (demand/supply alerts across snacks and beverage units)."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on account risk and ensure no competing expansion motions that could over-complicate relationship during uncertainty.",
+          "Align with CSM/Acct Mgr. on tone (support and continuity, not pressure) and escalation protocol if CFO/CSO is unavailable.",
+          "Agree CSM/Acct Mgr. leads outreach; Sales stays in reserve for follow-up if expansion opportunity emerges post-transition.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at PepsiCo right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-5",
+        "tasks": [
+          "Email [CFO] or [Chief Strategy Officer] with a brief check-in focused on partnership continuity and near-term priorities.",
+          "Offer a 20-minute call to discuss how Account Intelligence is supporting snacks and beverage teams and confirm alignment through any organizational changes.",
+          "Lead with listening: ask what priorities may shift and how we can help the transition team move faster with better insights."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Conduct partnership continuity call: validate demand/supply alert usage, understand near-term cost or strategic review pressures, and confirm budget outlook.",
+          "Document renewal commitment and any agreed actions (e.g., expanded use cases, process improvements) in CRM as next steps.",
+          "If opening emerges: brief Sales on quick-win expansion opportunity (e.g., pricing analytics pilot) that could strengthen relationship during transition.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call notes and renewal status in CRM; flag any budget or timeline changes immediately to CSM/Acct Mgr..",
+          "Schedule 30-day check-in after leadership stabilizes to re-confirm commitment and explore whitespace (analytics for pricing/share).",
+          "Track industry news on Elliott Management activism; flag material changes to account risk.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "PepsiCo partnership continuity check-in",
+      "body": "Hi [CFO / Chief Strategy Officer],\n\nI wanted to reach out briefly to touch base on how Account Intelligence is supporting your demand and supply planning teams across snacks and beverage, and to confirm we're well-aligned as your organization navigates near-term priorities.\n\nWe're here to help move faster with better insights during any transitions. If you have 20 minutes in the next week, I'd love to hear what's top of mind for your teams and how we can best support them.\n\nLooking forward to connecting.\n\n[Name]\nCustomer Success Manager, Account Intelligence"
+    },
+    "slack": "🚨 PepsiCo: Elliott Management activism creates leadership uncertainty and renewal risk. CFO/CSO engagement play to confirm budget commitment and understand near-term priorities without over-pressing. CSM leads outreach; Sales in reserve. Need to validate renewal timeline and confirm partnership continuity before leadership vacuum widens. DM for details.",
+    "crmTask": {
+      "title": "Protect: PepsiCo renewal continuity check-in (Elliott activism)",
+      "due": "In 5 days",
+      "notes": "Elliott Management $4B stake disclosed; CEO job in question. Leadership instability risk to renewal and expansion roadmap. Outreach to CFO/CSO (not CEO) for partnership continuity and budget confirmation. No sales pressure—listen-focused. Flag any budget freezes or project pauses. Plan follow-up after leadership stabilizes to re-confirm and explore analytics whitespace (pricing/share analysis)."
+    },
+    "doneWhen": "CFO or CSO confirms PepsiCo's budget and renewal commitment through the cycle, and CSM documents outcome and next steps in CRM.",
+    "generatedAt": "2026-12-25T19:14:04.235Z"
+  },
+  "a_b7b2ng": {
+    "signalId": "a_b7b2ng",
+    "account": "Procter & Gamble",
+    "signalTitle": "Pricing & Volume Pressure",
+    "play": "onboard_expand",
+    "goal": "Help P&G's pricing and category teams use demand-mix modeling to optimize promotional elasticity and win back volume in key categories without eroding margins.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing & Category Management",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Analytics Suite adoption and depth across P&G's category teams; check if demand modeling or promotional optimization is currently in-flight.",
+          "Review account health: renewal status, product usage by business unit, and any recent pricing/margin conversations with account team.",
+          "Identify 2–3 priority categories where volume loss is highest and promotional spend is elevated."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and Product (Analytics) on P&G's volume/margin squeeze; align on use-case depth: demand mix, promo elasticity, and retailer-specific scenarios.",
+          "Confirm CSM leads outreach; AE supports expansion discussion; Product stands by for technical enablement if advanced modeling or new data integrations are needed."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Reach [VP Pricing & Category Management] with an insight-led email: reference P&G's recent earnings (volume pressure in core categories) and offer a 20-min call to discuss how demand-mix modeling can test promo depth and mix by retailer without manual spreadsheet work.",
+          "Propose a brief working session with their pricing and category leads to map current workflows and identify the highest-ROI modeling scenario."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Co-facilitate a modeling workshop: walk through a 1–2 high-priority category scenarios in Analytics Suite (e.g., elasticity by retailer, promo-depth optimization).",
+          "If advanced demand modeling or retailer-specific data gaps exist, scope a small Data Integrations engagement (e.g., POS or retailer audit data) to unlock the analysis.",
+          "Outline expansion scope and timeline; loop in AE for proposal and renewal-bundling discussion if appropriate."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outcomes in CRM: engagement depth, modeling scenarios validated, expansion scope (new users, advanced analytics, or integration work).",
+          "Confirm next steps: pilot category, go-live date, and success metric (e.g., weekly margin/volume tracking with new model)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Demand modeling to protect margin as you navigate category volume pressure",
+      "body": "Hi [VP Pricing & Category Management],\n\nWe've been following P&G's earnings—volume pressure in core categories is a familiar story, especially when competitors are undercutting on value. \n\nWe've helped peers use demand-mix modeling in our Analytics Suite to test promotional depth and mix by retailer without the spreadsheet cycle. The goal: identify where you can dial back spend without losing shelf space, and where elasticity lets you hold price.\n\nWould a 20-minute call make sense? We could walk through a high-priority category and show how the model works with your data.\n\nLooking forward,\n[Your Name]"
+    },
+    "slack": "P&G hit volume headwinds despite price increases—classic margin/volume squeeze. Analytics Suite has demand-mix and promo elasticity modeling built in; they likely haven't scaled it to pricing & category ops yet. CSM leads, AE supports expansion. Goal: unlock pricing optimization workflow + potential small data integration to unlock retailer-specific scenarios. Confirm if modeling is in-flight already.",
+    "crmTask": {
+      "title": "Expand Analytics Suite: Demand-mix modeling for promotional elasticity & margin protection",
+      "due": "In 5 days",
+      "notes": "Signal: P&G volume loss in core categories despite price increases. Competitor value-positioning is winning share. Contact: VP Pricing & Category Management. Play: Expand Analytics Suite to pricing/category ops with demand modeling and promo elasticity testing by retailer. Whitespace: Advanced modeling + possible POS/retailer data integration. First milestone: 20-min call to scope modeling scenarios and workshop date."
+    },
+    "doneWhen": "P&G's pricing & category team completes a demand-mix modeling workshop on 1–2 priority categories and commits to a pilot go-live date.",
+    "generatedAt": "2026-12-25T19:14:05.362Z"
+  },
+  "a_19w9n7": {
+    "signalId": "a_19w9n7",
+    "account": "PepsiCo",
+    "signalTitle": "Poppi acquisition and prebiotic soda category entry",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite into the beverage portfolio to support Poppi's market entry with demand forecasting, pricing analysis, and cannibalization modeling.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy or Beverages GM",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm PepsiCo acquired Poppi and map to beverage portfolio (Pepsi, Mountain Dew, Gatorade, etc.); assess which teams own demand/pricing decisions.",
+          "Review current platform and automation usage: which business units, data freshness, and existing demand/pricing workflows.",
+          "Identify key stakeholders: [VP Strategy], [Beverages GM], category finance, and merchandising teams."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Align internally: brief Account Executive on expansion play; confirm Product can support analytics on beverage category and cannibalization modeling.",
+          "Agree on lead: CSM/Acct Mgr. owns engagement; Account Executive supports pricing/value narrative.",
+          "Flag to Product: Poppi integration use case; request feedback on analytics readiness for multi-brand cannibalization tracking."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Strategy] or [Beverages GM] with Poppi-specific insight: mention the competitive demand and pricing challenge across the new category and existing portfolio.",
+          "Propose a brief 30-min call to explore how analytics and demand forecasting can support Poppi's go-to-market, including cannibalization risk visibility.",
+          "Reference their existing platform and automation to show continuity, not disruption."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-14",
+        "tasks": [
+          "If interest confirmed: map Analytics Suite to Poppi workflow (demand forecasting, pricing analysis, market-share tracking); identify pilot scope and timeline aligned with Poppi integration milestones.",
+          "Co-develop success metrics: forecast accuracy, pricing optimization savings, and cannibalization modeled vs. actual.",
+          "Propose phased onboarding: Month 1 (data connectors and demand model), Month 2 (pricing and share analysis), Month 3 (cannibalization modeling and reporting).",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM: expansion opportunity, contacts engaged, analytics product scope, and pilot timeline.",
+          "Monthly check-ins with [Beverages GM] to track pilot adoption, demand model accuracy, and expansion to other product categories.",
+          "Close loop with Product: update on use case feedback and analytics feature requests from beverage planning and pricing teams."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Poppi Integration: Analytics for Demand & Pricing Across Your Beverage Portfolio",
+      "body": "Hi [VP Strategy / Beverages GM],\n\nCongrats on the Poppi acquisition—a smart move into the prebiotic soda space. We've been thinking about the planning challenge: managing demand forecasting and pricing dynamics across Poppi, Pepsi, Mountain Dew, and your broader portfolio, especially early cannibalization risk.\n\nYour current platform powers demand and supply alerts today. We'd love a brief conversation about adding predictive analytics and competitive pricing insights to that workflow—so your team has real-time visibility into Poppi's market entry and category impact.\n\nWould a 30-min call next week work? Happy to explore how this could support your go-to-market.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🎯 **PepsiCo: Poppi Acquisition → Analytics Suite Expansion** \nPepsiCo acquired Poppi (prebiotic soda); they own Core Platform + Automation but lack analytics for the complex beverage portfolio pricing and cannibalization modeling Poppi's entry creates. \n**Play:** Onboard Analytics Suite with demand forecasting, pricing, and market-share tracking for Poppi integration.\n**Lead:** CSM/Acct Mgr. (AE supports). **Target:** [VP Strategy] or [Beverages GM] within 48 hours. \n**Ask:** Align on value narrative (cannibalization risk, forecast accuracy) and confirm Product readiness for multi-brand analytics.",
+    "crmTask": {
+      "title": "PepsiCo Poppi Acquisition: Analytics Suite Expansion – Demand Forecasting & Cannibalization Modeling",
+      "due": "In 3 days",
+      "notes": "Signal: PepsiCo acquired Poppi (prebiotic soda brand). New category entry into beverage portfolio requires demand forecasting, competitive pricing analysis, and cannibalization risk modeling across Pepsi, Mountain Dew, Poppi, and other beverage brands.\n\nCurrent State: Core Platform + Workflow Automation in place for demand/supply alerts.\nWhitespace: Analytics Suite (demand forecasting, pricing analysis, market-share tracking).\n\nOpportunity: Position Analytics Suite as critical tool for Poppi's go-to-market planning, pricing strategy, and portfolio impact visibility. Phased onboarding: data connectors (Month 1), pricing & share analysis (Month 2), cannibalization modeling (Month 3).\n\nContact Strategy: Engage [VP Strategy] or [Beverages GM] within 48 hours; lead with Poppi-specific demand and pricing challenge. Reference existing platform relationship to show continuity.\n\nSuccess Metric: Analytics Suite pilot kicked off and demand model in production supporting Poppi integration decisions within Q1 2027."
+    },
+    "doneWhen": "Analytics Suite pilot onboarded with demand forecasting and pricing analysis live for the beverage portfolio, supporting Poppi integration decisions.",
+    "generatedAt": "2026-12-25T19:14:06.619Z"
+  },
+  "a_1hvoqkl": {
+    "signalId": "a_1hvoqkl",
+    "account": "Costco",
+    "signalTitle": "New warehouse location",
+    "play": "onboard_expand",
+    "goal": "Understand if Valencia warehouse brings new data sources or business unit scope, and position data-integration planning to maximize platform coverage for the new location.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Real Estate or Warehouse Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check Costco's renewal date and core platform coverage (number of warehouses, business units, data volume currently in scope)",
+          "Review whether Valencia location uses existing POS/inventory systems or introduces new suppliers, logistics partners, or regional distribution networks",
+          "Confirm with [VP Real Estate or Warehouse Operations] the go-live timeline for Valencia"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on potential data-integrations expansion (new POS rollout, supply-chain data, inventory systems if Valencia requires new connectors)",
+          "Alert Ops/Support: assess onboarding lift if new integration connectors or data pipelines are needed for Valencia launch"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Real Estate or Warehouse Operations] noting Valencia opening; offer a brief planning call to map what data systems Valencia will use and how they connect to the platform"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–14",
+        "tasks": [
+          "Conduct planning call: document Valencia's POS, inventory, and supply-chain data sources; identify any new integrations or data model updates needed",
+          "If new integrations required, work with Sales to scope and propose data-integrations module or enhanced connectors; include timeline to align with warehouse go-live",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log planning call and integration scope in CRM; set renewal/expansion touchpoint for 60 days prior to Valencia launch",
+          "Confirm go-live readiness 2 weeks before warehouse opens; track adoption of new data feeds post-launch"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Costco Valencia Warehouse: Data Integration Planning",
+      "body": "Hi [VP Real Estate or Warehouse Operations],\n\nCongratulations on the Valencia warehouse opening. We're excited to support your expansion.\n\nAs you bring Valencia online, we'd like to ensure the warehouse data—POS, inventory, supply-chain systems—flows smoothly into the core platform so your teams have real-time insight from day one. Quick planning call to map your systems and confirm what integrations or data updates we should have in place?\n\nHappy to work around your timeline.\n\nBest,\n[CSM/Acct Mgr. Name]"
+    },
+    "slack": "Costco is opening a new warehouse in Valencia (CA) in early 2026. Core platform is in scope; we need to validate whether Valencia introduces new POS, inventory, or supply-chain data sources that would require new integrations or data model updates. CSM to lead discovery call with [VP Real Estate or Warehouse Operations] in next 2–3 days. If new integrations surface, Sales and Ops to scope expansion opportunity and onboarding lift.",
+    "crmTask": {
+      "title": "Costco Valencia Warehouse: Data Integration Planning",
+      "due": "In 3 days",
+      "notes": "Signal: New warehouse location (Valencia, CA) aligns with Costco's expansion cadence. Play: Validate data-source scope; identify integration whitespace (POS, inventory, supply-chain systems). Potential to expand data-integrations module. Renewal date and current platform coverage (# warehouses, BUs) should be confirmed in validate stage."
+    },
+    "doneWhen": "Planning call completed with [VP Real Estate or Warehouse Operations]; data sources for Valencia mapped; integration scope and timeline documented in CRM and socialized with Sales/Ops.",
+    "generatedAt": "2026-12-25T19:14:15.027Z"
+  },
+  "a_eh3m3j": {
+    "signalId": "a_eh3m3j",
+    "account": "Kroger",
+    "signalTitle": "Store closures and restructuring",
+    "play": "protect_renewal",
+    "goal": "Understand the store closure footprint and reposition Workflow Automation as a critical tool for coordinating closures and alerting supply-chain teams during the transition.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain or VP Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Kroger's public closure announcement and map the 60 stores by region/banner to understand footprint.",
+          "Audit current platform coverage: which closed stores are active users, and which supply-chain/fulfillment centers depend on store-level alerts today.",
+          "Check renewal date, contract terms, and any usage trends tied to store headcount or transaction volume."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: integrations for acquired banners and analytics for pricing/demand post-restructure.",
+          "Align with Ops/Support on data migration and alert re-routing needed if closed stores are being decommissioned from the platform.",
+          "Confirm CSM leads outreach; loop in Sales only if expansion play is green-lit after customer conversation.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Supply Chain] or [VP Store Operations] with specific insight: acknowledge the restructure, offer to help map store closures on the platform and optimize alert workflows during transition.",
+          "Propose a brief call to understand closure timeline and coordination needs—position Account Intelligence as a tool to keep supply-chain and merchandising teams aligned."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5–21",
+        "tasks": [
+          "Conduct discovery call: ask about closure sequencing, affected supply chains, and staffing changes to supply-chain/fulfillment teams.",
+          "Co-create a transition plan: map stores being closed, audit alerts tied to those locations, and propose workflow playbooks to alert relevant teams (e.g., supply-chain rerouting, vendor coordination).",
+          "Identify expansion play post-transition: discuss analytics for demand/pricing recalibration and integrations for acquired-banner consolidation."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21+",
+        "tasks": [
+          "Log transition plan and store-mapping audit in CRM; document any workflow automation enhancements requested.",
+          "Schedule 30-day check-in post-closure wave to validate data quality and alert effectiveness.",
+          "Close loop with Product on supply-chain workflow feedback and analytics adoption barriers for future roadmap input.",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting Kroger's Transition: Store Closures and Supply-Chain Alignment",
+      "body": "Hi [VP Supply Chain],\n\nCongratulations on Kroger's restructuring initiative—closing and consolidating stores while expanding fulfillment and supply-chain roles is a bold operational move. We wanted to reach out because we support your store and supply-chain alerting on our platform.\n\nAs your teams coordinate the closure logistics and re-route supply chains, we'd like to help map which stores are coming off the platform and optimize your alert workflows to keep the right teams notified during the transition. We've built playbooks for similar supply-chain shifts with other operators, and we think they could ease your coordination overhead.\n\nWould you have 20 minutes next week to discuss your closure timeline and how we can support the transition?\n\nBest,\n[Your Name]"
+    },
+    "slack": "🚨 Kroger signal: 60 store closures + 6,800 new jobs = major supply-chain and fulfillment restructure. We own their platform + automation for store/supply alerts; risk: data churn if closures aren't coordinated in our system. Play: protect renewal by positioning ourselves as the coordination tool during transition, map store-closure footprint, and uncover expansion (analytics for pricing/demand post-restructure, integrations for acquired banners). CSM leads discovery to understand closure sequencing and workflow needs. Sales loops in if expansion play is viable post-call.",
+    "crmTask": {
+      "title": "Kroger Restructure: Coordinate Store Closures & Optimize Supply-Chain Alerts",
+      "due": "In 5 days",
+      "notes": "Context: Kroger announced closure of 60 stores across 18 states and creation of 6,800 new jobs (likely fulfillment/supply-chain focus). We support their core platform and workflow automation for store + supply alerts. Risk: data churn and alert misrouting if closures not managed in our system. Opportunity: position automation as the transition backbone, then expand into analytics (demand/pricing recalibration) and integrations (acquired-banner consolidation). Renewal timeline TBD—validate in discovery."
+    },
+    "doneWhen": "Discovery call scheduled with [VP Supply Chain] or [VP Store Operations] to map closure footprint, alert workflows, and expansion opportunities.",
+    "generatedAt": "2026-12-25T19:14:18.422Z"
   }
 }

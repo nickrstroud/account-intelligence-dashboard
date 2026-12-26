@@ -1361,5 +1361,24 @@
         "publishedAt": "2026-12-21T14:54:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-26T17:56:46.650Z",
+    "source": "daily",
+    "headline": "Target stock surge on store modernization, but tariff uncertainty poses 2027 planning risk",
+    "signals": [
+      {
+        "category": "Store Modernization / Capex",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Target's store makeover program is materially driving shareholder value (64% YTD stock gain). Store modernization typically involves new POS systems, expanded capabilities, and refreshed merchandising workflows—all grounded in platform coverage and data modeling.",
+        "suggestedAction": "Confirm how many stores are in the modernization pipeline through 2027 and whether new store systems or merchandising formats are expanding the scope of data flowing into the platform; offer platform expansion support for any new store tiers or operational models introduced in the refresh.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmFQb3FWUHh4aWpxcUNlOXB4M1VRa3pKLTJxN3ZUT2QzS3NsRW1yU0d6VnFENTk4ZnVJamZDOGwyWnU1QXlqck45TnRxenpZNnpULVhMTnFMOFdweU1rMV9nSTc0aWh4Slh1TF9aQjJMSTZEaWp1aUtQTlZPLU1pbTFGc3FHOFRzeGtET3dyX0R3YkpEci1sTkxQdjZpVC1mX0pQSXlDQjZhMFFQYXVBaEZRZ3RLQ21fMS1mT1BoVG4tcm41MWdpM1BUM0FRQktSZ0RVbzlDUmpvcC1NNjFOVWIxMG5RYUU1?oc=5",
+        "publishedAt": "2026-12-24T09:37:13.000Z"
+      }
+    ]
   }
 ]

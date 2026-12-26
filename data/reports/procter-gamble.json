@@ -1962,5 +1962,35 @@
         "publishedAt": "2026-12-25T15:01:26.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-26T17:56:44.964Z",
+    "source": "daily",
+    "headline": "P&G supply-chain workforce reduction signals operational transformation; analyst upgrade reflects confidence in execution",
+    "signals": [
+      {
+        "category": "Supply-chain automation and workforce restructuring",
+        "updateType": "restructuring",
+        "play": "automation",
+        "score": 0,
+        "summary": "P&G is cutting 20-30% of supply-chain workforce as factory automation expands. This is a major operational transformation that reflects strategic shift toward automated operations rather than headcount-driven supply chain.",
+        "suggestedAction": "Reach out to P&G's VP of Supply Chain Operations to understand automation roadmap: which facilities are being automated first, which workflows (fulfillment, planning, exception management) will be impacted, and whether they're considering workflow automation tools to route alerts and approvals for the leaner supply-chain team. Position Workflow Automation as the control layer for their automated network.",
+        "sourceName": "People Matters - HR News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1UtekloNmlRb1FqejBONC01OXFjRjN1cjBxMWdmMjdrS1lpUmxTdVFULUhkTDl0dkZ1ZW9zQVVSbVVTOUVfdDBsTUhDMjk1RV90cG0td3ctN3dwZW0zcC1aeC1GWS1lZzVBYkNScUFRb3RHVWpkUm1ZQWY5dmFMd1l0dFQ3cXdfWDRXdmttVXFhbXgzeHEtd3NvWVhBUGtIaWNPZ2FpdW9rOEl0azV1dkdRNjVEZFFpUnd1Zko1VDQwVV8yS2N5bGhVMmMwUmRjT3dzR3Y0NA?oc=5",
+        "publishedAt": "2026-12-24T08:33:04.000Z"
+      },
+      {
+        "category": "Analyst upgrade and sector validation",
+        "updateType": "market",
+        "play": "none",
+        "score": 1,
+        "summary": "UBS names P&G and Colgate-Palmolive as top sector picks, signaling analyst confidence in the company's strategic direction and execution. Positive market sentiment may free budget for strategic initiatives.",
+        "suggestedAction": "No immediate action needed; use as awareness signal. Monitor for earnings or strategic announcement that follows this upgrade—may surface budget or roadmap discussions with P&G's finance and strategy teams.",
+        "sourceName": "Seeking Alpha",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2Z2RG44STJnSGNYbXhGV0VXMFlnb0tCY0VWb29za2pEYzU3b3RwbFFVZ1NUVHBVTTZ6bjgzekVpa3Bxd3FpY3Q2NmxpczFOWjlNRnF6NEQya2p1NHpoX0hqa0NGcVZLd2wwNTBMZXdlWHJKOWRoOWJRdkpyMUdVWVh5UHRMOEJFbmFiTGZILXVnVTFpYnlLaUNVUHAtUTFMaTNwdHFVc0pRUQ?oc=5",
+        "publishedAt": "2026-12-22T15:30:21.000Z"
+      }
+    ]
   }
 ]

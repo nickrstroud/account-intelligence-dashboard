@@ -1,5 +1,43 @@
 [
   {
+    "id": "GRlZaRWxMUVdkWlVRP29jPTU",
+    "title": "Walmart Tests Creator Ads Through Walmart Connect",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FTmVuQWpYb292Y2xmMEUzVVJ3VDNLekJyR1dUMGFCdnVrWF9PcU9FdmZ3QTJ2OFpjdGVzYktfLS1xVlZPZV96ajN5YzFaVWFvSjJPRE9Sc2lrME9jRE1yaXBuMURmS1dudFFVZElLQWdZUQ?oc=5",
+    "sourceName": "WeRSM",
+    "publishedAt": "2026-12-26T17:55:55.000Z",
+    "analyzedAt": "2026-12-26T17:57:11.822Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Walmart is testing creator ads through its Walmart Connect retail media platform, expanding its in-house ad tech capabilities.",
+    "angle": "Named account is investing heavily in retail media and proprietary ad tech—a signal that our customers selling through Walmart need better visibility and analytics on media performance and attribution.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "NNWGxNY3pGcWNIQTA_b2M9NQ",
+    "title": "Costco Lowers Prices Following $489 Million Tariff Refund, Offering Relief to American Consumers",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3pHeWRfNUlZajBEek9GbkdSUUlvaVpoMWMxV0ZaSWROQXpiNU96UG9yWEdObV96clhOX3k1WGM5YzFnNFREM0RiX0xHMWdrUTlOcjBwWVNtdDZRaF9oNWhaRmYtZlVoZnRBYWhjQzA2S01YWGc5WGdlM24wZ09JUjMwTTBxTWc1VEFaODJRaUxVQnZVMlFYTEszOW5zYllhZC1aNGh3MlR6Z3VEWHRmWXh3MXlMczFqcHA0?oc=5",
+    "sourceName": "Tekedia",
+    "publishedAt": "2026-12-26T04:16:11.000Z",
+    "analyzedAt": "2026-12-26T17:57:11.822Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco received a $489 million tariff refund and is lowering prices to consumers. This signals the end of a tariff impact cycle and a potential shift in retail pricing strategy.",
+    "angle": "Major named account is responding to tariff windfalls with price reductions—a direct opportunity to discuss how analytics and automation help model the ROI of pricing decisions and monitor competitive moves in real time.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
     "id": "5TRkV0TjI5MVIzSTI_b2M9NQ",
     "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
@@ -102,6 +140,21 @@
       "platform",
       "automation"
     ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MWhyUzBodGFWZFdNZz9vYz01",
+    "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQW12R2pBWVNRVlRqU3c2SGQ0eHFOY3N1TkVwSFQ4V3ppTmFzN0J3cENMVWJRcjV3Y0MtNXg4cW9Xc09ybVdrS1lxejJyQmNPSkYyWXFyNTVraGN1bklxZDc1dnVyTTV1c1M5RGNjZnE5NllsNFU3RXZjT25wV0RzblBXZXMtOUJEdG1jTmJoQ2p0NS05djFDczFiLXVnbkZQMlJvR3JhQzk4UF9hSGhHRWphckcyZDZENlhxQTd3SE5hMVFyTGlOTmNRRUpNYTRUYzVrUDhkWmtCRHZObDRWZ3FUekZFbUV6VEZTUnRhaENqekRkWkhvNk5oZ1hrS0htaVdWMg?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-24T09:42:53.000Z",
+    "analyzedAt": "2026-12-26T17:57:11.822Z",
+    "updateType": "trade",
+    "relevance": 1,
+    "summary": "Senator Elizabeth Warren criticizes large retailers for not passing tariff refunds to consumers, alleging corporations kept billions. This highlights political and consumer pressure on retail pricing.",
+    "angle": "Broader context on tariff dynamics and regulatory scrutiny of retail pricing—relevant to any customer navigating tariff-driven cost swings and public sentiment around price pass-through.",
+    "play": "none",
+    "products": [],
     "mentionedAccounts": []
   },
   {
@@ -804,6 +857,23 @@
     "mentionedAccounts": []
   },
   {
+    "id": "RTVVVVVwRUxWSXhkdz9vYz01",
+    "title": "Gopuff and BevMo! Select Surfside as Offsite Retail Media Partner",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2RlS3JORzVkU05UYk1mbllidjRkaF8xVENtVDU1Yll4T1ppcXpDUFdxSkhMWWphWlFKWVFtZzBmTHhzb21IbnhBUlRkU2Nja1F3NVdnVVhrTGNmZm9nb2xKRFdmUUNPckZxNXFvbC1PaFZrdFZDenFqeUdoS2t5MWtPWnota25WSGo3N0FBZ1pPT2dKNGFNYkdtS0pMdzdTWE5UUUpELVIxdw?oc=5",
+    "sourceName": "EIN News",
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "analyzedAt": "2026-12-26T17:57:15.318Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Gopuff and BevMo! partnered with Surfside to enhance their retail media offerings. This reflects growing adoption of retail media platforms among beverage and convenience retailers.",
+    "angle": "Retail media expansion is a key revenue driver for large retailers and CPG suppliers. Customers using Account Intelligence need visibility into media performance and attribution across channels.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "ONWJtRlNTV3ROWVVFP29jPTU",
     "title": "Grocery Industry Issues SNAP Judgments on New Farm Bill",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3h4Xy1HV2g0dnRPek5kRVlhWDBVSldEc1FTSWFMZnFkdHJvWUtYRGtJQ05rTW94ZFVhY3cwcThZR3lxdFpLVU05ZzEzcGFVWDRON3VHeUlqX2wxNzB3XzQzb3J4NVJTNldoNXgwQ1FJS2tCRFRfbXFtVFJJenRRRGN5bmFSSWtNYUE?oc=5",
@@ -947,6 +1017,23 @@
       "Costco",
       "Target"
     ]
+  },
+  {
+    "id": "blpYZVZGeWFrWnNiQT9vYz01",
+    "title": "Nearly 12-week strike ends at Prince Rupert export terminal after deal with workers",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjJGbHdGdFN4VXAxZXJQaExXZ2UyaHRvQm01QkJoMHZFQXg0QlNPUHhleVRTQVNaX2NNbWFYSnRjZGh0QnlMbHVRb0g1ak00Ml9Qd1dUdG9NZklybWZpeGo0NThJU3BhcFNaLU1QaXY2eVZSNm14dWxZRTJia0Jka1ctNnpROThHZDVLTWtFRnZXeVFyakZsbA?oc=5",
+    "sourceName": "CBC",
+    "publishedAt": "2026-12-20T15:42:20.000Z",
+    "analyzedAt": "2026-12-26T17:57:15.318Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "A nearly 12-week strike at Prince Rupert export terminal in Canada ended following a deal with workers. Port disruptions can impact cross-border food and beverage exports.",
+    "angle": "Port strikes and supply-chain stoppages directly affect export timelines and logistics costs for CPG manufacturers shipping to North America. Analytics and automation capabilities help flag and respond to fulfillment delays.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
   },
   {
     "id": "NjMGVEY3pVWGxGWnc_b2M9NQ",

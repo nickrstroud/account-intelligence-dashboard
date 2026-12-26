@@ -2381,5 +2381,35 @@
         "publishedAt": "2026-12-20T14:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-26T17:56:46.478Z",
+    "source": "daily",
+    "headline": "Holiday operations and pricing scrutiny; Trump offshoring review poses regulatory uncertainty",
+    "signals": [
+      {
+        "category": "Regulatory scrutiny - offshoring",
+        "updateType": "regulatory",
+        "play": "none",
+        "score": 0,
+        "summary": "Trump administration scrutinizing Kroger and other companies on white-collar job offshoring. Unclear if material to operations or if Kroger is a focal point; awareness only at this stage.",
+        "suggestedAction": "Monitor for any public statements from Kroger on offshoring policies or labor practices; flag if this escalates to operational changes or cost-cutting announcements that could affect IT/data platform spend.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnBsTEhFU3BXZ2dFbzRwZGNHUU9rRnpTUGdDN1hRWWgwRkViRTV2ZC1laHNXcDU2MGFzZGJ1ZlJPZXJjT2NWM0t5VVBPbkhUeUE1c2RYMThVVUUzSG5HWUdVMTVCZ19yamNNZnlzMXhtdTAzeE5rbksybE9SYUpMRGhwb1lPRWFJT0tnbGtzTW9YQTlNRHNGaW53?oc=5",
+        "publishedAt": "2026-12-25T04:42:00.000Z"
+      },
+      {
+        "category": "Pricing complaints - consumer-facing",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger accused of overcharging shoppers and pricing practices under public scrutiny. Suggests pricing strategy and transparency are competitive pressure points.",
+        "suggestedAction": "Reach out to their Chief Merchandising Officer or Strategy team: mention that pricing and demand analytics can help model competitive positioning and validate pricing decisions in real time. Position as a tool to defend margin while demonstrating fair pricing to regulators and customers.",
+        "sourceName": "New York Post",
+        "sourceLink": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlNmYk9VYTl6SmFGdVprQTdpOExLQm01LUMwazdLQUhkOGtJLVZfNGdBdlJ0dHhVUlhHTW1GOFZPbFRHNTJ6Y2g4b2NyeTJKMEF2aFc0MU5DcVpJckZqM0lCNzQ2RWhvOWFFZ0l4dVJEdGFmVDZMYlJzbThOVzhLZDVsNnRydEFLMHNYcURlMEdLY29wMmdTMVc4MmNVX3pCYVh3bUpwY2tMV205NFZnS05PLXduX3ZTVTZYbjk5NHZFb2wxbkFr?oc=5",
+        "publishedAt": "2026-12-25T16:24:00.000Z"
+      }
+    ]
   }
 ]

@@ -74953,5 +74953,222 @@
     },
     "doneWhen": "Discovery call scheduled with [VP Supply Chain] or [VP Store Operations] to map closure footprint, alert workflows, and expansion opportunities.",
     "generatedAt": "2026-12-25T19:14:18.422Z"
+  },
+  "a_nw2utn": {
+    "signalId": "a_nw2utn",
+    "account": "Kroger",
+    "signalTitle": "Pricing complaints - consumer-facing",
+    "play": "advise",
+    "goal": "Help Kroger demonstrate fair pricing and optimize margin by expanding to demand and pricing analytics.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Chief Merchandising Officer or VP Pricing Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Kroger's current platform and automation usage: confirm store/supply alert scope and coverage across banners (including recent acquisitions).",
+          "Check renewal timeline and any open support or expansion conversations; identify if pricing/demand analytics has been discussed.",
+          "Internal: flag regulatory and competitive risk; confirm Product has pricing/demand analytics product-market fit for retail."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Ops/Support lead on pricing scrutiny signal and expansion opportunity into analytics.",
+          "Align on lead: CSM/Acct Mgr. owns engagement, with AE supporting expansion conversation if opened.",
+          "Confirm tone: position as partner to defend margin and pricing transparency under regulatory scrutiny, not crisis response."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [Chief Merchandising Officer] with specific insight: pricing and demand analytics can model competitive positioning in real time and validate pricing decisions for both margin and customer trust.",
+          "Propose brief call to discuss how other retailers use analytics to stay ahead of pricing pressure and regulatory questions."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Discovery call: understand current pricing process, competitive monitoring, and regulatory reporting pain; map to analytics product capability.",
+          "Demo pricing/demand analytics focused on competitive positioning and real-time margin modeling; show regulatory transparency use case.",
+          "Develop small-scope pilot proposal: pricing analytics for 1-2 key categories or banners, with 60-day success metrics."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery, and pilot interest in CRM with renewal and expansion context.",
+          "Weekly: track engagement and proposal status; escalate if [Chief Merchandising Officer] or Pricing team expresses interest or concern.",
+          "Measure: pricing analytics pilot initiated or expansion conversation scheduled by Day 14."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Pricing analytics for competitive confidence and customer trust",
+      "body": "Hi [Chief Merchandising Officer],\n\nPricing transparency is now table stakes for retail—and a real competitive advantage. As you navigate the current environment, I wanted to share how demand and pricing analytics help retailers model competitive positioning and validate pricing decisions in real time.\n\nThis means defending margin *and* demonstrating fair pricing to regulators and customers. I'd love a brief call to explore how this might work for Kroger, especially across your banners and private-label business.\n\nHappy to work around your calendar.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🚨 Kroger hit with public pricing complaints—regulatory and competitive risk. We see an opening in pricing/demand analytics to help them model competitive positioning and defend margin while demonstrating pricing transparency. Let's reach [CMO/Pricing Strategy] to discuss analytics pilot. CSM/Acct Mgr. leads; AE on expansion support. Goal: pilot interest by Day 14.",
+    "crmTask": {
+      "title": "Expand to Pricing & Demand Analytics—Competitive Pricing Defense",
+      "due": "In 2 weeks",
+      "notes": "Signal: Public pricing complaints and regulatory scrutiny on Kroger pricing practices (12/25/2026). Opportunity: Pricing and demand analytics to model competitive positioning, validate pricing decisions, and demonstrate fair pricing to regulators and customers. Currently own platform + automation (store/supply alerts). Whitespace: analytics and integrations across acquired banners. Play: advise + pilot expansion. Contact: CMO or VP Pricing Strategy. Success: pricing analytics pilot initiated or expansion conversation scheduled."
+    },
+    "doneWhen": "Pricing analytics pilot initiated or expansion conversation scheduled with Pricing/Merchandising team.",
+    "generatedAt": "2026-12-26T17:56:59.911Z"
+  },
+  "a_amg10c": {
+    "signalId": "a_amg10c",
+    "account": "Procter & Gamble",
+    "signalTitle": "Analyst upgrade and sector validation",
+    "play": "onboard_expand",
+    "goal": "Position workflow automation as a competitive advantage for P&G's retail partnerships and unlock expansion into supply chain and merchandising workflows.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Finance + VP Strategy (or CFO office director)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current platform coverage: which brands, business units, and geographies are live on Core Platform + Analytics Suite today.",
+          "Map workflow automation whitespace: identify which retail customer touchpoints (POS alerts, inventory thresholds, promotional compliance) are today manual or siloed.",
+          "Check renewal timing and expansion budget authority: when does P&G's contract renew, and who owns capex/software spend in Finance and Strategy?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Huddle: AE + CSM + Product to agree on expansion positioning (workflow automation as retail-resilience play, not just efficiency).",
+          "Brief Sales on analyst upgrade narrative: position outreach as market-timing, not reactive.",
+          "Confirm: does Product have roadmap or customer wins in workflow automation to share as social proof?"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Warm intro email from CSM/AE to [VP Finance and Strategy] anchored to UBS upgrade and strategic execution momentum—not a product pitch.",
+          "Propose brief exploratory call: 'Given the analyst validation and your roadmap priorities, we'd like to show how leading CPGs are automating retailer-specific alerts and decision workflows.'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10-21",
+        "tasks": [
+          "Discovery call: understand Finance + Strategy's 2027 roadmap priorities; map workflow automation use cases to retailer performance, compliance, or supply-chain resilience themes.",
+          "If interest: scope a pilot (1 brand, 1 retailer, 1 workflow type) with Supply Chain or Merchandising lead; confirm budget and timeline.",
+          "Prepare expansion proposal: pricing, implementation timeline, and business case tied to analyst upgrade narrative (competitive differentiation, faster decision-making)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach attempt and engagement level in CRM (record: discovery call date, decision-maker feedback, budget season timing, next check-in).",
+          "Success measure: commitments to either (a) exploratory pilot or (b) formal RFP for workflow automation within 60 days.",
+          "Flag to Product: P&G use case feedback (retail alert workflows, integration priorities with ERP and POS systems)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "P&G and the analyst case for retail-decision automation",
+      "body": "Hi [VP Finance and Strategy],\n\nCongratulations on the UBS upgrade—validation of your execution momentum and strategic direction. As you plan 2027 priorities, we're seeing leading CPGs use workflow automation to convert retail insights into faster, retailer-specific decisions (inventory, pricing, promotions). It's become a competitive lever for the brands winning in a volatile market.\n\nWe'd love a brief conversation about your roadmap and how peers are automating these workflows. No pressure—just an idea worth exploring given your position.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🎯 P&G UBS upgrade: analyst tailwind on strategic execution. Play: position workflow automation as retail-resilience competitive advantage and expand beyond Core Platform + Analytics into Automation and new business-unit workflows. Lead: CSM/AE to warm brief VP Finance/Strategy on analyst momentum + pilot opportunity. Ask: validate renewal timing, budget authority, and retail/supply-chain decision workflow priorities within 7 days. 💡",
+    "crmTask": {
+      "title": "P&G: Analyst upgrade + workflow automation expansion opportunity",
+      "due": "In 7 days",
+      "notes": "UBS sector upgrade 2026-12-22. Signal: positive sentiment, budget headroom, strategic planning cycle. Whitespace: workflow automation for retail alerts, supply chain, merchandising. Owned products: Core Platform, Analytics Suite. Missing: Data Integrations (new business units?), Automation (zero coverage). Discovery call goal: 2027 roadmap + pilot scope by EOQ. Contact: [VP Finance and Strategy] or CFO office director. Renewal: TBD (validate in align stage)."
+    },
+    "doneWhen": "First exploratory call completed with Finance/Strategy lead or pilot RFP initiated within 60 days.",
+    "generatedAt": "2026-12-26T17:57:01.662Z"
+  },
+  "a_cukrv": {
+    "signalId": "a_cukrv",
+    "account": "Target",
+    "signalTitle": "Store Modernization / Capex",
+    "play": "onboard_expand",
+    "goal": "Expand platform coverage and data model to support Target's store modernization program and capture new merchandising and supply-chain data flowing through refreshed stores.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's investor presentations and store modernization roadmap (2026-27 timeline) to identify store refresh scope, new POS systems, and data modeling implications.",
+          "Audit current platform coverage: which store tiers, regions, and merchandising workflows are live today, and what data gaps exist for modernized stores.",
+          "Brief Supply Chain and Integrations teams on potential new data sources (POS, inventory, labor scheduling) that modernization may introduce."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Schedule sync with Account Executive and Sales to understand Target's expansion appetite for supply-chain automation and store-operations integrations.",
+          "Prepare 2-pager: how platform scales to new store formats + which integrations (POS, labor-scheduling systems) are most common in retail modernization.",
+          "Confirm CSM/Acct Mgr. leads expansion play; escalate data model complexity to Product if new store tiers require schema changes."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP Merchandising] with specific insight: store modernization creates new data flows (POS, labor, assortment); invite brief conversation on how current platform can scale to new store tiers.",
+          "If receptive, schedule 30-min working session with [VP Merchandising] and [Supply Chain Director] to map store modernization phases to data architecture needs."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-create platform expansion roadmap aligned to Target's store-modernization phases: new store tiers, data model updates, and pilot stores for integrations.",
+          "Scope and cost workflow automation and integrations for supply-chain and merchandising (Phase 1 pilot: subset of modernized stores).",
+          "Circulate expansion proposal with pricing and go-live timeline tied to Target's store rollout schedule.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion opportunity in CRM with deal size estimate (seats, integrations, data volume) and Target's store-modernization milestone dates.",
+          "Monthly check-in: track store modernization progress against Target's public guidance; align platform scope and integration readiness to actual rollout pace.",
+          "Win/loss: measure success by signed expansion agreement and Phase 1 integration pilot go-live date."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Store Modernization: Scaling Our Platform for Target's Refreshed Stores",
+      "body": "Hi [VP Merchandising],\n\nCongratulations on Target's store modernization results—the refresh program is clearly driving shareholder momentum. As you roll out new POS systems and refreshed merchandising workflows, we want to make sure our platform scales seamlessly to your new store tiers and data flows.\n\nWe've seen retail modernization programs typically unlock new opportunities in data modeling, supply-chain insights, and workflow automation. I'd like to chat briefly about how we can support your modernization phases and potentially expand to new use cases (supply chain, labor scheduling) alongside your store rollout.\n\nWould a quick 30-minute conversation work in the next two weeks?\n\nBest,\n[CSM/Acct Mgr. name]"
+    },
+    "slack": "🎯 **Target: Store Modernization Expansion Play** | Target's store makeover program is driving major shareholder value and likely introducing new POS systems, store tiers, and data flows. This is an expansion moment for platform coverage, integrations (POS, inventory), and supply-chain automation. CSM/Acct Mgr. leads; AE supports for scope and pricing. Need: Product input on data modeling for new store formats + Integrations team on POS and scheduling connectors. Goal: signed expansion agreement aligned to store-rollout phases.",
+    "crmTask": {
+      "title": "Target: Store Modernization Platform & Integration Expansion",
+      "due": "In 2 weeks",
+      "notes": "Signal: Target's store modernization program (64% YTY stock gain) is driving new POS systems, store formats, and merchandising workflows through 2027. Expansion opportunity: platform coverage for new store tiers + workflow automation and integrations for supply chain and store ops. Whitespace: automation, integrations. Contact: VP Merchandising. Next: validate scope of modernization pipeline and new data sources; engage on platform scaling and Phase 1 integration pilot."
+    },
+    "doneWhen": "Signed expansion agreement covering platform coverage for modernized stores and Phase 1 scope for workflow automation and integrations (target go-live tied to Target's store-rollout milestone).",
+    "generatedAt": "2026-12-26T17:57:01.994Z"
   }
 }

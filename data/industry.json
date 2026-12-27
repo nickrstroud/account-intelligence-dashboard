@@ -125,6 +125,25 @@
     "mentionedAccounts": []
   },
   {
+    "id": "saGxVREJ0UjI1cGF3P29jPTU",
+    "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products — so far.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OXhQZFBPcHV0elJwU1lBNXlUWlhlUDBtR25paw?oc=5",
+    "sourceName": "Business Insider",
+    "publishedAt": "2026-12-24T10:14:00.000Z",
+    "analyzedAt": "2026-12-27T18:22:57.878Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "Costco received a $489 million tariff refund and is lowering prices on affected products. This signals tariff relief and competitive pricing adjustments in the retail and CPG sectors.",
+    "angle": "Costco's tariff refund and resulting price cuts create a competitive pricing environment for CPG suppliers and other retailers; customers need analytics to track price elasticity and category share shifts across competitors.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
     "id": "FZbEI0UjJsMFZIcG4_b2M9NQ",
     "title": "Australia’s Coles expects higher earnings after Woolworths cyber disruption",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNczZmXzBLOVdNNnhtSThLamw4TmpkOGNyT3JacVIwMzVRZERTbGRiNlFiTTBOTi1vQVJzNWtLV2U4dGRFdkRjQU5lMzZKazFweUtZV0pzVzdMTGlWOFdsU0liRVJYcUNsaURrQWs0OTZ4UkxqcmlmUE5aWUhwUmFhNDRjN2E1YlB4R2l0VHpn?oc=5",
@@ -168,6 +187,23 @@
     "relevance": 1,
     "summary": "US retailers are absorbing costs rather than raising holiday prices to avoid consumer backlash. Signals emerging margin and inventory management pressure heading into Q1 2027.",
     "angle": "Background context on retail pricing discipline; underscores importance of cost-of-goods and demand forecasting for CPG suppliers and large retailers managing margin.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "lXblV6VjIxUWFqSko_b2M9NQ",
+    "title": "Food is the household expense most affected by rising prices, accounting for 31.56% of responses in a December 2026 national survey by WR Numero Research released two days before Christmas.\n\nLink to the full story in comment section.",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3NOajBIZkdFNWxPX2haaDI3Q2JlUDBPczRWUEpkQ2V3VFFHeG95bjFEZXpaeHlwNFV0YWk1UFlaZ1Fqbnpic3FER0M4WU8zd2JaeGcwSVFXN29SbElEdlgwVzBwLVRQX3UxbmdPQUZLNFlUM2tpb2MxQVNqbUhKcjVMM0VJaHc3OHRsckpjSXViM2pjOHdFc3hsY0hkTEpvYmktY0stLU04ek5razE0RXlQZHZNY2xhUDZMSjRyMUdTc1BhZkZBWXA2WXUyTDJtME9QUkVyWnUzV21QajJJ?oc=5",
+    "sourceName": "Facebook",
+    "publishedAt": "2026-12-24T02:00:06.000Z",
+    "analyzedAt": "2026-12-27T18:22:57.878Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "A December 2026 national survey shows food accounts for 31.56% of household expense concerns related to rising prices, the largest category. Reflects ongoing consumer sensitivity to inflation in CPG categories.",
+    "angle": "Food inflation remains a top household concern; CPG and retail customers need to monitor pricing strategies and demand elasticity to optimize margins and market share in a price-sensitive environment.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -978,6 +1014,27 @@
     ],
     "mentionedAccounts": [
       "Coca-Cola"
+    ]
+  },
+  {
+    "id": "oUVIySTVNbkZ6YjFVP29jPTU",
+    "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ1lvaDJVbHg3cUdBRVVLb0w2dWl6cmdKUGI3ekNueTBFMG8yT0pqZGlVaDg2MXpFSk5sZDJ6ZlloTG15M1RLVV9VZmlhaEFORktqNHFfakY1YUZNR1JZWEdCTXFCT3FOdWJ4elZUOFBjcjRQZTlDSFdhNThRM3lBMjJTYkpxUFA3RThQR2I5MnFzb1U?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-20T19:33:00.000Z",
+    "analyzedAt": "2026-12-27T18:22:57.878Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "A major bread maker recalled 36 products sold at Walmart, Costco, Aldi, and Target. Demonstrates scale of recall coordination and supply-chain risk management across multiple retail partners.",
+    "angle": "Large-scale recalls involving multiple named retailers require rapid cross-company coordination and visibility; customers need workflow automation and alerting to track recall impact, inventory removal, and financial exposure in real time.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": [
+      "Walmart",
+      "Costco",
+      "Target"
     ]
   },
   {

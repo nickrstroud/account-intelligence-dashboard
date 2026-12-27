@@ -75170,5 +75170,77 @@
     },
     "doneWhen": "Signed expansion agreement covering platform coverage for modernized stores and Phase 1 scope for workflow automation and integrations (target go-live tied to Target's store-rollout milestone).",
     "generatedAt": "2026-12-26T17:57:01.994Z"
+  },
+  "a_18a9t0v": {
+    "signalId": "a_18a9t0v",
+    "account": "Walmart",
+    "signalTitle": "Federal pricing investigation",
+    "play": "advise",
+    "goal": "Help Walmart strengthen pricing rigor and margin optimization during federal regulatory review by positioning Account Intelligence's analytics as a trusted advisor tool for defensible pricing decisions.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Pricing Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm scope of federal investigation and Walmart's internal pricing review timeline through existing contacts in finance or strategy",
+          "Map current coverage: which teams use Core Platform + integrations today, and who owns pricing analytics work",
+          "Check for any open support issues, renewal dates, or expansion conversations already in flight"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on regulatory signal and expansion opportunity in Analytics Suite (pricing, demand, margin analysis)",
+          "Align with Product on how Analytics Suite addresses pricing defensibility, cross-category margin optimization, and regulatory audit readiness",
+          "Agree that CSM/Acct Mgr. leads outreach; AE supports expansion conversation after initial advisory call"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach [VP Pricing Strategy] with note: Federal review likely driving urgency around pricing rigor and margin optimization—invite 20-min call to share how peer retailers use analytics for defensible pricing decisions",
+          "Frame as advisory: not a pitch, but a chance to explore how data-driven pricing models reduce regulatory risk and strengthen margin performance"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "During call: listen for specific pain points (margin pressure, pricing audit readiness, cross-category complexity); share 2-3 concrete Analytics Suite use cases relevant to their review",
+          "If receptive, propose a 1-week pilot: audit current pricing data in Platform, identify gaps Analytics Suite would close, and prepare a margin-optimization roadmap",
+          "Involve Account Executive to scope Analytics Suite expansion, ROI, and timeline"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log meeting notes and next steps in CRM; document regulatory context and pricing strategy priorities",
+          "Track pilot outcomes and margin-optimization roadmap completion; schedule check-in with [VP Pricing Strategy] + finance lead",
+          "Measure success: scheduling exploratory call + completed audit and roadmap proposal"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Pricing rigor in a regulated environment—how we can help",
+      "body": "Hi [VP Pricing Strategy],\n\nRecent news around federal pricing scrutiny likely means your team is under pressure to demonstrate rigorous, defensible pricing and margin optimization—especially across categories where you compete hardest.\n\nWe've seen peer retailers use advanced pricing and demand analytics to audit their own pricing models, optimize margins by category, and document the data-driven logic behind key decisions. With your existing Platform and data integrations, adding analytics capability could strengthen both performance and audit readiness.\n\nWould you have 20 minutes next week to explore how this could work for Walmart? No pitch—just a conversation about what's working for others in your space.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 Walmart faces federal pricing investigation. Regulatory pressure creates urgent need for pricing analytics and margin optimization. CSM/Acct Mgr. leading advisory play with VP Pricing Strategy; AE will support expansion into Analytics Suite. Goal: exploratory call by Day 3, pilot audit by Day 7. This is a protect + expand moment—help shape the narrative around defensible pricing.",
+    "crmTask": {
+      "title": "Regulatory pricing review—Analytics Suite expansion opportunity",
+      "due": "In 3 days",
+      "notes": "Federal investigation into Walmart pricing practices signals margin and competitive pressure. Near-term opportunity to position Analytics Suite (pricing, demand, margin analysis) as tool for regulatory defensibility and cross-category margin optimization. Outreach to VP Pricing Strategy to understand scope of internal review and explore analytics pilot. Account already owns Platform + POS/e-commerce integrations; this is a natural expansion. Keep Product informed on pricing-analytics feedback and regulatory use case."
+    },
+    "doneWhen": "Exploratory call with [VP Pricing Strategy] completed and Analytics Suite audit proposal scheduled within 7 days.",
+    "generatedAt": "2026-12-27T18:22:48.328Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "accounts": {
     "procter-gamble": {
-      "lastCheckedAt": "2026-12-26T17:56:44.965Z",
+      "lastCheckedAt": "2026-12-27T18:22:31.617Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYSGZoSC1RZ3ljdEVaOWQxSDhsd0lBdC01WXNLMVJodllaS2h1OThxbVRLWUc0ckRDOHdQNlVlWFZCTDBNbVh1SlhNeHJhVnlsMGpfV0hsWkhEcG1kSzNRY1lWU2Z0Qm5pdERlX000aWliWmM3blNJT1ZyMNIBgAFBVV95cUxOQmplR3pxdTdldmFUazNDMVZjU192bFd1WVFUQjlWSWJfOGRkUFRCWTZSdHJBeWhsUlF0dEtFM0ZzUUNhVjFiQzBuNFFJR0pZVFZaTDVfWm1mRUxxblQ0QWtVTk0tT3RYQUJhT1l4ZkdmamdBMVJNYkM2T0E1UXZlaw?oc=5",
         "t:procter gamble earnings beat as sales rise 4 boosted by laundry and home products",
@@ -286,7 +286,7 @@
       ]
     },
     "pepsico": {
-      "lastCheckedAt": "2026-12-26T17:56:41.197Z",
+      "lastCheckedAt": "2026-12-27T18:22:32.529Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2wtZThVMWRwbE5CNmZUbzN2elFIdk84aTI0dzQzaWdreFlRUHdMOE1nTXk0aFpqc2hGR1VnNzUyYlBlVVpSRkR0YWpLS0planRpZmVEVjZEeVJtOFYtVXJqUDFJV21zaWF2NmVRLU9GdWRJTk05VGk2VloydDVhMUdvLW5md3FsM2FOVWhmN3JDd3RzZEp3QXN3ZWV3MmY5X0E?oc=5",
         "t:nearby business bracing for impact after knoxville pepsi plant closure announced",
@@ -575,11 +575,17 @@
         "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFdSVjdkWkpzOFZQNlU5Mm9BdVZBYkhVLVUzWXhZMFd4SW9GRjRMTV9YVTlSNmJpanQtREJ3YjAzcVZfalVUVU1YaHhBSUpBZWQ1OG5KdTY3aXFSY3JFYWdpcWNfRFhGSnhhN2FVWEtlZll1ZHNrNGlHdDN5OEVWS05oOWUxOElnM2kybmNadklMUm8zamV5V1B0OWdpeWg3R1MtNllnM3RpZDV4LU5VNDVuS2U1cnRHY3VhRDNGMXNvNExVb0s2aDcyMC1lZw?oc=5",
         "t:4 decades a billion smiles pepsico india unveils its corporate campaign celebrating shared growth and progress",
         "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUdtbW1Ed1B5amlSOUJXNDB1M1BqeExBWHhtMXBxZ3k2RC13emRzblZMbDVVd2JLaFZvR0JmM0ROZEozOFdXTFRQQUEwX25BemNBaDFNN3VzbWVlV3FVTERzRmVnVEJNNlc1TGp2eDUwVlZKWjFQRDdsOWJCNlgwV0U2SGp3Z3FFNWFmNWxJcUU0OGdxQi1FYjktMFphSjQ?oc=5",
-        "t:shanghai disney resort expands collaboration with pepsico ksf beverages"
+        "t:shanghai disney resort expands collaboration with pepsico ksf beverages",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkdsZTVGTlRfMURVQTlGcndVRDhhX1lOU3ZUOTRmSzRBTkZ6WjVmQkgzNnhJSDNfNkZhUW5xUTFwRXJwR0hyZHh3MGZ1VWxXeHlSNEs2eUNZRUt2MW1VYjI5MTZKSUM3TUhoZk1xS0JSYktKQi1VTWN2T3E0Z2g1dzR5eW96UmxZNmJiejNleFhua0Q5ZGI2WmZkbVdKdmJ0bEhMZFVmQkR6V0loM09iaXRvQW9GWmFZSE5OVENIbmg?oc=5",
+        "t:supreme court hears trademark dispute between rise brewing pepsico c span",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWJTaEg5ME9HNFhjeklKa0g3N1ZjM2NOUHVHemxYNWlMc3hHSUZHWGVLSm9Fa0Izc3FQaUZxQS10OFhpUkpYbmExLVMwdUtsWFVIUElpTFdWa2UwQTBvdnZyMnZsZjc4NXA4bWM0dW5kU1A0R29KcW52OUVoY2VzY1lvUkVPVzA2NFVFelY0d0RoSXU4dVNTZE5VNGdGYjZtX3YzZmhaM19CVzAy?oc=5",
+        "t:final rush to buy cult favorite pepsico soda being discontinued in days devastated",
+        "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRFg4azRVdjlaUlp2Y251cFVQc2h2OEtVMUR2NWUycWdXSWtuM2prWGphREZtY3g0T0d0SlM2UWJRRHY4RzhJcWI2NWFDdmpEa2hfNmRJN0RFeTNIaV9ER0Z3MjBlMVZwZFhNN3Z5TDJFMVdIa0dCdUF4WFE3NnpfSldRXzY4aDc0WS1IendaeDBhWWtiSnBIX25ldEhSMjRHV0EwQm9MTEpsWGtuejduUGN1QWZmMFpPNWJYOThkbF9KVlkxbS1VNW5RaG5oUjE1MzRyMXFkSnpfZ2pBcVpTT1BEQkdKbDFaVk10MTNpbTJaVjZNTHltR1QtVDNrT3pRMGJjUmg0Y3JnUUR5WERKeVFMU1lQSHUxcklXc1l3am9CazB3dHBCdUNkbXZoV29LTVl2WE52U3pNbVU?oc=5",
+        "t:fans rush to purchase popular pepsico soda ahead of discontinuation liquid gold"
       ]
     },
     "coca-cola": {
-      "lastCheckedAt": "2026-12-26T17:56:41.392Z",
+      "lastCheckedAt": "2026-12-27T18:22:32.661Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2OFhTQkJKSWxlRHY3VVR3Y250OUtHTklQYlpxM0FkWl9lSFVfb0dHYUpDU1hFM3E2T2w0dVFtYTdiUDJ1MUZKWUIwTGRRZHJrdUdzU2RB?oc=5",
         "t:coca cola ko stock price company overview news",
@@ -942,11 +948,13 @@
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVVOYVBHTEFfNWI5bkVLS0dyNlZSeUtQdTE4cjl3Uy1OeGZOOG5zWnRsVHVPeEFlV1hJQ0dvUlpWVVRNZ0ZoZDFpLUhEWnJ3ci1fMWZDbDBla2pLVzdEOThWemxSd192cDRfV3FwVnlmMWM4bmFQNklPZ3VoV2p6Nnk1ZTdHVzcyUW92U0RpM0VROVRfVXJkWktR?oc=5",
         "t:pepsico vs coca cola buy the coke hiding inside pepsi nasdaq pep",
         "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalRRclh0YkFXZlZVeTJ5NGRucmJOQWhTOFYyT3hyUXl6XzkyTGk0SGFHczkzOHc5MkRaQzhiV1djMjRUZHc4SkFKemRqemZlOG4tTjQtOG1Zb2RUb2tUQWFNbHBlamsxNXBybndRSklEamdRdUVrc1JxeWttSF9hWTVPSlc4Vm1oZi1NR3BUd1k?oc=5",
-        "t:3 reasons to buy coca cola stock before 2027"
+        "t:3 reasons to buy coca cola stock before 2027",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlpvQTFXNlFFaWNoZlhWQzJJSFNKaV95UVFIejBHdnhNeGFhdlZoNDlFODMtUWVENjExck9TZm1pMm0yM1lIUG9LZTVpSkg5VWJpY1B1TW9wR3dxTWp6UU44SWNJaGttalhhQ0oxaU8xRFh5bVpjMmdmc2kxRWN3cGFsTUJidnFxSUhSSDVDZEtqZThkWFZvR0lyZWtmZkc1?oc=5",
+        "t:coca cola is now more expensive than alphabet time to sell nyse ko"
       ]
     },
     "target": {
-      "lastCheckedAt": "2026-12-26T17:56:46.650Z",
+      "lastCheckedAt": "2026-12-27T18:22:33.761Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnljOC12V1FtYUdJWU1OeUxucFZ3dDFHZmgtTml0bWh5X1JqT1Q3VEF0NXNkZmZhU0Q4V0tKVWFoTTd0ZHd6Z2tYUEpPRTRDQXpMNnl0UFh2NHoyRG1mcGphMmJyaFl1UUNKSC1SRjhGbG5iTjFtS05KSDZ4Yjh5MkdTb1ptVno2TGZfeVVxbURGTkxOb1NMVVNfa1lQNFZFbExXNw?oc=5",
         "t:target corporation tgt is a trending stock facts to know before betting on it",
@@ -1209,11 +1217,13 @@
         "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZjN6TFNUVjU4VXFZMEo4Ul8wTzI2c1BmRDFQNlBtYWZ5UWRRcmVmMm9GSjVwVmFBemRKb1c5UzRKMmZVcE5OdWdlc2FLeWF1MDE4ckN1TzQwUHgzN1QzSGxpOHJUSmJkOFBIT0p3bE5hTkhSNHc?oc=5",
         "t:target corporation market cap nyse tgt",
         "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmFQb3FWUHh4aWpxcUNlOXB4M1VRa3pKLTJxN3ZUT2QzS3NsRW1yU0d6VnFENTk4ZnVJamZDOGwyWnU1QXlqck45TnRxenpZNnpULVhMTnFMOFdweU1rMV9nSTc0aWh4Slh1TF9aQjJMSTZEaWp1aUtQTlZPLU1pbTFGc3FHOFRzeGtET3dyX0R3YkpEci1sTkxQdjZpVC1mX0pQSXlDQjZhMFFQYXVBaEZRZ3RLQ21fMS1mT1BoVG4tcm41MWdpM1BUM0FRQktSZ0RVbzlDUmpvcC1NNjFOVWIxMG5RYUU1?oc=5",
-        "t:target stock is up 64 this year store makeover pays off but 1 3b tariff windfall clouds 2027"
+        "t:target stock is up 64 this year store makeover pays off but 1 3b tariff windfall clouds 2027",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
+        "t:elizabeth warren says retailers keeping tariff refunds is plain wrong amazon com nasdaq amzn walma"
       ]
     },
     "keurig-dr-pepper": {
-      "lastCheckedAt": "2026-12-26T17:56:41.042Z",
+      "lastCheckedAt": "2026-12-27T18:22:32.423Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkdQZU9PdWNFOFpCeU9TX0lQZ0NRZzZLcXVyT1V2MmZXNUhSVEVyNm83NWoydG50bzdYdjlBZEJfWU5hYmxlVWJRem9UZkFPU1FSdHppcHo4ZFhub0dUU1BwRUcwMk1Dc1hZeFBRVFNIRjVhWmhnZjFfbkR3OWs5aU9iVVRMZzk2cmowc1NOZmlJVDcwRU5j?oc=5",
         "t:keurig dr pepper s coffee business remains challenged",
@@ -1492,11 +1502,13 @@
         "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iUTFrR0praDFRUWhEcks4X05UUWlvSFBqTkRTcXVhbTNybXp2WGlvZmNTOXhhaXJTWnBIbGNKbWxhMjRGb3lzMzRuZWpQRkV1VF9KY1BRNTF0dGFNbTNFRG4tSFMwSXFFSExBdjZQdUNTU2NNMzUwWERicHZLN0U?oc=5",
         "t:top keurig dr pepper kdp competitors 2026",
         "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaUtzd2dqOEJlVkszVUhQXzZsbWRncDg0emM0ajJ0M2dYMkduQkRjdWRjRlVCTHhOMTRmQXZIQXdGX3FTNnVzYVF1S044MlFwUjlyMjl2TnVKRVdLUjUtTDlqb3lVYXNNQVhxNG9ZTTVJWDhOUmdUT05QZVZscS1PMQ?oc=5",
-        "t:what s the actual flavor of dr pepper"
+        "t:what s the actual flavor of dr pepper",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQXpNTklVYktQTjA2YjdEQ3I2Z0JWUWV4elhtSHdIMWVETkJyUFZObDA0cE5OODVSZ01rTG9sTVpiQkJWbWdVMU1yOW1OTGQtenVvc2lmb1BUOTR6WVhwci14bjRLMkxGd1VNdmxNRmotMU5Cc1hnbjNoY1hKakRmeS1NTVpKUHFzblkxY0pYSEcxTExKbDhlbGx6Tk95X2tDb0YwVllyN1h0Z1lGNkF4S2FROFhTMkJuc3NlZHp3?oc=5",
+        "t:kdp holds 32 03 support eyes 34 61 resistance"
       ]
     },
     "costco": {
-      "lastCheckedAt": "2026-12-26T17:56:41.638Z",
+      "lastCheckedAt": "2026-12-27T18:22:33.705Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocjFybHZyaXRBWmNnTDFVS0M2SWNZd2RaMlVJX2hkOTl1aW9FVHdrR241a04zbnNFM2s4d2NFYkYzZkh4MVhxNkhwblVaR2ptdW0yc3FKelBjZ2g4OER1bjhwYkVqU21lMHdndWZB?oc=5",
         "t:i ve baked bread professionally this costco bread has the crisp crust and chewy interior i love",
@@ -1833,11 +1845,13 @@
         "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEptc1BhYjYtZjMteTVFeXduem81eVRvbElCUzRHM0hTSVI4NlRmaVZTQm5senlRZnJSSzl6RDJMV1JPYkxkblFudnY0LS1ycmROUWtyckxBbWlJZnF0aVl6RGlZODlaUVdqUEw2ZEpwM2NDRk9LTnRpLTdyYUJZd2JRajFOMnp5QjJkeEhUZTh0WmFCUXZjUkRRYm03QQ?oc=5",
         "t:costco cuts prices after receiving 305 million in tariff refunds",
         "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hNWFVaU1sYTBBOVc2TmxWeWNZR2xJY3dramJMUHFreHV6RWhMTVMyV0Fydnl5VnNyZFFqU2otdDVsNTVuNkxoWjF5QVlNbVltREZBMWsyaU9la2pmRTdpUGhoY1VyRUNnaVFTU0ptV3Nac2ktNW1r?oc=5",
-        "t:costco eyes new valencia neighborhood"
+        "t:costco eyes new valencia neighborhood",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndTBQMGpzOEFVTXhIZW1Cd1RoMlJoQ3g3NG5DQXZNNnVkMkdmNklkcV9HNFI3SlRQcUtHWFBtV2pZRHg5TjR3cHZuTVlHSEF5bmxHTm1SY0FHMjRfbFBJa1BhcUpIZUdlN01PWA?oc=5",
+        "t:costco now has the 10 10 product that sold out at trader joe s"
       ]
     },
     "walmart": {
-      "lastCheckedAt": "2026-12-26T17:56:42.300Z",
+      "lastCheckedAt": "2026-12-27T18:22:35.083Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbU1RMTZkOXVLVEdVS3JONkx0MG01YXBDWU9JTlNyMnlUT3F2b0g0ZXdQR3NoUmdGejlLRnFmSDFiV2FmeEhzdWg1UDB3UTJ4ZlRSeUpBakd2clhYTHc5QkxkajI1UTB3YjJxY1JRTXJQSWlEU1RUVEJjd3Q0WjRCQk1wYzN1T1dSTFBzX0J5U2xZWDBTb2FtdTdBWTJ3S3hyQjhoNENsS044Zw?oc=5",
         "t:walmart is sending out 9 8 million in refunds are you getting a check",
@@ -2174,11 +2188,17 @@
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG9DWmJtbkt3M3hRaU1jY2dOaVR0V1p4WGplRjNLQlRaUk5VRk9TUUxwZGtzM3dsUWp3cWlGR014S3VmakZDNHJSN0J2M0wtSDJPcFdxX2lxNU5GdTJueTVCZ2xNbldfQWs1QXc5VEFGSFlfaU91a08xQzJlcVU4a09FQzhsMzFvX0hjNi1vdk5RR0hScFZJag?oc=5",
         "t:greenville police investigating shooting in walmart parking lot",
         "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdG5fTkt5UWJzeHpCTTNfdFlLX1hpdHFoUTY3cmJVY3VnSS10VGZpcFZvcE1VcnFLYUFDN2diR0xIZ1V2WV9sN084ZGJLblA5RXprXy00SG5hZmxSaEVEN09mMzJzaWNwSlh6Q0dMYnJEZE1hMVlPdS1IUWNvUlROVXk0REd1bHNuVklvMy05akh6a1BQd3dlangzRGczM29ZMzg1UjVEc1VUV2lhRGRES1ItRFVVQVJ2eGx2bDZWaExNdFhNblg3OF90VUxsMi11c0NXbk5aR25WeHlFVUtaVDJnNFJZeXVRQ1NYdlVhMzhSX3ZmdEpVbVZXS0ZvWE4xaHRSc1RHNXd0eFRjWnlCbQ?oc=5",
-        "t:police three drivers hit killed pedestrian in santa fe walmart lot no charges filed"
+        "t:police three drivers hit killed pedestrian in santa fe walmart lot no charges filed",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDZ3Q0RPY1A1S0Z0OUdkT0xTZlBwTzJEOVB4SU5lNWVEd2x2SlNYUXpYYzh5WjI3MmZuSmR2emZ6a3NwSXI3Sjl2MmZqUEFjVEhLSUktemxoc1lIMDFubkdYMnZaOHJjNTFUenZkSVlzVVZBZnM2cHVZMTB2a00wZ2pZR0NhYnR0U0EyeDRWUnpuak1POGNoSDFZN3d4ZHM1Wm44Tg?oc=5",
+        "t:walmart s pricing controversy is now under federal scrutiny",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTJBR00zQkdWZDdSXzNQVHkybGhwQ2pkNHdmb0JlRGt6ZkJaTVo1VExIbHE1TEhMLVNWZFZnWEFvMWtOU1MtaUQ2VVpqZHk4TnlTQVRlZkV0dXB2VTdpbE5wbVFiNW90UXRjRUhPZEg5Tzk5LWQyM1BqcmFYSFRWcVpkYTU1clY1Y0hvbXNubUQwUExXSml3YU9paC1PMmvSAbMBQVVfeXFMTUdibkN2S0VIaXFHdzA0Wk4wRkx4MjJPRUJWWG84b25qQ1JpVmxPR3dtc1Y5WW1WTVdPWnNhZHJHYnFhbnJ3dUtWckhHZHZTaWZ5V21HZmVZXzBuMDktRnFhaEZsM29ibUxiMWV1ZEktOFM0ZFZZaGFKZkt1aDB3LXRSdFZTS1lCNzV5VWZRN0FkUkY3Wko2OWgyNEVkM3lPV1J5b2NVLWF0QnJ0VVhDbWpzS1U?oc=5",
+        "t:bossier city police investigate bomb threat at walmart on airline drive",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWE0MW8yZm9SbnNHT1FtY0NfdlRFeDJwcXNtQ1hrNlUtV19kWnZ6dHVBa0RQcUowVWJFZ2R3RXh6ekJxandoS3AtRDBUeDJoZ0Z1bUdsQllMcUpmaUtGUkZEc1QxUFpkaGpXRkhwNVBDeXQwXzhVNTY5X19tcVVWUlpuRU1FSlpvUWQ5VWJwYXBBQQ?oc=5",
+        "t:walmart s after christmas clearance deals are live save up to 80 on kitchenaid rubbermaid oxo and more"
       ]
     },
     "kroger": {
-      "lastCheckedAt": "2026-12-26T17:56:46.480Z",
+      "lastCheckedAt": "2026-12-27T18:22:33.956Z",
       "seenLinks": [
         "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VOHNSbFJId2V6aEVmOWtPRVF6MUpmWXFzR1d5X2R3a3dvbDYwc3o5UXVOanRYZjZkZTlheXNmd2ZDN0tfckZpWTd0Z0RmazBqOGFpckJuTFVaQVVKQUJfdXJpNDFKWDhwcjhBVndIYnE?oc=5",
         "t:albertsons and kroger fighting in court over failed merger",
@@ -2453,7 +2473,9 @@
         "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVG1aSE1rc1BBNTJKdGZGRWlDMHktck03aXZrbkdLYkRMNVdYM3BMbWtSWVB2NGlGQ3hfMXcyWDRVSk1sX2hieEhzTkRqN3l6cHBpNFpTSjU1ZVF4TEw3eg?oc=5",
         "t:will kroger be open on christmas day 2026 holiday hours",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlNmYk9VYTl6SmFGdVprQTdpOExLQm01LUMwazdLQUhkOGtJLVZfNGdBdlJ0dHhVUlhHTW1GOFZPbFRHNTJ6Y2g4b2NyeTJKMEF2aFc0MU5DcVpJckZqM0lCNzQ2RWhvOWFFZ0l4dVJEdGFmVDZMYlJzbThOVzhLZDVsNnRydEFLMHNYcURlMEdLY29wMmdTMVc4MmNVX3pCYVh3bUpwY2tMV205NFZnS05PLXduX3ZTVTZYbjk5NHZFb2wxbkFr?oc=5",
-        "t:kroger shoppers warned you ve been lied to as chain accused of overcharging what to know"
+        "t:kroger shoppers warned you ve been lied to as chain accused of overcharging what to know",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTgzT1ZQOFJWQnltY090SVNNdXF1Z3l3dTFwbVdKWVhWQTVrWEZ6dnBoWkp2SE05QkJqR1NpY1Q0R0RFMTA2LXk5X09FN2NGTjBCM0JqTFAwXzgxVlRXVEZxZnY2MEFYSWNBdF9mZnpHZkRpVGNVT203ZE9IdjNhQmpjb0hCTjBnN1E?oc=5",
+        "t:frozen twinkies are coming to kroger fans are furious"
       ]
     }
   },
@@ -5203,7 +5225,32 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlBfTm1FNmNlamM2alI2X24zYllsWGFXSWRJOU5DS3ZjVmd0M2s2UnFUVndwZDZ1VUNLUUdzRUl6bVFSalJmNVNBc0Z4Qzg4dG1yY2ZtYVY2TUs5SzNZTWN2eUt0SnRNamZ5b203Q20zck1nSFVKdWtDS0Fmbmhma1FLNkhnQndldWs4Njk2RnJQblBOQ2NrMjZUQXlsZjBYclJfRkFDMWFjWkk?oc=5",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSlVZXzJLNHpxMk1KSzJsWFg4WFNlSGRvYVM5VEQ4V2dUdy1jTlY1eHR3NXBFckZaNmR5enR5OVBSZXlRaUZaYXR0Q0pOQnVMY2Z6QnZqa1M0WWppT3ZHdGNpNGhFT0U2Y042WjE0cmpELTVNTV8yQVRzM3UzTjhHeFliX2lNLUMwMkhhMmZRUWh2cEVLeWlwZmlvbC1Pem80Nk5NWGY2VmhCd09KbmdjaEI3Mm9aTTBORENtaEd0WlhOZ09Xa3VkT2htY3BSRUNqQmpCN2dR?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjJGbHdGdFN4VXAxZXJQaExXZ2UyaHRvQm01QkJoMHZFQXg0QlNPUHhleVRTQVNaX2NNbWFYSnRjZGh0QnlMbHVRb0g1ak00Ml9Qd1dUdG9NZklybWZpeGo0NThJU3BhcFNaLU1QaXY2eVZSNm14dWxZRTJia0Jka1ctNnpROThHZDVLTWtFRnZXeVFyakZsbA?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZKNy12UTNLVjhIVVIzend4TEdQN0NrQnVwYk1PdzZqSXdFaFJQbEpqRzdHSERDcVcwZWdKWUd4YTl2SUhwaGYteWY1bWtEWVg0RDdxU2d5M0RRSlFmLU1IWm5hS0xRSmlQdmJCM19qMDc2SjVWeVY0Uk5Kai1jOTFnVU9jaEN5cklubUd4UC1FN0p2cFlEUnc3amgyX0dZdmc?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZKNy12UTNLVjhIVVIzend4TEdQN0NrQnVwYk1PdzZqSXdFaFJQbEpqRzdHSERDcVcwZWdKWUd4YTl2SUhwaGYteWY1bWtEWVg0RDdxU2d5M0RRSlFmLU1IWm5hS0xRSmlQdmJCM19qMDc2SjVWeVY0Uk5Kai1jOTFnVU9jaEN5cklubUd4UC1FN0p2cFlEUnc3amgyX0dZdmc?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1pPR2pEU3FHdGs0cUJTM2JFQVlYd0FJd05hUVBfYnRaVnlFTWVwUU5lTWpuaC1UMGJvRmUxYzYxT3NBbnNDUko0U25zUmhmMy1uLXhsWmVaYlZ3aExvaElGNnRtdDhic2MyM2RPNWpBRGd5TGk4TEp5aE5RV2lZVm9Sd3ZYWHdPQkFsMkhFWlBMN1Z2TEJfYUF2UTlucTlHSkJHcWpTdTlVN01s?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ3MxdlZlQVlSMXZONEtpN0FPSGVOc0l0ZUZyeWZqWTIxa3dWNUVuUWZ3Y1h6Nm5iSk14YldaQ29vSDZ1TVNXTXUyQ1hUM25xZkJSaEIwaF9NQ2NqdlBUdTNOZUExZFlqYU5nbEYtSnM4dlJiLWxzRzRubkJHRmNtczNkanl6ZVVhUXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzlVQWM1MkRsNnQ1OTNNeEE1MFRIOVdBdGtsaWppRXEtMHVTRnJLb0lNTVVIV2RhSmIySnNFUE1lLWNOYmpzSllwYmZLd3NzOVk4T3dUSTdIZmNTQnVnUUF1cHdkbW9CNWxTRTdJLTlHU1Q0U0h2N3RzR0h0aWRuazhqbjRsVGItczJ4Ukg3UjNHVER5dHNPREdaZXdPa3pad0g3U25MenloOG9fWVBfeXdBaDJjY1hsY3c?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OXhQZFBPcHV0elJwU1lBNXlUWlhlUDBtR25paw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vc0d1VzdEN0dqNUtvbDkxdmZCMDI0ZEF3bE9oMzJTZzZIN09iM2FyMHFwWmJXMl9YR1FQUlhPYUtzRnJycjZuU1VUN1loUFZRTWRIZ2N0WDc1WHA1cVpKWFUta0lOWF9vNVgyUUV0MjFfZGNNNUY5TXNHaDItUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEVWUDVBWGFqT2VjblltSTFURHFwaG5FU0dBS3J3dERjQ292S2FDbDBFX1VaWnVxX3U0TDV0eXdGWjgwb3RwRFVWT1lwVjF1Tnp2YVlOY1BGVHh4bm52T25yVUtJdlEyemVESDdnZHF5OFYzbXB0S2NQZ1U3LVNsc1FhS0xPdkJTTWtUcUNLY0xzUzV1by1IT281TWNEZWtTZGduNjFVaEhSRGthVF9rNmtWaEZ4cnljSl9VdHIwNVdRdi1GVTNMbw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tSEFFMTFuN01xTEtBVVlXTnVTNnhXTEdCUElLNHZqeFdibUFLUWlEMDktVlpWVlRaVVFwSWhmS2ZFdEVkU091VV9yRllOM042cHpidGRuWW9sY1hZazdlM3ktZ3kzTmlZNzNJSDlEQ0FlM292WXl6aDY3RTFaRVU?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVVXNHIyRHl5elllRnc3Y1FrdThNOVBraVpHRzFEZGRuSUNmMENYenNpQzQ1eDNaNkRzXzA2aDRCanM1Y3hSdnRxUmV5OVAwTVI5Rk5YZHlqelhXZHhzX0dibGo1S3dwdldhTVlvWFR0ZWtwdkk4b3VweHRSSUNKSzVfM3RZbW5oblpKckozRjNkQmVrbWxvdmFFaDZZbWRkckx0NUVCTEktX1kwV0ZwRGR3aHZGVkttQmxJVmU0REVjRF9UeVR3LVIxNVR0b3YwRnR1RUM3cjRRTDBudFJZdUNR?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1ZlQ3UWJYdUVLcE15UHVTaE13SEN6bDM4dUdhTU5mTVZDU0VwT1ZydVJLZHpxaXEya1ZYVXJGWWdBczhwOUxRc0Fpa1M2b2VpdnlvVGc1WEZxeFhtbXhna1BDalhub2hXazNBYUs0ZXVhb2laLVRXTTZhYld4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3NOajBIZkdFNWxPX2haaDI3Q2JlUDBPczRWUEpkQ2V3VFFHeG95bjFEZXpaeHlwNFV0YWk1UFlaZ1Fqbnpic3FER0M4WU8zd2JaeGcwSVFXN29SbElEdlgwVzBwLVRQX3UxbmdPQUZLNFlUM2tpb2MxQVNqbUhKcjVMM0VJaHc3OHRsckpjSXViM2pjOHdFc3hsY0hkTEpvYmktY0stLU04ek5razE0RXlQZHZNY2xhUDZMSjRyMUdTc1BhZkZBWXA2WXUyTDJtME9QUkVyWnUzV21QajJJ?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXFSYkNLNmJoaDRmcDZnbFEyYU9lMzFnWGRfOEI0TVNRZUg2OFZkaUw5Mjk3d1VrMkJjTjJ6QWQyMmFRcjN5cl9XMWYzb296LXlmM183eF9WZ2g4Z0lsc2trX2xuOThsMnFNdDBWV0pxT0czTnNHbm1Ka3BRYkgzOFdVNjBKX2V0UDdudXQ1RjZXel9KUU5J0gGcAUFVX3lxTE1nbjQteFk3by1XSkRQS01IQnVIU1hFdEJwOHh2NldhSjhTTWRjNkJTcENTckR5QXVqSUxGd3ZZS1NJdEpxQ3d2VjlJbVZKVlRBellyOU9VanY5MGQ1OWd2UEtQaGp3LTlSSWV6THN4NVNFMmFCcl9zenJiTnhQaWZmeHAycHJUSElMbFNFQXhkOFM4bjlfRXBjUTRTbw?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ1lvaDJVbHg3cUdBRVVLb0w2dWl6cmdKUGI3ekNueTBFMG8yT0pqZGlVaDg2MXpFSk5sZDJ6ZlloTG15M1RLVV9VZmlhaEFORktqNHFfakY1YUZNR1JZWEdCTXFCT3FOdWJ4elZUOFBjcjRQZTlDSFdhNThRM3lBMjJTYkpxUFA3RThQR2I5MnFzb1U?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2VxY1cxVTE3c0dpVzMwVFRDMjJFdkhzU0JrVlIyWlNsZHNHTzBGNG1ObFNxMkJxYjZIZllaOHIzMVZjRXpJZVRvZDBXVGVGVXpCdTY2b2pPNEtWTWZoanVwVERLTmpHZDJ2aUJLUkRQSTBSaW93dlZoM284UWljUndLOWdpdFdXdmNJLXB1MC1Xa2NEMlkyQXl2V2lwR0czanUzdVlUYXNJcDVUdDh6VWxR?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oNzZwQWZqU0liUXJMUnhkM3dBdXVlc283NDNIcVNIcXZ5ZHgxcVNReGt3MFItcGhiWWZvWjk2QUtFR2xqVlZrWVdyNWE5Wjk1MFdkM2lzVi1qdmVBMzFVckxXV09hRGhPVDRrRDF6ZFg?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE83b3lSbHNYUWd2b1RmclZtQTNVemQzckMtZXJKMzhYaDNxU29mT2dvcjBYZ3l0NHJfX0dBcEFFOGRYN2FYVFB1ckRjbjAwdjllTTZnN1F2WXJtRlBySTV0THFpSVUwdEdUdngwa2s4RVBiRjFp?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwMVZqZlhNYkEzYTRGQWtoSzY4Q3JUMDVwQ1ZwWWN3RHVUTWdxelFVb1VyazdtWEdOWEctdlJWTnY0VDV2RkJMUUxkLXF1LV8tcmhrUV9vdGkyTE90RkdyTDd3TU5rbng1Ukt4Q2dtOFdXM1U?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2tFcG9iTkhVelhNdzN5aFpCLVh6NUxTalVUSXJiZHBMbFlpLVZ1ckg4OFhXUHhlQVFLbENLMFdHclk1WTB3eC1JbWM0azZaMDFzVEJIb0lGRWdyQkptdUc1dFFfS21QV04xV21aVG5DVFpNblI2ZWxXN21oMEJGT2s2TkZWWGo2MTRLcndoUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDlwbzNNcXZrVnd3aUdhdnZmM1JvWGRidTJ5Qng0TGpQSmo2cFBIeDlITnVLRlhHZmtWUjBtUllVbURyOWxuR2gwSlNGRXk1WDJhV0d4NlRNSC1IWTFlOXV3WXlLZTU4aC0tRTR1NV9tNFVkWFVwbVp1aVpsbDd1UWktU0htRjBTQTdCXzVoem1Qd0t4ZlJYWmZCd3lPS3VxVDBFQ1dpY2gxNzNrRG00UjdxMHdBVGZ6cVhPdjJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVhYTmxZSEQ5ZEJkY0Zrc0VjZEdBd21hWHRFVWttWU1ERnFkX2h4dGtQbjVlVUdOcmhFZGc3eTByUmtoeVRuNzk4ZXJyXzhrTVFFa001NkZ4NjNrekh4UkY4Q1NCNnhDYkpwQXBFWVMxa2pYTHB3OWdsc1AxWERyQzI5OWVLRkFWZURxRnZYYVljd25RSDI5aEtqNkJkTlVQSnpjcG5OODYyOGpCRGgyZGxvMTJuNWFzN0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQay14NDJoSnJJcmhLMnhPbnQzV2FDMHhFUnFfMkJ0NDNidEpFenpOWk54WUQxMkVKSVRnWmZCU0tIeUZDeWtMUVNPb2FTQnNvY25aajhWbWhWalU5ajBHVVphTVV4Y2xFZEE5Uk4yR25ZMERITm9FTExkUFJnNUQxOHE2NXlXajhhdjRJOFI2Z2l5dVpiU2d4RUhseThraXpOVVpOMWNlbXBmdnBnNWJyVjlzS0Foc2pyRXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzA2Wld0QkFFTkVjZGlIQ3JfdklNNS1SeUVIb21TMFlFZTc4ejB1UWZqN3FLT2FlWVhEeW5QOFM1STZCM0kxRE9lcERjRTY4ZjlDZFNLaVNiSDVZMDhMdjEwbUQ2WG9XeUZ5M2hBeENWaENUbE5tTE1tU2tBS0x5TV9Gak8wVUlMTmlqRl85SkQzSnJmMGd0T1JaelpWS3lvVWc?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZThtYjQ2bUtqMWlOYncxSG1yYTRoeWt5MDNBLTBHMHRWaDBpeWMxcGgyTG83aEwzSVVick8wc05NbWp3S20yQnQ4REczOTFqX1RVSE1kX1NpakhxNzM1dzNYOFNpM05VZ2xGSlh3cXdmSFo1bTZtczdBc1Y3eDFNb1lOZmNtRWxLMXVGczJDN0tBa19aRGN2Uzc5bWlqSU9FUFozX05CODJMMnM3cUl6T2dkd2NiMnlOMUN2c1Vn?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxvWkJObC1oaldNM0hXbkVxZVRhTXpwZ3BubWdCZGphRG1PUWN0NVFZd24wdEowVkFhakc3SVEyb1R4X25JNW9HbkZ3R2xNUHJrV3g2WHFZbjZsa2RILTVtYVlpeE9KSlB6cnFmTFBFbEpET2Zwd3FQUm04cFlfcll5NGN1dFlSekNYdUNfblJLRGpxcmpFX2dRYTEtd3Z3?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE95RC1ySV93ay1oaWNiOW01Z3duaVQyRFVVRkpLM3VpRmYzcWo2SUNCVHgwRzlxUHJacDBVNVVkLUl3VE9ZVGYyeUFFQ0d1blphWVJCdmJDSnFZQ3VJcnBscERsRFRqdF9LdmdaM09FNUgwZV9kT1NBWUZBWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3phTXl5LXRvMVJBLWc2WEp0Z1NFMVdmSUNtamhRNWVJNzAyUkZtQzQ5alI1YndKaGg5WTBmTW9hVUV4UE12aXlrWEFtQS1UeUdzczhFeHlsWFdKaktSN0sxRHd5dlJTVHRENTRPc0owUkFLcDliY1lmenVZSHJHZ1hZM3V0MEE3VGY5blNGVkNfcUMxSVNsVGtHTHIxbmNobVh5aXo4ZkU?oc=5"
   ],
-  "lastIndustryRunAt": "2026-12-26T17:57:15.323Z"
+  "lastIndustryRunAt": "2026-12-27T18:22:58.448Z"
 }

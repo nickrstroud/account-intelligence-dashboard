@@ -1558,5 +1558,24 @@
         "publishedAt": "2026-12-23T23:30:32.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-27T18:22:35.082Z",
+    "source": "daily",
+    "headline": "Federal pricing scrutiny surfaces competitive and margin pressure; potential analytics/automation opportunity to defend positioning",
+    "signals": [
+      {
+        "category": "Federal pricing investigation",
+        "updateType": "regulatory",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Walmart faces federal scrutiny over pricing practices, signaling potential margin and competitive pressure in the discount retail category. This creates near-term need for sophisticated pricing and demand analytics to optimize margins while defending market position.",
+        "suggestedAction": "Contact VP of Pricing Strategy or Chief Merchant to understand scope of pricing review and explore how Account Intelligence's Analytics Suite (demand, pricing, market-share analysis) could strengthen their pricing-decision rigor and cross-category margin optimization during regulatory review.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDZ3Q0RPY1A1S0Z0OUdkT0xTZlBwTzJEOVB4SU5lNWVEd2x2SlNYUXpYYzh5WjI3MmZuSmR2emZ6a3NwSXI3Sjl2MmZqUEFjVEhLSUktemxoc1lIMDFubkdYMnZaOHJjNTFUenZkSVlzVVZBZnM2cHVZMTB2a00wZ2pZR0NhYnR0U0EyeDRWUnpuak1POGNoSDFZN3d4ZHM1Wm44Tg?oc=5",
+        "publishedAt": "2026-12-25T23:17:00.000Z"
+      }
+    ]
   }
 ]

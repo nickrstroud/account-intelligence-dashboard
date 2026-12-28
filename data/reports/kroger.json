@@ -2411,5 +2411,35 @@
         "publishedAt": "2026-12-25T16:24:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-28T23:13:38.457Z",
+    "source": "daily",
+    "headline": "Kroger faces DOL investigation into layoffs and product safety crisis with Boar's Head recall pulldown",
+    "signals": [
+      {
+        "category": "DOL investigation and layoffs",
+        "updateType": "restructuring",
+        "play": "retention",
+        "score": -1,
+        "summary": "Department of Labor investigating Kroger layoffs amid unspecified concerns. Suggests cost-pressure and potential headcount reductions that could impact platform adoption and usage across affected teams.",
+        "suggestedAction": "Check in with sponsor and key stakeholders about operational changes and whether supply-chain or merchandising teams affected by restructuring remain engaged with the platform. Offer support on any workflow changes.",
+        "sourceName": "WZTV",
+        "sourceLink": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnlUeFp4U2EyOWYyNDRBRS02RXhoZmFhdG96ZFNGQ19kYkJ0QU9tcXQ1dmJmUm43ZDB6Yy1iS2JLd1N1MUQ4Mm1MYzFobEZ5YV9QZUU5b1J5dENSdjFVQlAyYkVSUXRGWlloTW5NZ0pvYVRTVy0wWGhHc0VOWUZWLXVtQVZZcjZlZzJNQ25hcG9kWkZ2LVdjZUZwZlJLNjN3REd4S2NhY2tkY3hlYXFqVXhtNWNtUQ?oc=5",
+        "publishedAt": "2026-12-24T15:52:33.000Z"
+      },
+      {
+        "category": "Boar's Head product recall and pulldown",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Kroger proactively pulling Boar's Head products from shelves in response to recall or safety issue. High-velocity product removal across multiple locations is a supply-chain disruption event.",
+        "suggestedAction": "Reach out to VP of Supply Chain and Merchandising Operations to understand how the Boar's Head pulldown was coordinated across stores and DCs. Highlight how Workflow Automation alerting and playbooks can accelerate product-safety responses in future incidents and reduce manual coordination.",
+        "sourceName": "Supermarket News",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1BSVkhHSXptM3AxQnk1Q2VyUXFjdHRWSmJHQndPLVkwS0M3TXZTOXlvY3phSzRWa2R5eVg4UVJZa1g5NEtTVURtMngxSDhhSkpFR1ExYmRHVE10NTdqNXgzaUtGY0FZSl9ZdUVsa1R2WTNhNVBnVEl6ZVB4S3V4Nk40YUJSOTBycUpsNVV2SXpDQUJrRnp6bUpR?oc=5",
+        "publishedAt": "2026-12-24T08:00:00.000Z"
+      }
+    ]
   }
 ]

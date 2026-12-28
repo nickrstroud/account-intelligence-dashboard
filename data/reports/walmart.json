@@ -1577,5 +1577,24 @@
         "publishedAt": "2026-12-25T23:17:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Walmart",
+    "runAt": "2026-12-28T23:13:35.441Z",
+    "source": "daily",
+    "headline": "Walmart opening first Phoenix-area store since 2017; localized expansion signal",
+    "signals": [
+      {
+        "category": "New store opening",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Walmart is opening its first new store in the Phoenix East Valley area since 2017, indicating ongoing retail footprint expansion.",
+        "suggestedAction": "Confirm whether this new location and any other 2027 store openings will be onboarded to the core platform and POS integrations. For a retailer of Walmart's scale (5,000+ stores), individual store openings are routine; flag only if part of a larger market-entry or format strategy.",
+        "sourceName": "The Business Journals",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWo4OHlJVXpzb25qMjhZT21zMFQxMnE0elU0TmJKQjU1NmdLNjdXQlNSYmdMeVFCaFYxS08wZVdkUjE0STk5b0VSWTdkUEpNRHhjdm8wNjNCVlFZUEtxaDBPY05XMHplUjJqNTBPOUdVSmJTdmw4T2dza1lMMUl4d2JiR2hmNnBWc2QtcDZ4dlU3SDlhX280NlJKY0pjbC1fdklB?oc=5",
+        "publishedAt": "2026-12-23T12:45:00.000Z"
+      }
+    ]
   }
 ]

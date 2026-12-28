@@ -75242,5 +75242,290 @@
     },
     "doneWhen": "Exploratory call with [VP Pricing Strategy] completed and Analytics Suite audit proposal scheduled within 7 days.",
     "generatedAt": "2026-12-27T18:22:48.328Z"
+  },
+  "a_30psz3": {
+    "signalId": "a_30psz3",
+    "account": "Kroger",
+    "signalTitle": "DOL investigation and layoffs",
+    "play": "protect_renewal",
+    "goal": "Confirm platform and automation adoption is stable across restructured teams and re-establish executive alignment on value during operational transition.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain, VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Check which supply-chain and merchandising teams run on platform/automation; flag any in reported restructuring scope.",
+          "Review platform usage trends (logins, automation triggers) in past 60 days for signs of disengagement.",
+          "Confirm renewal date, contract value, and any open support tickets or feature requests from affected groups."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Briefing call with Account Executive and Customer Support: map known restructuring scope and identify at-risk team contacts.",
+          "Agree: CSM owns relationship continuity; AE and Support stand by for escalation if adoption dips or scope questions arise.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Outreach to [VP Supply Chain] and [VP Merchandising] leads: warm check-in on operational transition and their current platform/automation priorities.",
+          "Position: we're here to adjust workflows or reporting if reorganization changes process, and to support continuity for new or moved team members."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–7",
+        "tasks": [
+          "Schedule workflow review with restructured team to validate current automation rules and alert routing match new org structure.",
+          "Document any process or access changes; prepare one-pager on cost-of-disruption if platform/automation adoption lapses (e.g., lost visibility to supply disruptions)."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, findings, and workflow-review outcomes in CRM.",
+          "Monitor platform usage weekly for 90 days; flag if logins or automation trigger volume drops >15%.",
+          "Confirm renewal conversation in-flight with sponsor by [renewal date – 90 days].",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick check-in: supporting your team through organizational changes",
+      "body": "Hi [VP Supply Chain/Merchandising],\n\nWe heard there may be some organizational changes in your teams and wanted to reach out in support. We know transitions can create workflow gaps—new org structures sometimes mean alerts go to the wrong inbox or approvals need rerouting.\n\nWe're here to help you stay operational without friction. Would you be open to a brief call to review your current automation setup and confirm it still matches how your team works? No pitch—just a quick check to make sure our platform is still working hard for you.\n\nBest,\n[Your name]"
+    },
+    "slack": "🚨 Kroger restructuring + DOL investigation signal. Supply-chain and merchandising may have headcount changes; risk to platform/automation adoption if affected teams disengage. CSM to validate usage trends and re-confirm workflows align with new org. AE and Support on standby. Play: protect renewal via continuity and workflow review.",
+    "crmTask": {
+      "title": "Kroger organizational transition: platform/automation continuity check",
+      "due": "In 3 days",
+      "notes": "DOL investigation and reported layoffs (2026-12-24). Supply-chain and merchandising teams at potential risk. First task: validate which teams are on platform/automation and whether they're in restructuring scope. Confirm usage trends stable. Outreach to leads to offer workflow re-alignment and continuity support. Goal: protect renewal and re-establish exec alignment during operational transition."
+    },
+    "doneWhen": "Workflow review completed with restructured team, usage trends confirmed stable or re-engagement plan in place, and renewal conversation scheduled with sponsor.",
+    "generatedAt": "2026-12-28T23:13:51.182Z"
+  },
+  "a_mgitwe": {
+    "signalId": "a_mgitwe",
+    "account": "Kroger",
+    "signalTitle": "Boar's Head product recall and pulldown",
+    "play": "protect_renewal",
+    "goal": "Demonstrate Workflow Automation's value in managing supply-chain crises and reduce risk of competitive loss during renewal discussions.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP of Supply Chain and Merchandising Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm scope: how many SKUs, stores, and DCs were affected by the Boar's Head pulldown and how long coordination took",
+          "Review Kroger's current Workflow Automation usage: are alerting and playbooks active for supply-chain incidents?",
+          "Check renewal timeline and competitive landscape for this account"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Sync with Supply Chain ops lead and Product: surface how automated alerting + playbooks could have reduced manual work and pulldown time",
+          "Brief Account Executive on expansion opportunity: inventory management and safety workflows could protect renewal and unlock analytics upsell",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP of Supply Chain and Merchandising Operations] with a brief note on the recall response and a question about coordination challenges—lead with empathy, not pitch"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 4-7",
+        "tasks": [
+          "Schedule call with [VP of Supply Chain and Merchandising Operations] to review how Workflow Automation playbooks (store alerts, DC routing, approval workflows) could automate the next crisis response",
+          "Walk through a sample playbook for product safety: inbound alert → store/DC notification → compliance check → fulfillment execution"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10-14",
+        "tasks": [
+          "Log outcomes: interest in expanded automation scope, competitive positioning, and any new product requirements for Kroger's safety workflows",
+          "Schedule follow-up with [VP of Supply Chain and Merchandising Operations] to scope a pilot or expansion roadmap aligned to renewal",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "How we can accelerate your next supply-chain response",
+      "body": "Hi [VP of Supply Chain and Merchandising Operations],\n\nWe saw Kroger's swift response to the recent product recall and pulldown across your stores and DCs. That kind of coordination at scale is no small feat.\n\nWe're curious: as your team managed the alert cascade and store-by-store execution, what were the biggest coordination bottlenecks? We're seeing clients use Workflow Automation playbooks to automate exactly these moments—instant alerts to the right teams, approval workflows, and execution tracking—so the next incident moves even faster.\n\nWould it be valuable to walk through how this works? No pressure, just want to make sure we're supporting your team where the heat is.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Boar's Head recall: Kroger proactively pulled products at scale across stores/DCs. This is a protect-renewal play—supply-chain crises are high-stakes moments where Workflow Automation playbooks shine. CSM leads outreach to [VP of Supply Chain and Merchandising Operations] to surface automation value, reduce manual coordination risk, and block competitive loss. AE should prep expansion story (safety workflows + pricing analytics). Goal: land a pilot or roadmap commitment tied to renewal.",
+    "crmTask": {
+      "title": "Boar's Head Recall Response: Supply-Chain Automation Opportunity",
+      "due": "In 3 days",
+      "notes": "Signal: Kroger executed high-velocity product recall/pulldown across multiple locations (12/24/2026). Opportunity: Use this crisis as proof point for Workflow Automation alerting and playbooks. Current state: Kroger owns platform + automation but playbooks may not be optimized for supply-chain safety. Whitespace: pricing analytics + integrations for acquired banners also relevant. Renewal context: validate timing and competitive positioning. Next step: validate scope with Ops, align with AE, engage [VP of Supply Chain and Merchandising Operations] with a playbook demo/pilot proposal."
+    },
+    "doneWhen": "[VP of Supply Chain and Merchandising Operations] agrees to a 30-min call to review Workflow Automation playbook for product-safety response and commits to a pilot or expansion roadmap discussion before renewal.",
+    "generatedAt": "2026-12-28T23:13:52.101Z"
+  },
+  "a_1xqfde0": {
+    "signalId": "a_1xqfde0",
+    "account": "Walmart",
+    "signalTitle": "New store opening",
+    "play": "onboard_expand",
+    "goal": "Confirm Walmart's 2027 store expansion roadmap and secure commitment to onboard new locations to core platform and POS integrations.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Real Estate or VP Store Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Walmart's 2027 store roadmap: confirm Phoenix store + pipeline of new locations, openings by quarter, and any market-entry or format tests",
+          "Audit current coverage: map existing 5,000+ store footprint to core platform and POS integrations; identify onboarding gaps or dark stores",
+          "Check renewal status and open support/integration tickets; flag any recent store-rollout delays or data quality issues"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and Integrations lead on store roadmap and onboarding capacity; confirm Q1 2027 delivery timeline",
+          "Align with Ops/Support on any scaling risks (POS sync, data volume, new region requirements); escalate if support backlog exists",
+          "Agree: CSM owns stakeholder relationship and expansion roadmap; Account Executive leads pricing/scope discussion if new stores justify seat or volume uplift"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach [VP Real Estate or VP Store Operations] with tailored insight: highlight how Account Intelligence has scaled with Walmart's footprint; offer to map 2027 store onboarding into integration roadmap",
+          "Ask: How many new stores are planned for 2027? Any format tests or market-entry strategies that require new data flows or analytics?",
+          "Position as capability discussion, not a renewal trigger: frame as 'we scale with you'"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-create a 2027 store onboarding roadmap with [VP Real Estate or VP Store Operations] and [VP Store Operations IT]; include go-live dates, data prep, and integration dependencies",
+          "If pipeline justifies it (10+ stores, new region, or format test), propose a phased onboarding SLA or integration-volume adjustment to reflect growth",
+          "Identify secondary use case: pitch analytics or automation for new-store readiness (e.g., demand forecast for Phoenix market, inventory planning for format test)"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log 2027 store roadmap and onboarding commitment in CRM; link to renewal and expansion revenue forecast",
+          "Monthly check-in with [VP Real Estate] or integration lead to track go-live against plan; escalate delays to Account Executive",
+          "Measure: 100% of Walmart's 2027 new-store openings onboarded to core platform and POS integrations within 30 days of physical store opening"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Scaling Account Intelligence with Walmart's 2027 store roadmap",
+      "body": "Hi [VP Real Estate or VP Store Operations],\n\nCongratulations on the Phoenix East Valley expansion—great to see Walmart's footprint growing. We've supported your five-thousand-store platform rollout and POS integrations, and we want to make sure every new location is ready to report from day one.\n\nCan we schedule time to map your 2027 store pipeline? We'd like to confirm onboarding timelines and explore whether new formats or markets create any new data or analytics needs.\n\nLooking forward to growing with you.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Walmart signal: Phoenix store opening + likely 2027 expansion pipeline. CSM to confirm store roadmap and commit to onboarding new locations to core platform + POS integrations. Account Executive to scope if volume/format tests justify pricing or seat adjustments. Lead: CSM. Ask: Can we book a call with Real Estate/Store Ops this week?",
+    "crmTask": {
+      "title": "2027 Store Expansion Roadmap: Confirm Onboarding & Analytics Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal: Walmart opening Phoenix East Valley store (first new store since 2017). Analyst flagged: confirm whether 2027 store pipeline is onboarded to core platform + POS integrations. Current coverage: 5,000+ stores on core platform and POS integrations. Whitespace: analytics (pricing, demand), automation (merchant workflows). Play: validate store roadmap, secure 2027 onboarding commitment, and identify secondary use case (analytics or automation for new-store readiness). Goal: prevent data gaps, expand footprint coverage, and explore analytics/automation opportunity."
+    },
+    "doneWhen": "Walmart commits to onboarding 100% of 2027 new stores to core platform and POS integrations within 30 days of physical opening; analytics or automation use case identified for new-store readiness or market test.",
+    "generatedAt": "2026-12-28T23:13:54.039Z"
+  },
+  "a_zvlivp": {
+    "signalId": "a_zvlivp",
+    "account": "PepsiCo",
+    "signalTitle": "Plant Health Crisis",
+    "play": "help_first",
+    "goal": "Understand production impact from the plant health crisis and position Account Intelligence as a trusted operational partner by extending real-time incident alerting and escalation workflows to protect demand and supply continuity.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm scope: production status at Latham plant, affected SKUs/portfolios, estimated recovery timeline, and impact to demand signals currently flowing through the platform.",
+          "Review current Workflow Automation coverage: which teams (demand planning, merchandising, supply chain) are actively monitoring demand and supply alerts today, and where are gaps in real-time visibility to critical incidents.",
+          "Check renewal status and any open support or technical issues to surface in the conversation as a show of care."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1",
+        "tasks": [
+          "Brief Account Executive and Ops/Support lead on the incident and the play: we are offering to extend monitoring and add incident-escalation playbooks, not selling.",
+          "Confirm CSM leads the outreach; Sales stays ready for follow-on expansion if the customer signals appetite for plant health analytics or integrations post-incident."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Call [VP Supply Chain Operations]: lead with concern for operations and team safety; ask about production impact and demand signal implications; offer a brief conversation this week on how to route critical plant and supply disruptions directly to the demand and merchandising teams in real time."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–7",
+        "tasks": [
+          "If customer is engaged: schedule a 30-min working session with [VP Supply Chain Operations], demand planning lead, and our automation specialist to map the incident escalation workflow (plant health/safety event → alert → routing to demand, merchandising, supply chain).",
+          "Propose a lightweight pilot: add a new automation playbook to route Latham plant status (normal, degraded, critical) and production updates to the right teams; clarify data source (ERP, plant reporting, or third-party monitoring).",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the outreach, impact assessment, and playbook scope in CRM; flag for follow-up if incident extends beyond initial estimate.",
+          "If playbook is deployed: measure success by monitoring alert delivery and team response time; debrief post-incident to build a reusable template.",
+          "Funnel any insights on plant health/safety analytics demand or integrations to Product for roadmap."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Real-time incident routing for Latham plant and demand planning—how we can help this week",
+      "body": "Hi [VP Supply Chain Operations],\n\nWe heard about the situation at Latham and wanted to check in. We know this impacts your production and demand signals in real time.\n\nWe'd like to help: Account Intelligence can extend your Workflow Automation to route critical plant status updates and supply disruptions directly to your demand planning and merchandising teams the moment they occur—so decision-makers have visibility and can act fast.\n\nIf this is useful, we can set up a brief working session this week to map the playbook. Let us know if now is the right time to talk.\n\nBest,  \n[CSM Name]"
+    },
+    "slack": "🚨 PepsiCo: Legionnaires' cases confirmed at Latham plant—material production risk. CSM reaching out this week to understand impact scope and offer real-time plant health/supply disruption alerting and escalation playbooks via existing Workflow Automation. Lead: CSM/Acct Mgr. Sales to stand by for post-incident expansion discussion on plant health analytics and integrations if appetite surfaces.",
+    "crmTask": {
+      "title": "PepsiCo Latham Plant Crisis: Supply Chain Real-Time Alerting & Incident Escalation",
+      "due": "In 3 days",
+      "notes": "Plant health crisis at Latham manufacturing facility (Legionnaires' cases reported). Opportunity to extend Workflow Automation with real-time incident alerting and escalation playbooks routing critical supply disruptions to demand planning, merchandising, and supply chain teams. First call to understand production impact scope, affected product lines, timeline. If receptive, propose lightweight pilot playbook to route plant status updates and production alerts. Potential expansion into plant health/safety analytics and ERP/plant system integrations post-incident."
+    },
+    "doneWhen": "[VP Supply Chain Operations] confirms understanding of real-time alerting solution and commits to a 30-minute working session to design the incident escalation playbook, or explicitly defers due to incident response priorities.",
+    "generatedAt": "2026-12-28T23:13:54.110Z"
   }
 }

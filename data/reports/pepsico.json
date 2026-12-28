@@ -2367,5 +2367,24 @@
         "publishedAt": "2026-12-22T16:38:00.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-28T23:13:34.479Z",
+    "source": "daily",
+    "headline": "Legionnaires' disease outbreak at PepsiCo manufacturing facility requires immediate supply-chain visibility and alert escalation",
+    "signals": [
+      {
+        "category": "Plant Health Crisis",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Three confirmed Legionnaires' cases reported at PepsiCo's Latham manufacturing plant. This is a material operational incident affecting a critical production facility and poses risk to supply continuity for the account's demand and product pipeline.",
+        "suggestedAction": "Contact the VP of Supply Chain Operations this week to understand impact scope (production status, affected product lines, duration of outage). Offer to extend Workflow Automation monitoring to include real-time plant health/safety alerts and incident escalation playbooks to route critical supply disruptions to merchandising and demand planning teams immediately.",
+        "sourceName": "WNYT.com",
+        "sourceLink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjdhNjc0UFNqWGU1RC1ZYXhGd1lLdWxtNzVOS1VWVXZ1dTl4Z1hJdFdNUzduNVk2dUU4ck1nWnBFTnY5NkZuelczX3V5U25YQ0h4REl0VUhBTHM4Yy1vTWdDU3gzTzlyYzhpbGRoLW1VSldOYU4xRktLMDVxLWlXYlg5aktWYU5Ta3FScmE5SQ?oc=5",
+        "publishedAt": "2026-12-24T18:31:18.000Z"
+      }
+    ]
   }
 ]

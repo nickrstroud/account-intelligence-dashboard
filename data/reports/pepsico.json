@@ -2386,5 +2386,24 @@
         "publishedAt": "2026-12-24T18:31:18.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-29T20:39:33.242Z",
+    "source": "daily",
+    "headline": "PepsiCo downgraded amid weight-loss drug competitive pressures; pricing and share analytics critical for snacks and beverage portfolio management",
+    "signals": [
+      {
+        "category": "Competitive pressure from weight-loss drug adoption",
+        "updateType": "competitive",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo downgraded as market anticipates weight-loss drug adoption pressures on snack and beverage consumption. Competitive threat to both portfolio categories creates urgent need for pricing and category-share visibility.",
+        "suggestedAction": "Contact VP of Strategy or Finance to discuss how the Analytics Suite's pricing and market-share models can help PepsiCo track category headwinds and optimize pricing strategy across snacks and beverages in a demand-constrained environment.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVR5azNXbEJIZWI3cmRKRENaUTZGRFl2WktBZTFGVFAxVU5hcXRkWk52YllqYnN4Tkk2RXowb1ZGTUhVU0pmclZmdVBINlZ2NmM2Q2JZWW5RMGd5cTdsMzBZeTkzcGR3V2lPam04SVFUOXI5WHExTndwOVo0LUFGU2Qtemc1cXdETnQxNkpKWGdjdEZFRm44QlFYTjU1Rkd1?oc=5",
+        "publishedAt": "2026-12-28T18:03:41.000Z"
+      }
+    ]
   }
 ]

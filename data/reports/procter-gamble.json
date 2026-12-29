@@ -1992,5 +1992,24 @@
         "publishedAt": "2026-12-22T15:30:21.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-29T20:39:33.297Z",
+    "source": "daily",
+    "headline": "P&G strengthening direct-to-retailer supply chain linkage to drive shelf availability and cost efficiency",
+    "signals": [
+      {
+        "category": "Supply chain optimization",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "P&G is deepening direct connections with retailers to improve inventory visibility and reduce logistics costs. This signals operational focus on real-time shelf-stocking coordination and retailer alerting.",
+        "suggestedAction": "Reach out to P&G's SVP of Retail Supply Chain to discuss how Workflow Automation can enhance their retailer-alert playbooks—specifically alerting systems tied to inventory thresholds and shelf-stock events across key retail partners. Position this as a natural expansion to their existing Core Platform and Analytics Suite deployment.",
+        "sourceName": "WSJ",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZExvajJ3UzdEcmU3d0Rkc1N0UGdRclAxYnpyRkIySnJmdmhqZGpJeDJjTkcxU2pWbnAwaVNXYmVyc2NPRjlkOHNpRnE4eWJJaEFCTmxoaTI3cktJd0xWVmhQNEVGYTJtTTNpcHBsNkVqbjRRWnF2QWI1UGl3UVQySzJiM3ZGYU4xR2xYR2ZBS0JOZ3FfbmJYRnlZWVB5NmZjN3RJdjZGeWVFT0k5QlRzUTg2RXVyc1hLVW1r?oc=5",
+        "publishedAt": "2026-12-29T10:45:34.000Z"
+      }
+    ]
   }
 ]

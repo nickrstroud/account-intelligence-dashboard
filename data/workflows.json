@@ -75527,5 +75527,291 @@
     },
     "doneWhen": "[VP Supply Chain Operations] confirms understanding of real-time alerting solution and commits to a 30-minute working session to design the incident escalation playbook, or explicitly defers due to incident response priorities.",
     "generatedAt": "2026-12-28T23:13:54.110Z"
+  },
+  "a_bw0ldb": {
+    "signalId": "a_bw0ldb",
+    "account": "Procter & Gamble",
+    "signalTitle": "Supply chain optimization",
+    "play": "onboard_expand",
+    "goal": "Expand Workflow Automation into P&G's retail supply chain operations to automate retailer alerts tied to inventory and shelf-stock events.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "SVP Retail Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm P&G's current retailer-alert workflows and which retail partners are in scope for inventory optimization",
+          "Map existing Core Platform and Analytics Suite usage to supply-chain teams and identify coverage gaps",
+          "Review renewal timeline and any open product feedback from supply-chain stakeholders"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Align with Account Executive on expansion opportunity scope and retail partner complexity",
+          "Brief Product on retailer-alert playbook use case and automation requirements (inventory thresholds, real-time escalation)",
+          "Confirm CSM + AE will co-lead engagement and define success metrics for automation ROI"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send outreach email to [SVP Retail Supply Chain] positioning Workflow Automation as a natural next step to reduce manual alerting and retailer coordination overhead",
+          "Request a 30-minute call to understand current retailer-alert pain points and explore how playbooks could streamline shelf-stock coordination"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Conduct discovery call with [SVP Retail Supply Chain] and supply-chain operations team to map alerting workflows and retailer POS/inventory integration points",
+          "Develop a lightweight automation pilot proposal: 2–3 retailer-alert playbooks tied to inventory thresholds and shelf-stock events",
+          "Present pilot roadmap and pricing model, anchored to logistics-cost savings and reduced manual coordination time"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log pilot proposal and next steps in CRM; set follow-up for executive sponsor sign-off",
+          "Track retailer-alert playbook adoption and measure time-to-alert reduction and retailer-coordination cost savings",
+          "Close loop with Product on use-case feedback and integration requirements for future roadmap"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Automating retailer alerts for shelf-stock coordination at P&G",
+      "body": "Hi [SVP Retail Supply Chain],\n\nI wanted to reach out because we're seeing strong momentum around retailer coordination and real-time inventory visibility across our customer base. Given P&G's focus on deepening direct connections with retailers and improving shelf-stocking coordination, I thought it would be worth a quick conversation about how Workflow Automation can extend your existing platform and analytics investment.\n\nSpecifically, we're helping teams automate retailer alerts tied to inventory thresholds and shelf-stock events—so your retail partners get the right signal at the right time, with less manual overhead.\n\nWould you have 30 minutes in the next couple of weeks to explore whether this could work for your key retail partnerships?\n\nBest,\n[Your Name]"
+    },
+    "slack": "P&G is deepening retailer connections for supply-chain optimization and shelf-stocking coordination. We have whitespace in Workflow Automation for retailer-alert playbooks. CSM + AE co-leading: discovery call with [SVP Retail Supply Chain], map current alert workflows, propose 2–3 retailer pilot playbooks tied to inventory thresholds. Success = pilot signed and cost-savings business case validated.",
+    "crmTask": {
+      "title": "P&G Workflow Automation Expansion – Retailer Alert Playbooks",
+      "due": "In 5 days",
+      "notes": "Signal: P&G supply-chain optimization and retailer direct-connection strategy. Whitespace: Workflow Automation for inventory-threshold and shelf-stock alerting. Products owned: Core Platform, Analytics Suite, Data Integrations. Expansion opportunity: automate retailer-alert playbooks, reduce manual coordination, tie to logistics-cost savings. Next: outreach to [SVP Retail Supply Chain], discovery call, pilot proposal for 2–3 retailer playbooks."
+    },
+    "doneWhen": "P&G commits to a 2–3 retailer-alert automation pilot and completes discovery workshop to map playbook requirements.",
+    "generatedAt": "2026-12-29T20:39:49.033Z"
+  },
+  "a_1p83y45": {
+    "signalId": "a_1p83y45",
+    "account": "Target",
+    "signalTitle": "Beauty Studio in-store expansion",
+    "play": "onboard_expand",
+    "goal": "Extend platform coverage to Beauty Studio merchandising and inventory visibility across 600+ new in-store locations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Beauty Studio rollout scope (store count, timeline, merchandising/inventory data needs) via internal Target contacts or public announcements",
+          "Review current platform scope to verify beauty category coverage and identify any gaps for new service-line SKUs",
+          "Check renewal date and expansion opportunity budget; flag if beauty data ties to supply-chain or store operations (workflow automation, integrations whitespace)"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive on expansion revenue potential and support strategy",
+          "Brief Product on Beauty Studio data model (SKU, inventory, labor, location-level sales) to identify platform enhancement gaps or integration dependencies",
+          "Confirm CSM/Acct Mgr. leads expansion; escalate to CSM/Acct Mgr. if contract/scope change required"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Reach out to [VP Merchandising] with warm note on Beauty Studio expansion and offer to review how the new category will fit into their current platform setup",
+          "Request 20-minute call to walk through beauty SKU and location-level data requirements and ensure full visibility across the 600+ store rollout"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "Co-facilitate discovery call with [VP Merchandising], [Analytics Lead], and internal Ops to map Beauty Studio data flows and identify platform configuration or integration needs",
+          "Develop and present beauty category expansion proposal: scope of work, timeline, pricing (if applicable), and success metrics for merchandising visibility",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 14+",
+        "tasks": [
+          "Log expansion opportunity in CRM with beauty category scope, stakeholder sign-off, and next milestones",
+          "Monitor beauty category onboarding progress and confirm merchandising team adoption; identify secondary expansion (workflow automation, store ops integrations) for future plays"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Beauty Studio rollout: ensuring full merchandising visibility on the platform",
+      "body": "Hi [VP Merchandising],\n\nCongrats on the Beauty Studio expansion across 600+ locations—a great growth move for Target.\n\nAs your analytics and platform team plan the rollout, we want to make sure Beauty Studio data (SKUs, inventory, sales by location, labor) has the same clear visibility on our platform as your core merchandise categories. \n\nWould you have 20 minutes this week to review how beauty fits into your current setup and talk through any gaps we should address for the launch?\n\nLooking forward to supporting the rollout.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Beauty Studio expansion signal: Target rolling out 600+ new in-store locations and beauty service category. Current coverage is platform + analytics for core merchandising only. CSM to engage [VP Merchandising] on beauty data requirements and scope expansion to new category. If supply-chain or store ops data needs emerge, flag for workflow automation + integrations expansion. Owner: CSM/Acct Mgr.; AE support for expansion terms.",
+    "crmTask": {
+      "title": "Target Beauty Studio Platform Expansion Opportunity",
+      "due": "In 5 days",
+      "notes": "Signal: Target Beauty Studio 600+ store rollout. Current products: Platform + Analytics Suite. Whitespace: workflow automation and integrations for supply-chain and store operations. Discovery goal: confirm beauty category platform coverage and map data requirements (SKU, inventory, labor, location-level sales) for new service line. Potential expansion: extend to secondary business units or add integrations for inventory/labor visibility. Renewal context TBD."
+    },
+    "doneWhen": "[VP Merchandising] confirms platform scope for Beauty Studio data and CSM delivers written scope/proposal for beauty category expansion within 14 days.",
+    "generatedAt": "2026-12-29T20:39:49.151Z"
+  },
+  "a_1bwz0oj": {
+    "signalId": "a_1bwz0oj",
+    "account": "PepsiCo",
+    "signalTitle": "Competitive pressure from weight-loss drug adoption",
+    "play": "onboard_expand",
+    "goal": "Help PepsiCo quantify category demand shifts and optimize pricing strategy across snacks and beverages in response to weight-loss drug adoption headwinds.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Strategy or VP Finance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Review PepsiCo's current platform usage: which business units, which data sources, automation triggers in place",
+          "Check for existing pricing or market-share analysis workflows in the account; flag any manual workarounds",
+          "Confirm renewal status and next business review date to align this play with account planning"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales/Account Executive on competitive threat and expansion opportunity into Analytics Suite for pricing and demand modeling",
+          "Sync with Product on PepsiCo's category dynamics (snacks vs. beverage) and analytics product fit for demand-constrained scenarios",
+          "Assign CSM + Account Executive to co-lead outreach; agree on positioning (market shift insight, not product push)"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Send email to [VP Strategy] highlighting the market signal (weight-loss drug adoption) and how category and pricing analytics can help PepsiCo track and respond",
+          "Propose a 30-min working session to map current demand/pricing visibility gaps across snacks and beverages"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "In working session, demo Analytics Suite demand and pricing models using PepsiCo's data model and snacks/beverage portfolios",
+          "Define pilot scope: 1-2 priority categories (e.g., salty snacks, ready-to-drink beverages); identify data sources and success metrics",
+          "Prepare Analytics Suite SOW and onboarding timeline aligned with PepsiCo's strategic planning cycle",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log deal stage in CRM (expansion to Analytics Suite); track pilot launch and model accuracy vs. actual demand shifts",
+          "Measure success: pricing recommendation adoption rate and share/volume impact within 90 days of pilot launch",
+          "Close loop with Product on PepsiCo's demand-constrained use case and competitive win themes"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Category Headwinds & Pricing Strategy: New Visibility for Snacks & Beverages",
+      "body": "Hi [VP Strategy],\n\nWe've been thinking about the market signal around weight-loss drug adoption and what it means for snacks and beverages. It creates a real need for precision on category demand shifts and pricing elasticity—especially across your diversified portfolio.\n\nToday, you have demand alerts and supply workflows in place. We'd like to show you how our Analytics Suite adds pricing and market-share models to that picture, so you can spot share loss early and stress-test pricing scenarios before the market moves.\n\nWould a quick 30-min working session make sense this week? We'll bring your data into our models and walk through what category-level visibility looks like for snacks and beverages in a demand-constrained environment.\n\nBest,\n[Your Name]"
+    },
+    "slack": "🚨 PepsiCo competitive signal: weight-loss drug adoption creating urgent need for category demand and pricing analytics. CSM + AE to co-lead pilot of Analytics Suite for snacks/beverage portfolio pricing optimization. Reaching [VP Strategy] with market insight angle (not product pitch) to propose 30-min working session Day 3-5. Win this, and we establish category analytics as PepsiCo's competitive playbook.",
+    "crmTask": {
+      "title": "PepsiCo Analytics Suite Expansion: Category Demand & Pricing Models (Weight-Loss Drug Headwind Response)",
+      "due": "In 5 days",
+      "notes": "Competitive pressure signal (weight-loss drug adoption downgrade). Whitespace opportunity: Analytics Suite for pricing and share models across snacks/beverage portfolios. Current state: Core Platform + Workflow Automation. Play: position Analytics as response to market shift (demand-constrained environment). Lead: CSM + Account Executive co-lead. Contact: [VP Strategy] or [VP Finance]. Goal: pilot Analytics Suite with 1-2 categories; measure share/pricing recommendation adoption."
+    },
+    "doneWhen": "Analytics Suite pilot launched for at least one snack or beverage category with pricing/demand models running on PepsiCo data and feeding into strategy workflow by end of Q1 2027.",
+    "generatedAt": "2026-12-29T20:39:50.372Z"
+  },
+  "a_5x28on": {
+    "signalId": "a_5x28on",
+    "account": "Kroger",
+    "signalTitle": "Commercial and merchandising leadership appointments",
+    "play": "onboard_expand",
+    "goal": "Establish relationship with new commercial and merchandising leadership and position Analytics Suite as strategic capability for pricing power and category ROI across Kroger's banners.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Commercial, VP Merchandising",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Pull Kroger's current platform and automation footprint by banner and business unit; flag any gaps in pricing or demand analytics coverage",
+          "Confirm new executive names, reporting lines, and merchandising/pricing priorities through LinkedIn or Kroger press releases",
+          "Review Account Intelligence's existing analytics use cases with Kroger (if any) or closest peer analytics wins in retail"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–3",
+        "tasks": [
+          "Brief Account Executive on new leadership and expansion strategy; align on positioning Analytics Suite as pricing + demand insight tool, not platform bolt-on",
+          "Loop in Product Marketing to prepare 1-pager: how analytics drives pricing power and category ROI (quantified if possible)",
+          "Confirm CSM/Acct Mgr. leads outreach; AE supports first meeting if analytics expansion opportunity is real"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Email [VP Commercial] and [VP Merchandising] with brief re-introduction: acknowledge leadership change, share one relevant case study on pricing or demand analytics impact, offer a quick call to review current coverage and opportunity",
+          "If no response in 5 days, follow up via Slack or LinkedIn to Commercial or Merchandising ops contact"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10–21",
+        "tasks": [
+          "Schedule 30-min call with [VP Commercial] and/or [VP Merchandising] to map current state (platform + automation use, analytics blind spots, acquired banner integration needs)",
+          "If receptive, propose a 2-week pilot or workshop: demand + pricing analytics for top 3 categories or pilot banner, with clear ROI metrics"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, meeting notes, and next steps in CRM; note new leadership priorities and analytics expansion appetite",
+          "Set 30-day check-in to track pilot progress or proposal advancement; escalate to CSM/Acct Mgr. if expansion deal forms"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Re-introducing Account Intelligence Analytics for Kroger's Pricing and Demand Challenges",
+      "body": "Hi [VP Commercial] and [VP Merchandising],\n\nCongratulations on your new roles. As Kroger navigates pricing power and category performance across your banners, we wanted to reconnect and explore how Account Intelligence's analytics suite—demand forecasting, pricing optimization, and category insights—could support your team's priorities.\n\nWe've seen leading retailers use our analytics to sharpen pricing decisions and unlock merchandising ROI. Given Kroger's scale and recent M&A activity, there's real opportunity to extend analytics coverage across your store and acquired banners.\n\nWe'd love a quick call to review where analytics sits today in your roadmap and where we might add value.\n\nBest,\n[CSM/Acct Mgr. name]"
+    },
+    "slack": "New commercial and merchandising leadership at Kroger (KR, public, largest US supermarket). Kroger owns Core Platform + Workflow Automation; whitespace is Analytics Suite (pricing, demand) + Integrations (acquired banners). Leadership changes typically trigger vendor reviews—this is a re-engagement and expansion opportunity. CSM/Acct Mgr. leading outreach; AE supports if analytics deal forms. First goal: 30-min call with [VP Commercial] and [VP Merchandising] by Day 14 to map current state and expansion appetite.",
+    "crmTask": {
+      "title": "Kroger: Engage New Commercial and Merchandising Leadership—Analytics Suite Expansion Opportunity",
+      "due": "In 2 weeks",
+      "notes": "Signal: New commercial and merchandising executive appointments. Strategy: Position Analytics Suite (pricing, demand, category analytics) as strategic capability supporting new leadership priorities. Current products: Core Platform, Workflow Automation. Whitespace: Analytics Suite, Integrations for acquired banners. Next step: Outreach to new executives with re-intro and brief on analytics ROI; target first call by Day 14."
+    },
+    "doneWhen": "First call with [VP Commercial] and/or [VP Merchandising] completed and analytics expansion opportunity scoped or ruled out.",
+    "generatedAt": "2026-12-29T20:39:50.416Z"
   }
 }

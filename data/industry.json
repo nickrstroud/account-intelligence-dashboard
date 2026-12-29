@@ -1,5 +1,108 @@
 [
   {
+    "id": "vLW92ZXItMzRtLzg4Njc5NC8",
+    "title": "UniUni winding down business, owes Gofo over $34M",
+    "link": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2026-12-29T18:06:00.000Z",
+    "analyzedAt": "2026-12-29T20:39:57.253Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Parcel carrier UniUni has ceased U.S. operations and owes competitor Gofo over $34M, leaving packages stranded. This disruption affects last-mile delivery for CPG and retail customers managing e-commerce and direct-to-consumer fulfillment.",
+    "angle": "Supply-chain disruption in parcel delivery creates urgency for customers to monitor fulfillment network gaps and automation routing. Opportunity to discuss workflow automation for logistics exception handling.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "lObXR2UTJaNVluTkI_b2M9NQ",
+    "title": "The Cost of Delay in Agentic Shopping: New Data on AI Discovery and Retail Media",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWJ3T1dndWtEVnRiUlJBeE9icnRkX1BlTUFMQnk3amViZUIwSmREM2ppc3BBbnkxYzFpVllXZVBrRTRFb0Z4TGNiTEpYUWItSkxBanFBNDJ4Y2dvbHh1SVA4V0FCVFFLNmszU2JYNFVuX0dBTmVVNHNFYk1vVVUtTlRtS1l6U1M5MDVGNV9YNmtvQ2Z5YnNB?oc=5",
+    "sourceName": "Consumer Goods Technology",
+    "publishedAt": "2026-12-29T14:28:55.000Z",
+    "analyzedAt": "2026-12-29T20:40:09.918Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "New data on agentic shopping and AI discovery in retail media highlight delays in adoption. AI and retail media are reshaping e-commerce and consumer discovery.",
+    "angle": "Retailers and CPG brands are racing to leverage AI and retail media for discovery and conversion. Account Intelligence customers need data insights and automation to compete in AI-driven shopping experiences and media planning.",
+    "play": "platform",
+    "products": [
+      "platform",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "TTm1sNVZUbGpXVUZ5P29jPTU",
+    "title": "Milk, cereal, salad and frozen food: Your guide to latest Idaho food recalls",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fVnFKU3liemJlZXBMb0gzb0JpWXhYV0xPSzdlVVI2ODBfN3JQRGJYUDFxdGp5VXZvX3FpM1prZVFFV2V0d19Rb3g2bUh1MkY1a1RXTnVVaTg5am5zM1k4NVBPNG1XU3A0LW5ZSE41a2zSAXBBVV95cUxPWUR1ekR3ZXcxVTh1d0lZejZBc0JMWFJqNzZjTFJ0RFZsSHpKWTlnSHp1dHZ3c2lzV3N3RG5fdE1VTkQ3UWktNWtjVG9GQngzNzZpN0ZfVmNJcndsdG4tMUhlRjYtQ1FSNml5VTljWUFy?oc=5",
+    "sourceName": "Idaho Statesman",
+    "publishedAt": "2026-12-29T11:00:00.000Z",
+    "analyzedAt": "2026-12-29T20:40:03.165Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Multiple food products (milk, cereal, salad, frozen food) under recall in Idaho; ongoing food safety incidents across states.",
+    "angle": "Food recalls and safety compliance continue to create operational and reputational risk—automation and alerting systems help scale recall response and traceability across supplier networks.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "aTF4YTBwbFlqaFFNQT9vYz01",
+    "title": "Oklahoma gets temporary SNAP funding relief under new federal farm bill",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYk9jNkt1SEpvbkhqWktiVG5OaWxHV3lkWDlISFhGQzBKTlNqSnJxazdMM3ZpTExzdFVPWTJDLXFZWl8zVmJwUC1GT3FnRnpFYUdQRzN6ejl5WU8tc19jYV9CMDJEOTZ4eGl2bzFUSjVhYllVMm5JRnJIaHpuT2lqZXJ0MkRpR1BaZnlKcXJvUUpSSEpEV2ZBYlpTRW8yRjY5d0tHbEtDY3lqMi1xa0plYjhQMA?oc=5",
+    "sourceName": "KVII",
+    "publishedAt": "2026-12-29T00:38:30.000Z",
+    "analyzedAt": "2026-12-29T20:40:09.918Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Oklahoma receives temporary SNAP funding relief under new federal farm bill. SNAP funding changes affect consumer purchasing power and basket composition for CPG and grocery retailers.",
+    "angle": "SNAP policy changes directly impact demand patterns and consumer spending at grocery and big-box retailers. Customers need to model and forecast the effects of benefit changes on category demand and pricing strategy.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "oSVUwbFFWRUk1UkZVP29jPTU",
+    "title": "Five-state, 55K-pound frozen pizza recall hits NC as Home Run Inn pizza flagged for contamination",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjRmb29obXpHenlkZjNZaFdfSjlVME5lN2ZJdGllalFERF9rcXNfZ1hSbjlrRktWMmZOM2lBLUI0S1dkTDFSSlpHWHRHRWR1alpaaWgtQm0xODJlSHJaV0UtTWhpNHZvSDNHVC1vUDB3Mk44cU56U3I2OEZ6U1lhWkJKcHhFN1VNVDhIU0lQVEI5RFU?oc=5",
+    "sourceName": "WXII",
+    "publishedAt": "2026-12-28T22:25:00.000Z",
+    "analyzedAt": "2026-12-29T20:40:09.918Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Home Run Inn frozen pizza recall across five states, 55K pounds, flagged for contamination. Supply-chain quality and traceability issue affecting food manufacturers.",
+    "angle": "Recalls and food-safety incidents are critical supply-chain events. Account Intelligence customers need to track and respond to such disruptions rapidly across their product portfolio and distribution networks.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "M1FsazBUV2RvWkU1Mz9vYz01",
+    "title": "USDA: 55K pounds of frozen pizzas recalled from 5 states, including NC, over contamination concerns",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVRmQ0pwNWFtS21CWWtnZGU5ZnFObGl6OG5YbmgxUEVSUHpqZmZ5NzRIV2dJOFFyWWgwSGgtUHpfMm9YVVcyTk1nOUltMlNteVV1SUpIYUVwWnBJVU91c0JzS1R5OGYwaERfNlBfUl9HSXdFRkdSWW9iVTRfczJ1ZWtPa184SnBTaWpQWkExLVhleld6b2xndFhuTjh3Qlk0TWdoZE53?oc=5",
+    "sourceName": "WRAL",
+    "publishedAt": "2026-12-28T21:20:51.000Z",
+    "analyzedAt": "2026-12-29T20:40:03.165Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "USDA recalls 55K pounds of frozen pizzas from 5 states due to contamination concerns.",
+    "angle": "Product recalls require rapid cross-functional coordination and consumer communication—automation and platform integration help CPG and retail teams manage compliance and supply-chain response.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "SNldXUnlTRkUyWDBFP29jPTU",
     "title": "Costco, Trader Joe's, Dutch Bros: Popular Chains Eye FL Expansion In 2027",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWNKZkVsYzl3TndrOC1JbDJiV016dTFpc1hacmFvWHdRc2R3V01WVXFNSkppZTlWS3JDSUgyYW40Y1l4V21uUUZKa3BIM0NHUkpCa2p1VVRWNTBSV010SmM5cHVzLXh5XzlKWTJ4c3hncDNaRmhWVzZiUDdNSHVxZnBTdVFZamd0bnczaHMwNjFkbzlZS1NQZm5WWXVqVzI2X05ZVdIBugFBVV95cUxQR21ibDExNTNyd3FpeTFDOHVkX2s5ekppTFhxRjF6dkY4dzFZMUEwbFBmMWxBZExvS29tbzBUVWhXZGpwN0w5OGRVYkI1cG9BSUVhUHVtVTlUeUpod1NXaXFOd2xKWmxrS1hJTnNsR0JvZHRoeTZPcU1CMXM0REJZRHl3SWxJSXAzeGx2bDVZMWExb0liT2RacVJUdTRNeldFU3RrN3VhcGlzaTFqd1JkanR6WWRySFE2X0E?oc=5",
@@ -138,6 +241,23 @@
     "play": "automation",
     "products": [
       "automation",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Ya3daR3BPUkRWNGR3P29jPTU",
+    "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16%",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYUJEMDJPRjVQSGdQQjhTQkVxRWRoaUVGa3RnUElJdjVDRUxiYjQ0bGt2YzROWElVRXM1VUZzMUNqWEVZUzRqNU9sNXFwM21KZmhDNC1DSXBFckt3clhEZUxaZzdRUHZUaUs4Z2E3YVptRkg2UTBtQlhWRmxraVIyVklfdWZ2czBwTzNiMjJmeGZiNzlTLXkwZGpORDV4dw?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-27T16:08:26.000Z",
+    "analyzedAt": "2026-12-29T20:40:03.165Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Federal data shows only 16% of companies passed tariff refunds to consumers, highlighting uneven pricing dynamics across the supply chain.",
+    "angle": "Competitive pricing transparency and consumer-facing strategy decisions—understanding who is and isn't passing savings along is critical for retail and CPG market-share and margin modeling.",
+    "play": "analytics",
+    "products": [
       "analytics"
     ],
     "mentionedAccounts": []
@@ -305,6 +425,25 @@
     "mentionedAccounts": []
   },
   {
+    "id": "ZkR1YxTXpjMWREZE4_b2M9NQ",
+    "title": "Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2d6QTIwV01VQWxwbmI5SEd4ZGxUSlo1Vk9xdFdUVDAzWTJRVGUzXzVRZzVISzN2eVoydUxLbnRZUGMyWE9PcGQtX09fUTBwREpLdXBscXVVVXIxTjJJdGRWS1V3cEZRcXJKY2x1N2o2VTJkRkc4RG9YQ25sRzdWalJpejkwaVBESGJaeFdFc0g1c19GZmdVdGV1Mzc1dDdN?oc=5",
+    "sourceName": "Yahoo Finance",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "analyzedAt": "2026-12-29T20:40:03.165Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Costco announces price cuts following tariff refunds, positioning itself as a consumer advocate during inflationary period.",
+    "angle": "Retail pricing strategy and consumer value messaging create a talking point around merchandising decisions and margin pressure—analytics and automation can help customers model and respond to competitive pricing moves.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": [
+      "Costco"
+    ]
+  },
+  {
     "id": "saGxVREJ0UjI1cGF3P29jPTU",
     "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products — so far.",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OXhQZFBPcHV0elJwU1lBNXlUWlhlUDBtR25paw?oc=5",
@@ -402,6 +541,23 @@
     "relevance": 2,
     "summary": "A December 2026 national survey shows food accounts for 31.56% of household expense concerns related to rising prices, the largest category. Reflects ongoing consumer sensitivity to inflation in CPG categories.",
     "angle": "Food inflation remains a top household concern; CPG and retail customers need to monitor pricing strategies and demand elasticity to optimize margins and market share in a price-sensitive environment.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "KYUV0VGVYbHdUMTlGP29jPTU",
+    "title": "You can now buy hot rotisserie chicken with EBT",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPMVA3U24yaUNhcFRYUWFKTGpFS0ZsYklnd1RWZTdBSllYZU5BZFl4MThOUHpaLTk5TEJqQnNfMmFKTUtuOWRQeW9XYW05V1JIanNldlJRamsycFlPVkVDclhBdVBKRlJCbFdFUmtJaEtTeXlwT19F?oc=5",
+    "sourceName": "Propel",
+    "publishedAt": "2026-12-23T23:01:10.000Z",
+    "analyzedAt": "2026-12-29T20:40:09.918Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Federal policy now permits purchase of hot rotisserie chicken with EBT/SNAP benefits. Expands EBT-eligible prepared-food categories, shifting consumer basket and retail operations.",
+    "angle": "Prepared-food eligibility changes reshape demand forecasting and category mix for grocers and big-box retailers. Retailers must adjust inventory, pricing, and promotion strategy around newly eligible hot-food categories.",
     "play": "analytics",
     "products": [
       "analytics"

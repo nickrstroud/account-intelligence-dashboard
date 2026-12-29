@@ -1380,5 +1380,24 @@
         "publishedAt": "2026-12-24T09:37:13.000Z"
       }
     ]
+  },
+  {
+    "company": "Target",
+    "runAt": "2026-12-29T20:39:35.649Z",
+    "source": "daily",
+    "headline": "Target Beauty Studio rollout across 600+ stores is in-store expansion play; quiet week otherwise",
+    "signals": [
+      {
+        "category": "Beauty Studio in-store expansion",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Target is rolling out Beauty Studio across 600+ stores. This represents meaningful in-store expansion and new service category requiring merchandising, inventory, and staffing visibility.",
+        "suggestedAction": "Ask Target's VP of Merchandising how Beauty Studio data (SKU, inventory, labor, sales by location) will be tracked on the platform. Confirm beauty category is covered in their current platform scope and offer to extend coverage to this new service line across the store base.",
+        "sourceName": "TradingView",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWx2alM3a1F6ck9SdEEtQ1ZYSVdmckF4RlNSNU4xQzFjQmFfMm1vTGhRczJqOGI1YWNMS2RWbjhzdVBFakc0bjFnTEJ4VWxHeDdwS1R1SUFtb1RtcF81WkJONkhIaFVwSXI2NE1yV0FhUHBkV0syQXBtYUloRG5pb3dVNWRseFJhbnktTU9nSklkMjktS0NiSkVSZU1PMWxoeVpDVDh6bGhfX3ZRXzkzand4VXE4TDJ5MXJz?oc=5",
+        "publishedAt": "2026-12-28T16:09:00.000Z"
+      }
+    ]
   }
 ]

@@ -2441,5 +2441,24 @@
         "publishedAt": "2026-12-24T08:00:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-29T20:39:36.088Z",
+    "source": "daily",
+    "headline": "Kroger appoints new commercial and merchandising leadership; re-introduction opportunity for pricing and demand analytics",
+    "signals": [
+      {
+        "category": "Commercial and merchandising leadership appointments",
+        "updateType": "leadership",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger named new commercial and merchandising executives. New leaders typically review vendor strategy and are sensitive to tools that drive pricing power and merchandising ROI—areas where Account Intelligence's Analytics Suite (demand, pricing, category analysis) directly supports their mission.",
+        "suggestedAction": "Reach out to the new commercial and merchandising executives within 2 weeks with a brief on how Account Intelligence's Analytics Suite drives pricing and demand insights for their category and store teams. Frame it as a re-introduction and opportunity to review current analytics coverage across Kroger's banners.",
+        "sourceName": "meat+poultry",
+        "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFdjZXNUYTZ5VXZHVXQwZ1pIY2tpR0RibUNBeHRPWHRMc19Jc0dKTU41VEdSbHp6Ni1kRF9ZV0s5T1ZGNHpfWGw3WVg5bGs2RkUyOE9ZeU9EQThfR1JFRnVWRGtfOWlpUjZJWmRmWHZjSl9GN05NSDAyNi1sM3o0T2g2OS1qYVhnVnY1YmFpYUJVWnAxUGFwLWVSaw?oc=5",
+        "publishedAt": "2026-12-22T21:36:44.000Z"
+      }
+    ]
   }
 ]

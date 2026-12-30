@@ -2011,5 +2011,35 @@
         "publishedAt": "2026-12-29T10:45:34.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-30T23:39:57.203Z",
+    "source": "daily",
+    "headline": "P&G deploying AI-driven Brand OS for campaign management; cost pressures in focus",
+    "signals": [
+      {
+        "category": "AI platform adoption for marketing",
+        "updateType": "technology",
+        "play": "analytics",
+        "score": 1,
+        "summary": "P&G has adopted Brand OS, an AI-powered platform for advertising campaign management. This signals ongoing investment in data-driven marketing and AI capabilities across their advertising function.",
+        "suggestedAction": "Schedule a brief call with their marketing operations or strategy lead to understand how Brand OS fits into their broader analytics and automation workflow. Explore whether their demand-forecasting and market-share analysis workflows for marketing teams could benefit from tighter integration with Account Intelligence Analytics Suite for campaign performance feedback loops.",
+        "sourceName": "Roastbrief US",
+        "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHQzcjhVM2dMZTIwNmRmaE1kR28yVFpYZHNuVGp6M2g5eU9EdUloT3RTczltR24zemxwS3ljbmtjc3FSa2tfYmJzUnRUVi1PNkVMV0VEZk5aMUlmZjdBNG1zUVJpM0luY0RFRGxTVEVnMFJmZTF0eHhjemxBbFhjQUc4cl90N0NTZldqbnBXc1ptR1lEbWx1ZVdreVR4dw?oc=5",
+        "publishedAt": "2026-12-29T18:00:00.000Z"
+      },
+      {
+        "category": "Cost inflation and margin pressure",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Recent analysis highlights rising costs as a material risk to P&G's profitability, outweighing demand concerns. This signals supply-chain or input-cost headwinds that may pressure margins across their portfolio.",
+        "suggestedAction": "Reach out to their Finance or Strategy team to position Account Intelligence Analytics Suite for cost-scenario modeling and pricing-elasticity analysis. Offer to help them stress-test margin forecasts under different cost regimes, especially for their largest categories like Tide and Pampers.",
+        "sourceName": "Trefis",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2QyNWRISzJIOGx6ZjBranJPNi1raFhhelVFX0pIZFhBTHNJZzJHcEEzc1lEb0FSQlk3NE9ITFhud3dlMDVVMkV5ajhDaHVMWHV6TzdfeWczRWRnNkpMM2Y3SklTTmVzcUlCN3FaZmVFa0ItQzBVMFl0RmluT3NDRExLQXZOUDVtc2lKa3dGS3JIdVRkSi11VUZsMHRaVEU2MXdBdHBpUmhoVW8?oc=5",
+        "publishedAt": "2026-12-30T11:44:49.000Z"
+      }
+    ]
   }
 ]

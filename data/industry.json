@@ -1,5 +1,143 @@
 [
   {
+    "id": "OUxjMHRaTjNoemFGVT9vYz01",
+    "title": "Major supermarket chain closing dozens of stores after 127 years",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaC16N2xJb1dLdzZiR1RiOEo1cGxpdWV4bXFuVGg4UWFDMW1sVVRlTXFSUF9tMk8yN1BkNVNUQk1TRkZnX3U3dHBmbmpXUHJtZjB5QUkyMFg4VWhoQmVrWWtrdW1GTjVmUG43eEszOUtLUjROTk5RR2JHbmdIcDR2QjVRWFNOaGNLbVVXTFF1eUNPbzVIQ29Lc0tZN3hzaFU?oc=5",
+    "sourceName": "TheStreet",
+    "publishedAt": "2026-12-30T22:26:38.000Z",
+    "analyzedAt": "2026-12-30T23:40:46.732Z",
+    "updateType": "restructuring",
+    "relevance": 2,
+    "summary": "A major supermarket chain is closing dozens of stores after 127 years of operation, signaling significant retail consolidation and store-network rationalization.",
+    "angle": "Major grocery customer consolidation and store closures create urgent need to remodel distribution, SKU rationalization, and channel-shift analytics. This is a conversation starter with Walmart, Kroger, and Costco on network optimization.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1kQ1kzUmFOemM0ZHc_b2M9NQ",
+    "title": "Virginia bill would ban companies from using your data to set your price",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNThiOFRzTnZxZkNYSkVLQUVkdVJyYVRpVC05TGJoN0lGZ2V4UEhkZWowS1lFYWQ3czk4b21fMmdTQWEzT19OWmJnRDhHM1FtM1RFd2xIaDM1R253MVN4M2xDMkJDeXJLMmNlTWNzcTFOa1ktakJBWXIwZDRzdlFmVlFJVTZQNTRvUXpzNnB5NlhGQ3RaVC1TNDRpY3N1SVdNQmpraDB2ZEJ6ZmQ2VmdCY3RaNzc4dw?oc=5",
+    "sourceName": "NationofChange",
+    "publishedAt": "2026-12-30T19:56:24.000Z",
+    "analyzedAt": "2026-12-30T23:40:41.374Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "Virginia proposed legislation would ban companies from using customer data to set prices (dynamic or personalized pricing). The bill reflects growing regulatory concern about algorithmic pricing and data use.",
+    "angle": "Data-privacy and pricing-algorithm regulation is expanding; CPG and retail customers using data-driven pricing and personalization must track state-by-state compliance requirements. This creates urgency around audit and governance of data usage.",
+    "play": "platform",
+    "products": [
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "KZlVFNTBkR1F3VDJjP29jPTU",
+    "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGJpT1BDU0N2Q08tT1c4V1RoVmdwQ2lrRWw4UFhtNVVqa2FjbEE1OHhtTVdBejFNbkxuMHIydGZFaHJUb2IzUnpJM241RnhLZHlob3VHQ193OXplRVV6NG80RlZENlh1aUM1Ymd6MmlyUlRLQmdCNzJHWG92a0VaZ0twdXRDSXRONmJ4cFMxeXdMLWZRUm5JbE9Dc2hTWVhGejRZajBSMWxUTkUtUjlxWTNKTG1jVFVvQWI2dUF0dUh4S054Z2pCTlJfUE50dGQwT2c?oc=5",
+    "sourceName": "ADWEEK",
+    "publishedAt": "2026-12-30T17:04:52.000Z",
+    "analyzedAt": "2026-12-30T23:40:50.565Z",
+    "updateType": "technology",
+    "relevance": 2,
+    "summary": "Albertsons Media Collective is integrating retail media capabilities with merchandising functions to drive incremental sales, working with agency Razorfish on coordinated campaigns.",
+    "angle": "Retail media networks are becoming a key revenue stream and strategic data asset for grocers; this trend shows how CPG and retail partners need better data integration and analytics to align media spend with merchandising outcomes.",
+    "play": "integrations",
+    "products": [
+      "integrations",
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "xWkdOUzFPT0hGM05nP29jPTU",
+    "title": "Lidl US makes biggest price cuts in company history",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0p3NGdaWDZzUkZsTzRoNlR0Vjd3SkpEWGp6aDZPYk5HNTl3dmNKT1Z4WThEc25adjROeS0yQ2w1M1VxYlBHQ3lHZXloTmxYMnpwM0pDd2NjcWlfWkFZQmNpd2VzZzB2ZTdMb0ZKaG04em9mOHJDNTFXQW54eWtVcFd1b1ZGNS1OOHF3Ng?oc=5",
+    "sourceName": "Mass Market Retailers",
+    "publishedAt": "2026-12-30T16:04:51.000Z",
+    "analyzedAt": "2026-12-30T23:40:41.374Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Lidl US announced its largest price cuts in company history, intensifying discount-grocer competition in the U.S. market. The move signals structural shift toward deep discounting and margin compression across U.S. grocery.",
+    "angle": "Aggressive Lidl pricing in the U.S. is remaking the competitive landscape for both traditional grocers and CPG brands. Customers need demand and market-share analytics to understand category-level impact and optimize promotional spend.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "TFVXa3RUM2MwYUdGbj9vYz01",
+    "title": "Aldi sales flatline amid holiday price war with Lidl",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVlZwVzF6N0Z2VEFXenBoc0pGMlBCNlVUZUN0WGI1YWEzd1V5TnB1ZlFUZjFHNWxneEtSWkozRHBzRTBWVC0tRDJVM3hxS0xmNDFRX2JXMTRqRjkzNG1jRUQ2cEQyNDUyeWVBRnZwVERYeGRhRUpiem9LUWktT3c0aGFn?oc=5",
+    "sourceName": "The Times",
+    "publishedAt": "2026-12-30T11:03:43.000Z",
+    "analyzedAt": "2026-12-30T23:40:41.374Z",
+    "updateType": "competitive",
+    "relevance": 2,
+    "summary": "Aldi sales flattened during the holiday season amid an aggressive price war with Lidl in the UK market. This reflects intensifying discount-grocer competition and pricing pressure in the broader grocery sector.",
+    "angle": "Pricing volatility and competitive share shifts among European discount chains signal broader retailer margin pressure. CPG suppliers need visibility into retailer SKU rationalization and private-label expansion driven by these price wars.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "MHhWYjJsT2JIVlBSUT9vYz01",
+    "title": "Food and beverage sales growth to remain price-driven in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUlmUGpvb29LUXBzeWFEWjlCWkNKQ2ZEVzk5dVBpN0d1YmcyLXo5R21kTThVb3dPWXA1VzRHTnMyNTVNWEJjbzNRdW16MXdpcDI4b2xUbW96NXhqNFVCY21zb1E1dHhhUTRRc1daR01OaWFlWERaUWQtUWllS2NUOFNTNDZjcURkeEs2LTBKUDZqVy1hSG50d2dxZXlfYjhLN2tYM1F0eFBBV0xVb2lObHVPRQ?oc=5",
+    "sourceName": "Supermarket Perimeter",
+    "publishedAt": "2026-12-30T11:00:00.000Z",
+    "analyzedAt": "2026-12-30T23:40:41.374Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Industry forecast projects food and beverage sales growth in 2027 will remain driven by price increases rather than volume growth. This reflects persistent pricing power and consumer budget constraints.",
+    "angle": "Price-driven growth signals that CPG and retail customers must closely track pricing elasticity, category mix, and consumer trade-down to protect share and margin. This is core to strategy and analytics workflows.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "YmVsaW5nLXJlZ3VsYXRpb25z",
+    "title": "Uniform Compliance Date for Food Labeling Regulations",
+    "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26549/uniform-compliance-date-for-food-labeling-regulations",
+    "sourceName": "Federal Register (Rule)",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "analyzedAt": "2026-12-30T23:40:58.894Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "USDA FSIS has set January 1, 2030, as the uniform compliance date for new meat and poultry product labeling regulations issued between January 2027 and December 2028.",
+    "angle": "Major CPG manufacturers and retailers selling meat and poultry products must prepare for label redesigns and system changes. This regulatory deadline should trigger planning in merchandising, compliance, and supply-chain operations.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "Xc3lZek5YUTNGbVRBP29jPTU",
+    "title": "90 Bimbo Bakeries workers walk off the job in East Brunswick",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOElXb1RnYjBHMHkyVFphX1BNTHE3N1NBMy0xRjZCNldnd2lTbFZWZl9wZkp6NUNvZm1xcy1BNGx0bjZlU3drUHZQS0VmdHlrNmZjZUZJbzR1Y29CT3NXYmltVzJGN3FySG9YaUZiLWlualE4MnNYNVMyTVk3RGpPMFNpb3RVaEVSVDg0Ung1c2RxNDVwNm5OUWlpeWFXRnhwQjBaYjN1NWsyYzNXQ3FmTA?oc=5",
+    "sourceName": "NJ.com",
+    "publishedAt": "2026-12-29T21:29:00.000Z",
+    "analyzedAt": "2026-12-30T23:40:58.894Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Bimbo Bakeries workers in East Brunswick struck over wages and health care, disrupting production at a major North American bakery operation.",
+    "angle": "Labor actions at key CPG suppliers create supply-chain risk and cost pressure. Customers relying on Bimbo-supplied products need visibility into production impact and pricing ripple effects.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "vLW92ZXItMzRtLzg4Njc5NC8",
     "title": "UniUni winding down business, owes Gofo over $34M",
     "link": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
@@ -31,6 +169,23 @@
     "products": [
       "platform",
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "UTVaREpmYkc1dU1rVT9vYz01",
+    "title": "Recall alert: Superior Foods issues allergy alert for Hy-Vee brand ranch dip",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT1RidjluT2JuaVItRWJvOE5PMlc1Q0s0QTc5SmtUVk1YcEFvWDRGUWZDdGpaX2xBSl8tRXFIcFpaWU5UR282eHNOVDBwVkVNTTBLR2Ntazlkb05xWENNQXBOVk45X3o5SVFTY19ZVlpaR0Y0cTJZblNmZ3Y1N3pyX3lSdWdzNjRFVGI0eHM3VWc2ems4UmNyOVV3MVN6bTZDaUJHQXpzYnJnZTdaLVhqcndOVG1xYnVYVk1TS25MaEluU1h0YU1yNHNySWpfMlnSAeMBQVVfeXFMTXhQUEtBTzBKTUJoZzlXQW02ZW5VbFlRMGJnQ1VOY2VrbjRfM3BEUkd4N05vV3JzMy1paG94S0REa2VVQzktRTFlNHQ4enl6a0JrUnR2MFZMTUpacVJwZzExb1N0WEN5YkdRZ181VU9DUFlSQ0FFMlpSLV83TGFjb0lHaVd0YTdIRTlxcWl6NDVOR2R5TC1ZbU9GSUY5eE5QalpxMjBTZmo2QkQ3cURFSUZMSzd6SC1LRTFxc2lKTUJBQnQ4TU9qdk81SzFWbDl2Y3Q3d0ZXaXFlcUQ5ZDJfbG5uMkU?oc=5",
+    "sourceName": "WPXI",
+    "publishedAt": "2026-12-29T14:20:47.000Z",
+    "analyzedAt": "2026-12-30T23:40:50.565Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Superior Foods issued an allergy alert for Hy-Vee brand ranch dip due to a label mix-up with fruit dip, resulting in a recall across Hy-Vee stores.",
+    "angle": "Food safety recalls and supply-chain quality control are mission-critical for large retailers like Hy-Vee. Account Intelligence can help track and automate alert workflows across distribution networks and store locations to prevent similar incidents.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },
@@ -154,6 +309,23 @@
     "play": "automation",
     "products": [
       "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "1bVkyVTBVbUo1ZFhvP29jPTU",
+    "title": "Almost 60,000 people in Kansas, Missouri have lost SNAP. Can food banks fill the gap?",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bb3pyWWZETG9BUFczM3hZNng4d0tlZkkyT1d0N3NkV0ZQN2V2cmVaZmtMdV9DazNMci16MDJlaGNiYWloZS1FMnk0RWlEZzFKbFF3Z1loWEpWLUNMSXkzRjZSWWtjeW5mY2U0UmJ5dXo?oc=5",
+    "sourceName": "Hays Post",
+    "publishedAt": "2026-12-28T16:59:05.000Z",
+    "analyzedAt": "2026-12-30T23:40:55.142Z",
+    "updateType": "market",
+    "relevance": 1,
+    "summary": "Nearly 60,000 people in Kansas and Missouri have lost SNAP benefits; food banks are being asked to fill the gap.",
+    "angle": "Regional demand pressure for grocers and retailers in Midwest markets; signals potential traffic and basket-size impacts that customers should model for 2027 planning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -282,6 +454,24 @@
     ]
   },
   {
+    "id": "VWJEWmpUbmwyZUdWbj9vYz01",
+    "title": "SNAP online grocery buying is set to become a permanent part of food stamps under the farm bill Trump signed, ending its run as a pilot program",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZzhvQ1FqR2tlZC1PejBhazB6NENoWURLRUpsak9KOEVJSFBlZ3VXU2ZZakZ4T2ptTlB3TG4tdmhlbzA2bFB0QWtXdER4QUVheG9pWWhyLTF2MFpFcHlmRXVtal9VRWNnUnlmMWJ6ZFdLLVJPNDRyekw2OXVsOVZsWk5Wano0b1U2b2JDLUxQNXdub0lldjhZdHc1Y0ZEX2NsVkxQeDZrMnBoczNDa2IyMDBpOGx1dUZwQWtZVkhhbENTTC1OY2E4Vk5DOUJ1ZjJVS2tTcl9CTEtaSDU2ZXpma0pCNDR4OF9abjVPNk1rSXlCSHRiTzJIdE84Qi1rQjktMXRaOEFCSEJhRGZGZ01CMHkwcUtHbGdRZUg4VkNzQkV4am9Ia3R1Z2twM2VUbDZjTnl2eGVn?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-26T17:06:38.000Z",
+    "analyzedAt": "2026-12-30T23:40:55.142Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "SNAP online grocery buying becomes permanent under the new farm bill signed by Trump, transitioning from pilot program to permanent policy.",
+    "angle": "Major CPG and retailer customers need to prepare fulfillment and analytics for sustained growth in SNAP e-commerce channels; this affects demand forecasting and channel mix across grocers and big-box retailers.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "cFJISkRVVlJFY0Rndz9vYz01",
     "title": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1aLWFSbEt4X28wQktsSkJaYlF0VGxlWG1mTko5SVo1WjBETFBBN002MHNDLS1PMVVHd2VIVFE4ZzdYaW0wMld6ckdfWFRpVlo4SjB3RS1yd1hHdmZheWpiZkh1NjNNcFBwSzUxaENBS1pkR2k5MF9FbHBkVnJuZFFJcEhhVTVVQ1pjZHZNaFF2TndrV090NUg2R001YVN6ZjF0ZklpRHJDUVREcDgw?oc=5",
@@ -358,6 +548,21 @@
     ]
   },
   {
+    "id": "bFJFUndiazh5TWxCQj9vYz01",
+    "title": "What the 2026 Farm Bill Means for Grocery and F&B",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZlMyNUNzMzktUFg5R2dTNTN1WFMwOUdKWm9UamEwNUgwOURjS0w5aTlVM2toYjgyVENQamNacnlUQVBZWWtOODJ6eG5welliaV9iVVVreDlaMHB5aUlZdWFTLXFZSjBJR2ZoUGJlTThuU25NM2R6TkJlRERwbk8yMlBB?oc=5",
+    "sourceName": "Abasto, Food and Beverage Industry News",
+    "publishedAt": "2026-12-24T18:12:55.000Z",
+    "analyzedAt": "2026-12-30T23:40:55.142Z",
+    "updateType": "regulatory",
+    "relevance": 1,
+    "summary": "2026 Farm Bill creates regulatory and business changes affecting grocery and food & beverage operations.",
+    "angle": "Broad policy update affecting CPG and retail pricing, labeling, and procurement strategies; worth monitoring for downstream impacts on customer planning and cost models.",
+    "play": "none",
+    "products": [],
+    "mentionedAccounts": []
+  },
+  {
     "id": "poakxVazROR1JtYXc_b2M9NQ",
     "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers - Traverse City Record-Eagle",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRUNUaUVLZmZrZkpRZ3ExbE1Fd1RMV1k5Z1EyVk1IVndGaHdhamdlMEthSmNmM1JudjNtQVowbUlfNWFLTC1RWXoxQTlKVG5wRVNlVnNwMlk2emVhY3RDUVdQNWFvZk9OZmUwY196Zlk2WXVtV2otcHdFMjBhMHlEN2FESzdjc2NSMWY1TzY4ZmtxdElCVGctaThNakozT1lxYmt2RXJWUk5pNGhwbnl1OHF3OWNwVVNsNlF0UEdBSl9DSHRvWF91Z0tqYlhCNnF3U2oteUJXRUlqUzJjQ1h1UTNvTEpQbnRsbEVqeXEwZTNLem15d3ZXaUtqOWkxdzhjLUk4NGRmaw?oc=5",
@@ -368,6 +573,23 @@
     "relevance": 2,
     "summary": "U.S. retailers are actively managing costs during the holiday season to avoid price increases that could deter shoppers amid consumer sensitivity to inflation.",
     "angle": "Retailers are making real-time pricing and promotional decisions to protect market share. Account Intelligence customers need visibility into competitor pricing strategies and demand elasticity to optimize their own positioning.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pRdGRFaEdkMlZ6TFE_b2M9NQ",
+    "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORU5NYnA0bEVma1cwZXFXTnYxSXlXUlN0X2lGd0JfSVVURU1XQkJmV0RrUjVYWFJ4WFdhYmM1d3hYZThuNVpKZ3MxWHNJZmdlTkVINGRTbkZjUmVhYUFuYl9aS3V2b01fNEhqRkt5M3lOem9HTHFQY2daQVhJNjIxT3JNdnhYRWRST3ItcjVhSkcxcUZtZTc5UHFjZkFFYWRqRDBsRXJxQ1QwLWJ6WmJzTmNnaHNjWkIxOEZrN0lWMnpYTG5fYUR1NjhzTXJ5T1lhdGdDZ01RbjNKbkxCeWN2d1pNbmNUZmZIaWp2UllySl9aSGh5SHZja2sySThlSkFzMnNxY1BwNjQtdEhGd2VzLQ?oc=5",
+    "sourceName": "Idaho State Journal",
+    "publishedAt": "2026-12-24T16:19:42.000Z",
+    "analyzedAt": "2026-12-30T23:40:46.732Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Retailers are cutting costs to avoid holiday price increases that might deter US consumers, signaling margin pressure and pricing sensitivity heading into 2027.",
+    "angle": "Your CPG and retail customers are navigating aggressive cost management to protect volume. This is a timely moment to discuss pricing elasticity analysis and demand forecasting to optimize margin vs. volume trade-offs.",
     "play": "analytics",
     "products": [
       "analytics"
@@ -527,6 +749,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "rZGtXbEIxUm5KelRRP29jPTU",
+    "title": "MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – Retail Calls It ‘An Empty Box’",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMUVDRjhkc2xTQUFvNXdYLXFLdGFoMzdXZDNvZlRZOWtoMG9vcW16bUxETFF4Y3Q4LWE0ZFMzM2VsWXQxcnVpb2xuVE1lQlpGT1JqT19IN3h1NE9pQWRTTW5rQmlPaFFyUWt3VWNxS0RrVjVEeTlTZ09GN3VxWUlELXFBNXg1eFVaeXU1cURMUkdtOWRVR3g0M2w5R3IxX291X2NiMnBOTVZZM2hqbEs3OXhoZkxUTjZEbU5KNkdNT3B2elh6ZFRTd2Z4VzNoN25jWjNtenN1Q25PMmRBV0NKczZlSXFkSFZFSllsUWVQZVRRZHJIbGZQaXRRQnFDQ0JqOHNOZzM5WHpxeE03RjZjWEZQTkdkWlB1RnJzTQ?oc=5",
+    "sourceName": "TradingView",
+    "publishedAt": "2026-12-24T02:20:00.000Z",
+    "analyzedAt": "2026-12-30T23:40:46.732Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "Supply-chain experts cite ongoing disruptions despite China trade negotiations, with retail calling the situation an 'empty box'—indicating critical metals and component shortages persist.",
+    "angle": "Ongoing supply-chain volatility is forcing CPG and retail customers to rethink procurement, inventory, and product mix. Use this as a segue to automation and workflow tools to flag and respond to supply disruptions faster.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },

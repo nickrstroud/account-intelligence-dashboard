@@ -1641,5 +1641,24 @@
         "publishedAt": "2026-12-23T17:29:55.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-30T23:39:56.931Z",
+    "source": "daily",
+    "headline": "Costco receives $489M tariff refunds and cuts prices; minor supplier bankruptcy noted",
+    "signals": [
+      {
+        "category": "Tariff Refunds & Price Cuts",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco received $489M in Trump tariff refunds and is lowering prices on select items. This signals active management of tariff exposure and pricing strategy across the business.",
+        "suggestedAction": "Reach out to the VP of Merchandising or Strategy to understand which categories and SKUs are being repriced and whether they need demand-forecasting or competitive-pricing analytics to model the impact of these moves on member traffic and basket size.",
+        "sourceName": "Kiplinger",
+        "sourceLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
+        "publishedAt": "2026-12-26T14:43:49.000Z"
+      }
+    ]
   }
 ]

@@ -75813,5 +75813,577 @@
     },
     "doneWhen": "First call with [VP Commercial] and/or [VP Merchandising] completed and analytics expansion opportunity scoped or ruled out.",
     "generatedAt": "2026-12-29T20:39:50.416Z"
+  },
+  "a_1wdab0u": {
+    "signalId": "a_1wdab0u",
+    "account": "Target",
+    "signalTitle": "AI and Technology Innovation",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption into demand forecasting and pricing optimization to support Target's AI-driven personalization and merchandising initiatives.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Merchandising and Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's 800%+ AI-traffic growth announcement and map to merchandising and analytics initiatives",
+          "Audit current Analytics Suite usage: which forecasting and pricing modules are active, adoption by team, and gaps vs. roadmap",
+          "Flag: does Target's AI work sit in separate stack, or is there a bridge to our platform for merchant decisioning"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Account Executive on expansion opportunity: existing Analytics Suite + demand forecasting and pricing optimization as next tranche",
+          "Sync with Product: confirm roadmap for dynamic assortment and pricing analytics; flag any integration needs with Target's AI/personalization stack"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP Merchandising and Analytics] with congrats on AI-driven growth, specific question on how demand forecasting and pricing are being optimized today, and invitation to explore how Analytics Suite can deepen merchant agility"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Discovery call with [VP Merchandising and Analytics] and [Head of Pricing/Assortment Planning]: map current demand and pricing workflows, identify friction points, and validate use cases for suite expansion",
+          "Develop and present a phased expansion proposal: incremental modules, rollout timeline, and expected impact on merchant decisioning speed and margin",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log expansion proposal and stakeholder feedback in CRM; track engagement and next milestone dates",
+          "Success measure: signed expansion SOW for demand forecasting and/or pricing optimization module by Q1 2027"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Congrats on the 800% AI-driven growth—how can analytics accelerate your merchant agility?",
+      "body": "Hi [VP Merchandising and Analytics],\n\nSaw the news on Target's remarkable AI-driven traffic growth in 2026. That's a powerful signal of your investments in data-driven personalization and merchandising.\n\nAs you scale those initiatives, I'm curious: how are your merchandising and finance teams managing demand forecasting and pricing optimization in this environment? With your existing Analytics Suite, we have an opportunity to layer in advanced forecasting and dynamic pricing to help your merchants react faster and smarter to real-time signals.\n\nWould you be open to a brief conversation about where you're seeing the most friction in those workflows today?\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Target flagged 800%+ AI-driven traffic growth for 2026—heavy investment in data-driven personalization and merchandising. We own Core Platform + Analytics Suite; whitespace is demand forecasting, pricing optimization, and dynamic assortment analytics. CSM/AE to reach [VP Merchandising and Analytics] on expansion opportunity. Goal: discovery call and phased expansion proposal for advanced analytics modules by Q1 2027.",
+    "crmTask": {
+      "title": "Target Analytics Suite expansion: demand forecasting + pricing optimization",
+      "due": "In 7 days",
+      "notes": "Signal: 800%+ AI-driven traffic growth (2026) signals heavy investment in data-driven merchandising and personalization. Expansion play to offer demand forecasting, pricing optimization, and dynamic assortment analytics as next tranche of Analytics Suite. Phased approach. Discovery call required to validate use cases and merchant workflow friction. Product input needed on roadmap and integration strategy with Target's AI/personalization stack."
+    },
+    "doneWhen": "Signed expansion SOW for demand forecasting and/or pricing optimization module by Q1 2027",
+    "generatedAt": "2026-12-30T23:40:12.496Z"
+  },
+  "a_jeep1g": {
+    "signalId": "a_jeep1g",
+    "account": "Procter & Gamble",
+    "signalTitle": "AI platform adoption for marketing",
+    "play": "onboard_expand",
+    "goal": "Extend Analytics Suite and Workflow Automation into P&G marketing operations by integrating demand forecasting and campaign performance feedback into Brand OS workflows.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Marketing Operations or VP Marketing Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review P&G's current Brand OS implementation footprint: which brands, which campaigns, and integration touchpoints with existing analytics stack.",
+          "Confirm Analytics Suite and Workflow Automation adoption gaps within marketing function (currently deployed for category/finance teams only).",
+          "Check renewal timing and expansion budget authority with existing [VP Analytics] contact."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Sales on expansion opportunity: outline marketing ops use case and estimated incremental seats/data volume.",
+          "Align with Product on Brand OS API compatibility and campaign performance feedback loop architecture.",
+          "Confirm CSM/Acct Mgr. leads outreach; Sales supports expansion scoping only."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [Director of Marketing Operations] with specific Brand OS context: how demand forecasting and market-share insights feed campaign ROI measurement.",
+          "Propose a brief 30-min working session to map their current Brand OS workflow and identify automation/integration gaps."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–21",
+        "tasks": [
+          "Co-create a minimal integration spec with [Director of Marketing Operations] and Product: Brand OS campaign metadata → Account Intelligence analytics for real-time performance feedback.",
+          "Scope Analytics Suite and Workflow Automation pilot: 1–2 key brands, 1 category or region, 90-day proof of value."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot scope, timelines, and success metrics (campaign ROI visibility, forecast accuracy, alert adoption rate) in CRM.",
+          "Monthly check-in on integration quality, user adoption, and expansion appetite into additional brands."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Brand OS + Account Intelligence: Real-time campaign performance insights",
+      "body": "Hi [Director of Marketing Operations],\n\nI saw that P&G is now using Brand OS for advertising campaign management. That's great progress on the marketing operations side.\n\nI wanted to reach out because we've had success helping other large CPG teams connect their demand forecasting and market-share analysis directly into campaign performance workflows—so you're surfacing ROI insights in real time, not in monthly reviews.\n\nWould you have 30 minutes in the next week or so to walk through how Brand OS fits into your current analytics stack? I'd like to understand where tighter integration could help your teams act faster.\n\nLet me know what works.\n\nBest,\n[Your name]"
+    },
+    "slack": "P&G has adopted Brand OS for ad campaign management. Marketing operations are now a priority expansion vector. We see an opportunity to integrate Analytics Suite + Workflow Automation into their campaign performance feedback loop. CSM/Acct Mgr. leading outreach to [Director of Marketing Operations]; Sales to support scoping. Need Product to assess Brand OS API compatibility this week. Goal: pilot 1–2 brands in 90 days.",
+    "crmTask": {
+      "title": "P&G: Expand Analytics Suite + Workflow Automation into Marketing Operations (Brand OS integration)",
+      "due": "In 5 days",
+      "notes": "Signal: Brand OS adoption for advertising campaign management. Opportunity: integrate demand forecasting, market-share analysis, and real-time campaign ROI visibility into Brand OS workflows for marketing ops. Contacts: [Director of Marketing Operations], [VP Marketing Strategy]. Current products: Core Platform, Analytics Suite, Data Integrations. Whitespace: Workflow Automation for campaign alerts and approvals. Next step: discovery call to map Brand OS integration architecture and pilot scope."
+    },
+    "doneWhen": "Pilot scope agreement signed with [Director of Marketing Operations]: 1–2 brands, 1 region/category, 90-day timeline, success metrics defined (ROI visibility, forecast accuracy, alert adoption).",
+    "generatedAt": "2026-12-30T23:40:13.369Z"
+  },
+  "a_1uoer9q": {
+    "signalId": "a_1uoer9q",
+    "account": "Costco",
+    "signalTitle": "Tariff Refunds & Price Cuts",
+    "play": "onboard_expand",
+    "goal": "Introduce demand and pricing analytics to help Costco model the revenue and member-traffic impact of tariff-driven price cuts on category and basket performance.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Merchandising or VP Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm scope of tariff refunds, repriced SKUs, and affected categories via recent earnings call or investor materials.",
+          "Review Costco platform usage: which business units and categories are active on our platform today?",
+          "Check renewal date and open support/feature requests to flag any risk or upsell context."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive: is expansion in pricing/demand analytics a known whitespace conversation or new opening?",
+          "Brief Product on the use case: pricing strategy modeling tied to tariff exposure—input for roadmap.",
+          "Confirm CSM/Acct Mgr. as lead for initial outreach; loop in AE for any expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Merchandising or Strategy] with tariff-refund news as the hook and a focused question on repricing strategy.",
+          "Request a brief 20-min call to discuss how demand and pricing analytics could help model member traffic and basket-size impact of their price cuts."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "If interest, schedule a demo of Analytics Suite focused on price elasticity and demand-scenario modeling for key categories.",
+          "Prepare 1-pager: 'Pricing Strategy + Tariff Exposure' use case with Costco-relevant examples (private label, international, member retention).",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, response, and next step in CRM; flag as expansion opportunity for analytics module.",
+          "If demo scheduled, track attendance, feature requests, and ROI conversation.",
+          "Success measure: conversation with [VP Merchandising or Strategy] on how pricing analytics could support their tariff-response strategy."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Quick thought on your tariff refunds + price cuts",
+      "body": "Hi [VP Merchandising or Strategy],\n\nSaw the news on Costco's $489M tariff refunds and your price cuts on select items—smart move to reinvest in member value. \n\nA quick question: as you're modeling which categories and SKUs to reprice, are you running demand-forecasting or competitive-pricing scenarios? Our analytics suite helps teams like yours simulate the impact of price changes on member traffic, basket size, and category mix—especially useful when tariff exposure is high and member loyalty is at stake.\n\nWould a brief 20-min call to explore how this could support your repricing strategy be helpful?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🎯 **Costco Signal: Tariff Refunds & Price Cuts**\nCostco received $489M in Trump tariff refunds and is cutting prices on select items. This is a live repricing / category strategy moment. We own core platform only; whitespace is demand + pricing analytics to model member traffic and basket impact. Outreach hook: how are they modeling the revenue and traffic impact of their price cuts?\n**Play:** Expand to analytics. **Lead:** CSM/Acct Mgr. **Ask:** Schedule intro call with [VP Merchandising or Strategy] by EOW to explore pricing analytics use case.",
+    "crmTask": {
+      "title": "Expansion: Pricing & Demand Analytics | Tariff Refund Strategy",
+      "due": "In 3 days",
+      "notes": "Signal: Costco $489M tariff refund + price cuts on select items. Business context: active tariff exposure management and repricing across categories. Expansion opportunity: analytics suite for price-elasticity modeling and member-traffic forecasting. Contact: [VP Merchandising or Strategy]. Whitespace validation: confirm scope of repricing and which categories affected. Next step: outreach with use-case framing around pricing strategy + member retention."
+    },
+    "doneWhen": "Call scheduled with [VP Merchandising or Strategy] to discuss demand and pricing analytics as a tool for modeling tariff-driven price-cut impact on member traffic and basket size.",
+    "generatedAt": "2026-12-30T23:40:14.253Z"
+  },
+  "a_1mna3zr": {
+    "signalId": "a_1mna3zr",
+    "account": "Procter & Gamble",
+    "signalTitle": "Cost inflation and margin pressure",
+    "play": "onboard_expand",
+    "goal": "Deepen analytics adoption with Finance and Strategy teams to help P&G model cost inflation scenarios and protect margins across top categories.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Finance or Director of Strategy & Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Confirm P&G has Analytics Suite fully deployed and active across current brand teams.",
+          "Check renewal status and expansion headroom; map Finance and Strategy team structure and current platform coverage.",
+          "Review prior cost-modeling or pricing-analysis work to understand existing workflows and data gaps."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Account Executive and CSM/Acct Mgr. on market signal and expansion opportunity into Finance.",
+          "Confirm Analytics subject-matter expert (demand, pricing, or margin modeling) can support customer conversation and demo.",
+          "Align on positioning: cost-scenario modeling and elasticity analysis as a risk-mitigation tool, not upsell."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "CSM/Acct Mgr. reaches out to [VP Finance or Director of Strategy & Analytics] with brief, warm note about margin-pressure environment and offer to workshop cost-elasticity modeling.",
+          "Propose 30-min working session: bring internal analytics expert to explore how Analytics Suite can help stress-test pricing and cost assumptions for Tide and Pampers under inflation scenarios.",
+          "Schedule call with no commitment; frame as peer insight-sharing, not a formal pitch."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 10-21",
+        "tasks": [
+          "Conduct working session with Finance/Strategy team: show cost-scenario templates, elasticity workflows, and example outputs from similar use cases.",
+          "Agree on 2-3 high-priority categories and cost drivers to model; map to existing Platform and Analytics Suite capabilities.",
+          "Outline a phased rollout plan (pilot categories, timeline, success metrics) for Finance team adoption."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 21+",
+        "tasks": [
+          "Log engagement and rollout plan in CRM with target go-live date and team names.",
+          "Schedule 30-day follow-up to review first cost models and gather feedback for Product.",
+          "Track expansion metric: Finance team seats added and cost-modeling workflows activated in Analytics Suite."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Stress-testing margin assumptions in the cost-inflation environment",
+      "body": "Hi [VP Finance or Director of Strategy & Analytics],\n\nRising input costs are reshaping margin forecasts across your portfolio. We've been thinking about how P&G's Finance and Strategy teams can get ahead of this—especially for high-volume categories like Tide and Pampers where elasticity and cost-pass-through trade-offs matter most.\n\nWe'd like to invite you and your team to a brief working session: explore how our Analytics Suite can help you model pricing and cost scenarios in real time, so you can stress-test margin assumptions before they hit the business.\n\nWould a 30-minute workshop in the next week work? We'll bring examples and templates your peers are using.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "P&G signal: cost inflation and margin pressure across portfolio. Analytics Suite expansion play into Finance/Strategy team—positioning cost-scenario modeling and elasticity analysis as risk mitigation. CSM/Acct Mgr. leads outreach to [VP Finance or Director of Strategy & Analytics]. Ask: confirm team coverage and analytics maturity, align on analytics expert support, and secure 30-min working session by Day 7.",
+    "crmTask": {
+      "title": "P&G: Expand Analytics Suite to Finance team for cost-scenario modeling (Tide, Pampers)",
+      "due": "In 7 days",
+      "notes": "Market signal: rising input costs and margin pressure (analyst note 2026-12-30). Opportunity: deepen Analytics Suite adoption into Finance and Strategy teams. Suggested focus: cost-elasticity modeling and pricing-scenario analysis for top categories. Whitespace identified: Finance team not yet engaged on Platform/Analytics Suite. Renewal status: check in validate stage. Expected expansion: Finance team seats and cost-modeling workflows."
+    },
+    "doneWhen": "Finance/Strategy team schedules and completes first cost-scenario modeling workshop, with rollout plan agreed and logged in CRM.",
+    "generatedAt": "2026-12-30T23:40:14.500Z"
+  },
+  "a_ec5jda": {
+    "signalId": "a_ec5jda",
+    "account": "Target",
+    "signalTitle": "Technology Platform Modernization",
+    "play": "onboard_expand",
+    "goal": "Introduce Data Integrations as the backbone for Target's AI-driven modernization, unlocking real-time supply chain and store operations visibility across the enterprise.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Supply Chain, CIO",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Target's 2026 modernization roadmap focus (cloud, AI integrations, real-time data) through public disclosures and [internal sales notes].",
+          "Audit current Account Intelligence footprint: Platform + Analytics tied to merchandising; identify supply chain and store ops teams not yet onboarded.",
+          "Check renewal timeline and open product feedback from Finance or Strategy teams to surface unmet integration needs."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Align CSM/Acct Mgr., Account Executive, and Product on Data Integrations fit for supply chain use cases (POS, inventory, third-party connectors).",
+          "Brief Sales on expansion play: Target's modernization is the lever; scope includes workflow automation pilots in store ops.",
+          "Agree who leads: CSM/Acct Mgr. owns relationship and validate; AE supports expansion conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3–5",
+        "tasks": [
+          "Email [VP Supply Chain] referencing Target's public AI-driven traffic engine work; offer a brief call to map how real-time data connectors (POS, inventory, third-party) fit their modernization stack.",
+          "If warm, request a 20-min exploratory call with [VP Supply Chain] and [CIO] tech lead to walk through Data Integrations connectors and use cases."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7–14",
+        "tasks": [
+          "Co-create a 90-day integration roadmap: scope POS, inventory, and one third-party data source; identify store operations pilot (1–2 regions).",
+          "Propose Data Integrations pilot license and resource plan (onboarding, API setup, ongoing support) aligned to their cloud and modernization timeline.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot scope, timeline, and success metrics (data freshness, ops team adoption, decision point for full rollout) in CRM.",
+          "Monthly check-in: measure integration stability, store operations team adoption, and readiness to expand to automation workflows."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Connecting Real-Time Data to Target's AI-Driven Operations",
+      "body": "Hi [VP Supply Chain],\n\nI saw Target's focus on AI-driven operations and modernization this year. One gap I often see: real-time data connectors across POS, inventory, and third-party sources aren't unified—making it hard for supply chain and store teams to act on insights fast.\n\nWe've built Data Integrations connectors specifically for this. Would be valuable to chat about how we can help feed your AI engine with cleaner, faster data across store operations.\n\nFree for a brief call this week? Curious about what's on your modernization roadmap.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "Target is accelerating data modernization in 2026 and investing in AI-driven store and supply chain operations. They own Platform + Analytics for merchandising but have no integrations or automation in supply chain / store ops—a clear expansion window. CSM/Acct Mgr. to validate footprint and renewal; AE to support expansion pitch around Data Integrations as the unifying backbone. Goal: 90-day pilot with [VP Supply Chain] and [CIO].",
+    "crmTask": {
+      "title": "Expand: Data Integrations + Automation for Supply Chain Modernization",
+      "due": "In 7 days",
+      "notes": "Signal: Target public emphasis on AI-driven operations modernization. Opportunity: Real-time POS, inventory, and third-party data connectors feeding supply chain and store operations. Whitespace: Data Integrations pilot (POS + inventory + one third-party source) + future workflow automation for store ops. Contacts: VP Supply Chain, CIO tech lead. Renewal: [check date]. Current footprint: Platform + Analytics (merchandising only)."
+    },
+    "doneWhen": "Data Integrations pilot signed and kick-off meeting scheduled with [VP Supply Chain] and store operations lead within 14 days.",
+    "generatedAt": "2026-12-30T23:40:26.375Z"
+  },
+  "a_1dpcura": {
+    "signalId": "a_1dpcura",
+    "account": "Kroger",
+    "signalTitle": "Store closures",
+    "play": "protect_renewal",
+    "goal": "Confirm coverage of closing stores and cleanly offboard monitoring/alerts to prevent platform churn and preserve renewal terms.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0",
+        "tasks": [
+          "Check Account Intelligence admin dashboard: how many locations are these 60 stores? Are they active on platform today, or already deprovisioned?",
+          "Review renewal timeline and current seat/location count in contract vs. actual usage",
+          "Confirm if Kroger has an internal decommissioning project; if so, what is the planned offboarding schedule?"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and CSM leads on closure scope; agree who owns the ops conversation (likely CSM if deep ops ties)",
+          "Sync with Support/Ops on alert cleanup requirements and any technical dependencies if 60 stores are removed mid-contract",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "Email [VP Supply Chain Operations]: Kroger's planned store closures and offer to help decommission monitoring and alerts cleanly to avoid stale data and unnecessary seat bloat"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-14",
+        "tasks": [
+          "If stores still active, work with [VP Supply Chain Operations] and operations team on a decommissioning plan: timeline, locations, automation rule cleanup",
+          "Confirm revised seat count and renewal adjustment (if any) in writing before renewal cycle"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log closure plan and offboarding schedule in CRM; flag renewal team 60 days before next renewal to confirm impact on pricing/seat count",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Helping Kroger cleanly decommission alerts for closing locations",
+      "body": "Hi [VP Supply Chain Operations],\n\nWe saw Kroger's announcement on the 60 store closures through 2026. We want to make sure your platform experience stays clean through this transition.\n\nA quick question: are those locations still running on our platform today? If so, we can help your ops team remove them from monitoring and alerts so you avoid stale data and unnecessary overhead. We'll work at your pace and handle the technical side.\n\nNo change needed to renewal terms—just want to make sure the platform stays optimized as your footprint evolves.\n\nHappy to hop on a call if helpful.\n\nBest,\n[CSM Name]"
+    },
+    "slack": "Kroger is closing 60 stores through 2026 as part of announced restructuring. Unclear if these locations are still active on our platform or already deprovisioned. CSM to validate coverage and offer clean offboarding support for monitoring/alerts to prevent churn and renewal complications. Lead: CSM/Acct Mgr. Ask: confirm closure vs. platform timeline and any ops-side decommissioning project schedule.",
+    "crmTask": {
+      "title": "Kroger store closures: validate platform coverage and offer decommissioning support",
+      "due": "In 3 days",
+      "notes": "Planned store closures (60 by 2026) signal: not financial distress, but could reduce platform coverage and seat count if locations still active. Offer to help ops team cleanly remove monitoring/alerts for closing stores to maintain platform health and renewal clarity. Follow up 60 days before renewal to confirm final seat/location count and pricing adjustment if needed."
+    },
+    "doneWhen": "Confirmed with [VP Supply Chain Operations] whether closing stores are active on platform; documented offboarding timeline (if applicable) and confirmed revised seat/location count for renewal terms.",
+    "generatedAt": "2026-12-30T23:40:26.478Z"
+  },
+  "a_1yesfex": {
+    "signalId": "a_1yesfex",
+    "account": "Target",
+    "signalTitle": "Operational Performance Momentum",
+    "play": "onboard_expand",
+    "goal": "Confirm Q1 budget for analytics expansion and secure a pilot of workflow automation in supply chain to scale insights into action across Target's operations.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Merchandising + VP Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Target's FY2027 budget cycle status and confirm Q1 planning window is live; check internal Slack/deal tracker for active expansion opportunities.",
+          "Audit current platform and analytics adoption: which teams, business units, and use cases are running today; gap-map to supply chain and store ops.",
+          "Pull Target's renewal date, NRR, and any open support issues to ensure account health baseline."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Sync with Account Executive: confirm budget climate, decision timeline, and [VP Supply Chain]'s receptiveness to automation pilot.",
+          "Brief Product team on Target's AI-first narrative and ask for two concrete workflow automation use cases (demand-triggered alerts, approval routing) that ladder to their supply-chain priorities.",
+          "Confirm CSM + AE will co-lead; AE owns budget/expansion, CSM owns adoption and use case validation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-5",
+        "tasks": [
+          "CSM sends warm outreach to [VP Merchandising] anchored to their operational momentum and Q1 planning cycle; propose a brief call to discuss how analytics insights scale into supply-chain action.",
+          "AE follows up with [VP Supply Chain] in parallel, sharing a one-pager on workflow automation use cases mapped to their AI retail roadmap.",
+          "Target response and meeting scheduled within 7 days."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Discovery call: deep dive with both VPs on Q1 priorities, current pain (manual approvals, alert latency, cross-team data silos) and desired outcomes for analytics and automation.",
+          "Develop and present a 90-day automation pilot scope: 1–2 workflows (e.g., demand-spike alerts to supply chain, pricing approval playbook) with clear success metrics.",
+          "Secure verbal commitment to pilot timeline and identify pilot sponsor and core team.",
+          "Include the CS Director: Target is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM: discovery outcomes, pilot scope, decision timeline, and next steps; set follow-up cadence.",
+          "Weekly CSM + AE sync to monitor pilot progress, adoption, and expansion signals.",
+          "Post-pilot (Day 60+): measure alert velocity, approval SLA improvement, and team adoption to inform expansion to additional workflows or business units."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Q1 Planning: Scaling Analytics into Supply-Chain Action",
+      "body": "Hi [VP Merchandising],\n\nWe've been following Target's strong operational momentum and AI-first strategy, and we think there's a real opportunity to scale the insights your analytics team generates into faster action across supply chain and merchandising.\n\nAs you finalize Q1 planning, we'd like to explore how workflow automation can help—automating demand alerts, pricing approvals, and cross-team handoffs so your supply chain moves at the speed of your insights.\n\nWould you be open to a brief call with [VP Supply Chain] to discuss priorities and how this might fit your roadmap?\n\nBest,\n[Your name]"
+    },
+    "slack": "Target showing strong operational traction and AI-driven growth; Q1 budget cycle is live. Play: expand analytics into supply-chain automation and win a 90-day pilot. CSM + AE co-lead discovery this week; AE owns budget/expansion, CSM owns adoption. Need Product input on 2 concrete workflow automation use cases by Day 2.",
+    "crmTask": {
+      "title": "Target Q1 Expansion: Analytics → Automation Pilot",
+      "due": "In 7 days",
+      "notes": "Signal: Strong operational momentum + AI-first retail strategy + budget availability. Opportunity: Scale Analytics Suite into supply-chain and store-operations workflows via automation. Whitespace: workflow automation and integrations. Next: Discovery call with [VP Merchandising] + [VP Supply Chain] to validate Q1 priorities, pain points, and pilot scope. Success measure: Signed pilot plan with clear 90-day outcomes and sponsor commitment."
+    },
+    "doneWhen": "Target [VP Supply Chain] and [VP Merchandising] commit to a 90-day workflow automation pilot with defined scope, success metrics, and sponsor assignment.",
+    "generatedAt": "2026-12-30T23:40:28.240Z"
+  },
+  "a_4op76y": {
+    "signalId": "a_4op76y",
+    "account": "Kroger",
+    "signalTitle": "Product recall",
+    "play": "protect_renewal",
+    "goal": "Deepen Workflow Automation adoption by embedding safety-alert and product-recall playbooks across all Kroger banners to reduce response time and coordination risk.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Director of Supply Chain or Vice President of Quality Assurance",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Review Kroger's current recall response: how many banners were affected, timeline to coordinate, manual vs. automated steps.",
+          "Audit existing Workflow Automation use: which teams have access, which alerts are active, gaps in safety/quality workflows.",
+          "Check renewal date, contract coverage (banners/business units), and any open support or product issues."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Account Executive and CSM leads on recall event and automation whitespace; agree CSM owns engagement and solution design.",
+          "Align with Product on safety-alert and playbook templates; get sample recall-response workflow to reference in conversation.",
+          "Notify ops/support: flag any service or system stability issues during the recall window.",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Kroger right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Call [VP Quality Assurance or Supply Chain Director]: lead with the recall event and empathy for multi-banner coordination challenge; ask how they managed alerts and approvals across banners.",
+          "Show how Workflow Automation can automate safety-escalation rules, alert routing (by banner/region/function), and approval chains for faster, consistent response."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Co-design a product-safety playbook template tailored to Kroger's banner structure (how many, where, approval levels).",
+          "Schedule a workflow-configuration workshop with supply-chain and quality teams; map current manual processes to automated steps.",
+          "Propose a phased rollout: start with one high-risk category or banner, then scale to all banners and categories."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10–60",
+        "tasks": [
+          "Log playbook design and training in CRM; set success metric: recall-response time reduction (target: 50% faster cross-banner coordination).",
+          "Track adoption: # of banners live, # of recalls run through the playbook, # of users trained.",
+          "Quarterly check-in: measure playbook effectiveness and expand to other supply-chain safety use cases (compliance alerts, supplier issues).",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Rapid-Response Playbooks for Product Safety Across All Kroger Banners",
+      "body": "Hi [VP Quality Assurance],\n\nThe frozen pizza recall across your banners highlighted something critical: coordinating safety alerts and responses across multiple banners fast. We know your team managed it well, but every hour of delay puts risk on the shelf.\n\nWorkflow Automation can embed safety-escalation and approval playbooks directly into your platform—routing alerts by banner, function, and severity automatically. No emails, no delays.\n\nWe'd like to understand how you managed this recall and explore a template tailored to your banner structure. Would [Supply Chain Director] and your team have 30 minutes next week?\n\nBest,  \n[Your name]"
+    },
+    "slack": "🚨 Kroger frozen pizza recall (multi-banner) is a perfect validation of Workflow Automation for product-safety response. We want to co-design a recall playbook template that routes alerts and approvals across all Kroger banners automatically—reducing coordination time and risk. CSM leads the engagement; get Product input on safety-playbook templates. Goal: expand automation adoption, deepen renewal stickiness, and generate a referenceable case study.",
+    "crmTask": {
+      "title": "Build Workflow Automation Playbooks for Multi-Banner Product-Safety Response (Kroger)",
+      "due": "In 10 days",
+      "notes": "Frozen pizza recall (Dec 2026) exposed manual coordination gaps across Kroger banners. Opportunity to embed safety-escalation and approval workflows into Workflow Automation. First playbook targets rapid product-recall response; phase 2 can expand to supplier issues, compliance alerts, and other supply-chain emergencies. Success metric: 50% reduction in recall-response time and playbook adoption across all banners by Q2 2027. Potential to become a referenceable case study for retail industry."
+    },
+    "doneWhen": "Co-designed, tested, and rolled out to at least one high-risk category or banner; documented process and measured baseline recall-response time improvement.",
+    "generatedAt": "2026-12-30T23:40:29.356Z"
   }
 }

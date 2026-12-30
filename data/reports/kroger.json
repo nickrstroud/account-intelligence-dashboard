@@ -2460,5 +2460,35 @@
         "publishedAt": "2026-12-22T21:36:44.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2026-12-30T23:40:00.186Z",
+    "source": "daily",
+    "headline": "Kroger executing planned store closures; product safety recall across banners signals workflow and supply-chain monitoring priority",
+    "signals": [
+      {
+        "category": "Store closures",
+        "updateType": "restructuring",
+        "play": "automation",
+        "score": -1,
+        "summary": "Kroger is closing 60 stores through 2026 as part of a previously announced plan. While expected, store closures reduce platform coverage and seat count, though this is a planned rationalization rather than financial distress.",
+        "suggestedAction": "Confirm whether the 60 closing stores are already off the platform, or if there is a planned offboarding schedule. If still active, offer to help Kroger's ops team decommission monitoring and alerts for those locations cleanly.",
+        "sourceName": "Fast Company",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmMyX21MSUJxdHJBUlpTOHExMGdMQVREeTJkeXJSMktCT2x1clM3NWpIRjAxT2tNb2t4WG95U3ctbDZNVmpXdnlnLWZDT1p5YWphamFUQTVoRkFCOUp3b2Y1enp6R3NhOGhVNUNaWnRmeFNIcWFIbzZOVXRYRmxoREV1STVNWjZseWc5WGxjeXJBekJFZ1NOLWVHMlowclNQN1hF?oc=5",
+        "publishedAt": "2026-12-29T17:22:15.000Z"
+      },
+      {
+        "category": "Product recall",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "A frozen pizza recall affecting Kroger-owned banners (and Walmart) highlights the value of rapid cross-banner alert and response workflows. This is exactly the kind of event where Workflow Automation prevents delays.",
+        "suggestedAction": "Reach out to Kroger's supply-chain or quality-assurance lead to understand how they coordinated the recall across banners. Ask if they currently use Workflow Automation for safety alerts and response playbooks, and offer to build a template for rapid product-safety escalation across all Kroger banners.",
+        "sourceName": "TheStreet",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHlHTUZYOVotNHpGLVZQdHF0ZWF1WV90UGVfV2NzM1UwX2lVUURXSjJfTnRib0k1TmdmbGh5R2lKUDF3VF92VjhaM09Tc3R1c2ZLUGhBcFZfY0hfV1BUUWktMGxsTGMzMU1KaWtnTXVBby1MbE5IbGdyQ1RpdVFCSS1sdDBMZ25PTW9IU0FCYmN3cDJGeTUtZFlSYkRVU0sxTzVJdDNQa0I0eFh5QmpJaUtNSzB0NGpGaUxJ?oc=5",
+        "publishedAt": "2026-12-30T13:07:00.000Z"
+      }
+    ]
   }
 ]

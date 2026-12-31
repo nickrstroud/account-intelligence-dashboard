@@ -1660,5 +1660,46 @@
         "publishedAt": "2026-12-26T14:43:49.000Z"
       }
     ]
+  },
+  {
+    "company": "Costco",
+    "runAt": "2026-12-31T20:26:22.888Z",
+    "source": "daily",
+    "headline": "Costco tariff refund windfall creates pricing-data opportunity; new warehouse expansion signals platform and analytics growth",
+    "signals": [
+      {
+        "category": "Tariff Refund & Price Action",
+        "updateType": "trade",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Costco received a $489 million tariff refund and is re-pricing merchandise downward across a broad product list. This signals pricing-strategy work and demand-response analysis across categories—precisely the demand and pricing analytics use case.",
+        "suggestedAction": "Contact the VP of Pricing or Merchandise Strategy to discuss how Account Intelligence's demand and pricing analytics can model the refund pass-through impact: Which categories should absorb vs. pass back margin? How will price elasticity differ by member segment and geography? Offer a brief analysis on existing platform data to demonstrate value.",
+        "sourceName": "Business Insider",
+        "sourceLink": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OXhQZFBPcHV0elJwU1lBNXlUWlhlUDBtR25paw?oc=5",
+        "publishedAt": "2026-12-28T15:51:00.000Z"
+      },
+      {
+        "category": "New Warehouse Location",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Costco has announced a new warehouse location proposed near U.S. 27 in Davenport. This is routine site-level expansion, material in the context of onboarding a new operating location to the platform for sales, inventory, and member data.",
+        "suggestedAction": "Confirm with Real Estate or Operations that the Davenport warehouse is slated for FY2027 opening and will be integrated into the core platform for POS, inventory, and member analytics. Offer to stage the data model and account structure ahead of launch.",
+        "sourceName": "WESH",
+        "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnNiY0EzWENZQUhnYzlQQnl5SW5WdXRVelU1b21ET0tBODBHSkdhSExqSGpTNEtkYUttNDRaZ3R5YUNsR0RpTk0xNzdIRy1FeUhadWpSZEFwVEdESmJvaUFTclZ6VmtwVGJlVFBaWUVoS01KX1RxWGVDNTBaRUllQW95UlRQS0g4X2hXbUg1TDFCWnl3MXNvTV8yUGhXbmJCaXc?oc=5",
+        "publishedAt": "2026-12-30T19:37:00.000Z"
+      },
+      {
+        "category": "Kirkland Signature Recall",
+        "updateType": "supply_chain",
+        "play": "automation",
+        "score": 1,
+        "summary": "Another Kirkland Signature product recall announced. Recalls require rapid cross-functional response (merchandising, supply chain, member communication). Workflow automation with alerting and playbooks can route recall response and member-impact data to the right teams.",
+        "suggestedAction": "Reach out to the VP of Supply Chain or Quality to discuss whether Workflow Automation could speed recall response: auto-alert merchandising, compliance, and store operations; route affected SKU/member lists by location. Position as a risk-mitigation and speed-to-response tool.",
+        "sourceName": "Reader's Digest",
+        "sourceLink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CbnNYTUgwcTRpYWc5bDJucTdaMWpSRlZGWUpubDQ1cjdUVFNMc0J3ZWhKcTNpY3FpcDVialhRdUVyMF91aEJsUG1rWGpIdEJSemJxZXNSQlA2X2hQM0Jld2lzRHdJdmxxYnJ3?oc=5",
+        "publishedAt": "2026-12-31T11:21:58.000Z"
+      }
+    ]
   }
 ]

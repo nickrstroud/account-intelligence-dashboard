@@ -2041,5 +2041,24 @@
         "publishedAt": "2026-12-30T11:44:49.000Z"
       }
     ]
+  },
+  {
+    "company": "Procter & Gamble",
+    "runAt": "2026-12-31T20:26:16.772Z",
+    "source": "daily",
+    "headline": "P&G key analytics leader departs to L'Oréal; monitor for internal promotion gaps and engagement risk.",
+    "signals": [
+      {
+        "category": "Analytics Leadership Departure",
+        "updateType": "leadership",
+        "play": "retention",
+        "score": -1,
+        "summary": "Sean Riggenbach, a P&G veteran in analytics and insights, has departed to take an analytics and insights role at L'Oréal USA. While a single departure at an organization of P&G's scale is not a renewal threat, it signals potential gaps in internal analytics leadership and may reflect competitive hiring pressure in the market.",
+        "suggestedAction": "Reach out to P&G's Analytics Suite sponsor/champion this week to check in on team stability and internal promotion plans. Use it as a re-engagement opportunity: ask how coverage is evolving across brand teams and whether the Analytics Suite is being leveraged to retain analytical talent through better insights delivery.",
+        "sourceName": "Retail Technology Innovation Hub",
+        "sourceLink": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUG9qNUp6MHpNMjViMXg2SmJWQjJROFBSUDIzWVdRdEJnWkd2LTl4ZERxbG1WajFTY0pnYXVEVFhYMFcyY0tGblBVQWFaTHJ1Ujl2ZHU1MTdKUGpHNm1mdlB0Q3VhXy1hRnlRaHdoUWlNSDFFLUhtbkFfOURBUWN0N0tRUXdtTm42YkNhdEZSTEZrSmZyVWhMaHJPYlEzZ0N6YkRTajhMWlpQTUpaa2g2TXBkSy1KYnJvb3lRbW5PNWNEMlZvazB1YVdTZDNEU0MxdFZ3dEc5VkJwLXpEZHc?oc=5",
+        "publishedAt": "2026-12-31T06:39:41.000Z"
+      }
+    ]
   }
 ]

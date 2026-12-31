@@ -2405,5 +2405,24 @@
         "publishedAt": "2026-12-28T18:03:41.000Z"
       }
     ]
+  },
+  {
+    "company": "PepsiCo",
+    "runAt": "2026-12-31T20:26:16.765Z",
+    "source": "daily",
+    "headline": "PepsiCo facing North American beverage headwinds; market positioning pressure warrants analytics and pricing strategy review",
+    "signals": [
+      {
+        "category": "North American beverage demand weakness",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "PepsiCo is confronting weak demand in North American beverages, a material segment for the company. This market pressure creates demand for deeper pricing, mix, and competitive-share analysis to identify recovery levers.",
+        "suggestedAction": "Schedule a check-in with the PepsiCo strategy or pricing team to discuss how they're modeling beverage category dynamics and competitive positioning. Position Analytics Suite as a tool to benchmark pricing elasticity, demand shifts, and share recovery scenarios across the Pepsi portfolio—a whitespace expansion play that complements their existing platform and automation setup.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSGpzcHAwbWVQQTR0M3lJTTJDZ1NPM3BMUkJHcVdEMVNTSmNyM1pTczJ4VUpZdlIzNW4ySlptT1VMbzdzaXZycFlzdnJzbENyM2d1VVM2ZDlSQm4wY1Vmdl9fcDdVckEzNDhGRkU3Ulc1YThfNkNGWlNzSmtjcTl6X1JVNXVrallRcWpiWkRLazhHZnZHV2xDTTdGOUFkank2ajF5N1Nn?oc=5",
+        "publishedAt": "2026-12-30T12:39:00.000Z"
+      }
+    ]
   }
 ]

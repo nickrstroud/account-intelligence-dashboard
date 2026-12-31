@@ -76385,5 +76385,367 @@
     },
     "doneWhen": "Co-designed, tested, and rolled out to at least one high-risk category or banner; documented process and measured baseline recall-response time improvement.",
     "generatedAt": "2026-12-30T23:40:29.356Z"
+  },
+  "a_1twpdl3": {
+    "signalId": "a_1twpdl3",
+    "account": "Costco",
+    "signalTitle": "New Warehouse Location",
+    "play": "onboard_expand",
+    "goal": "Ensure the Davenport warehouse is configured and onboarded into the platform by launch, capturing POS, inventory, and member data from day one.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Real Estate or Director of Operations",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Davenport warehouse FY2027 launch timeline and POS/inventory system go-live date with [VP Real Estate or Director of Operations].",
+          "Review current platform coverage map to document existing warehouse locations and data flows.",
+          "Check for any pending infrastructure or integration changes that may affect new-site rollout."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Integrations and Support teams on new warehouse data model requirements (POS, inventory, member data).",
+          "Brief Account Executive on expansion opportunity and confirm CSM leads onboarding planning.",
+          "Flag to Product any new warehouse-specific analytics or configuration requests."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Email [VP Real Estate or Director of Operations] congratulating them on the expansion and offering to pre-stage the data model and account structure.",
+          "Propose a 30-minute call to map warehouse launch timeline against platform rollout milestones."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–14",
+        "tasks": [
+          "Co-author a detailed onboarding plan with go-live checklist: POS connector setup, inventory schema, member data sync, and testing schedule.",
+          "Coordinate with Integrations on any new ERP or POS system customizations needed for Davenport.",
+          "Schedule pre-launch training for warehouse IT and store operations team.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log warehouse launch milestone and platform readiness status in CRM; set renewal check-in for post-launch insights.",
+          "Confirm POS and inventory data flows are live and correct at Davenport go-live.",
+          "Close loop with [VP Real Estate or Director of Operations] on data quality and next steps for analytics or workflow automation expansion."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Supporting the Davenport Warehouse Launch on the Platform",
+      "body": "Hi [VP Real Estate or Director of Operations],\n\nCongratulations on the Davenport warehouse expansion. We're excited to support a smooth platform launch at the new location.\n\nWe'd like to pre-stage your data model and account structure so POS, inventory, and member data are flowing from day one. We can align on your go-live timeline and confirm any infrastructure or ERP changes needed.\n\nWould you have 30 minutes next week to map out the launch plan together? We'll make sure nothing slows you down.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Costco announced a new warehouse in Davenport (FY2027 opening). This is a routine but important expansion signal—new location = new POS, inventory, and member data to onboard. CSM to confirm launch timeline and lead pre-staging of data model and account structure to ensure platform readiness at go-live. AE and Integrations to standby for any new ERP or connector work. Goal: zero friction at launch.",
+    "crmTask": {
+      "title": "Costco Davenport Warehouse – Platform Onboarding",
+      "due": "In 3 days",
+      "notes": "Signal: Costco announced Davenport, IL warehouse near U.S. 27 (FY2027 opening). Action: Confirm launch timeline with Real Estate/Ops; pre-stage data model for POS, inventory, member data. Whitespace: analytics for member/category insights; integrations for future market rollouts. Next: schedule pre-launch alignment call."
+    },
+    "doneWhen": "Platform data model and account structure for Davenport warehouse are staged and confirmed ready by warehouse POS go-live date.",
+    "generatedAt": "2026-12-31T20:26:34.928Z"
+  },
+  "a_z5x64v": {
+    "signalId": "a_z5x64v",
+    "account": "Procter & Gamble",
+    "signalTitle": "Analytics Leadership Departure",
+    "play": "advise",
+    "goal": "Re-engage Analytics Suite sponsor to assess team stability post-departure, surface promotion/hiring plans, and position insights platform as a talent-retention tool.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "Analytics and Insights Leader / VP Analytics",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm Sean Riggenbach's departure and his role/scope within P&G Analytics.",
+          "Review current Analytics Suite usage, adoption metrics, and primary champion(s) for the account.",
+          "Check renewal date, contract coverage (brand teams, data volume), and any open support/feature requests."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Sync with Account Executive and Sales to identify expansion opportunities (esp. Workflow Automation for retailer alerts, new brand coverage).",
+          "Brief Product on Sean's departure and competitive intelligence: is P&G losing analytics talent to other vendors or just market movement?",
+          "Alert the CS Director: flag this potential churn / at-risk scenario at Procter & Gamble right away so they can weigh in on the save plan."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Call [Analytics and Insights Leader] with a warm, supportive tone: lead with curiosity about their team's evolution and staffing plans, not about our platform.",
+          "Ask how the team is absorbing Sean's responsibilities and whether Analytics Suite coverage needs to shift across brand teams."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "If team gaps or new promotion emerge, offer a brief insights onboarding or best-practice review for new team members (e.g., demand forecasting or pricing analytics templates).",
+          "Explore expansion: if Analytics Suite has freed up time, position Workflow Automation for retailer-specific alerting as a next lever for the insights team to amplify impact."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log call notes and team structure changes in CRM; track whether new hires or promotions occur within 60 days.",
+          "Measure success by confirmation of team stability, adoption roadmap alignment, and a next expansion conversation scheduled (Workflow Automation pilot or new brand coverage).",
+          "Update the CS Director: report the status of the prior steps (validation, alignment, outreach, and actions taken) and keep them posted until the risk is resolved."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Checking in on your analytics team and 2025 roadmap",
+      "body": "Hi [Analytics and Insights Leader],\n\nWe noticed Sean Riggenbach's move to L'Oréal and wanted to reach out—a reminder that strong analytics talent is in high demand, and we know transitions like this can create rhythm shifts for your team.\n\nWe'd love to understand how you're thinking about team coverage and priorities for 2025, especially as your Analytics Suite usage has grown. If there are gaps, new hires, or workflows we can help streamline for your team, we're here as a sounding board.\n\nWould you have 20 minutes this week to chat about how things are evolving?\n\nBest,\n[Your Name]"
+    },
+    "slack": "🚨 Sean Riggenbach (P&G analytics leader) has departed to L'Oréal USA. While not an immediate renewal risk, this signals potential team gaps and competitive hiring pressure. We're reaching out to [Analytics and Insights Leader] to assess team stability, new promotion plans, and opportunities to position Analytics Suite and Workflow Automation as talent-retention tools. CSM leads—goal is re-engagement + expansion conversation by EOY.",
+    "crmTask": {
+      "title": "P&G Analytics Leadership Transition: Team Stability Check & Expansion Opportunity",
+      "due": "In 3 days",
+      "notes": "Sean Riggenbach (analytics veteran) departed to L'Oréal USA. Reached out to [Analytics and Insights Leader] to check team coverage, promotion plans, and new hire onboarding. Opportunity to position Analytics Suite as talent retention / Workflow Automation for retailer alerts as next expansion vector. Competitive intelligence: P&G losing analytics talent—monitor broader team sentiment and product stickiness."
+    },
+    "doneWhen": "Call completed with [Analytics and Insights Leader], team structure and 2025 roadmap documented, and next expansion conversation (Analytics best-practice review or Workflow Automation pilot) scheduled.",
+    "generatedAt": "2026-12-31T20:26:36.006Z"
+  },
+  "a_27qknm": {
+    "signalId": "a_27qknm",
+    "account": "PepsiCo",
+    "signalTitle": "North American beverage demand weakness",
+    "play": "onboard_expand",
+    "goal": "Expand Analytics Suite adoption into the beverage pricing and share strategy function to help PepsiCo navigate category weakness and identify recovery levers.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Strategy or Head of Pricing (Beverage Portfolio)",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current coverage: which beverage business units are on the platform today, and who owns pricing/share analysis workflow?",
+          "Check internal notes: any recent customer conversations about beverage category headwinds or pricing strategy pivots?",
+          "Map whitespace: identify analytics use cases (elasticity, mix, share recovery) that aren't yet running on the platform."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-3",
+        "tasks": [
+          "Brief Sales on expansion: analytics module fits beverage pricing and category recovery motion; confirm lead and expansion timeline.",
+          "Sync with Product: share market signal (beverage demand weakness) and pricing/elasticity use case feedback for roadmap.",
+          "Agree on CSM lead: plan check-in hook and position as peer problem-solving, not a pitch."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP Strategy or Head of Pricing]: reference beverage category dynamics in market, brief idea on modeling pricing and share recovery with analytics, propose a 20-min call.",
+          "On the call: listen to their modeling approach and gaps; show how Analytics Suite benchmarks elasticity and mix scenarios against competitive positioning."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-build a 30-day pilot: select one beverage line and one pricing/share recovery question; map data inputs (POS, competitive, internal) already in the platform.",
+          "Scope Analytics Suite module with [VP Strategy]: licensing, seat count, delivery timeline aligned to their strategy cycle.",
+          "Include the CS Director: PepsiCo is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log pilot progress and analytics usage weekly; track business impact (recovery hypothesis validated or refined by week 4).",
+          "Close loop: post-pilot, confirm expansion commitment and move to commercial negotiation with Sales."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling beverage recovery: pricing and share insights",
+      "body": "Hi [VP Strategy or Head of Pricing],\n\nWe've been following North American beverage category trends, and I know the mix and competitive dynamics are top of mind for your team right now.\n\nWe help pricing and strategy teams model elasticity, demand shifts, and share recovery scenarios across product portfolios. Many of your peers use this to test recovery levers—pricing, mix, or positioning—before committing to the market.\n\nSince you already have demand and supply data flowing through our platform, adding analytics is a natural next step. Would you be open to a 20-minute call to walk through how we'd help you model a few pricing and share scenarios for the Pepsi portfolio?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "PepsiCo beverage demand weakness creating pricing and share analysis need. Analytics Suite expansion play into strategy/pricing function. CSM to lead engagement with [VP Strategy or Head of Pricing]; Sales to support scoping and licensing. First call hook: how to model elasticity and recovery scenarios using existing platform data. Ask: validate strategic priority and pilot appetite by end of week.",
+    "crmTask": {
+      "title": "PepsiCo Analytics Suite pilot: beverage pricing and share recovery",
+      "due": "In 7 days",
+      "notes": "Signal: NA beverage demand weakness driving need for deeper pricing/share/competitive analysis. Play: expand Analytics Suite into pricing and strategy function. Whitespace: currently no analytics module in use. Suggested contact: VP Strategy or Head of Pricing (Beverage). Pilot approach: 30-day proof of concept on one beverage line, one pricing/recovery question. Success metric: strategy team runs elasticity or mix scenario analysis using Analytics Suite by end of pilot."
+    },
+    "doneWhen": "Analytics Suite pilot agreed and scheduled to begin within 30 days, with defined scope (beverage line, use case, data inputs, timeline).",
+    "generatedAt": "2026-12-31T20:26:36.744Z"
+  },
+  "a_1vhiqlb": {
+    "signalId": "a_1vhiqlb",
+    "account": "Costco",
+    "signalTitle": "Tariff Refund & Price Action",
+    "play": "onboard_expand",
+    "goal": "Expand analytics suite into pricing and category strategy to help Costco model tariff refund pass-through and optimize member-segment pricing across categories.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing or VP Merchandise Strategy",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Review Costco's current platform usage: team coverage, data freshness, category taxonomy, and historical pricing/volume data quality.",
+          "Check renewal date, contract ARR, and any open support issues or feature requests from pricing/merchandising teams.",
+          "Internal: confirm pricing/category strategy leadership and their current planning cycle for the tariff pass-through initiative."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales/Account Executive on the expansion opportunity: analytics suite for pricing elasticity and category margin modeling.",
+          "Align with Product on a quick-win: pull 2-3 category examples from existing platform data showing price-volume trends and member-segment sensitivity.",
+          "Agree who leads the customer outreach and sets up the initial conversation."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Email [VP Pricing or VP Merchandise Strategy] with a brief note on the tariff refund news and an offer to run a small demand-response analysis on existing data.",
+          "Propose a 20-minute call to walk through one category example and explore where pricing/segment analytics would add the most value to their refund strategy."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Conduct the customer call: listen for pricing strategy priorities (margin hold, member value perception, competitive positioning) and category pain points.",
+          "Deliver the sample analysis and validate fit: Does analytics suite address their tariff refund modeling and price elasticity questions?",
+          "If strong fit: scope an analytics pilot (1-2 categories, 4-6 week implementation) and kick off a Statement of Work.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log the opportunity in CRM with expansion scope and revenue potential (analytics suite + potential integrations for new-market rollouts).",
+          "Schedule 30-day check-in to track pilot progress and gather feedback for Product on pricing analytics roadmap.",
+          "Close loop internally: share pricing-strategy use case learnings with Product for validation and future go-to-market."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Modeling Your Tariff Refund Impact: Pricing & Demand Analytics",
+      "body": "Hi [VP Pricing or VP Merchandise Strategy],\n\nCongrats on the tariff refund—a significant win for Costco and your members. As you work through repricing, we thought it'd be useful to run a quick demand-response analysis on your existing platform data.\n\nWe can model price elasticity and member-segment sensitivity across a couple of your categories to show which should absorb margin, which can pass price back, and where member value perception is most elastic. Twenty minutes to walk through the analysis and explore whether our analytics suite would help.\n\nInterested in a brief call?\n\nBest,\n[CSM Name]"
+    },
+    "slack": "🎯 **Costco Tariff Refund Expansion Play**\n\nCostco got a $489M tariff refund and is repricing merchandise—classic demand and pricing analytics moment. We're reaching out to [VP Pricing or VP Merchandise Strategy] with a sample analysis on existing platform data to show elasticity and member-segment insights. Sales + CSM to co-lead discovery and pilot scope. Goal: land analytics suite expansion and validate pricing-strategy use case for Product.\n\nWho's the Account Exec lead? 👉",
+    "crmTask": {
+      "title": "Costco Analytics Suite Expansion – Tariff Refund Pricing Strategy",
+      "due": "In 7 days",
+      "notes": "Signal: $489M tariff refund + broad merchandise repricing. Opportunity: analytics suite for demand elasticity and category margin modeling. Contact: [VP Pricing or VP Merchandise Strategy]. Next step: deliver sample category analysis and schedule discovery call. Success: 4-6 week analytics pilot SOW signed."
+    },
+    "doneWhen": "Analytics suite pilot Statement of Work signed and implementation kickoff scheduled.",
+    "generatedAt": "2026-12-31T20:26:36.928Z"
+  },
+  "a_10qd4qj": {
+    "signalId": "a_10qd4qj",
+    "account": "Costco",
+    "signalTitle": "Kirkland Signature Recall",
+    "play": "onboard_expand",
+    "goal": "Introduce Workflow Automation to accelerate Kirkland Signature recall response and reduce member-communication delays across supply chain, merchandising, and store operations.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Supply Chain",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0–1",
+        "tasks": [
+          "Confirm recall scope: affected SKUs, locations, and member impact via supply chain or QA team.",
+          "Review current recall-response workflow: manual alerts, escalation path, and time-to-notify across merchandising, compliance, and stores.",
+          "Check Platform usage: data refresh rate and member/SKU coverage available for automation."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1–2",
+        "tasks": [
+          "Brief Supply Chain Operations and Merchandising leadership: recall creates urgent need for playbook-based alerting.",
+          "Confirm Account Executive involvement for new-product scope and commercial discussion.",
+          "Identify champion: [VP Supply Chain] or QA leader willing to co-lead pilot design."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2–3",
+        "tasks": [
+          "Call [VP Supply Chain]: lead with empathy on recall pressure, then ask how alert routing today slows response.",
+          "Walk through 2–3 recall scenarios: how automation routes affected SKU/location lists to merchandising and store ops in real time.",
+          "Propose a brief 'playbook sprint' next week to map their recall workflow and test alerting."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3–10",
+        "tasks": [
+          "Co-facilitate playbook design workshop with Supply Chain, Merchandising, and Compliance to define alert triggers, escalation, and data routing.",
+          "Build 2–3 sample playbooks in Workflow Automation using current Platform data model and member/SKU coverage.",
+          "Shadow one live-recall or near-recall scenario (if applicable) to test playbook accuracy and speed gains.",
+          "Include the CS Director: Costco is a top-revenue account, so bring them into this play and the customer outreach whether the signal is a risk or an opportunity."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Day 10–14",
+        "tasks": [
+          "Log: playbook design outcomes, alert SLAs, and cross-functional buy-in.",
+          "Measure: time saved on recall routing vs. manual process; store ops alert accuracy.",
+          "Agree next step: pilot go-live date, training, and expansion to other high-impact workflows (e.g., compliance updates, pricing changes)."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Turning Recall Response Into Speed: Workflow Automation for Kirkland Signature",
+      "body": "Hi [VP Supply Chain],\n\nRecalls are high-stress, high-stakes. The difference often comes down to how fast the right alert reaches merchandising, compliance, and stores—and how complete the data is (affected SKUs, locations, member impact).\n\nWorkflow Automation can route that in seconds: auto-alert your teams, attach member and location lists, and trigger playbooks without manual handoffs. We'd like to walk through how it could work in your environment and even shadow a scenario to show the speed gain.\n\nWould you have 30 minutes next week to discuss? Happy to start there.\n\nBest,\n[CSM/Acct Mgr.]"
+    },
+    "slack": "🚨 Kirkland Signature recall (yet another). Recall-response workflow is a pain point and Automation playbooks can automate alert routing to merchandising, compliance, store ops. CSM leads outreach to [VP Supply Chain] to map their current process and co-design playbooks. AE to scope expansion and commercial terms. First call Day 2–3; playbook sprint Week 1.",
+    "crmTask": {
+      "title": "Workflow Automation Pilot: Recall-Response Playbooks",
+      "due": "In 3 days",
+      "notes": "Signal: Kirkland Signature recall announcement. Opportunity: Workflow Automation to accelerate cross-functional recall response. Validation: confirm current manual alert/escalation process, Platform data coverage, and appetite for playbook-based automation. Pilot scope: 2–3 recall scenarios, alert SLAs, store ops and merchandising routing. Commercial: new product SKU, potential to expand to supply chain compliance and pricing workflows."
+    },
+    "doneWhen": "Playbook design workshop completed and 2–3 sample automation workflows tested with cross-functional team.",
+    "generatedAt": "2026-12-31T20:26:48.634Z"
   }
 }

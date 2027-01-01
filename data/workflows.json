@@ -76747,5 +76747,221 @@
     },
     "doneWhen": "Playbook design workshop completed and 2–3 sample automation workflows tested with cross-functional team.",
     "generatedAt": "2026-12-31T20:26:48.634Z"
+  },
+  "a_igpm8f": {
+    "signalId": "a_igpm8f",
+    "account": "Coca-Cola",
+    "signalTitle": "New product line - Walmart exclusive",
+    "play": "onboard_expand",
+    "goal": "Confirm new Walmart-exclusive product line is tracked on the platform and expand the data model to segment sales, margin, and demand forecasting for the line.",
+    "owner": "CSM/Acct Mgr.",
+    "contactRole": "VP Category Management",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Check Account Intelligence instance: confirm current SKU coverage and whether new Walmart-exclusive line is already in the data model.",
+          "Review Coca-Cola's renewal status and current platform footprint (which business units and data feeds active).",
+          "Confirm category management and strategy finance teams are the right stakeholders for this expansion."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Sales on expansion opportunity: new product line = potential data model expansion + analytics increments.",
+          "Align with Support/Ops on any POS or ERP integration gaps needed to capture Walmart-exclusive SKU data.",
+          "Assign lead (CSM + Account Executive) and set internal kick-off on scope and timeline."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-3",
+        "tasks": [
+          "Reach out to [VP Category Management] with a friendly check-in on the new Walmart line and how it's being tracked internally.",
+          "Ask whether demand forecasting, margin analysis, and retail segmentation for the new product are priorities this quarter."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Schedule a brief workshop with category and strategy teams to scope the data model update and new analytics use cases.",
+          "Prepare a data model expansion plan: SKU hierarchy, Walmart channel segmentation, and forecast/margin reporting.",
+          "Propose a phased onboarding: immediate POS/ERP integration for new SKU, then analytics dashboard rollout."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM activity and data model scope in Salesforce.",
+          "Set internal success metric: new Walmart-exclusive line live in analytics and available for demand/margin forecasting by end of Q1.",
+          "Schedule monthly check-in with category team to confirm value realization and identify adjacent expansion."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "New Walmart line – tracking it on the platform",
+      "body": "Hi [VP Category Management],\n\nCongrats on the new Walmart-exclusive line launch—exciting moment for the brand. We wanted to check in on how you're tracking the line on your Account Intelligence instance today. Are SKU-level sales, margin, and demand forecasting for the new product integrated into your standard category reporting?\n\nIf there are data model gaps or analytics you'd like to add, we'd love to help you expand coverage quickly so strategy and finance teams have what they need to optimize the line's performance.\n\nFree to chat this week if it's helpful.\n\nBest,\n[Your Name]"
+    },
+    "slack": "Coca-Cola launched a new beverage line exclusive to Walmart, signaling SKU expansion and channel growth. We need to confirm whether the new product is tracked on the platform and whether the data model needs to be expanded for margin and demand forecasting. CSM + AE to lead a discovery call with category and strategy teams this week to scope a potential analytics and integration expansion. Let me know if Product insights on demand forecasting are useful here.",
+    "crmTask": {
+      "title": "Opportunity: Coca-Cola Walmart-Exclusive Line – Data Model & Analytics Expansion",
+      "due": "In 3 days",
+      "notes": "Signal: Coca-Cola launched new Walmart-exclusive beverage line (2026-12-31). Whitespace: category and strategy teams may need to expand data model for SKU-level segmentation, margin analysis, and demand forecasting. Next steps: validate current platform coverage, align on expansion scope with Sales and Support, engage [VP Category Management] for discovery."
+    },
+    "doneWhen": "New Walmart-exclusive SKU is live in the data model and category team has access to segmented sales, margin, and demand forecast reporting by end of Q1 2027.",
+    "generatedAt": "2027-01-01T20:42:10.767Z"
+  },
+  "a_w365r3": {
+    "signalId": "a_w365r3",
+    "account": "Kroger",
+    "signalTitle": "Pricing & regulatory scrutiny",
+    "play": "advise",
+    "goal": "Help Kroger demonstrate pricing discipline and competitive alignment to internal leadership and regulators by leveraging data-driven pricing insights.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Pricing or Chief Strategy Officer",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm Kroger's current pricing governance framework and what data sources they use to monitor competitive positioning and price compliance.",
+          "Review current Account Intelligence coverage: which banners/banners are on platform+automation, and identify which have recent acquisitions or high pricing visibility risk.",
+          "Check renewal timeline and any open support or performance issues that might complicate outreach."
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive on regulatory context and Kroger's likely urgency to build a defensible pricing narrative; confirm AE has relationship with [VP Pricing] or [Chief Strategy Officer].",
+          "Align with Product on how Analytics Suite's demand and pricing analysis capabilities address price compliance and margin realization use cases.",
+          "Agree that CSM leads initial conversation (relationship + platform knowledge) with AE supporting expansion story."
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 2-4",
+        "tasks": [
+          "CSM reaches out to [VP Pricing] or [Chief Strategy Officer] with a brief, non-promotional message focused on the regulatory environment and pricing governance—offer a conversation about how peers are using data to monitor price discipline.",
+          "If contact is receptive, schedule 30-min conversation to understand their current approach and where they see gaps in visibility."
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 5-14",
+        "tasks": [
+          "Co-facilitate discovery call with AE: explore pricing controls, competitive benchmarking, and margin tracking workflows; position Analytics Suite as a tool to strengthen price discipline and create an audit trail of data-driven decisions.",
+          "Develop a simple one-pager showing how Analytics Suite can help monitor category pricing, flag outliers, and support regulatory or internal audit defense.",
+          "Propose a limited pilot or demo focused on a high-profile category or banner to prove value quickly."
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log outreach, discovery outcomes, and any competitive or regulatory insight to CRM for Product intelligence.",
+          "Set follow-up cadence based on [VP Pricing]'s response; if engaged, track pilot progression and target close by end of Q1 2027."
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Pricing governance in a scrutiny environment",
+      "body": "Hi [VP Pricing / Chief Strategy Officer],\n\nI wanted to reach out as Kroger navigates the current pricing and regulatory environment. Many of our peers in retail are being asked to demonstrate how they monitor pricing discipline and competitive alignment—and data is becoming the foundation of that defense.\n\nWe've been thinking about how the Analytics Suite could help you build stronger visibility into price compliance and margin realization across your banners. Would you be open to a brief conversation about how you're currently approaching this, and where better data insights might strengthen your position?\n\nHappy to keep it focused and practical.\n\nBest,\n[Your name]"
+    },
+    "slack": "Kroger facing pricing/regulatory scrutiny—analysts recommended we reach out to VP Pricing or CSO to understand governance and position Analytics Suite. CSM + AE to co-lead discovery focused on pricing compliance and data-driven defense of margin decisions. Goal: quick pilot on high-profile category to prove value. Product should track any regulatory guidance insights back.",
+    "crmTask": {
+      "title": "Analytics Suite Opportunity: Pricing Governance & Regulatory Defense",
+      "due": "In 4 days",
+      "notes": "Signal: Kroger facing media and regulatory criticism over pricing practices. Suggested contact: VP Pricing or Chief Strategy Officer. Value prop: Analytics Suite for pricing/demand analysis to demonstrate margin realization and pricing discipline. Whitespace: pricing analytics + integrations for acquired banners. Pilot opportunity on high-visibility category to fast-track adoption amid regulatory scrutiny."
+    },
+    "doneWhen": "Analytics Suite pilot or evaluation plan agreed with [VP Pricing] or [CSO], scoped to one category or banner, with 30-day review target.\"",
+    "generatedAt": "2027-01-01T20:42:11.355Z"
+  },
+  "a_1hah7uh": {
+    "signalId": "a_1hah7uh",
+    "account": "Coca-Cola",
+    "signalTitle": "Sugar-free demand positioning",
+    "play": "onboard_expand",
+    "goal": "Deepen analytics adoption by helping strategy and pricing teams model demand elasticity and forecast growth in the high-margin sugar-free category.",
+    "owner": "CSM/Acct Mgr. + Account Executive",
+    "contactRole": "VP Strategy and VP Pricing",
+    "stages": [
+      {
+        "key": "validate",
+        "title": "Validate",
+        "timing": "Day 0-1",
+        "tasks": [
+          "Confirm current Analytics Suite usage: which teams own demand/pricing models today, how are they currently modeling category mix (sugar-free vs. traditional)?",
+          "Map Coca-Cola's sugar-free portfolio and retail footprint (bottler networks, geographies) to understand modeling scope needed",
+          "Review recent earnings calls or investor reports to identify publicly stated sugar-free growth targets and margin priorities"
+        ]
+      },
+      {
+        "key": "align",
+        "title": "Align internally",
+        "timing": "Day 1-2",
+        "tasks": [
+          "Brief Account Executive and analytics delivery team on the sugar-free market signal and pricing/elasticity opportunity",
+          "Confirm who owns demand forecasting and pricing strategy at Coca-Cola and who has the budget/authority to expand analytics scope",
+          "Agree: CSM leads account engagement; AE supports expansion scope and commercial terms if modeling scope grows"
+        ]
+      },
+      {
+        "key": "engage",
+        "title": "Engage the customer",
+        "timing": "Day 3-7",
+        "tasks": [
+          "Email [VP Strategy] and [VP Pricing] with insight on sugar-free demand elasticity and a specific ask: 15-min call to explore whether current demand models capture sugar-free category growth separately",
+          "In call, listen for: current analytical gaps, urgency to refresh pricing logic, and appetite to run new scenarios across SKU mix",
+          "Position follow-up as a joint analytics planning session, not a sales call"
+        ]
+      },
+      {
+        "key": "act",
+        "title": "Act",
+        "timing": "Day 7-21",
+        "tasks": [
+          "Co-design a demand forecasting roadmap with strategy and pricing teams covering sugar-free elasticity, cross-elasticity (trade-up/down from traditional), and regional/bottler-level sensitivity",
+          "Scope any new data integrations or model configurations needed; identify quick-win (1-2 week) analytical output to build momentum",
+          "Propose engagement model (workshops, model iteration cycles) and resource allocation from both sides"
+        ]
+      },
+      {
+        "key": "track",
+        "title": "Track & close the loop",
+        "timing": "Ongoing",
+        "tasks": [
+          "Log CRM update: engagement with Strategy/Pricing, scope of sugar-free analytics work, timeline to first model output",
+          "Monthly check-in: model adoption by strategy team, pricing decisions informed by new analytics, appetite to expand to automation (supply-chain alerts on sugar-free demand spikes)",
+          "Success: strategy and pricing teams running regular demand scenarios on sugar-free category; measure: at least 2 pricing or portfolio decisions informed by new models within 90 days"
+        ]
+      }
+    ],
+    "email": {
+      "subject": "Sugar-free demand modeling for Coca-Cola: new analytics opportunity",
+      "body": "Hi [VP Strategy] and [VP Pricing],\n\nSugar-free beverage demand is accelerating in your key markets—and Coca-Cola is uniquely positioned to win. We're reaching out because this growth likely demands new pricing and demand models: elasticity across sugar-free vs. traditional lines, regional bottler-level sensitivity, and SKU mix scenarios.\n\nAre your current demand forecasts capturing sugar-free category dynamics separately? We'd like to spend 15 minutes exploring how the Analytics Suite might help you run faster scenario planning on this opportunity.\n\nBest,\n[Your name]"
+    },
+    "slack": "Coca-Cola signal: sugar-free demand rising; strategic opportunity to deepen Analytics Suite usage with Strategy/Pricing teams on demand elasticity and pricing models. CSM leads outreach to [VP Strategy] and [VP Pricing] to assess modeling gaps and scope a 90-day analytics roadmap. AE supports expansion scope and commercial terms. Success measure: pricing or portfolio decisions informed by new sugar-free demand models within 90 days.",
+    "crmTask": {
+      "title": "Expand: Sugar-free demand analytics and pricing models (Strategy/Pricing)",
+      "due": "In 7 days",
+      "notes": "Market signal: sugar-free beverage demand accelerating. Opportunity: help Strategy and Pricing teams model demand elasticity and forecast scenarios across sugar-free vs. traditional product lines. Current state: Analytics Suite adopted by strategy/finance for category reporting; no indication of sugar-free-specific demand or pricing models. Next step: validation call with [VP Strategy] and [VP Pricing] to assess modeling scope and analytical gaps. If successful, scope 90-day analytics roadmap covering elasticity, cross-elasticity, regional/bottler-level sensitivity, and pricing scenarios."
+    },
+    "doneWhen": "Strategy and Pricing teams are running demand scenarios on sugar-free category using Analytics Suite; at least 2 pricing or portfolio decisions informed by new models within 90 days.",
+    "generatedAt": "2027-01-01T20:42:12.494Z"
   }
 }

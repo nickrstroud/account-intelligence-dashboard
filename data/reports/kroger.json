@@ -2490,5 +2490,24 @@
         "publishedAt": "2026-12-30T13:07:00.000Z"
       }
     ]
+  },
+  {
+    "company": "Kroger",
+    "runAt": "2027-01-01T20:41:57.927Z",
+    "source": "daily",
+    "headline": "Kroger faces pricing scrutiny and reputational pressure; no material operational or expansion signals detected",
+    "signals": [
+      {
+        "category": "Pricing & regulatory scrutiny",
+        "updateType": "regulatory",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Kroger faces media and government criticism over pricing practices, including overcharging allegations in Ohio. Management is preparing internal talking points to address criticism.",
+        "suggestedAction": "Reach out to the VP of Pricing or Chief Strategy to understand how they are monitoring price compliance and competitive positioning. Position Analytics Suite's pricing and demand analysis as a tool to ensure margin realization while defending against overpricing allegations — especially valuable as they navigate regulatory scrutiny.",
+        "sourceName": "Reuters",
+        "sourceLink": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2hNb1ROU1RvNUtjeGxCN3J5LWtNUWpHTi1SOVZBWGhnbFFlM3l0cmN5WFpGVkw0UTJHQldkMUFmZkVwbXZMc2I3ZlFHdlMwZWRmQV9udmlxMHh6WTJBOEdQMU5zQVpfbUVJandkYjQ3eEdQeVVaX0VCS1pyUUhDU1NmWlpqLUZHS2pCZF9SWFBRTXdVRTJmNVc2MXlQOHBKLWpVa2NybnBFV0Q0RVQ4Rm45WTRDZmZuRXJNRElKcVpjVnlxVFVj?oc=5",
+        "publishedAt": "2026-12-31T15:20:25.000Z"
+      }
+    ]
   }
 ]

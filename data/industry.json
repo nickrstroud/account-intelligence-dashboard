@@ -1,5 +1,109 @@
 [
   {
+    "id": "JKaFQzcFlla3BFVVE_b2M9NQ",
+    "title": "What marketplaces and retail media networks need to know to win over e-commerce shoppers",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDVuYWxZc2lucVFhUG5IYlI2QTBUc3lQS1dtWmp3LV9rRUl6RDhfdG9DSWxEcVR6Y0syT1VockI4bUdfODBNc2lNQ015ajlDOGVaRklaVV9Qak1XVWVlcnV0b0JnMS1pTHFMbjc0bXF3TVNaLVVyRGdfalU2WjhiRWg3OHJYcGlzTVBRWDZETmtqa2FsLWs2cUZ6dGN2SDVhYUc4OUhlSU5NdG5GcUh2SzdCY0lJS2JhT3pYekpEUQ?oc=5",
+    "sourceName": "Modern Retail",
+    "publishedAt": "2027-01-01T14:40:21.000Z",
+    "analyzedAt": "2027-01-01T20:42:29.603Z",
+    "updateType": "technology",
+    "relevance": 1,
+    "summary": "Retail media networks and e-commerce marketplaces are evolving to better engage shoppers, with data and personalization as key drivers.",
+    "angle": "Retailers investing in media and marketplace capabilities are also investing in data analytics to understand shopper behavior and ROI; this is a growth vector for analytics and integrations.",
+    "play": "analytics",
+    "products": [
+      "analytics",
+      "integrations"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "azVIY1MxMk5tdHhkdz9vYz01",
+    "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVI5UDNZcmJrWFdya2p2cWRBMnU3Nk5SMEN1elRhT0dmdlU1NXJBcXB4LTFacmFkNGd1QzctTERPbjhMR2JUOUlDTHUzOElscldZVUV1YW82RExwdUJZckJBel9IcWNMcmlTQnlMV3NpZWU4Wkw3ZnpQdjItYnZOTGdNSjhUaFJXTkdYcEZVaVRLdG84VzNPZ3FPSUFKUWh0Sk5HcS12Nmtxdw?oc=5",
+    "sourceName": "Los Angeles Times",
+    "publishedAt": "2027-01-01T11:00:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:22.524Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "High grocery prices continue to push staple foods—tomatoes, beef, bread—into luxury-food category for many US families, squeezing consumer demand and shifting shopping behavior.",
+    "angle": "Sustained price pressure on key basket items signals demand deflation risk; customers need pricing analytics and demand forecasting to navigate consumer elasticity and share shifts in 2027.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "0aW5nLWphbi0xLzg4NjgyMi8",
+    "title": "US to install 15% tariff on refined copper starting Jan. 1",
+    "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+    "sourceName": "Supply Chain Dive",
+    "publishedAt": "2027-01-01T00:43:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:22.524Z",
+    "updateType": "trade",
+    "relevance": 2,
+    "summary": "US tariff of 15% on refined copper effective Jan 1, 2027, increasing to 30% in 2028. Affects CPG and retail supply chains dependent on copper for packaging, equipment, and distribution infrastructure.",
+    "angle": "Tariff escalation on industrial materials will increase input costs and supply-chain complexity for large retailers and CPG manufacturers managing procurement and pricing strategies in 2027.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "oWkdsS2VFNTRTSEYyP29jPTU",
+    "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
+    "sourceName": "KGW",
+    "publishedAt": "2026-12-31T21:09:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:29.603Z",
+    "updateType": "supply_chain",
+    "relevance": 2,
+    "summary": "FDA is investigating a multistate listeria outbreak linked to brie and quinta cheeses, with recalls underway.",
+    "angle": "Multistate recalls create operational and reputational urgency for retailers and suppliers; platform and automation features help route alerts, track affected SKUs, and coordinate response across supply chain and retail teams.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "h4Y1dReE1EbHdZems_b2M9NQ",
+    "title": "3 cheeses recalled nationwide over listeria concerns. See products",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVJGU3h5aHY2dmJpWElaamdudEFSOEpDT2tVSmNhRHB2d2Jjb1plZGdwVUZmWEhhZHJHQTdVOHFDYmllMnpWSnNNMkUteEpyQ3VEWkVIcTNmd0dhWTNMeG41bUtQMzNCM1BSR3diQUV6QzQ3ekNaaHJDNGZZckN5X0VVWlZsRF9NMURFRVdUSGtDRnJZYU5lVWZ3d3M1aTR4SlNrS3JkRDNLLWNDNTI0aFlmQ0JoVkVkRHdYUTQxejdXZUJsQ0R3UlpLU1N0X08xcWQxMDlwYzk?oc=5",
+    "sourceName": "USA Today",
+    "publishedAt": "2026-12-31T20:02:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:29.603Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Three cheese products have been recalled nationwide due to listeria concerns.",
+    "angle": "Recall management is a core operational workflow; customers need rapid data visibility and cross-functional coordination to manage product safety and compliance.",
+    "play": "automation",
+    "products": [
+      "automation"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "pU0ZrNWRUWlVWVkJCP29jPTU",
+    "title": "Sprouts cuts hundreds of grocery prices in Florida. What's cheaper? - Daytona Beach News-Journal",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjN5bE9YTkljXzVTVE9xejdET2VkU1BDSXRITWpoNm9tVTVpVkxfR1BuUTl1T1kzU3FrdnRsa1FJSFpNVnpfRHVnelRrZllyVmQ2TlhlWW5JblJURUQ4ZFRuMV9OZ0NScElsN0RDZTA1Q0RyYWlFckhPQ2JycmRJUVNxRm5RQnoyUFM3dER3RlZ5R0xkWTRYaEtFLWNwNXB6YWgzTGt3NHY1MG1nY2V0WjFOcDliSFk5dTZUVVBB?oc=5",
+    "sourceName": "Daytona Beach News-Journal",
+    "publishedAt": "2026-12-31T15:41:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:22.524Z",
+    "updateType": "competitive",
+    "relevance": 1,
+    "summary": "Sprouts Farmers Market cuts hundreds of grocery prices in Florida, signaling renewed price competition in the regional market.",
+    "angle": "Regional price wars highlight competitive intensity; grocers and CPG partners need real-time pricing intelligence and market-share analytics to respond to retailer pricing moves.",
+    "play": "analytics",
+    "products": [
+      "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
     "id": "AxdFFYWmlPV2gxVVE_b2M9NQ",
     "title": "Sprouts cuts hundreds of grocery prices in Florida. What's cheaper? - The Florida Times-Union",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1VyUTdLaHVtSUZCUDdEWWtQVW80UXQ2S0x0c0RPU0xiMG4tY1BGSmFidGZBRkpIZlhDZjZjcjBDZ2lJR1MzVXI2c0JWUzIyOFJzWklXUVkySGFrS3V6WmlSQ3V3YmFRZ2J6T0Q4SEpwbzhvYWdsc1dTQnJETGVCTjVESmszVEtjaWVoRDRfTm40ZFIySndYQzl0WFFUUl9yd0J4R0NvajhDVlkwQ01tQXZiOWh1UQ?oc=5",
@@ -13,6 +117,23 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "c1RtRlNjbTE0YVVGdj9vYz01",
+    "title": "SNAP households that get groceries delivered are due new delivery standards for online stores, which the farm bill Trump signed requires by regulation",
+    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQa1NUQnJpeEtCNmpKb2J1alNlajR6amY4RzlFV2o0VlNWZ184dXdvbnNVVEdxNG5pWU1KQWZWQ3ZTSnpuOS1CMzMxYW9LT0lNVmg2R0JBRVpqVEdvUHZyRjhQSDNzVW5yWEMyTlE0WVVTUkRrSmNnMFd4LTUzUjk2TmR2SkQ2VV9wMlFvaG40bjVLTmpDcFppZDQ3c0h1V0Q1YXdwVEVWLWZ1N2ZyWWhtQkVMQlBOaDUwVE1ZSWltY1REcG1tMEQzU1pXVVBaWUs1X2RjQ1Z1TTM2UUNjN2FZVVlYNE9hdG5LR2RQSThUYTRWU0MwcXNQVUFoUXBNZ1VxTFRZUzZ2Wk5NcEw3ekZSS3Q0ZUVwVGF2d0E1R3lHblRCcXhvMGFnYWRzRzlIMlR5TU4wbC1sTmFScm14aUFv?oc=5",
+    "sourceName": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-31T15:05:04.000Z",
+    "analyzedAt": "2027-01-01T20:42:32.109Z",
+    "updateType": "regulatory",
+    "relevance": 2,
+    "summary": "New delivery standards for online grocery orders are required by the farm bill for SNAP households, creating operational and compliance requirements for e-commerce fulfillment.",
+    "angle": "Grocers and retailers managing SNAP-eligible online orders need to track and report on new delivery compliance standards; this affects fulfillment operations and may require workflow updates to monitor vendor/partner adherence.",
+    "play": "automation",
+    "products": [
+      "automation"
     ],
     "mentionedAccounts": []
   },
@@ -98,6 +219,23 @@
     "play": "platform",
     "products": [
       "platform"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "E5M1dEVnFjbGRRWnc_b2M9NQ",
+    "title": "Some Retailers Cut Costs to Avoid Holiday Price Hikes",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUxTTjBOUk9WQV9uM211V01BQjVQaEtfRURaRjJkellkUEZ4STdUUUhtcml1MzRFdVQxbndqelRoSjY5dVpaZTRxQ1NCUGJ4VTRmbVZpWWdkWWRlVEJmdzNmUHQwTXcwTUNGMlpCWF9sdHplS2lkQ0JqRkZDejhscTRtLTc4aDE0UlJmLVV4WmJyT193WDVqcldQZw?oc=5",
+    "sourceName": "Arkansas Business",
+    "publishedAt": "2026-12-30T19:53:37.000Z",
+    "analyzedAt": "2027-01-01T20:42:29.603Z",
+    "updateType": "market",
+    "relevance": 2,
+    "summary": "Retailers are cutting costs preemptively to avoid passing holiday price increases to consumers, signaling margin pressure and strategic pricing decisions entering 2027.",
+    "angle": "Retail customers are managing margin and pricing strategy tightly; this is a moment to discuss how analytics and automation help model cost-reduction scenarios and price optimization across channels.",
+    "play": "analytics",
+    "products": [
+      "analytics"
     ],
     "mentionedAccounts": []
   },
@@ -445,6 +583,24 @@
     "play": "analytics",
     "products": [
       "analytics"
+    ],
+    "mentionedAccounts": []
+  },
+  {
+    "id": "R1psOWFibmd6V2pObj9vYz01",
+    "title": "Hannah Neeleman's Ballerina Farm recalls food products over botulism risk",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGd5bTVYc2RMYTZIMk9mTW1WQmx2QVhSR3FrSHA5aWtHWHY2aU9BZm5oeWxvRGRuazZ3X3R0V3EtbEJRZTFBa3N6M3UzUHBiaHpUcjBHMlgzeEh6ekxSSmtKM2R0VVFsUXNTckZ5YkFkcVBBQ1ZkSFpGZl9abngzWjNn?oc=5",
+    "sourceName": "CBS News",
+    "publishedAt": "2026-12-28T16:24:00.000Z",
+    "analyzedAt": "2027-01-01T20:42:29.603Z",
+    "updateType": "supply_chain",
+    "relevance": 1,
+    "summary": "Ballerina Farm issued a recall over botulism risk, illustrating continued food-safety risks in the supply chain.",
+    "angle": "Food-safety recalls are a reality for CPG suppliers; automation and platform workflows help coordinate recalls, communications, and corrective-action tracking across teams.",
+    "play": "automation",
+    "products": [
+      "automation",
+      "platform"
     ],
     "mentionedAccounts": []
   },

@@ -1892,5 +1892,35 @@
         "publishedAt": "2026-12-22T19:37:40.000Z"
       }
     ]
+  },
+  {
+    "company": "Coca-Cola",
+    "runAt": "2027-01-01T20:41:57.560Z",
+    "source": "daily",
+    "headline": "Coca-Cola launches new exclusive beverage line and capitalizes on sugar-free trend; strong market position supports expansion",
+    "signals": [
+      {
+        "category": "New product line - Walmart exclusive",
+        "updateType": "expansion",
+        "play": "platform",
+        "score": 1,
+        "summary": "Coca-Cola launched a new beverage line as a Walmart exclusive, indicating new SKU coverage and retail channel expansion.",
+        "suggestedAction": "Ask the category management and strategy teams whether the new Walmart-exclusive line is being tracked on the platform today, and whether they need to expand the data model to segment this new product line for sales, margin, and demand forecasting.",
+        "sourceName": "TheStreet",
+        "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9fUi11Q0hTdW1WWGpKVkJXLU5lSmdPdXh6cXRiSEJMZDBrMGZOcW15WFFYSU1fSnhHS3B5U1huS3VmNDc0QV81eG5ZU3JlR0RGbFl5UDBuSnllcFdkTlBrU2FUd3pMTi11ZDhjVFV0Y2R5bnUzNTlBbWx0SDhzYXBSUjloVjkzUzd5bUVVM1RqNFZG?oc=5",
+        "publishedAt": "2026-12-31T22:13:44.000Z"
+      },
+      {
+        "category": "Sugar-free demand positioning",
+        "updateType": "market",
+        "play": "analytics",
+        "score": 1,
+        "summary": "Market demand for sugar-free beverages is rising; Coca-Cola is positioned to capitalize on this trend, creating demand for pricing and category analytics.",
+        "suggestedAction": "Reach out to the strategy and pricing teams to discuss whether the Analytics Suite is being used to model demand elasticity and pricing scenarios across sugar-free vs. traditional product lines, and offer to set up new demand forecasting models for this growing category.",
+        "sourceName": "Yahoo Finance",
+        "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFY1MjN6NzRKQmlKU1hCR3h6RE9BTzFYc1NzeDQzMkRTRzh0V2hXTzlGZk55b0JJeWNhNHhFUFc5c3pVYjJGQkRpaFF5R2VZZ3lFcG42aUJVVmdKUDV0ZEVOSllNUVZuMmtZOGt5RVJPbWkxZDhHdUZGQ0xTTXVidV9aY21GWW15WjFIOWZTZlZlYnhORDdmZGJVamRkZXA2?oc=5",
+        "publishedAt": "2026-12-29T13:27:00.000Z"
+      }
+    ]
   }
 ]
